@@ -5,11 +5,10 @@ import { formatDate } from "@/lib/labels";
 
 export function Footer({ updated }: { updated: string }) {
   return (
-    <footer className="mt-10">
-      <div aria-hidden className="bag-fabric h-16" />
+    <footer className="mt-12 border-t">
       <div className="page-x flex flex-wrap justify-between gap-x-12 gap-y-6 py-8 text-[15px]">
         <div className="max-w-[56ch] text-muted-foreground">
-          <p className="font-bold text-foreground">{site.name}</p>
+          <p className="text-lg font-extrabold text-foreground">{site.name}</p>
           <p className="mt-1">
             下載連結都指向原作者的 GitHub，本站不存放安裝檔，與 GitHub 及文中提到的產品也沒有關係。
           </p>

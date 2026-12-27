@@ -75,35 +75,33 @@ export default async function AppPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
-      <div className="bg-market text-market-foreground">
-        <div className="page-x flex flex-wrap items-center gap-x-7 gap-y-5 py-9 sm:py-12">
-          <AppIcon app={app} eager className="size-24 sm:size-32" />
-          <div className="min-w-0 flex-1 basis-72">
-            <h1 className="text-[34px] leading-tight font-black break-words sm:text-[48px]">{app.name}</h1>
-            <p className="mt-1.5 text-lg sm:text-xl">{app.tagline}</p>
-            {products.length > 0 && (
-              <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1">
-                <span>可以取代</span>
-                {products.map((p) => (
-                  <Link
-                    key={p.slug}
-                    href={`/alternatives/${p.slug}/`}
-                    className="inline-flex min-h-8 items-center font-bold underline decoration-2 underline-offset-4"
-                  >
-                    {p.name}
-                  </Link>
-                ))}
-              </p>
-            )}
-          </div>
+      <div className="page-x flex flex-wrap items-center gap-x-7 gap-y-5 pt-6 pb-2 sm:pt-10">
+        <AppIcon app={app} eager className="size-24 sm:size-32" />
+        <div className="min-w-0 flex-1 basis-72">
+          <h1 className="text-[34px] leading-tight font-extrabold break-words sm:text-[48px]">{app.name}</h1>
+          <p className="mt-1.5 text-lg text-muted-foreground sm:text-xl">{app.tagline}</p>
+          {products.length > 0 && (
+            <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1">
+              <span>可以取代</span>
+              {products.map((p) => (
+                <Link
+                  key={p.slug}
+                  href={`/alternatives/${p.slug}/`}
+                  className="inline-flex min-h-8 items-center font-bold text-primary underline-offset-4 hover:underline"
+                >
+                  {p.name}
+                </Link>
+              ))}
+            </p>
+          )}
         </div>
       </div>
 
-      <div className="page-x grid gap-x-14 gap-y-10 py-10 lg:grid-cols-[minmax(0,1fr)_320px]">
+      <div className="page-x grid gap-x-14 gap-y-10 py-8 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div className="min-w-0 space-y-10">
           <section aria-label="下載">
             {oldRelease && app.assets.length > 0 && (
-              <p className="mb-5 rounded-xl border-2 border-bag-red px-4 py-3">
+              <p className="mb-5 rounded-xl border-2 border-destructive px-4 py-3">
                 <strong>GitHub 上的這一版發布於 {formatDate(oldRelease.publishedAt)}。</strong>{" "}
                 新版可能在別處發布，下載前請先看
                 <a
@@ -124,30 +122,35 @@ export default async function AppPage({ params }: Props) {
             )}
           </section>
 
-          <section>
-            <h2 className="text-2xl font-extrabold">這是什麼</h2>
-            <p className="mt-2 max-w-[66ch] text-[17px] leading-[1.8]">{app.summary}</p>
-          </section>
-
           {app.screenshots.length > 0 && (
             <section>
-              <h2 className="text-2xl font-extrabold">畫面</h2>
-              <ul className="mt-3 flex snap-x gap-4 overflow-x-auto pb-3" tabIndex={0} aria-label={`${app.name} 的畫面`}>
+              <h2 className="sr-only">畫面</h2>
+              <ul className="flex snap-x gap-4 overflow-x-auto pb-3" tabIndex={0} aria-label={`${app.name} 的畫面`}>
                 {app.screenshots.map((src, i) => (
-                  <li key={src} className="shrink-0 snap-start">
+                  <li key={src} className={app.screenshots.length === 1 ? "min-w-0" : "shrink-0 snap-start"}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={src}
                       alt={`${app.name} 畫面 ${i + 1}`}
                       loading="lazy"
                       referrerPolicy="no-referrer"
-                      className="h-64 w-auto max-w-[85vw] rounded-lg border bg-muted object-contain sm:h-80 lg:max-w-[680px]"
+                      className={cn(
+                        "rounded-2xl bg-muted object-contain",
+                        app.screenshots.length === 1
+                          ? "max-h-[600px] w-auto max-w-full"
+                          : "h-64 w-auto max-w-[85vw] sm:h-[420px] lg:max-w-[760px]",
+                      )}
                     />
                   </li>
                 ))}
               </ul>
             </section>
           )}
+
+          <section>
+            <h2 className="text-2xl font-extrabold">這是什麼</h2>
+            <p className="mt-2 max-w-[66ch] text-[17px] leading-[1.8]">{app.summary}</p>
+          </section>
         </div>
 
         <aside className="min-w-0 space-y-8">

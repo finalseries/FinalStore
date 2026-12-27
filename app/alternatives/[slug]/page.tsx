@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { AppIcon } from "@/components/site/app-icon";
+import { ViewPill } from "@/components/site/app-row";
 import { PageTitle, Section } from "@/components/site/section";
 import { getAlternatives, getProduct, getProducts } from "@/lib/catalog";
 import { formatDate, platformLabels, starsText } from "@/lib/labels";
@@ -46,7 +47,7 @@ export default async function AlternativePage({ params }: Props) {
             <Link
               href={`/apps/${app.id}/`}
               prefetch={false}
-              className="group grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-5 gap-y-2 py-6 outline-none focus-visible:ring-3 focus-visible:ring-ring/50 md:grid-cols-[auto_minmax(0,1fr)_260px]"
+              className="group grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-5 gap-y-2 py-6 outline-none focus-visible:ring-3 focus-visible:ring-ring/50 md:grid-cols-[auto_minmax(0,1fr)_260px_auto]"
             >
               <AppIcon app={app} className="size-16 sm:size-20" />
               <span className="min-w-0">
@@ -61,6 +62,7 @@ export default async function AlternativePage({ params }: Props) {
                   {starsText(app.stars)}，{formatDate(app.updatedAt)} 更新
                 </span>
               </span>
+              <ViewPill className="max-md:hidden" />
             </Link>
           </li>
         ))}
@@ -74,7 +76,7 @@ export default async function AlternativePage({ params }: Props) {
                 <Link
                   href={`/alternatives/${p.slug}/`}
                   prefetch={false}
-                  className="inline-flex min-h-11 items-center rounded-full border border-input px-4 font-medium hover:bg-muted"
+                  className="inline-flex min-h-11 items-center rounded-full bg-muted px-4 font-medium hover:bg-accent"
                 >
                   {p.name}
                 </Link>

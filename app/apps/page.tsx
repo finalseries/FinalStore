@@ -19,7 +19,7 @@ export default function AppsPage() {
       {/* The plain list is what the static page ships with; the filters take over once the address is known. */}
       <Suspense
         fallback={
-          <div className="page-x py-8">
+          <div className="page-x py-5">
             <AppGrid apps={[...apps].sort((a, b) => b.stars - a.stars).slice(0, 60)} />
           </div>
         }

@@ -4,7 +4,7 @@ import { useState } from "react";
 
 import { cn } from "@/lib/utils";
 
-const tints = ["bg-bag-blue", "bg-bag-green", "bg-bag-red"];
+const tints = ["bg-blue-700", "bg-emerald-700", "bg-rose-700"];
 
 export function AppIcon({
   app,

@@ -1,9 +1,24 @@
 import Link from "next/link";
-import { StarIcon } from "lucide-react";
 
 import { AppIcon } from "@/components/site/app-icon";
 import type { AppSummary } from "@/lib/catalog/types";
-import { formatStars, platformLabels } from "@/lib/labels";
+import { platformLabels, starsText } from "@/lib/labels";
+import { cn } from "@/lib/utils";
+
+/** Looks like a button, but the whole row around it is the link. */
+export function ViewPill({ className }: { className?: string }) {
+  return (
+    <span
+      aria-hidden
+      className={cn(
+        "inline-flex h-9 shrink-0 items-center rounded-full bg-primary-soft px-4.5 text-[15px] font-bold text-primary",
+        className,
+      )}
+    >
+      查看
+    </span>
+  );
+}
 
 /** One app in a list. `note` replaces the platform line, for example with who recommended it. */
 export function AppRow({ app, note }: { app: AppSummary; note?: string }) {
@@ -11,30 +26,24 @@ export function AppRow({ app, note }: { app: AppSummary; note?: string }) {
     <Link
       href={`/apps/${app.id}/`}
       prefetch={false}
-      className="group flex min-w-0 gap-4 rounded-xl p-3 outline-none hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50"
+      className="flex min-w-0 items-center gap-4 rounded-2xl p-3 outline-none hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring"
     >
-      <AppIcon app={app} className="size-14" />
+      <AppIcon app={app} className="size-15" />
       <span className="min-w-0 flex-1">
-        <span className="flex items-baseline justify-between gap-3">
-          <span className="truncate text-base font-bold">{app.name}</span>
-          <span className="flex shrink-0 items-center gap-1 text-[13px] text-muted-foreground tabular-nums">
-            <StarIcon aria-hidden className="size-3.5" />
-            <span className="sr-only">GitHub 星數</span>
-            {formatStars(app.stars)}
-          </span>
-        </span>
-        <span className="mt-0.5 line-clamp-2 text-[15px] leading-snug">{app.tagline}</span>
+        <span className="block truncate text-[17px] leading-snug font-bold">{app.name}</span>
+        <span className="line-clamp-2 text-[15px] leading-snug text-pretty">{app.tagline}</span>
         <span className="mt-1 block truncate text-[13px] text-muted-foreground">
-          {note ?? app.platforms.map((p) => platformLabels[p]).join("、")}
+          {note ?? `${starsText(app.stars)}　${app.platforms.map((p) => platformLabels[p]).join("、")}`}
         </span>
       </span>
+      <ViewPill className="max-sm:hidden" />
     </Link>
   );
 }
 
 export function AppGrid({ apps, note }: { apps: AppSummary[]; note?: (app: AppSummary) => string | undefined }) {
   return (
-    <ul className="-mx-3 grid gap-x-6 gap-y-1 sm:grid-cols-2 lg:grid-cols-3">
+    <ul className="-mx-3 grid gap-x-6 gap-y-1 md:grid-cols-2 xl:grid-cols-3">
       {apps.map((app) => (
         <li key={app.id} className="min-w-0">
           <AppRow app={app} note={note?.(app)} />

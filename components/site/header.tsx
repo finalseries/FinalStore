@@ -5,7 +5,6 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { MenuIcon } from "lucide-react";
 
-import { Logo } from "@/components/site/logo";
 import { SearchButton } from "@/components/site/search";
 import { ThemeToggle } from "@/components/site/theme";
 import { Button } from "@/components/ui/button";
@@ -19,13 +18,12 @@ export function Header() {
   const isCurrent = (href: string) => pathname.startsWith(href.replace(/\/$/, ""));
 
   return (
-    <header className="sticky top-0 z-40 border-b bg-background">
-      <div className="page-x flex h-16 items-center gap-2">
+    <header className="sticky top-0 z-40 bg-background">
+      <div className="page-x flex h-16 items-center gap-2 sm:h-18">
         <Link
           href="/"
-          className="mr-4 flex min-h-11 items-center gap-2 rounded-lg text-xl font-black outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
+          className="mr-4 flex min-h-11 items-center gap-2 rounded-lg text-[22px] font-extrabold tracking-[-0.01em] outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
         >
-          <Logo className="size-8" />
           {site.name}
         </Link>
         <nav aria-label="主選單" className="hidden items-center md:flex">
@@ -35,7 +33,7 @@ export function Header() {
               href={item.href}
               aria-current={isCurrent(item.href) ? "page" : undefined}
               className={cn(
-                "flex min-h-11 items-center rounded-lg px-3 font-medium outline-none hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50",
+                "flex min-h-11 items-center rounded-lg px-3 font-semibold outline-none hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50",
                 isCurrent(item.href) ? "text-primary" : "text-foreground",
               )}
             >
@@ -44,7 +42,8 @@ export function Header() {
           ))}
         </nav>
         <div className="ml-auto flex items-center">
-          <SearchButton compact />
+          <SearchButton className="mr-1 hidden min-h-11 w-72 lg:flex xl:w-90" />
+          <SearchButton compact className="lg:hidden" />
           <ThemeToggle />
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger

@@ -1,22 +1,17 @@
 import Link from "next/link";
 
 import { AppGrid } from "@/components/site/app-row";
-import { AppIcon } from "@/components/site/app-icon";
-import { Hero, type HeroProduct } from "@/components/site/hero";
+import { LeadFeatures, MoreFeatures } from "@/components/site/featured";
+import { ProductGrid } from "@/components/site/product-card";
+import { SearchButton } from "@/components/site/search";
 import { Section } from "@/components/site/section";
-import {
-  getAlternatives,
-  getProducts,
-  getRecentlyRecommended,
-  getRecentlyUpdated,
-  getRising,
-  getSummaries,
-} from "@/lib/catalog";
+import { getProducts, getRecentlyRecommended, getRecentlyUpdated, getRising, getSummaries } from "@/lib/catalog";
 import { CATEGORY_IDS } from "@/lib/catalog/types";
+import { everyday, leadFeatures, moreFeatures } from "@/lib/features";
 import { categoryLabels, formatDate, starsText } from "@/lib/labels";
 
-/** Products most people here know, in the order they appear in the hero. */
-const featured = [
+/** Products most people here know. */
+const known = [
   "notion",
   "photoshop",
   "microsoft-office",
@@ -27,40 +22,19 @@ const featured = [
   "premiere",
   "chatgpt",
   "winrar",
-  "evernote",
-  "figma",
-  "lightroom",
   "spotify",
-  "google-drive",
-  "slack",
-  "snagit",
-  "vscode",
+  "figma",
 ];
 
 export default function Home() {
   const products = getProducts();
-  const known = featured.flatMap((slug) => products.find((p) => p.slug === slug) ?? []);
-  const rest = products.filter((p) => !featured.includes(p.slug));
-  const ordered = [...known, ...rest].filter((p) => p.appIds.length >= 2);
-  const heroProducts: HeroProduct[] = ordered
-    .slice(0, 8)
-    .map((p) => ({
-      slug: p.slug,
-      name: p.name,
-      kind: p.kind,
-      total: p.appIds.length,
-      apps: getAlternatives(p.slug)
-        .slice(0, 5)
-        .map(({ id, name, icon, tagline }) => ({ id, name, icon, tagline })),
-    }));
-
+  const summaries = getSummaries();
   const recommended = getRecentlyRecommended(9);
   const rising = getRising(9);
   // Without a release, updatedAt is only the last push, which is not a new version.
   const released = getRecentlyUpdated(Infinity)
     .filter((app) => app.version)
     .slice(0, 9);
-  const summaries = getSummaries();
   const categories = CATEGORY_IDS.map((id) => ({
     id,
     count: summaries.filter((a) => a.category === id).length,
@@ -68,46 +42,37 @@ export default function Home() {
 
   return (
     <>
-      <Hero products={heroProducts} />
+      <div className="page-x pt-6 pb-2 sm:pt-8">
+        <h1 className="text-[32px] leading-tight font-extrabold sm:text-[40px]">值得一裝的開源軟體</h1>
+        <SearchButton className="mt-4 w-full md:hidden" />
+        <div className="mt-5">
+          <LeadFeatures features={leadFeatures} />
+        </div>
+      </div>
 
-      {recommended.length > 0 && (
-        <Section title="中文社群最近推薦" description="出現在 HelloGitHub 月刊裡的軟體，從最新一期排起。">
-          <AppGrid
-            apps={recommended}
-            note={(app) => app.sources.find((s) => s.source === "hellogithub")?.label}
-          />
+      <Section title="常用工具" more={{ href: "/apps/", label: `看全部 ${summaries.length} 套` }}>
+        <AppGrid apps={everyday.flatMap((id) => summaries.find((a) => a.id === id) ?? [])} />
+      </Section>
+
+      <Section
+        title="從你在用的軟體找"
+        description="選一套付費或封閉的軟體，看看有哪些開源的可以接手。"
+        more={{ href: "/alternatives/", label: `看全部 ${products.length} 款` }}
+      >
+        <ProductGrid products={known.flatMap((slug) => products.find((p) => p.slug === slug) ?? [])} />
+      </Section>
+
+      {moreFeatures.length > 0 && (
+        <Section title="看影片、修影片、畫零件">
+          <MoreFeatures features={moreFeatures} />
         </Section>
       )}
 
-      <div className="bg-muted">
-        <Section title="從你在用的軟體找" more={{ href: "/alternatives/", label: "看全部" }}>
-          <ul className="grid gap-x-10 sm:grid-cols-2">
-            {ordered.slice(8, 18).map((p) => (
-              <li key={p.slug}>
-                <Link
-                  href={`/alternatives/${p.slug}/`}
-                  prefetch={false}
-                  className="flex min-h-18 items-center justify-between gap-4 border-b border-input/70 outline-none hover:text-primary focus-visible:ring-3 focus-visible:ring-ring/50"
-                >
-                  <span className="min-w-0">
-                    <span className="block text-lg font-bold">{p.name}</span>
-                    <span className="block truncate text-[13px] text-muted-foreground">
-                      {p.kind}，{p.appIds.length} 個替代品
-                    </span>
-                  </span>
-                  <span className="flex shrink-0 gap-1.5">
-                    {getAlternatives(p.slug)
-                      .slice(0, 4)
-                      .map((app) => (
-                        <AppIcon key={app.id} app={app} className="size-10" />
-                      ))}
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
+      {recommended.length > 0 && (
+        <Section title="中文社群最近推薦" description="出現在 HelloGitHub 月刊裡的軟體，從最新一期排起。">
+          <AppGrid apps={recommended} note={(app) => app.sources.find((s) => s.source === "hellogithub")?.label} />
         </Section>
-      </div>
+      )}
 
       {rising ? (
         <Section title="這週竄升最快" description="過去 7 天增加的 GitHub 星數。">
@@ -122,17 +87,17 @@ export default function Home() {
         </Section>
       )}
 
-      <Section title="依用途找" className="pt-0 sm:pt-0">
-        <ul className="grid grid-cols-2 gap-x-6 sm:grid-cols-3 lg:grid-cols-4">
+      <Section title="依用途找">
+        <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3 lg:grid-cols-4">
           {categories.map((c) => (
             <li key={c.id}>
               <Link
                 href={`/apps/?category=${c.id}`}
                 prefetch={false}
-                className="flex min-h-14 items-center justify-between gap-2 border-b text-[17px] font-bold outline-none hover:text-primary focus-visible:ring-3 focus-visible:ring-ring/50"
+                className="flex min-h-14 items-center justify-between gap-2 rounded-xl bg-muted px-4 font-bold outline-none hover:bg-accent focus-visible:ring-3 focus-visible:ring-ring sm:px-5 sm:text-[17px]"
               >
                 {categoryLabels[c.id]}
-                <span className="text-sm font-normal text-muted-foreground tabular-nums">{c.count}</span>
+                <span className="text-[15px] font-medium text-muted-foreground tabular-nums">{c.count}</span>
               </Link>
             </li>
           ))}

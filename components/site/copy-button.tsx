@@ -30,7 +30,7 @@ export function CopyButton({ value, label }: { value: string; label: string }) {
         }
       }}
     >
-      {copied ? <CheckIcon className="text-bag-green" /> : <CopyIcon />}
+      {copied ? <CheckIcon className="text-emerald-600 dark:text-emerald-400" /> : <CopyIcon />}
     </Button>
   );
 }

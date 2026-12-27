@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Chiron_GoRound_TC } from "next/font/google";
+import { Figtree, Noto_Sans_TC } from "next/font/google";
 
 import { Footer } from "@/components/site/footer";
 import { Header } from "@/components/site/header";
@@ -11,11 +11,8 @@ import { site } from "@/lib/site";
 
 import "./globals.css";
 
-const goRound = Chiron_GoRound_TC({
-  variable: "--font-tc",
-  subsets: ["latin"],
-  display: "swap",
-});
+const latin = Figtree({ variable: "--font-latin", subsets: ["latin"], display: "swap" });
+const chinese = Noto_Sans_TC({ variable: "--font-tc", subsets: ["latin"], display: "swap", preload: false });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -27,13 +24,13 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#131417" },
+    { media: "(prefers-color-scheme: dark)", color: "#0f1013" },
   ],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="zh-Hant-TW" suppressHydrationWarning className={`${goRound.variable} antialiased`}>
+    <html lang="zh-Hant-TW" suppressHydrationWarning className={`${latin.variable} ${chinese.variable} antialiased`}>
       <body className="flex min-h-dvh flex-col">
         <ThemeProvider>
           <SearchProvider>

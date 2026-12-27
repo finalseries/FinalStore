@@ -65,9 +65,9 @@ export function AppBrowser({ apps, products }: { apps: AppSummary[]; products: P
   const count = more.key === key ? more.count : PAGE;
 
   return (
-    <div className="page-x py-8">
+    <div className="page-x py-5">
       <div className="grid gap-5">
-        <InputGroup className="h-13 max-w-xl rounded-xl">
+        <InputGroup className="h-13 max-w-xl rounded-xl border-transparent bg-muted pl-1.5">
           <InputGroupAddon>
             <SearchIcon />
           </InputGroupAddon>
@@ -101,8 +101,8 @@ export function AppBrowser({ apps, products }: { apps: AppSummary[]; products: P
         />
       </div>
 
-      <div className="mt-7 mb-3 flex min-h-11 items-center justify-between gap-4 border-t pt-4">
-        <p aria-live="polite" className="font-bold">
+      <div className="mt-8 mb-2 flex min-h-11 items-center justify-between gap-4">
+        <p aria-live="polite" className="text-xl font-extrabold">
           {found.length} 個軟體
         </p>
         {(query || platform || category) && (
@@ -167,7 +167,7 @@ function Filter({
           <ToggleGroupItem
             key={id}
             value={id}
-            className="h-10 rounded-full border border-input px-3.5 text-[15px] aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-primary-foreground"
+            className="h-10 rounded-full bg-muted px-4 text-[15px] font-medium hover:bg-accent hover:text-foreground aria-pressed:bg-primary aria-pressed:text-primary-foreground"
           >
             {text}
           </ToggleGroupItem>

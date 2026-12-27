@@ -5,14 +5,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState } 
 import { SearchIcon } from "lucide-react";
 
 import { AppIcon } from "@/components/site/app-icon";
-import {
-  Command,
-  CommandDialog,
-  CommandGroup,
-  CommandInput,
-  CommandItem,
-  CommandList,
-} from "@/components/ui/command";
+import { Command, CommandDialog, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
 import { searchApps } from "@/lib/catalog/search";
 import type { AppSummary, Product } from "@/lib/catalog/types";
 import { cn } from "@/lib/utils";
@@ -85,7 +78,12 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
         className="top-[12%] sm:max-w-xl"
       >
         <Command shouldFilter={false} loop>
-          <CommandInput value={query} onValueChange={setQuery} placeholder="例如 Notion、相簿、螢幕錄影" className="text-base" />
+          <CommandInput
+            value={query}
+            onValueChange={setQuery}
+            placeholder="例如 Notion、相簿、螢幕錄影"
+            className="text-base"
+          />
           <CommandList className="max-h-[min(60dvh,480px)]">
             {!index && (
               <p className="px-3 py-8 text-center text-muted-foreground" role="status">
@@ -157,16 +155,16 @@ export function SearchButton({ className, compact = false }: { className?: strin
       onClick={open}
       aria-label={compact ? "搜尋軟體" : undefined}
       className={cn(
-        "flex items-center gap-2.5 rounded-xl border bg-background text-left text-muted-foreground outline-none hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50",
-        compact ? "size-11 justify-center border-transparent bg-transparent text-foreground" : "min-h-13 px-4 text-base",
+        "flex items-center gap-2.5 rounded-xl bg-muted text-left text-muted-foreground outline-none hover:bg-accent focus-visible:ring-3 focus-visible:ring-ring",
+        compact ? "size-11 justify-center bg-transparent text-foreground" : "min-h-13 px-4 text-base",
         className,
       )}
     >
       <SearchIcon aria-hidden className="size-5 shrink-0" />
       {!compact && (
         <>
-          <span className="flex-1 truncate">搜尋軟體或用途</span>
-          <kbd className="hidden rounded-md border px-1.5 py-0.5 font-sans text-xs sm:block">Ctrl K</kbd>
+          <span className="flex-1 truncate">搜尋軟體，或你想換掉的軟體</span>
+          <kbd className="hidden rounded-md bg-background px-1.5 py-0.5 font-sans text-xs sm:block">Ctrl K</kbd>
         </>
       )}
     </button>
