@@ -1,0 +1,14 @@
+{
+  "sarensw/macpacker": "macpacker/macpacker",
+  "comfyanonymous/comfyui": "comfy-org/comfyui",
+  "ente-io/ente": "ente/ente",
+  "ylianst/meshcentral": "meshcentral-org/meshcentral",
+  "yaakapp/app": "mountain-loop/yaak",
+  "bram2w/baserow": "baserow/baserow",
+  "danny-avila/librechat": "librechat-ai/librechat",
+  "wez/wezterm": "wezterm/wezterm",
+  "rocksdanister/lively": "lively-community/lively",
+  "processhacker/processhacker": "winsiderss/systeminformer",
+  "advplyr/audiobookshelf": "audiobookshelf/audiobookshelf",
+  "lizardbyte/sunshine": "sunshinestream/sunshine"
+}

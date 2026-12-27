@@ -1,0 +1,201 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-tc), "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --color-market: var(--market);
+  --color-market-foreground: var(--market-foreground);
+  --color-bag-blue: var(--bag-blue);
+  --color-bag-green: var(--bag-green);
+  --color-bag-red: var(--bag-red);
+  --color-bag-light: var(--bag-light);
+  --font-heading: var(--font-tc), sans-serif;
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #17202b;
+  --card: #ffffff;
+  --card-foreground: #17202b;
+  --popover: #ffffff;
+  --popover-foreground: #17202b;
+  --primary: #1a4fa3;
+  --primary-foreground: #ffffff;
+  --secondary: #f1f1ee;
+  --secondary-foreground: #17202b;
+  --muted: #f4f4f1;
+  --muted-foreground: #5b626c;
+  --accent: #f1f1ee;
+  --accent-foreground: #17202b;
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: #e1e1dc;
+  --input: #cfcfc8;
+  --ring: #1a4fa3;
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --radius: 0.75rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+  --market: #ffd23f;
+  --market-foreground: #17202b;
+  --bag-blue: #1a4fa3;
+  --bag-green: #0f8a5f;
+  --bag-red: #d8322c;
+  --bag-light: #f7f5ee;
+}
+
+.dark {
+  --background: #131417;
+  --foreground: #f1f0ec;
+  --card: #1c1e22;
+  --card-foreground: #f1f0ec;
+  --popover: #1f2126;
+  --popover-foreground: #f1f0ec;
+  --primary: #8db6f5;
+  --primary-foreground: #0f1a2c;
+  --secondary: #282a30;
+  --secondary-foreground: #f1f0ec;
+  --muted: #212328;
+  --muted-foreground: #a9adb5;
+  --accent: #2a2d33;
+  --accent-foreground: #f1f0ec;
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: #ffffff1f;
+  --input: #ffffff33;
+  --ring: #8db6f5;
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+  --market: #17332c;
+  --market-foreground: #f4f3ee;
+  --bag-blue: #2a62bb;
+  --bag-green: #16946a;
+  --bag-red: #dc423b;
+  --bag-light: #ece9df;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+
+/* 茄芷袋: the striped Taiwanese market bag. Used for the hero bag, the logo and the footer. */
+@utility bag-fabric {
+  background-color: var(--bag-light);
+  background-image:
+    repeating-linear-gradient(0deg, rgb(0 0 0 / 0.09) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(90deg, rgb(255 255 255 / 0.12) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(
+      90deg,
+      var(--bag-blue) 0 44px,
+      var(--bag-light) 44px 50px,
+      var(--bag-green) 50px 94px,
+      var(--bag-light) 94px 100px,
+      var(--bag-red) 100px 144px,
+      var(--bag-light) 144px 150px
+    );
+}
+
+@utility page-x {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 1240px;
+  padding-inline: clamp(16px, 4vw, 40px);
+}
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@keyframes drop-in {
+  from {
+    transform: translateY(-28px) rotate(var(--tilt, 0deg));
+    opacity: 0;
+  }
+}
+
+.drop-in {
+  transform: rotate(var(--tilt, 0deg));
+  animation: drop-in 0.38s cubic-bezier(0.2, 0.9, 0.3, 1.2) backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drop-in {
+    animation: none;
+  }
+}

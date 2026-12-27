@@ -1,0 +1,963 @@
+[
+  {
+    "slug": "google-photos",
+    "name": "Google Photos",
+    "kind": "雲端相簿",
+    "aliases": [
+      "Google 相簿",
+      "谷歌相冊"
+    ]
+  },
+  {
+    "slug": "notion",
+    "name": "Notion",
+    "kind": "筆記與專案管理",
+    "aliases": [
+      "Notion 筆記"
+    ]
+  },
+  {
+    "slug": "evernote",
+    "name": "Evernote",
+    "kind": "雲端筆記",
+    "aliases": [
+      "印象筆記"
+    ]
+  },
+  {
+    "slug": "obsidian",
+    "name": "Obsidian",
+    "kind": "雙向連結筆記",
+    "aliases": [
+      "黑曜石"
+    ]
+  },
+  {
+    "slug": "airdrop",
+    "name": "AirDrop",
+    "kind": "近距離傳檔",
+    "aliases": [
+      "隔空投送"
+    ]
+  },
+  {
+    "slug": "snagit",
+    "name": "Snagit",
+    "kind": "螢幕截圖與標註",
+    "aliases": [
+      "TechSmith Snagit"
+    ]
+  },
+  {
+    "slug": "1password",
+    "name": "1Password",
+    "kind": "密碼管理",
+    "aliases": [
+      "OnePassword"
+    ]
+  },
+  {
+    "slug": "resilio-sync",
+    "name": "Resilio Sync",
+    "kind": "點對點檔案同步",
+    "aliases": [
+      "BitTorrent Sync"
+    ]
+  },
+  {
+    "slug": "boxcryptor",
+    "name": "Boxcryptor",
+    "kind": "雲端檔案加密",
+    "aliases": []
+  },
+  {
+    "slug": "xsplit",
+    "name": "XSplit Broadcaster",
+    "kind": "直播與錄影",
+    "aliases": [
+      "XSplit"
+    ]
+  },
+  {
+    "slug": "audition",
+    "name": "Adobe Audition",
+    "kind": "多軌錄音與剪輯",
+    "aliases": [
+      "Audition"
+    ]
+  },
+  {
+    "slug": "bandicut",
+    "name": "Bandicut",
+    "kind": "影片剪切",
+    "aliases": []
+  },
+  {
+    "slug": "uniconverter",
+    "name": "Wondershare UniConverter",
+    "kind": "影片轉檔",
+    "aliases": [
+      "萬興全能轉檔王"
+    ]
+  },
+  {
+    "slug": "potplayer",
+    "name": "PotPlayer",
+    "kind": "影音播放器",
+    "aliases": []
+  },
+  {
+    "slug": "directory-opus",
+    "name": "Directory Opus",
+    "kind": "檔案管理",
+    "aliases": [
+      "DOpus"
+    ]
+  },
+  {
+    "slug": "winrar",
+    "name": "WinRAR",
+    "kind": "壓縮與解壓縮",
+    "aliases": [
+      "RAR"
+    ]
+  },
+  {
+    "slug": "winzip",
+    "name": "WinZip",
+    "kind": "壓縮與解壓縮",
+    "aliases": [
+      "ZIP"
+    ]
+  },
+  {
+    "slug": "teamviewer",
+    "name": "TeamViewer",
+    "kind": "遠端桌面",
+    "aliases": [
+      "遠端控制"
+    ]
+  },
+  {
+    "slug": "anydesk",
+    "name": "AnyDesk",
+    "kind": "遠端桌面",
+    "aliases": []
+  },
+  {
+    "slug": "navicat",
+    "name": "Navicat",
+    "kind": "資料庫管理",
+    "aliases": [
+      "Navicat Premium"
+    ]
+  },
+  {
+    "slug": "datagrip",
+    "name": "DataGrip",
+    "kind": "SQL 編輯器",
+    "aliases": [
+      "JetBrains DataGrip"
+    ]
+  },
+  {
+    "slug": "vscode",
+    "name": "Visual Studio Code",
+    "kind": "程式碼編輯器",
+    "aliases": [
+      "VS Code"
+    ]
+  },
+  {
+    "slug": "plex",
+    "name": "Plex",
+    "kind": "家庭影音伺服器",
+    "aliases": [
+      "Plex Media Server"
+    ]
+  },
+  {
+    "slug": "emby",
+    "name": "Emby",
+    "kind": "影音串流伺服器",
+    "aliases": []
+  },
+  {
+    "slug": "dropbox",
+    "name": "Dropbox",
+    "kind": "雲端檔案同步",
+    "aliases": []
+  },
+  {
+    "slug": "google-drive",
+    "name": "Google Drive",
+    "kind": "雲端硬碟",
+    "aliases": [
+      "Google 雲端硬碟"
+    ]
+  },
+  {
+    "slug": "gitkraken",
+    "name": "GitKraken Desktop",
+    "kind": "Git 圖形介面",
+    "aliases": [
+      "GitKraken"
+    ]
+  },
+  {
+    "slug": "securecrt",
+    "name": "SecureCRT",
+    "kind": "遠端終端機",
+    "aliases": []
+  },
+  {
+    "slug": "termius",
+    "name": "Termius",
+    "kind": "SSH 連線管理",
+    "aliases": []
+  },
+  {
+    "slug": "sublime-text",
+    "name": "Sublime Text",
+    "kind": "文字與程式碼編輯器",
+    "aliases": []
+  },
+  {
+    "slug": "visio",
+    "name": "Microsoft Visio",
+    "kind": "流程圖",
+    "aliases": [
+      "Visio"
+    ]
+  },
+  {
+    "slug": "lucidchart",
+    "name": "Lucidchart",
+    "kind": "架構圖",
+    "aliases": []
+  },
+  {
+    "slug": "miro",
+    "name": "Miro",
+    "kind": "協作白板",
+    "aliases": []
+  },
+  {
+    "slug": "figjam",
+    "name": "FigJam",
+    "kind": "團隊白板",
+    "aliases": [
+      "Figma FigJam"
+    ]
+  },
+  {
+    "slug": "clip-studio",
+    "name": "CLIP STUDIO PAINT",
+    "kind": "數位繪畫",
+    "aliases": [
+      "CSP"
+    ]
+  },
+  {
+    "slug": "procreate",
+    "name": "Procreate",
+    "kind": "數位插畫",
+    "aliases": []
+  },
+  {
+    "slug": "aseprite",
+    "name": "Aseprite",
+    "kind": "像素動畫",
+    "aliases": []
+  },
+  {
+    "slug": "lightroom",
+    "name": "Adobe Lightroom",
+    "kind": "相片管理與調色",
+    "aliases": [
+      "Lightroom Classic",
+      "LR"
+    ]
+  },
+  {
+    "slug": "capture-one",
+    "name": "Capture One",
+    "kind": "RAW 相片後製",
+    "aliases": []
+  },
+  {
+    "slug": "acdsee",
+    "name": "ACDSee",
+    "kind": "圖片檢視",
+    "aliases": []
+  },
+  {
+    "slug": "maya",
+    "name": "Autodesk Maya",
+    "kind": "3D 動畫",
+    "aliases": [
+      "Maya"
+    ]
+  },
+  {
+    "slug": "cinema4d",
+    "name": "Cinema 4D",
+    "kind": "3D 建模與動畫",
+    "aliases": [
+      "C4D"
+    ]
+  },
+  {
+    "slug": "premiere",
+    "name": "Adobe Premiere Pro",
+    "kind": "影片剪輯",
+    "aliases": [
+      "Premiere",
+      "Pr"
+    ]
+  },
+  {
+    "slug": "filmora",
+    "name": "Wondershare Filmora",
+    "kind": "影片剪輯",
+    "aliases": [
+      "Filmora"
+    ]
+  },
+  {
+    "slug": "nuke",
+    "name": "Nuke",
+    "kind": "視覺特效合成",
+    "aliases": [
+      "Foundry Nuke"
+    ]
+  },
+  {
+    "slug": "solidworks",
+    "name": "SOLIDWORKS",
+    "kind": "機械設計",
+    "aliases": []
+  },
+  {
+    "slug": "fusion",
+    "name": "Autodesk Fusion",
+    "kind": "參數化建模",
+    "aliases": [
+      "Fusion 360"
+    ]
+  },
+  {
+    "slug": "autocad-lt",
+    "name": "AutoCAD LT",
+    "kind": "二維工程製圖",
+    "aliases": [
+      "AutoCAD"
+    ]
+  },
+  {
+    "slug": "unity",
+    "name": "Unity",
+    "kind": "遊戲引擎",
+    "aliases": [
+      "Unity 3D"
+    ]
+  },
+  {
+    "slug": "sibelius",
+    "name": "Sibelius",
+    "kind": "樂譜編輯",
+    "aliases": []
+  },
+  {
+    "slug": "dorico",
+    "name": "Dorico",
+    "kind": "樂譜排版",
+    "aliases": []
+  },
+  {
+    "slug": "fl-studio",
+    "name": "FL Studio",
+    "kind": "音樂製作",
+    "aliases": [
+      "FruityLoops"
+    ]
+  },
+  {
+    "slug": "virtualdj",
+    "name": "VirtualDJ",
+    "kind": "DJ 混音",
+    "aliases": []
+  },
+  {
+    "slug": "serato",
+    "name": "Serato DJ Pro",
+    "kind": "現場混音",
+    "aliases": []
+  },
+  {
+    "slug": "mediamonkey",
+    "name": "MediaMonkey",
+    "kind": "音樂管理",
+    "aliases": []
+  },
+  {
+    "slug": "foobar2000",
+    "name": "foobar2000",
+    "kind": "音樂播放",
+    "aliases": []
+  },
+  {
+    "slug": "infuse",
+    "name": "Infuse",
+    "kind": "影音播放",
+    "aliases": []
+  },
+  {
+    "slug": "quick-look",
+    "name": "Quick Look",
+    "kind": "檔案預覽",
+    "aliases": [
+      "快速查看"
+    ]
+  },
+  {
+    "slug": "bartender",
+    "name": "Bartender",
+    "kind": "Mac 選單列管理",
+    "aliases": []
+  },
+  {
+    "slug": "endnote",
+    "name": "EndNote",
+    "kind": "文獻管理",
+    "aliases": [
+      "書目管理"
+    ]
+  },
+  {
+    "slug": "raindrop",
+    "name": "Raindrop.io",
+    "kind": "網路書籤",
+    "aliases": [
+      "Raindrop"
+    ]
+  },
+  {
+    "slug": "ccleaner",
+    "name": "CCleaner",
+    "kind": "磁碟清理",
+    "aliases": []
+  },
+  {
+    "slug": "simplify3d",
+    "name": "Simplify3D",
+    "kind": "3D 列印切片",
+    "aliases": []
+  },
+  {
+    "slug": "streaks",
+    "name": "Streaks",
+    "kind": "習慣追蹤",
+    "aliases": []
+  },
+  {
+    "slug": "poweramp",
+    "name": "Poweramp",
+    "kind": "手機音樂播放器",
+    "aliases": []
+  },
+  {
+    "slug": "myfitnesspal",
+    "name": "MyFitnessPal",
+    "kind": "飲食紀錄",
+    "aliases": []
+  },
+  {
+    "slug": "quickedit",
+    "name": "QuickEdit",
+    "kind": "手機文字編輯器",
+    "aliases": []
+  },
+  {
+    "slug": "uptimerobot",
+    "name": "UptimeRobot",
+    "kind": "網站監測",
+    "aliases": []
+  },
+  {
+    "slug": "grammarly",
+    "name": "Grammarly",
+    "kind": "英文文法檢查",
+    "aliases": []
+  },
+  {
+    "slug": "screen-studio",
+    "name": "Screen Studio",
+    "kind": "螢幕錄影",
+    "aliases": []
+  },
+  {
+    "slug": "smallpdf",
+    "name": "Smallpdf",
+    "kind": "PDF 工具",
+    "aliases": []
+  },
+  {
+    "slug": "ilovepdf",
+    "name": "iLovePDF",
+    "kind": "PDF 工具",
+    "aliases": []
+  },
+  {
+    "slug": "lm-studio",
+    "name": "LM Studio",
+    "kind": "本機語言模型",
+    "aliases": []
+  },
+  {
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "kind": "AI 對話助手",
+    "aliases": [
+      "Chat GPT",
+      "OpenAI 聊天機器人"
+    ]
+  },
+  {
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "kind": "AI 繪圖",
+    "aliases": []
+  },
+  {
+    "slug": "acrobat-reader",
+    "name": "Adobe Acrobat Reader",
+    "kind": "PDF 閱讀器",
+    "aliases": [
+      "Adobe Reader"
+    ]
+  },
+  {
+    "slug": "quizlet",
+    "name": "Quizlet",
+    "kind": "記憶卡複習",
+    "aliases": []
+  },
+  {
+    "slug": "goodnotes",
+    "name": "Goodnotes",
+    "kind": "手寫筆記",
+    "aliases": []
+  },
+  {
+    "slug": "onenote",
+    "name": "Microsoft OneNote",
+    "kind": "數位筆記本",
+    "aliases": [
+      "OneNote"
+    ]
+  },
+  {
+    "slug": "typora",
+    "name": "Typora",
+    "kind": "Markdown 編輯器",
+    "aliases": []
+  },
+  {
+    "slug": "xmind",
+    "name": "XMind",
+    "kind": "心智圖",
+    "aliases": []
+  },
+  {
+    "slug": "todoist",
+    "name": "Todoist",
+    "kind": "待辦事項",
+    "aliases": []
+  },
+  {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "kind": "工作清單",
+    "aliases": [
+      "滴答清單"
+    ]
+  },
+  {
+    "slug": "rescuetime",
+    "name": "RescueTime",
+    "kind": "時間追蹤",
+    "aliases": []
+  },
+  {
+    "slug": "raycast",
+    "name": "Raycast",
+    "kind": "桌面啟動器",
+    "aliases": []
+  },
+  {
+    "slug": "alfred",
+    "name": "Alfred",
+    "kind": "應用程式搜尋",
+    "aliases": []
+  },
+  {
+    "slug": "textexpander",
+    "name": "TextExpander",
+    "kind": "文字展開",
+    "aliases": []
+  },
+  {
+    "slug": "paste",
+    "name": "Paste",
+    "kind": "剪貼簿管理",
+    "aliases": []
+  },
+  {
+    "slug": "microsoft-office",
+    "name": "Microsoft Office",
+    "kind": "辦公軟體",
+    "aliases": [
+      "Office 365",
+      "Microsoft 365",
+      "Word",
+      "Excel",
+      "PowerPoint",
+      "微軟 Office"
+    ]
+  },
+  {
+    "slug": "adobe-acrobat",
+    "name": "Adobe Acrobat",
+    "kind": "PDF 編輯與簽署",
+    "aliases": [
+      "Acrobat Pro",
+      "Adobe PDF"
+    ]
+  },
+  {
+    "slug": "google-docs",
+    "name": "Google Docs",
+    "kind": "線上協作文件",
+    "aliases": [
+      "Google 文件"
+    ]
+  },
+  {
+    "slug": "photoshop",
+    "name": "Adobe Photoshop",
+    "kind": "影像合成與修圖",
+    "aliases": [
+      "Photoshop",
+      "PS"
+    ]
+  },
+  {
+    "slug": "paint-net",
+    "name": "Paint.NET",
+    "kind": "圖片編輯",
+    "aliases": []
+  },
+  {
+    "slug": "figma",
+    "name": "Figma",
+    "kind": "介面設計與原型",
+    "aliases": []
+  },
+  {
+    "slug": "sketch",
+    "name": "Sketch",
+    "kind": "介面設計",
+    "aliases": []
+  },
+  {
+    "slug": "illustrator",
+    "name": "Adobe Illustrator",
+    "kind": "向量繪圖",
+    "aliases": [
+      "Illustrator"
+    ]
+  },
+  {
+    "slug": "lastpass",
+    "name": "LastPass",
+    "kind": "密碼管理",
+    "aliases": []
+  },
+  {
+    "slug": "after-effects",
+    "name": "Adobe After Effects",
+    "kind": "影像合成與特效",
+    "aliases": [
+      "AE",
+      "After Effects"
+    ]
+  },
+  {
+    "slug": "zoom",
+    "name": "Zoom",
+    "kind": "視訊會議",
+    "aliases": [
+      "Zoom Meetings",
+      "視訊通話"
+    ]
+  },
+  {
+    "slug": "google-meet",
+    "name": "Google Meet",
+    "kind": "線上會議",
+    "aliases": [
+      "Google 會議"
+    ]
+  },
+  {
+    "slug": "slack",
+    "name": "Slack",
+    "kind": "團隊通訊",
+    "aliases": [
+      "工作聊天室"
+    ]
+  },
+  {
+    "slug": "teams",
+    "name": "Microsoft Teams",
+    "kind": "團隊協作",
+    "aliases": [
+      "MS Teams"
+    ]
+  },
+  {
+    "slug": "whatsapp",
+    "name": "WhatsApp",
+    "kind": "即時通訊",
+    "aliases": []
+  },
+  {
+    "slug": "microsoft-remote-desktop",
+    "name": "Microsoft Remote Desktop",
+    "kind": "遠端桌面",
+    "aliases": [
+      "微軟遠端桌面"
+    ]
+  },
+  {
+    "slug": "postman",
+    "name": "Postman",
+    "kind": "API 測試",
+    "aliases": [
+      "API Client"
+    ]
+  },
+  {
+    "slug": "trello",
+    "name": "Trello",
+    "kind": "看板管理",
+    "aliases": [
+      "專案看板"
+    ]
+  },
+  {
+    "slug": "jira",
+    "name": "Jira",
+    "kind": "問題追蹤",
+    "aliases": [
+      "Atlassian Jira"
+    ]
+  },
+  {
+    "slug": "airtable",
+    "name": "Airtable",
+    "kind": "線上資料庫",
+    "aliases": [
+      "雲端資料表"
+    ]
+  },
+  {
+    "slug": "confluence",
+    "name": "Confluence",
+    "kind": "團隊知識庫",
+    "aliases": [
+      "Atlassian Confluence"
+    ]
+  },
+  {
+    "slug": "internet-download-manager",
+    "name": "Internet Download Manager",
+    "kind": "下載管理",
+    "aliases": [
+      "IDM",
+      "續傳"
+    ]
+  },
+  {
+    "slug": "beyond-compare",
+    "name": "Beyond Compare",
+    "kind": "檔案差異比對",
+    "aliases": []
+  },
+  {
+    "slug": "total-commander",
+    "name": "Total Commander",
+    "kind": "雙窗格檔案管理",
+    "aliases": []
+  },
+  {
+    "slug": "treesize",
+    "name": "TreeSize",
+    "kind": "磁碟空間分析",
+    "aliases": []
+  },
+  {
+    "slug": "keyboard-maestro",
+    "name": "Keyboard Maestro",
+    "kind": "鍵盤巨集",
+    "aliases": []
+  },
+  {
+    "slug": "wallpaper-engine",
+    "name": "Wallpaper Engine",
+    "kind": "動態桌布",
+    "aliases": []
+  },
+  {
+    "slug": "hwmonitor",
+    "name": "HWMonitor",
+    "kind": "硬體監測",
+    "aliases": []
+  },
+  {
+    "slug": "spotify",
+    "name": "Spotify",
+    "kind": "音樂串流",
+    "aliases": [
+      "串流音樂"
+    ]
+  },
+  {
+    "slug": "parsec",
+    "name": "Parsec",
+    "kind": "遊戲串流",
+    "aliases": []
+  },
+  {
+    "slug": "arcgis",
+    "name": "ArcGIS Pro",
+    "kind": "地理資訊系統",
+    "aliases": [
+      "ArcGIS"
+    ]
+  },
+  {
+    "slug": "spss",
+    "name": "IBM SPSS Statistics",
+    "kind": "統計分析",
+    "aliases": [
+      "SPSS"
+    ]
+  },
+  {
+    "slug": "paprika",
+    "name": "Paprika Recipe Manager",
+    "kind": "食譜管理",
+    "aliases": []
+  },
+  {
+    "slug": "ynab",
+    "name": "YNAB",
+    "kind": "個人預算",
+    "aliases": [
+      "You Need A Budget"
+    ]
+  },
+  {
+    "slug": "quicken",
+    "name": "Quicken",
+    "kind": "個人記帳",
+    "aliases": []
+  },
+  {
+    "slug": "tableau",
+    "name": "Tableau",
+    "kind": "資料視覺化",
+    "aliases": []
+  },
+  {
+    "slug": "power-bi",
+    "name": "Microsoft Power BI",
+    "kind": "商業分析",
+    "aliases": [
+      "PowerBI"
+    ]
+  },
+  {
+    "slug": "chrome",
+    "name": "Google Chrome",
+    "kind": "網頁瀏覽器",
+    "aliases": [
+      "Chrome",
+      "谷歌瀏覽器"
+    ]
+  },
+  {
+    "slug": "adguard",
+    "name": "AdGuard",
+    "kind": "網頁廣告過濾",
+    "aliases": [
+      "擋廣告"
+    ]
+  },
+  {
+    "slug": "outlook",
+    "name": "Microsoft Outlook",
+    "kind": "電子郵件用戶端",
+    "aliases": [
+      "Outlook"
+    ]
+  },
+  {
+    "slug": "gmail",
+    "name": "Gmail",
+    "kind": "電子郵件服務",
+    "aliases": [
+      "Google Mail"
+    ]
+  },
+  {
+    "slug": "google-calendar",
+    "name": "Google Calendar",
+    "kind": "行事曆",
+    "aliases": [
+      "Google 日曆"
+    ]
+  },
+  {
+    "slug": "google-keep",
+    "name": "Google Keep",
+    "kind": "隨手筆記",
+    "aliases": [
+      "Keep 筆記"
+    ]
+  },
+  {
+    "slug": "pocket-casts",
+    "name": "Pocket Casts",
+    "kind": "Podcast 播放器",
+    "aliases": []
+  },
+  {
+    "slug": "google-maps",
+    "name": "Google Maps",
+    "kind": "地圖與導航",
+    "aliases": [
+      "Google 地圖"
+    ]
+  },
+  {
+    "slug": "utorrent",
+    "name": "µTorrent",
+    "kind": "BitTorrent 下載",
+    "aliases": [
+      "uTorrent"
+    ]
+  }
+]

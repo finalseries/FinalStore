@@ -1,0 +1,4905 @@
+[
+  {
+    "repo": "immich-app/immich",
+    "name": "Immich",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-photos"
+    ],
+    "tagline": "把手機照片和影片自動備份到自己的伺服器",
+    "summary": "Immich 是自架相簿，能把手機新拍的照片和影片備份到自己的伺服器。家人能從瀏覽器翻閱共享相簿，重要原檔仍應另存一份。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/immich-app/immich/HEAD/design/immich-screenshots.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/immich-app/immich/HEAD/design/immich-logo.svg"
+  },
+  {
+    "repo": "AppFlowy-IO/AppFlowy",
+    "name": "AppFlowy",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "notion",
+      "trello"
+    ],
+    "tagline": "把專案文件、看板和待辦事項放在同一處",
+    "summary": "AppFlowy 是能編寫文件和團隊維基的工作區。可以用看板追蹤待辦事項，或在資料庫裡替個別任務加上屬性與留言。",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/1c12d629-40a0-4f35-9451-97498cf31a25",
+      "https://github.com/user-attachments/assets/388224f4-0792-4e75-96d1-f1c671b298a3",
+      "https://github.com/user-attachments/assets/0cff82d3-3e40-4057-a5fa-b2e9be8dd863",
+      "https://github.com/user-attachments/assets/ae0cadf2-bb6f-496e-8f84-4916dce1fa62"
+    ],
+    "icon": "https://raw.githubusercontent.com/appflowy-io/appflowy/HEAD/frontend/appflowy_flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "laurent22/joplin",
+    "name": "Joplin",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "evernote"
+    ],
+    "tagline": "用筆記本和標籤整理筆記及待辦事項",
+    "summary": "Joplin 是支援 Markdown 的筆記與待辦事項管理工具。可匯入 Evernote 的 ENEX 檔，以筆記本和標籤分類，也能用其他文字編輯器修改筆記。",
+    "license": "AGPL-3.0-or-later",
+    "screenshots": [
+      "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/WebsiteAssets/images/home-top-img.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/laurent22/joplin/HEAD/packages/app-desktop/build/icons/128x128.png"
+  },
+  {
+    "repo": "logseq/logseq",
+    "name": "Logseq",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "obsidian",
+      "evernote"
+    ],
+    "tagline": "整理研究筆記、標註 PDF 並追蹤待辦事項",
+    "summary": "Logseq 是以大綱組織內容的筆記軟體。讀論文時能直接標註 PDF，再把引文連回研究筆記。檔案版支援 Markdown 和 Org 格式。",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/25513724/220608753-f33db466-af72-4611-b603-411440c15ed0.png?sanatize=true"
+    ],
+    "icon": "https://raw.githubusercontent.com/logseq/logseq/HEAD/resources/icons/logseq.png"
+  },
+  {
+    "repo": "localsend/localsend",
+    "name": "LocalSend",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "airdrop"
+    ],
+    "tagline": "在同一個區域網路裡跨裝置傳送檔案",
+    "summary": "LocalSend 是區域網路檔案傳輸工具。同一個網路上的手機和電腦能直接互傳照片、文件或文字，無須先上傳到雲端。",
+    "icon": "https://raw.githubusercontent.com/localsend/localsend/HEAD/app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "ShareX/ShareX",
+    "name": "ShareX",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "snagit"
+    ],
+    "tagline": "擷取螢幕、錄製 GIF 並分享標註過的畫面",
+    "summary": "ShareX 是 Windows 螢幕擷取工具，能錄製指定區域並輸出 GIF。回報程式問題時，可以在截圖上標出出錯的位置，再自動上傳並複製連結。",
+    "icon": "https://raw.githubusercontent.com/sharex/sharex/HEAD/ShareX.HelpersLib/Resources/ShareX_Logo.png"
+  },
+  {
+    "repo": "flameshot-org/flameshot",
+    "name": "Flameshot",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "snagit"
+    ],
+    "tagline": "框選螢幕畫面後直接在截圖上加註解",
+    "summary": "Flameshot 是能在擷取畫面時加註解的截圖工具。框選範圍後就可加上箭頭或文字，完成的圖片可存到本機或上傳到 Imgur。",
+    "icon": "https://raw.githubusercontent.com/flameshot-org/flameshot/HEAD/data/img/hicolor/128x128/apps/flameshot.png"
+  },
+  {
+    "repo": "greenshot/greenshot",
+    "name": "Greenshot",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "snagit"
+    ],
+    "tagline": "快速截取視窗或指定區域並遮住敏感資訊",
+    "summary": "Greenshot 是 Windows 截圖工具，能擷取整個桌面、單一視窗或指定區域。內建編輯器可以反白重點，也能遮住姓名和帳號再分享。",
+    "icon": "https://raw.githubusercontent.com/greenshot/greenshot/HEAD/src/Greenshot/icons/applicationIcon/Greenshot.svg"
+  },
+  {
+    "repo": "keepassxreboot/keepassxc",
+    "name": "KeePassXC",
+    "category": "security",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "1password",
+      "lastpass"
+    ],
+    "tagline": "用本機加密資料庫保管帳號和密碼",
+    "summary": "KeePassXC 是將帳密保存在本機加密資料庫的密碼管理員。搭配瀏覽器擴充功能，就能在登入頁面填入對應的帳號和密碼。",
+    "license": "GPL-2.0 OR GPL-3.0",
+    "icon": "https://raw.githubusercontent.com/keepassxreboot/keepassxc/HEAD/share/icons/application/256x256/apps/keepassxc.png"
+  },
+  {
+    "repo": "syncthing/syncthing",
+    "name": "Syncthing",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "resilio-sync"
+    ],
+    "tagline": "讓多台電腦持續同步指定資料夾的內容",
+    "summary": "Syncthing 是讓多台裝置直接交換檔案的同步工具。每個資料夾能分別指定要同步的電腦，例如只把工作文件同步到筆電。",
+    "icon": "https://raw.githubusercontent.com/syncthing/syncthing/HEAD/assets/logo-128.png"
+  },
+  {
+    "repo": "cryptomator/cryptomator",
+    "name": "Cryptomator",
+    "category": "security",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "boxcryptor"
+    ],
+    "tagline": "先在電腦加密檔案再交給雲端硬碟同步",
+    "summary": "Cryptomator 是為雲端硬碟設計的檔案加密工具。解鎖保險庫後可以照常開啟和編輯文件，同步到雲端的則是加密後的檔案。",
+    "icon": "https://raw.githubusercontent.com/cryptomator/cryptomator/HEAD/dist/linux/common/org.cryptomator.Cryptomator.svg"
+  },
+  {
+    "repo": "obsproject/obs-studio",
+    "name": "OBS Studio",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "xsplit"
+    ],
+    "tagline": "組合多個影音來源來錄製畫面或直播",
+    "summary": "OBS Studio 是錄影與直播軟體，能把桌面、攝影機和麥克風組成一個場景。教學時可以在全螢幕簡報與講者特寫之間切換。",
+    "icon": "https://raw.githubusercontent.com/obsproject/obs-studio/HEAD/frontend/cmake/macos/Assets.xcassets/AppIcon.appiconset/icon_128x128.png"
+  },
+  {
+    "repo": "audacity/audacity",
+    "name": "Audacity",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "audition"
+    ],
+    "tagline": "在多條音軌上錄音、剪輯和整理聲音",
+    "summary": "Audacity 是多軌錄音和音訊編輯軟體。剪輯訪談時可以分軌放置人聲和配樂，剪掉說話間的停頓而保留完整的背景音樂。",
+    "license": "GPL-3.0",
+    "icon": "https://raw.githubusercontent.com/audacity/audacity/HEAD/buildscripts/packaging/Linux%2BBSD/audacity.svg"
+  },
+  {
+    "repo": "mifi/lossless-cut",
+    "name": "LosslessCut",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "bandicut"
+    ],
+    "tagline": "不重新編碼就能快速剪取影片片段",
+    "summary": "LosslessCut 是免重新編碼的影音剪輯工具。能從長片擷取多段畫面，也可以抽出音軌或字幕。無損裁切的位置會受關鍵影格限制。",
+    "icon": "https://raw.githubusercontent.com/mifi/lossless-cut/HEAD/src/renderer/src/icon.svg"
+  },
+  {
+    "repo": "HandBrake/HandBrake",
+    "name": "HandBrake",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "uniconverter"
+    ],
+    "tagline": "把現有影片轉成手機或電視能播放的格式",
+    "summary": "HandBrake 是影片轉檔工具，提供多種裝置和網路播放預設值。選好輸出格式後，還能指定要保留的音軌和字幕。",
+    "license": "GPL-2.0",
+    "icon": "https://raw.githubusercontent.com/handbrake/handbrake/HEAD/gtk/icons/scalable/apps/fr.handbrake.ghb.svg"
+  },
+  {
+    "repo": "mpv-player/mpv",
+    "name": "mpv",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "potplayer"
+    ],
+    "tagline": "播放多種影音格式並搭配不同類型的字幕",
+    "summary": "mpv 是可從命令列開啟影片的播放器，能解讀多種影音編碼與字幕。若想把播放器接進自訂指令稿，可以直接指定要播放的檔案。",
+    "license": "GPL-2.0-or-later",
+    "icon": "https://raw.githubusercontent.com/mpv-player/mpv/HEAD/etc/mpv.svg"
+  },
+  {
+    "repo": "microsoft/PowerToys",
+    "name": "PowerToys",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "用一組小工具自訂 Windows 的日常操作",
+    "summary": "PowerToys 是一組 Windows 桌面工具。用 FancyZones 把視窗排進自訂區域，用 PowerRename 批次改檔名，或用色彩選擇器擷取螢幕上的色碼。",
+    "icon": "https://raw.githubusercontent.com/microsoft/powertoys/HEAD/doc/images/icons/PowerToys%20icon/PNG/PowerToysAppList.targetsize-256.png"
+  },
+  {
+    "repo": "files-community/Files",
+    "name": "Files",
+    "category": "files",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "directory-opus"
+    ],
+    "tagline": "替 Windows 檔案加上標籤並分組整理",
+    "summary": "Files 是能用標籤歸類檔案的 Windows 檔案管理員，讓不同資料夾裡的文件也能按專案分組。想先試新功能時，可以同時安裝預覽版與穩定版。",
+    "icon": "https://raw.githubusercontent.com/files-community/files/HEAD/src/Files.App/Assets/AppTiles/Release/Square44x44Logo.targetsize-256.png"
+  },
+  {
+    "repo": "peazip/PeaZip",
+    "name": "PeaZip",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "winrar",
+      "winzip"
+    ],
+    "tagline": "解開多種壓縮檔，也能加密和檢查檔案",
+    "summary": "PeaZip 是圖形化壓縮工具，可建立加密壓縮檔、解開多種格式並計算檔案雜湊值。重複的壓縮工作能匯出成指令稿，日後從命令列執行。",
+    "icon": "https://raw.githubusercontent.com/peazip/peazip/HEAD/PeaZip.ShellEx/PeaZip.Package/Images/peazip.svg"
+  },
+  {
+    "repo": "rustdesk/rustdesk",
+    "name": "RustDesk",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "teamviewer",
+      "anydesk"
+    ],
+    "tagline": "從另一台裝置連回電腦操作遠端桌面",
+    "summary": "RustDesk 是遠端桌面工具，能從另一台裝置操作電腦，協助家人處理設定問題。除了現成的連線服務，也能自行架設伺服器。",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/71636191/171661982-430285f0-2e12-4b1d-9957-4a58e375304d.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/rustdesk/rustdesk/HEAD/flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "name": "DBeaver",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "navicat",
+      "datagrip"
+    ],
+    "tagline": "在同一個介面查詢和管理多種資料庫",
+    "summary": "DBeaver 是支援多種資料庫的圖形管理工具。可以用 SQL 查詢資料，切到關聯圖查看資料表怎麼連接，也能在不同資料庫間搬移資料。",
+    "icon": "https://raw.githubusercontent.com/dbeaver/dbeaver/HEAD/product/community/icons/dbeaver.png"
+  },
+  {
+    "repo": "VSCodium/vscodium",
+    "name": "VSCodium",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "vscode"
+    ],
+    "tagline": "使用社群編譯的 VS Code 程式碼編輯器",
+    "summary": "VSCodium 是社群依據 VS Code 原始碼編譯的程式碼編輯器。預設停用遙測並使用 Open VSX，能安裝的擴充功能與微軟市集有所不同。",
+    "icon": "https://raw.githubusercontent.com/vscodium/vscodium/HEAD/src/stable/src/vs/workbench/browser/media/code-icon.svg"
+  },
+  {
+    "repo": "jellyfin/jellyfin",
+    "name": "Jellyfin",
+    "category": "media",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "plex",
+      "emby"
+    ],
+    "tagline": "架設自己的影音庫，讓家中裝置串流播放",
+    "summary": "Jellyfin 是自架影音伺服器，能把收藏的電影、影集和音樂整理成媒體庫。家人可在電視或手機上串流播放，並各自保留觀看進度。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "nextcloud/server",
+    "name": "Nextcloud",
+    "category": "files",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "dropbox",
+      "google-drive"
+    ],
+    "tagline": "在自己的伺服器同步檔案、聯絡人和行事曆",
+    "summary": "Nextcloud 是能自行架設的雲端協作平台。除了讓手機和電腦同步資料夾，也能透過通訊錄和行事曆應用程式管理聯絡人與行程。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/nextcloud/screenshots/master/nextcloud-hub-25-files.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/nextcloud/server/HEAD/core/img/favicon.svg"
+  },
+  {
+    "repo": "gitextensions/gitextensions",
+    "name": "Git Extensions",
+    "category": "developer",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "gitkraken"
+    ],
+    "tagline": "從 Windows 檔案總管開啟 Git 圖形介面",
+    "summary": "Git Extensions 是 Windows 上的 Git 圖形工具，可在獨立視窗管理程式碼版本。也能整合進檔案總管或 Visual Studio，直接從專案開啟。",
+    "license": "GPL-3.0",
+    "icon": "https://raw.githubusercontent.com/gitextensions/gitextensions/HEAD/setup/assets/Logo/git-extensions-logo-128px.png"
+  },
+  {
+    "repo": "starship/starship",
+    "name": "Starship",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "替不同命令列環境設定一致的提示字元",
+    "summary": "Starship 是跨 Shell 的命令列提示字元工具。可以讓提示列顯示目前的 Git 分支、使用中的程式語言版本和上一道指令花費的時間。",
+    "icon": "https://raw.githubusercontent.com/starship/starship/HEAD/media/icon.svg"
+  },
+  {
+    "repo": "alacritty/alacritty",
+    "name": "Alacritty",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在不同電腦用熟悉的終端機操作文字指令",
+    "summary": "Alacritty 是以 OpenGL 繪製文字的終端機，能自訂顯示方式並搭配其他命令列工具使用。專案仍標示為測試版，有些功能尚未完成。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/alacritty/alacritty/master/extra/promo/alacritty-readme.png"
+    ],
+    "useOrgIcon": true
+  },
+  {
+    "repo": "Eugeny/tabby",
+    "name": "Tabby",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [
+      "securecrt",
+      "termius"
+    ],
+    "tagline": "在分割窗格裡管理多組 SSH 和序列埠連線",
+    "summary": "Tabby 是支援 SSH 和序列埠連線的終端機。管理多台主機時可分割窗格並排比對輸出，重新啟動後還能還原先前的分頁。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/eugeny/tabby/HEAD/docs/readme.png",
+      "https://raw.githubusercontent.com/eugeny/tabby/HEAD/docs/readme-ssh.png",
+      "https://raw.githubusercontent.com/eugeny/tabby/HEAD/docs/readme-terminal.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/eugeny/tabby/HEAD/build/icons/128x128.png"
+  },
+  {
+    "repo": "microsoft/terminal",
+    "name": "Windows Terminal",
+    "category": "developer",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "用分頁集中管理 Windows 命令列視窗",
+    "summary": "Windows Terminal 是微軟開發的分頁式終端機。可以在同一個視窗並排開啟 PowerShell、命令提示字元和 WSL，分別設定字型與配色。",
+    "icon": "https://raw.githubusercontent.com/microsoft/terminal/HEAD/res/terminal/Terminal.svg"
+  },
+  {
+    "repo": "helix-editor/helix",
+    "name": "Helix",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "sublime-text"
+    ],
+    "tagline": "用鍵盤選取多處文字再一次套用編輯動作",
+    "summary": "Helix 是以鍵盤操作的模式化文字編輯器。先選取文字再執行指令，同一個編輯動作可以一次套用到多個選取範圍。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/helix-editor/helix/HEAD/screenshot.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/helix-editor/helix/HEAD/contrib/helix.png"
+  },
+  {
+    "repo": "lapce/lapce",
+    "name": "Lapce",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "vscode",
+      "sublime-text"
+    ],
+    "tagline": "在桌面編輯器裡直接使用語言伺服器",
+    "summary": "Lapce 是以 Rust 開發的程式碼編輯器。內建語言伺服器協定支援，編寫程式時可取得補全建議，也能直接跳到定義。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lapce/lapce/master/extra/images/screenshot.png?raw=true"
+    ],
+    "icon": "https://raw.githubusercontent.com/lapce/lapce/HEAD/icons/lapce/lapce_logo.svg"
+  },
+  {
+    "repo": "geany/geany",
+    "name": "Geany",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "sublime-text"
+    ],
+    "tagline": "用輕量的整合開發環境編寫小型程式",
+    "summary": "Geany 是依賴套件較少的整合開發環境，能在同一個程式裡撰寫和編修程式碼。設計上不綁定特定的桌面環境。",
+    "icon": "https://raw.githubusercontent.com/geany/geany/HEAD/icons/scalable/geany.svg"
+  },
+  {
+    "repo": "jgraph/drawio-desktop",
+    "name": "draw.io Desktop",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "visio",
+      "lucidchart"
+    ],
+    "tagline": "在桌面版圖表編輯器繪製流程和系統架構",
+    "summary": "draw.io Desktop 是可離線使用的圖表編輯器。把流程方塊和連接線拖到畫布上就能畫出系統架構，再將圖表存成本機的 .drawio 檔。",
+    "icon": "https://raw.githubusercontent.com/jgraph/drawio-desktop/HEAD/build/icon.svg"
+  },
+  {
+    "repo": "excalidraw/excalidraw",
+    "name": "Excalidraw",
+    "category": "design",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "miro",
+      "figjam"
+    ],
+    "tagline": "用手繪風格白板一起勾勒流程或介面草圖",
+    "summary": "Excalidraw 是支援多人協作的手繪風格白板。可以用箭頭和圖形勾勒介面流程，匯出為 SVG 或 PNG，也能將編輯器嵌入 React 網頁。",
+    "icon": "https://raw.githubusercontent.com/excalidraw/excalidraw/HEAD/public/favicon.svg"
+  },
+  {
+    "repo": "KDE/krita",
+    "name": "Krita",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [
+      "clip-studio",
+      "procreate",
+      "photoshop"
+    ],
+    "homepage": "https://krita.org/en/download/",
+    "tagline": "在數位畫布上從起稿一路畫到插畫完稿",
+    "summary": "Krita 是數位繪畫軟體，適合用 Photoshop 畫插畫、漫畫或概念圖的人，從打稿到上色都能在同一張畫布完成。原始碼由 KDE Invent 維護，請從 Krita 官網下載正式版。",
+    "icon": "https://raw.githubusercontent.com/kde/krita/HEAD/pics/krita.png"
+  },
+  {
+    "repo": "LibreSprite/LibreSprite",
+    "name": "LibreSprite",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "aseprite"
+    ],
+    "tagline": "用圖層和影格製作像素角色與小動畫",
+    "summary": "LibreSprite 是用圖層和影格製作像素動畫的繪圖軟體。畫下一格時，可開啟洋蔥皮對照前後動作，並即時預覽動畫。",
+    "icon": "https://raw.githubusercontent.com/libresprite/libresprite/HEAD/desktop/icons/hicolor/256x256/apps/libresprite.png"
+  },
+  {
+    "repo": "darktable-org/darktable",
+    "name": "darktable",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "lightroom",
+      "capture-one"
+    ],
+    "tagline": "在燈箱挑選照片，再進暗房調整 RAW 檔色彩",
+    "summary": "darktable 是結合相片管理與 RAW 顯影的攝影工具。在燈箱挑片後，切到暗房調整曝光和色彩，修改設定不會覆蓋原始影像。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/darktable-org/darktable/HEAD/.github/screenshot_lighttable.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/darktable-org/darktable/HEAD/data/pixmaps/256x256/darktable.png"
+  },
+  {
+    "repo": "RawTherapee/RawTherapee",
+    "name": "RawTherapee",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "lightroom",
+      "capture-one"
+    ],
+    "tagline": "在電腦上處理相機拍下的 RAW 照片",
+    "summary": "RawTherapee 是相機 RAW 檔顯影工具，內建經過修改的 dcraw 解碼器。遇到 dcraw 尚未支援的部分相機機型，還能透過專案自己的解碼方式開啟。",
+    "icon": "https://raw.githubusercontent.com/rawtherapee/rawtherapee/HEAD/rtdata/icons/hicolor/128x128/apps/rawtherapee.png"
+  },
+  {
+    "repo": "nomacs/nomacs",
+    "name": "nomacs",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "acdsee"
+    ],
+    "tagline": "直接檢視一般圖片、相機 RAW 檔和 PSD",
+    "summary": "nomacs 是能開啟相機 RAW 檔和 Photoshop PSD 檔的看圖軟體。可同步多個檢視視窗的縮放和移動，逐一比對同一張圖的不同版本。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/nomacs/nomacs/HEAD/ImageLounge/screenshots/nomacs_3_21-raw_metadata.png",
+      "https://raw.githubusercontent.com/nomacs/nomacs/HEAD/ImageLounge/screenshots/nomacs_3_21-thumbnails.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/nomacs/nomacs/HEAD/ImageLounge/nomacs.svg"
+  },
+  {
+    "repo": "blender/blender",
+    "name": "Blender",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "maya",
+      "cinema4d"
+    ],
+    "tagline": "完成 3D 建模、骨架設定、動畫和渲染",
+    "summary": "Blender 是涵蓋建模、骨架設定、動畫與渲染的 3D 創作軟體。需要結合實拍影像時，也有動態追蹤和合成功能。",
+    "license": "GPL-3.0",
+    "icon": "https://raw.githubusercontent.com/blender/blender/HEAD/release/freedesktop/icons/scalable/apps/blender.svg"
+  },
+  {
+    "repo": "mltframework/shotcut",
+    "name": "Shotcut",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "premiere",
+      "filmora"
+    ],
+    "tagline": "剪接不同來源的影音素材並套用影片效果",
+    "summary": "Shotcut 是跨平台影片剪輯器，透過 FFmpeg 處理影音格式，並使用 Frei0r 外掛加入效果。一般使用者可以從專案官網取得預先編譯的版本。",
+    "icon": "https://raw.githubusercontent.com/mltframework/shotcut/HEAD/packaging/linux/icons/128x128/org.shotcut.Shotcut.png"
+  },
+  {
+    "repo": "openshot/openshot-qt",
+    "name": "OpenShot",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "premiere",
+      "filmora"
+    ],
+    "tagline": "在多軌時間軸剪接影片並加入動畫",
+    "summary": "OpenShot 是多軌影片剪輯器。可以把影片、圖片和旁白分軌排列，再用關鍵影格讓畫面中的物件移動或淡出。",
+    "license": "GPL-3.0-or-later",
+    "icon": "https://raw.githubusercontent.com/openshot/openshot-qt/HEAD/xdg/icon/128/openshot-qt.png"
+  },
+  {
+    "repo": "NatronGitHub/Natron",
+    "name": "Natron",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "nuke",
+      "after-effects"
+    ],
+    "tagline": "把分開拍攝的影像合成到同一個鏡頭",
+    "summary": "Natron 是節點式影像合成軟體。把前景、背景和特效分別接到合成節點，就能逐層調整同一個鏡頭裡的素材。",
+    "icon": "https://raw.githubusercontent.com/natrongithub/natron/HEAD/Gui/Resources/Images/natronIcon256_linux.png"
+  },
+  {
+    "repo": "freecad/freecad",
+    "name": "FreeCAD",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "solidworks",
+      "fusion"
+    ],
+    "tagline": "用可調整尺寸的參數模型設計立體零件",
+    "summary": "FreeCAD 是參數式 3D 建模工具，可從平面草圖建立立體零件。要改尺寸時，可以回到建模歷程修改參數，讓後續造型跟著改變。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/freecad/freecad/HEAD//.github/images/partdesign.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/freecad/freecad/HEAD/src/Gui/Icons/freecad.svg"
+  },
+  {
+    "repo": "LibreCAD/LibreCAD",
+    "name": "LibreCAD",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "autocad-lt"
+    ],
+    "tagline": "使用跨平台的二維 CAD 工具繪製平面圖",
+    "summary": "LibreCAD 是二維電腦輔助製圖軟體。繪製平面圖時可以用圖層分開管理線條和尺寸標註，再存成 DXF 檔。",
+    "license": "GPL-2.0",
+    "icon": "https://raw.githubusercontent.com/librecad/librecad/HEAD/CI/librecad.svg"
+  },
+  {
+    "repo": "godotengine/godot",
+    "name": "Godot Engine",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "web"
+    ],
+    "alternativeTo": [
+      "unity"
+    ],
+    "tagline": "在同一個編輯器開發平面與立體遊戲",
+    "summary": "Godot Engine 是整合 2D 和 3D 編輯器的遊戲引擎。可以把角色和關卡拆成可重複使用的場景，再將同一個遊戲專案匯出到不同平台。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/godotengine/godot-design/master/screenshots/editor_tps_demo_1920x1080.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/godotengine/godot/HEAD/editor/icons/Godot.svg"
+  },
+  {
+    "repo": "musescore/MuseScore",
+    "name": "MuseScore Studio",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "sibelius",
+      "dorico"
+    ],
+    "tagline": "在畫面上直接輸入音符並排版列印樂譜",
+    "summary": "MuseScore Studio 是樂譜編輯和排版軟體。能在五線譜上輸入音符、播放剛寫好的段落，並在列印前檢查每一行的排版。",
+    "license": "GPL-3.0",
+    "icon": "https://raw.githubusercontent.com/musescore/musescore/HEAD/share/icons/AppIcon/MS4_AppIcon_128x128.png"
+  },
+  {
+    "repo": "LMMS/lmms",
+    "name": "LMMS",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "fl-studio"
+    ],
+    "tagline": "用鋼琴捲軸和節拍編輯器組合電子音樂",
+    "summary": "LMMS 是電子音樂製作軟體。在鋼琴捲軸編寫旋律、用節拍編輯器設計鼓點，再把兩者排進同一首曲子。",
+    "icon": "https://raw.githubusercontent.com/lmms/lmms/HEAD/cmake/linux/icons/128x128/apps/lmms.png"
+  },
+  {
+    "repo": "hydrogen-music/hydrogen",
+    "name": "Hydrogen",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用鼓機編排節奏並細調每個鼓聲",
+    "summary": "Hydrogen 是可編排節奏的軟體鼓機。從鼓組挑選聲音後，能逐個音符調整力度，也能接上 MIDI 設備控制演奏。",
+    "icon": "https://raw.githubusercontent.com/hydrogen-music/hydrogen/HEAD/data/img/gray/icon.svg"
+  },
+  {
+    "repo": "mixxxdj/mixxx",
+    "name": "Mixxx",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "virtualdj",
+      "serato"
+    ],
+    "tagline": "用電腦在現場演出時接歌和混音",
+    "summary": "Mixxx 是現場 DJ 混音軟體，能在播放音樂時銜接不同曲目。專案提供實驗用開發版，正式演出建議使用穩定版。",
+    "license": "GPL-2.0",
+    "icon": "https://raw.githubusercontent.com/mixxxdj/mixxx/HEAD/res/images/icons/128x128/apps/mixxx.png"
+  },
+  {
+    "repo": "strawberrymusicplayer/strawberry",
+    "name": "Strawberry",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "mediamonkey"
+    ],
+    "tagline": "集中整理和播放電腦裡收藏的音樂",
+    "summary": "Strawberry 是本機音樂播放器，能從 MusicBrainz 等來源取得專輯封面。整理收藏時還能把音樂轉成 MP3、FLAC 或其他格式。",
+    "icon": "https://raw.githubusercontent.com/strawberrymusicplayer/strawberry/HEAD/data/icons/128x128/strawberry.png"
+  },
+  {
+    "repo": "clementine-player/Clementine",
+    "name": "Clementine",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "mediamonkey"
+    ],
+    "tagline": "把散落在資料夾的音樂整理成播放曲庫",
+    "summary": "Clementine 是可搜尋本機曲庫的音樂播放器。能依照歌曲資訊建立智慧播放清單，也能批次編輯音樂檔的標籤。",
+    "icon": "https://raw.githubusercontent.com/clementine-player/clementine/HEAD/data/icon.svg"
+  },
+  {
+    "repo": "MusicPlayerDaemon/MPD",
+    "name": "Music Player Daemon",
+    "category": "media",
+    "platforms": [
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "從其他裝置遙控主機上的音樂播放清單",
+    "summary": "Music Player Daemon 是在背景執行的音樂播放服務。音樂從主機連接的音響播出，其他裝置則透過用戶端搜尋曲庫、編排清單和控制播放進度。",
+    "icon": "https://raw.githubusercontent.com/musicplayerdaemon/mpd/HEAD/mpd.svg"
+  },
+  {
+    "repo": "fooyin/fooyin",
+    "name": "fooyin",
+    "category": "media",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [
+      "foobar2000"
+    ],
+    "tagline": "播放本機曲庫的音樂，自由排列播放清單和控制區",
+    "summary": "fooyin 是能自訂版面的本機音樂播放器。可以從預設版面開始，拖動曲庫、播放清單和控制區，或用指令稿調整曲目資訊的顯示方式。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "mpvnet-player/mpv.net",
+    "name": "mpv.net",
+    "category": "media",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "potplayer"
+    ],
+    "tagline": "用 Windows 圖形介面操作 mpv 播放器",
+    "summary": "mpv.net 是以 mpv 為核心的 Windows 影音播放器。可以透過圖形介面調整選項，也能沿用 mpv 的設定檔與快捷鍵。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mpvnet-player/mpv.net/HEAD/docs/img/Main.webp",
+      "https://raw.githubusercontent.com/mpvnet-player/mpv.net/HEAD/docs/img/Menu.webp",
+      "https://raw.githubusercontent.com/mpvnet-player/mpv.net/HEAD/docs/img/ConfEditor.webp"
+    ],
+    "useOrgIcon": true
+  },
+  {
+    "repo": "iina/iina",
+    "name": "IINA",
+    "category": "media",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "infuse"
+    ],
+    "tagline": "在 Mac 播放影片並切換字幕和章節",
+    "summary": "IINA 是為 macOS 設計的影音播放器。開啟影片後可切換字幕和章節，也能用子母畫面模式邊看影片邊做筆記。",
+    "icon": "https://raw.githubusercontent.com/iina/iina/HEAD/browser/Chrome_Open_In_IINA/icon128.png"
+  },
+  {
+    "repo": "xbmc/xbmc",
+    "name": "Kodi",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "把電腦或行動裝置變成家庭影音中心",
+    "summary": "Kodi 是適合在電視上操作的家庭影音中心。把電影、影集和音樂加入媒體庫後，就能用遙控器瀏覽封面並選片播放。",
+    "icon": "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/tools/android/packaging/media/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "videolan/vlc",
+    "name": "VLC",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "potplayer",
+      "infuse"
+    ],
+    "tagline": "播放本機影音、光碟和網路串流內容",
+    "summary": "VLC 是能播放本機檔案、光碟與網路串流的多媒體播放器。除了接收串流，也能把現有影音轉換格式或透過網路播送出去。",
+    "icon": "https://raw.githubusercontent.com/videolan/vlc/HEAD/share/icons/128x128/vlc.png"
+  },
+  {
+    "repo": "clsid2/mpc-hc",
+    "name": "MPC-HC",
+    "category": "media",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "potplayer"
+    ],
+    "tagline": "用輕巧的 Windows 播放器看影片和聽音樂",
+    "summary": "MPC-HC 是支援明暗主題的 Windows 影音播放器。內建解碼功能採用 LAV Filters，也能安裝其他 DirectShow 篩選器擴充播放能力。",
+    "icon": null
+  },
+  {
+    "repo": "SubtitleEdit/subtitleedit",
+    "name": "Subtitle Edit",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "對照影片校對字幕並轉換字幕檔格式",
+    "summary": "Subtitle Edit 是能對照影片校正字幕時間、修改文字和轉換字幕格式的編輯器。編輯、播放及本機自動備份都可離線使用。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/subtitleedit/subtitleedit/HEAD/src/ui/Assets/SE.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/subtitleedit/subtitleedit/HEAD/docs/assets/images/logo.svg"
+  },
+  {
+    "repo": "ql-win/quicklook",
+    "name": "QuickLook",
+    "category": "files",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "quick-look"
+    ],
+    "tagline": "在 Windows 按空白鍵快速預覽檔案",
+    "summary": "QuickLook 是 Windows 檔案預覽工具。在檔案總管選取文件或圖片後按空白鍵就能預覽，還可透過外掛增加支援的格式。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/QL-Win/QuickLook/refs/heads/master/Build/Assets/Branding/01.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/ql-win/quicklook/HEAD/QuickLook/Resources/app.svg"
+  },
+  {
+    "repo": "mg-chao/snow-shot",
+    "name": "Snow Shot",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "alternativeTo": [
+      "snagit"
+    ],
+    "tagline": "捲動擷取長頁面並把參考圖片釘在桌面上",
+    "summary": "Snow Shot 是支援捲動擷取的截圖工具。能把跨越多個畫面的網頁接成長圖，加上註解後再釘在其他視窗上方。",
+    "license": "GPL-3.0-or-later",
+    "icon": "https://raw.githubusercontent.com/mg-chao/snow-shot/HEAD/snow_shot/resources/app-icon.svg"
+  },
+  {
+    "repo": "sharkdp/numbat",
+    "name": "Numbat",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "把物理單位直接寫進算式並換算結果",
+    "summary": "Numbat 是能辨識物理單位的命令列計算機。把公里和小時寫進算式，就能把結果換算成每秒幾公尺，也可自行定義新單位。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/sharkdp/numbat/HEAD/assets/numbat-interactive.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/sharkdp/numbat/HEAD/assets/numbat.svg"
+  },
+  {
+    "repo": "canop/broot",
+    "name": "broot",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機以樹狀檢視搜尋和切換目錄",
+    "summary": "broot 是在終端機瀏覽目錄的檔案管理工具。展開專案的檔案樹後，輸入關鍵字就能縮小範圍，並讓 Shell 切換到找到的資料夾。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/canop/broot/HEAD/website/src/img/20230930-overview.png",
+      "https://raw.githubusercontent.com/canop/broot/HEAD/website/src/img/20230930-cd.png",
+      "https://raw.githubusercontent.com/canop/broot/HEAD/website/src/img/20230930-gccran.png",
+      "https://raw.githubusercontent.com/canop/broot/HEAD/website/src/img/20230930-content-memm.png"
+    ],
+    "icon": null
+  },
+  {
+    "repo": "thaw-app/thaw",
+    "name": "Thaw",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "bartender"
+    ],
+    "tagline": "把不常用的 Mac 選單列圖示暫時收起來",
+    "summary": "Thaw 是 Mac 選單列管理工具。可以把圖示分組、收起不常用的項目，再用快捷鍵搜尋，也能為工作和休閒切換不同的排列方式。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/thaw-app/thaw/HEAD/docs/images/readme-hero-light.jpeg"
+    ],
+    "icon": "https://raw.githubusercontent.com/thaw-app/thaw/HEAD/Thaw/Resources/Assets.xcassets/ThawGlyph.imageset/ThawGlyph.svg"
+  },
+  {
+    "repo": "jabref/jabref",
+    "name": "JabRef",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "endnote"
+    ],
+    "tagline": "蒐集研究文獻並整理論文的引用資料",
+    "summary": "JabRef 是管理 BibTeX 和 BibLaTeX 書目的文獻工具。可用 DOI 查回論文資料，將 PDF 附到書目記錄，撰稿時再插入引用。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/jabref/jabref/HEAD/docs/images/jabref-mainscreen.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/jabref/jabref/HEAD/jabgui/src/main/resources/icons/jabref.svg"
+  },
+  {
+    "repo": "karakeep-app/karakeep",
+    "name": "Karakeep",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "raindrop"
+    ],
+    "tagline": "把書籤、隨手筆記、圖片和 PDF 收在一起",
+    "summary": "Karakeep 是自架書籤和資料收藏工具。可以把網頁連結、圖片、PDF 和隨手筆記放在同一份清單，用標籤串起同一主題的資料。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/karakeep-app/karakeep/HEAD/screenshots/homepage.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/karakeep-app/karakeep/HEAD/apps/web/public/icons/logo-128.png"
+  },
+  {
+    "repo": "luanti-org/luanti",
+    "name": "Luanti",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "用立體方塊搭建遊戲世界並加入自訂模組",
+    "summary": "Luanti 是以立體方塊構成世界的遊戲引擎，原名 Minetest。可以載入不同玩法的遊戲，也能從修改模組開始設計自己的世界。",
+    "license": "LGPL-2.1",
+    "icon": "https://raw.githubusercontent.com/luanti-org/luanti/HEAD/misc/luanti.svg"
+  },
+  {
+    "repo": "bleachbit/bleachbit",
+    "name": "BleachBit",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "alternativeTo": [
+      "ccleaner"
+    ],
+    "tagline": "清除電腦上不再需要的檔案並騰出空間",
+    "summary": "BleachBit 是釋放磁碟空間的系統清理工具。可以先預覽各個瀏覽器的快取、Cookie 和歷史紀錄會占多少空間，再選擇要刪除的項目。",
+    "icon": "https://raw.githubusercontent.com/bleachbit/bleachbit/HEAD/bleachbit.svg"
+  },
+  {
+    "repo": "gyroflow/gyroflow",
+    "name": "Gyroflow",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "利用拍攝時記錄的陀螺儀資料穩定影片",
+    "summary": "Gyroflow 是利用陀螺儀資料修正畫面晃動的影片穩定工具。將相機記錄的動作資料與影片時間軸對齊，再套用鏡頭設定來校正運動攝影畫面。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/gyroflow/gyroflow/HEAD/resources/screenshot.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/gyroflow/gyroflow/HEAD/_deployment/linux/gyroflow.svg"
+  },
+  {
+    "repo": "orcaslicer/orcaslicer",
+    "name": "OrcaSlicer",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "simplify3d"
+    ],
+    "tagline": "將立體模型切片並為 3D 列印產生支撐",
+    "summary": "OrcaSlicer 是把 3D 模型轉成列印指令的切片軟體。選擇印表機和耗材後，可以調整層高、產生支撐結構，再逐層預覽列印路徑。",
+    "icon": "https://raw.githubusercontent.com/orcaslicer/orcaslicer/HEAD/resources/images/OrcaSlicer.svg"
+  },
+  {
+    "repo": "charmbracelet/glow",
+    "name": "Glow",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在命令列直接閱讀排版後的 Markdown",
+    "summary": "Glow 是終端機裡的 Markdown 閱讀器。從專案目錄找出說明文件後，可以直接閱讀排版過的標題、清單和程式碼區塊。",
+    "icon": null
+  },
+  {
+    "repo": "lostindark/driverstoreexplorer",
+    "name": "Driver Store Explorer",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "列出並管理 Windows 儲存的驅動程式套件",
+    "summary": "Driver Store Explorer 是列出、加入和移除 Windows 驅動程式套件的管理工具，能找出系統保留的舊版本。變更儲存區可能影響裝置運作，移除套件前要先確認用途。",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/2d7df896-494d-4bcd-b064-5f05696cd0d3"
+    ],
+    "icon": null
+  },
+  {
+    "repo": "stranslate/stranslate",
+    "name": "STranslate",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Windows 桌面辨識圖片文字並翻譯",
+    "summary": "STranslate 是 Windows 桌面翻譯工具。遇到不能選取文字的圖片或視窗，可先框選畫面，以 OCR 辨識文字再翻譯。",
+    "icon": "https://raw.githubusercontent.com/stranslate/stranslate/HEAD/images/favicon.svg"
+  },
+  {
+    "repo": "friesi23/mhabit",
+    "name": "Table Habit",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "streaks"
+    ],
+    "tagline": "用每日紀錄和成長圖表追蹤小習慣",
+    "summary": "Table Habit 是用每日紀錄追蹤習慣的手機應用程式，可以從分數和成長圖表觀察變化。需要跨裝置使用時，可透過 WebDAV 同步。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/friesi23/mhabit/HEAD/docs/README/images/feature-hero-showcase.png",
+      "https://raw.githubusercontent.com/friesi23/mhabit/HEAD/docs/README/images/feature-growth-chart.webp",
+      "https://raw.githubusercontent.com/friesi23/mhabit/HEAD/docs/README/images/feature-sync-settings.png",
+      "https://raw.githubusercontent.com/friesi23/mhabit/HEAD/docs/README/images/feature-customization-01.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/friesi23/mhabit/HEAD/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "pixelplayerhq/pixelplayer",
+    "name": "PixelPlayer",
+    "category": "media",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "poweramp"
+    ],
+    "tagline": "在 Android 離線播放本機收藏的音樂",
+    "summary": "PixelPlayer 是以離線播放手機曲庫為主的 Android 音樂播放器。也能接上自架曲庫，並自行決定是否連網查詢歌曲資訊。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/pixelplayerhq/pixelplayer/HEAD/assets/screenshot1.jpeg",
+      "https://raw.githubusercontent.com/pixelplayerhq/pixelplayer/HEAD/assets/screenshot2.jpeg",
+      "https://raw.githubusercontent.com/pixelplayerhq/pixelplayer/HEAD/assets/screenshot4.jpeg",
+      "https://raw.githubusercontent.com/pixelplayerhq/pixelplayer/HEAD/assets/screenshot3.jpeg"
+    ],
+    "icon": "https://raw.githubusercontent.com/pixelplayerhq/pixelplayer/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"
+  },
+  {
+    "repo": "simonoppowa/opennutritracker",
+    "name": "OpenNutriTracker",
+    "category": "home",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "myfitnesspal"
+    ],
+    "tagline": "用手機記下每天的飲食和營養素攝取量",
+    "summary": "OpenNutriTracker 是飲食與營養追蹤工具。可以掃描食品條碼，按餐次記下吃喝的份量，再查看當天的熱量、蛋白質、脂肪和碳水化合物攝取量。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/simonoppowa/opennutritracker/HEAD/docs/screenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/simonoppowa/opennutritracker/HEAD/docs/screenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/simonoppowa/opennutritracker/HEAD/docs/screenshots/3_en-US.png",
+      "https://raw.githubusercontent.com/simonoppowa/opennutritracker/HEAD/docs/screenshots/4_en-US.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/simonoppowa/opennutritracker/HEAD/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "huynhsontung/screenbox",
+    "name": "Screenbox",
+    "category": "media",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "potplayer"
+    ],
+    "tagline": "在 Windows 電腦和 Xbox 上播放影片",
+    "summary": "Screenbox 是使用 VLC 播放元件的影音播放器，介面針對 Windows 和 Xbox 設計。電腦至少需要 Windows 10 1903，也支援 Windows 11。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/huynhsontung/screenbox/HEAD//assets/images/docs/PC-HeroPlayerPageVideo_Dark.png",
+      "https://raw.githubusercontent.com/huynhsontung/screenbox/HEAD//assets/images/docs/PC-HeroHomePage-Dark.png?raw=true"
+    ],
+    "icon": "https://raw.githubusercontent.com/huynhsontung/screenbox/HEAD/Screenbox/Assets/Square44x44Logo.targetsize-256.png"
+  },
+  {
+    "repo": "xed-editor/xed-editor",
+    "name": "Xed-Editor",
+    "category": "developer",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "quickedit"
+    ],
+    "tagline": "在 Android 編寫程式並使用內建終端機",
+    "summary": "Xed-Editor 是支援語法醒目提示和語言伺服器的 Android 程式碼編輯器。要執行命令時，可以直接切到內建的終端機。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/xed-editor/xed-editor/HEAD//fastlane/metadata/android/en-US/images/phoneScreenshots/01.jpg",
+      "https://raw.githubusercontent.com/xed-editor/xed-editor/HEAD//fastlane/metadata/android/en-US/images/phoneScreenshots/03.jpg",
+      "https://raw.githubusercontent.com/xed-editor/xed-editor/HEAD//fastlane/metadata/android/en-US/images/phoneScreenshots/02.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/xed-editor/xed-editor/HEAD/core/main/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "iib0011/omni-tools",
+    "name": "OmniTools",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "架設一套能處理圖片、影片和 PDF 的網頁工具",
+    "summary": "OmniTools 是可自架的網頁工具箱。能在瀏覽器裡調整圖片大小、轉換影片格式或合併 PDF，檔案留在使用者的裝置上。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/iib0011/omni-tools/HEAD/docs-images/img.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/iib0011/omni-tools/HEAD/public/favicon.svg"
+  },
+  {
+    "repo": "pocket-id/pocket-id",
+    "name": "Pocket ID",
+    "category": "security",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓自架應用程式透過通行密鑰登入",
+    "summary": "Pocket ID 是以通行密鑰驗證身分的 OpenID Connect 服務。把支援這項協定的自架應用程式接上後，使用者能從同一個入口登入。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/pocket-id/pocket-id/HEAD/.github/assets/screenshot-light.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/pocket-id/pocket-id/HEAD/frontend/static/img/static-logo-512.png"
+  },
+  {
+    "repo": "twin/gatus",
+    "name": "Gatus",
+    "category": "network",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "uptimerobot"
+    ],
+    "tagline": "定期檢查服務回應並在儀表板顯示狀態",
+    "summary": "Gatus 是帶有狀態頁的服務監測工具。可定時檢查網站、TCP 連線或 DNS 查詢，依回應時間和內容判斷服務是否正常。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/twin/gatus/HEAD/.github/assets/dashboard-conditions.jpg",
+      "https://raw.githubusercontent.com/twin/gatus/HEAD/.github/assets/dashboard-dark.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/twin/gatus/HEAD/web/static/logo-192x192.png"
+  },
+  {
+    "repo": "svenstaro/miniserve",
+    "name": "miniserve",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用一行命令暫時分享檔案或整個資料夾",
+    "summary": "miniserve 是從命令列啟動的小型 HTTP 伺服器，指定路徑就能分享單一檔案或整個資料夾。其他裝置能透過瀏覽器取用，適合在可信任的區域網路短暫傳檔。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/svenstaro/miniserve/HEAD/screenshot.png"
+    ],
+    "icon": null
+  },
+  {
+    "repo": "rfjakob/gocryptfs",
+    "name": "gocryptfs",
+    "category": "security",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用掛載目錄的方式讀寫加密資料夾",
+    "summary": "gocryptfs 是透過 FUSE 掛載的加密檔案系統。從掛載點開啟或編輯一般檔案時，底層目錄會保存加密後的檔名與內容。",
+    "icon": null
+  },
+  {
+    "repo": "heyputer/puter",
+    "name": "Puter",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "在瀏覽器開啟可自行架設的雲端桌面",
+    "summary": "Puter 是能自行架設的網頁桌面環境。在瀏覽器開啟檔案管理員就能整理雲端文件，再用桌面上的應用程式開啟和編輯檔案。",
+    "icon": "https://raw.githubusercontent.com/heyputer/puter/HEAD/src/docs/src/assets/favicon/android-icon-192x192.png"
+  },
+  {
+    "repo": "bk138/droidvnc-ng",
+    "name": "droidVNC-NG",
+    "category": "network",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓 Android 手機成為可連線的 VNC 主機",
+    "summary": "droidVNC-NG 是讓其他裝置連線並操作手機畫面的 Android VNC 伺服器。使用 Android 系統提供的介面，無須取得 root 權限。",
+    "icon": "https://raw.githubusercontent.com/bk138/droidvnc-ng/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "sarensw/macpacker",
+    "name": "MacPacker",
+    "category": "files",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "winzip",
+      "winrar"
+    ],
+    "tagline": "在 Mac 先看壓縮檔內容再拖出需要的檔案",
+    "summary": "MacPacker 是可在 Mac 預覽 ZIP、RAR 和 7z 內容的壓縮檔工具。只想取出其中一份文件時，直接拖出來即可。",
+    "icon": "https://raw.githubusercontent.com/macpacker/macpacker/HEAD/assets/AppIcon-iOS-Default-1024x1024%401x.jpeg"
+  },
+  {
+    "repo": "henrypp/simplewall",
+    "name": "simplewall",
+    "category": "network",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "調整 Windows 上各程式的網路連線規則",
+    "summary": "simplewall 是使用 Windows 篩選平台的網路連線管理工具。可按應用程式設定允許或封鎖的連線，並從紀錄查看哪些要求遭到攔截。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/henrypp/simplewall/HEAD//images/simplewall.png?cache",
+      "https://raw.githubusercontent.com/henrypp/simplewall/HEAD//images/simplewall_rules.png?cache2"
+    ],
+    "icon": null
+  },
+  {
+    "repo": "automattic/harper",
+    "name": "Harper",
+    "category": "productivity",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "grammarly"
+    ],
+    "tagline": "寫英文時找出句子裡可能的文法問題",
+    "summary": "Harper 是可在本機執行的英文文法檢查工具。搭配編輯器外掛，能在寫作時標出拼字錯誤與重複用字，無須把草稿送到遠端服務。",
+    "icon": "https://raw.githubusercontent.com/automattic/harper/HEAD/harper-desktop/src-tauri/icons/128x128.png"
+  },
+  {
+    "repo": "gopasspw/gopass",
+    "name": "gopass",
+    "category": "security",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機管理加密密碼檔和版本紀錄",
+    "summary": "gopass 是在命令列使用的密碼管理員。每筆密碼各存成加密檔案，團隊能透過 Git 分享指定資料夾並保留變更紀錄。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "alexsjones/llmfit",
+    "name": "llmfit",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "依照電腦的記憶體和顯示卡挑選本機模型",
+    "summary": "llmfit 是評估電腦能執行哪些語言模型的命令列工具。它會讀取處理器、記憶體和顯示卡規格，下載前就能比較不同模型的資源需求。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/alexsjones/llmfit/HEAD/assets/cluster-plan-several.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/alexsjones/llmfit/HEAD/assets/icon.svg"
+  },
+  {
+    "repo": "webadderallorg/recordly",
+    "name": "Recordly",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "screen-studio"
+    ],
+    "tagline": "錄製操作示範後自動替畫面加上效果",
+    "summary": "Recordly 是為操作示範設計的螢幕錄影工具。能錄下整個桌面、單一視窗或指定區域，再依游標的操作自動放大重點畫面。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/webadderallorg/recordly/HEAD/docs/media/recordly-app-fade.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/webadderallorg/recordly/HEAD/services/email/stripe/recordly-icon-512.png"
+  },
+  {
+    "repo": "jsattler/bettercapture",
+    "name": "BetterCapture",
+    "category": "media",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "screen-studio"
+    ],
+    "tagline": "用原生 Mac 介面錄製桌面上的操作過程",
+    "summary": "BetterCapture 是使用原生介面的 macOS 螢幕錄影工具。可把畫面上的操作錄成示範影片，或將問題發生的過程交給支援人員查看。",
+    "icon": "https://raw.githubusercontent.com/jsattler/bettercapture/HEAD/website/public/bettercapture-logo.png"
+  },
+  {
+    "repo": "saulpw/visidata",
+    "name": "VisiData",
+    "category": "developer",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機整理試算表、資料庫和 JSON 資料",
+    "summary": "VisiData 是用鍵盤瀏覽表格的工具，可直接讀取 CSV、JSON、Excel 和 SQLite。Windows 使用者需要先準備 WSL。",
+    "icon": "https://raw.githubusercontent.com/saulpw/visidata/HEAD/visidata/desktop/icons/48x48/visidata.png"
+  },
+  {
+    "repo": "mukunku/parquetviewer",
+    "name": "ParquetViewer",
+    "category": "developer",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Windows 桌面直接查看和查詢 Parquet",
+    "summary": "ParquetViewer 是 Windows 上的 Apache Parquet 檔案檢視器。可以直接瀏覽欄位和資料列，也能用 SQL 查詢篩出要看的紀錄。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mukunku/ParquetViewer/main/wiki_images/main_screenshot5.png"
+    ],
+    "icon": null
+  },
+  {
+    "repo": "kr0oked/compass",
+    "name": "Compass",
+    "category": "home",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "用手機查看磁北方向或切換成真北",
+    "summary": "Compass 是可在磁北和真北之間切換的 Android 指南針。需要對準遠方物件時，可切換到瞄準模式。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kr0oked/compass/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/kr0oked/compass/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/kr0oked/compass/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/kr0oked/compass/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"
+  },
+  {
+    "repo": "inventree/inventree",
+    "name": "InvenTree",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "為工作室建立零件資料和庫存追蹤系統",
+    "summary": "InvenTree 是零件庫存管理系統。可以從網頁後台查詢每種零件的存量和流向，也能透過 REST API 將庫存資料接到其他應用程式。",
+    "icon": "https://raw.githubusercontent.com/inventree/inventree/HEAD/assets/images/logo/inventree.svg"
+  },
+  {
+    "repo": "pdfcrafttool/pdfcraft",
+    "name": "PDFCraft",
+    "category": "productivity",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "smallpdf",
+      "ilovepdf"
+    ],
+    "tagline": "留在瀏覽器裡合併、拆分和壓縮 PDF",
+    "summary": "PDFCraft 是在瀏覽器裡執行的 PDF 編輯工具。能合併多份文件、拆出指定頁面或壓縮檔案，處理時無須將文件上傳到伺服器。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/pdfcrafttool/pdfcraft/HEAD/public/images/workflow-editor-screenshot.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/pdfcrafttool/pdfcraft/HEAD/src-tauri/icons/ios/AppIcon-512%402x.png"
+  },
+  {
+    "repo": "lusingander/serie",
+    "name": "Serie",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機用圖形查看 Git 提交歷程",
+    "summary": "Serie 是利用終端機圖片顯示功能繪製分支圖的 Git 歷程檢視器。查看多條分支時，可以沿著線條追溯合併關係。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lusingander/serie/HEAD/img/list.png",
+      "https://raw.githubusercontent.com/lusingander/serie/HEAD/img/refs.png",
+      "https://raw.githubusercontent.com/lusingander/serie/HEAD/img/searching.png",
+      "https://raw.githubusercontent.com/lusingander/serie/HEAD/img/detail.png"
+    ],
+    "icon": null
+  },
+  {
+    "repo": "monicahq/monica",
+    "name": "Monica",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "用私人通訊錄記下親友近況和生活事件",
+    "summary": "Monica 是管理私人聯絡人的通訊錄。除了姓名和電話，還能記錄親友之間的關係、最近一次談話的內容，並設定下次聯絡的提醒。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/monicahq/monica/HEAD/docs/github/app_light_mode.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/monicahq/monica/HEAD/public/images/favicon/favicon-96x96.png"
+  },
+  {
+    "repo": "seriousm4x/upsnap",
+    "name": "UpSnap",
+    "category": "network",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "從網頁遠端喚醒區域網路裡的電腦",
+    "summary": "UpSnap 是可從網頁送出 Wake-on-LAN 訊號的裝置管理工具，能喚醒區域網路內支援這項功能的電腦。也能設定排程，在固定時間自動執行。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/seriousm4x/upsnap/HEAD//assets/home-light.webp",
+      "https://raw.githubusercontent.com/seriousm4x/upsnap/HEAD//assets/account-light.webp",
+      "https://raw.githubusercontent.com/seriousm4x/upsnap/HEAD//assets/new-manual-light.webp",
+      "https://raw.githubusercontent.com/seriousm4x/upsnap/HEAD//assets/new-scan-light.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/seriousm4x/upsnap/HEAD/frontend/static/icon_192.png"
+  },
+  {
+    "repo": "ollama/ollama",
+    "name": "Ollama",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "lm-studio"
+    ],
+    "tagline": "在自己的電腦下載和執行開放模型",
+    "summary": "Ollama 是桌面模型執行工具，可下載語言模型，在本機對話或供其他程式呼叫。也能選雲端模型，使用前要分清運算位置。",
+    "icon": "https://raw.githubusercontent.com/ollama/ollama/HEAD/docs/logo.svg"
+  },
+  {
+    "repo": "JanHQ/jan",
+    "name": "Jan",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "chatgpt",
+      "lm-studio"
+    ],
+    "tagline": "下載語言模型後直接在電腦上對話",
+    "summary": "Jan 是能在個人電腦執行語言模型的聊天軟體。選擇本機模式時，先下載模型，之後可以離線提問。",
+    "license": "Apache-2.0",
+    "icon": "https://raw.githubusercontent.com/janhq/jan/HEAD/web-app/public/images/jan-logo.png"
+  },
+  {
+    "repo": "nomic-ai/gpt4all",
+    "name": "GPT4All",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "chatgpt",
+      "lm-studio"
+    ],
+    "tagline": "讓筆電離線回答問題，無須申請 API 金鑰",
+    "summary": "GPT4All 是能在個人電腦上執行大型語言模型的桌面聊天工具。支援部分 DeepSeek R1 蒸餾模型，回答問題時無須呼叫遠端 API。",
+    "icon": "https://raw.githubusercontent.com/nomic-ai/gpt4all/HEAD/gpt4all-chat/icons/gpt4all.svg"
+  },
+  {
+    "repo": "ggml-org/llama.cpp",
+    "name": "llama.cpp",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓自己的應用程式在本機執行語言模型",
+    "summary": "llama.cpp 是以 C 和 C++ 開發的推論工具，可在本機載入語言或多模態模型。想先試效果，可以開啟內建聊天介面，再決定如何整合。",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/88726b48-1713-48aa-a525-95a02e78afc4",
+      "https://github.com/user-attachments/assets/b402f972-2e32-4def-8771-8d849f08cf2e"
+    ],
+    "icon": "https://raw.githubusercontent.com/ggml-org/llama.cpp/HEAD/ui/lib/ui/static/favicon.svg"
+  },
+  {
+    "repo": "CherryHQ/cherry-studio",
+    "name": "Cherry Studio",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "chatgpt"
+    ],
+    "tagline": "在同一個工作區切換模型、對話和查閱知識庫",
+    "summary": "Cherry Studio 是能接上多種模型的桌面 AI 工具。可以在對話中使用知識庫，也能替代理程式安排定期工作。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/cherryhq/cherry-studio/HEAD/.github/images/readme/provider-light-en.webp",
+      "https://raw.githubusercontent.com/cherryhq/cherry-studio/HEAD/.github/images/readme/agent-light-en.webp",
+      "https://raw.githubusercontent.com/cherryhq/cherry-studio/HEAD/.github/images/readme/chat-light-en.webp",
+      "https://raw.githubusercontent.com/cherryhq/cherry-studio/HEAD/.github/images/readme/knowledge-light-en.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/cherryhq/cherry-studio/HEAD/build/icons/128x128.png"
+  },
+  {
+    "repo": "chatboxai/chatbox",
+    "name": "Chatbox Community Edition",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用同一個桌面視窗操作不同的 AI 聊天服務",
+    "summary": "Chatbox Community Edition 是支援 ChatGPT、Claude 等模型的桌面聊天用戶端。這裡收錄社群版，仍需另行連接要使用的模型服務。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/chatboxai/chatbox/HEAD/doc/statics/snapshot_light.png",
+      "https://raw.githubusercontent.com/chatboxai/chatbox/HEAD/doc/statics/snapshot_dark.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/chatboxai/chatbox/HEAD/src/renderer/static/icons/icon-chatbox.svg"
+  },
+  {
+    "repo": "Mintplex-Labs/anything-llm",
+    "name": "AnythingLLM",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "chatgpt"
+    ],
+    "tagline": "匯入自己的文件，讓 AI 依照內容回答問題",
+    "summary": "AnythingLLM 是能匯入文件供模型查詢的 AI 工作區，問答時可以按主題指定參考資料。個人可以裝桌面版，多人共用則可自行部署。",
+    "icon": "https://raw.githubusercontent.com/mintplex-labs/anything-llm/HEAD/frontend/public/favicon.png"
+  },
+  {
+    "repo": "openai/whisper",
+    "name": "Whisper",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把多種語言的錄音辨識成逐字稿",
+    "summary": "Whisper 是語音辨識模型，可以辨別語言、轉錄語音或翻成英文。這個專案提供模型和程式工具，使用前需要準備執行環境。",
+    "icon": null
+  },
+  {
+    "repo": "ggml-org/whisper.cpp",
+    "name": "whisper.cpp",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓電腦或行動裝置在本機把語音轉成文字",
+    "summary": "whisper.cpp 是以 C 和 C++ 執行 Whisper 模型的本機語音辨識工具。針對 Apple 晶片另有加速支援，使用時要先取得模型檔。",
+    "icon": null
+  },
+  {
+    "repo": "invoke-ai/InvokeAI",
+    "name": "InvokeAI",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "midjourney"
+    ],
+    "tagline": "在自己的電腦產生圖片並分層修改構圖",
+    "summary": "InvokeAI 是能用開放模型產生圖像或影片的創作軟體。除了圖層畫布，還有節點編輯器可以安排處理步驟，運算由本機負責。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/workflows.webp",
+      "https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/find.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/invoke-ai/invokeai/HEAD/docs/public/favicon.svg"
+  },
+  {
+    "repo": "comfyanonymous/ComfyUI",
+    "name": "ComfyUI",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "midjourney"
+    ],
+    "tagline": "把 AI 繪圖步驟接成可以重複使用的流程",
+    "summary": "ComfyUI 是節點式的 AI 創作工具。把模型和處理步驟連起來後，可以單獨調整某個環節的參數，比較前後差異。",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/59232d56-277e-4144-9a77-9fc972925874"
+    ],
+    "useOrgIcon": true
+  },
+  {
+    "repo": "AUTOMATIC1111/stable-diffusion-webui",
+    "name": "Stable Diffusion Web UI",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "midjourney"
+    ],
+    "tagline": "輸入文字描述或參考圖片來產生新圖",
+    "summary": "Stable Diffusion Web UI 是用瀏覽器操作 Stable Diffusion 的圖片生成工具，可輸入文字或提供參考圖。自行安裝時仍需準備 Python 等執行環境。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/automatic1111/stable-diffusion-webui/HEAD/screenshot.png"
+    ],
+    "icon": null
+  },
+  {
+    "repo": "SumatraPDFreader/sumatrapdf",
+    "name": "SumatraPDF",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "acrobat-reader"
+    ],
+    "tagline": "用一套 Windows 閱讀器打開 PDF、電子書和漫畫",
+    "summary": "SumatraPDF 是支援 PDF、EPUB 和 MOBI 的 Windows 閱讀器。下載的漫畫若是 CBZ 或 CBR 封裝，也可以直接開啟。",
+    "icon": "https://raw.githubusercontent.com/sumatrapdfreader/sumatrapdf/HEAD/src/gfx/appx/SumatraPDF_StoreLogo_150x150.png"
+  },
+  {
+    "repo": "kovidgoyal/calibre",
+    "name": "calibre",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "整理電子書、轉換格式並傳到閱讀器",
+    "summary": "calibre 是電子書管理工具，能抓取書籍資料和編修內容。遇到閱讀器無法開啟的格式，可以先轉檔再傳到裝置。",
+    "icon": "https://raw.githubusercontent.com/kovidgoyal/calibre/HEAD/imgsrc/calibre.svg"
+  },
+  {
+    "repo": "koreader/koreader",
+    "name": "KOReader",
+    "category": "education",
+    "platforms": [
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電子紙閱讀器讀文件並查看註腳和字典",
+    "summary": "KOReader 是為電子紙裝置設計的文件閱讀器，閱讀時能開啟註腳或查字典。可用於部分 Kindle 和 Kobo 機型，也支援 Android 和 Linux。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/koreader/koreader-artwork/master/koreader-menu-thumbnail.png",
+      "https://raw.githubusercontent.com/koreader/koreader-artwork/master/koreader-footnotes-thumbnail.png",
+      "https://raw.githubusercontent.com/koreader/koreader-artwork/master/koreader-dictionary-thumbnail.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/koreader/koreader/HEAD/platform/linux/icons/256x256/koreader.png"
+  },
+  {
+    "repo": "Readest/Readest",
+    "name": "Readest",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "換裝置看電子書時接續上次的進度和註記",
+    "summary": "Readest 是可讀取 EPUB、PDF 和漫畫檔的跨平台閱讀器。同步書檔時也能一起帶走書籤、閱讀進度和筆記。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/readest/readest/HEAD/data/screenshots/tts_speak_aloud.png",
+      "https://raw.githubusercontent.com/readest/readest/HEAD/data/screenshots/annotations.png",
+      "https://raw.githubusercontent.com/readest/readest/HEAD/data/screenshots/footnote_popover.png",
+      "https://raw.githubusercontent.com/readest/readest/HEAD/data/screenshots/wikipedia_vertical.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/readest/readest/HEAD/apps/readest-app/src-tauri/icons/ios/AppIcon-512%402x.png"
+  },
+  {
+    "repo": "koodo-reader/koodo-reader",
+    "name": "Koodo Reader",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "集中閱讀 EPUB、PDF 和多種電子書檔案",
+    "summary": "Koodo Reader 是能開啟 EPUB、PDF 和部分 Kindle 格式的電子書閱讀器。手邊有 MOBI 或 AZW 檔案時，需要先確認沒有數位版權管理限制。",
+    "icon": "https://raw.githubusercontent.com/koodo-reader/koodo-reader/HEAD/assets/icons/256x256.png"
+  },
+  {
+    "repo": "johnfactotum/foliate",
+    "name": "Foliate",
+    "category": "education",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Linux 閱讀電子書並直接查閱註腳",
+    "summary": "Foliate 是以 GTK 開發的 Linux 電子書閱讀器，能在書頁上加入註解。碰到陌生名詞時能查維基百科，也能用彈出視窗查看註腳。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/johnfactotum/foliate/HEAD/data/screenshots/screenshot.png",
+      "https://raw.githubusercontent.com/johnfactotum/foliate/HEAD/data/screenshots/dark.png",
+      "https://raw.githubusercontent.com/johnfactotum/foliate/HEAD/data/screenshots/lookup.png",
+      "https://raw.githubusercontent.com/johnfactotum/foliate/HEAD/data/screenshots/annotations.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/johnfactotum/foliate/HEAD/data/com.github.johnfactotum.Foliate.svg"
+  },
+  {
+    "repo": "zotero/zotero",
+    "name": "Zotero",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "endnote"
+    ],
+    "tagline": "把研究資料整理成書目並在寫作時引用",
+    "summary": "Zotero 是研究文獻管理工具，可收集來源、分類整理並產生引用。和其他人共同研究時，也能分享整理好的資料。",
+    "license": "AGPL-3.0",
+    "icon": "https://raw.githubusercontent.com/zotero/zotero/HEAD/app/linux/icons/icon128.png"
+  },
+  {
+    "repo": "ankitects/anki",
+    "name": "Anki",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "quizlet"
+    ],
+    "tagline": "依間隔重複的方式安排每天要複習的卡片",
+    "summary": "Anki 是桌面記憶卡程式，將同一份教材分散到多次複習。這個儲存庫提供電腦版，手機版另有專案。",
+    "license": "AGPL-3.0-or-later",
+    "icon": "https://raw.githubusercontent.com/ankitects/anki/HEAD/docs/_static/favicon.svg"
+  },
+  {
+    "repo": "ankidroid/Anki-Android",
+    "name": "AnkiDroid",
+    "category": "education",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "quizlet"
+    ],
+    "tagline": "在 Android 上複習記憶卡並查看學習統計",
+    "summary": "AnkiDroid 是使用間隔重複法安排複習的 Android 記憶卡工具。作答時可以在白板演算，結束後從統計和小工具查看進度。",
+    "icon": "https://raw.githubusercontent.com/ankidroid/anki-android/HEAD/AnkiDroid/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "xournalpp/xournalpp",
+    "name": "Xournal++",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "goodnotes",
+      "onenote"
+    ],
+    "tagline": "在講義上手寫筆記，圈選 PDF 文字做重點",
+    "summary": "Xournal++ 是可直接在 PDF 講義上書寫的筆記工具。原稿有文字層時，還能複製段落、畫底線或標上刪除線。",
+    "icon": "https://raw.githubusercontent.com/xournalpp/xournalpp/HEAD/ui/pixmaps/com.github.xournalpp.xournalpp.svg"
+  },
+  {
+    "repo": "saber-notes/saber",
+    "name": "Saber",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "goodnotes",
+      "onenote"
+    ],
+    "tagline": "在平板手寫筆記並跨裝置整理不同科目",
+    "summary": "Saber 是以手寫為主的筆記本，可以在平板記下圖解和算式。也有手機與桌面版本，方便回到電腦前整理筆記。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/saber-notes/saber/main/metadata/en-US/images/phoneScreenshots/1_home.png",
+      "https://raw.githubusercontent.com/saber-notes/saber/main/metadata/en-US/images/phoneScreenshots/2_editor.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/saber-notes/saber/HEAD/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "Zettlr/Zettlr",
+    "name": "Zettlr",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "typora"
+    ],
+    "tagline": "撰寫長篇 Markdown 文章時插入文獻引用",
+    "summary": "Zettlr 是整合 Markdown 編輯與書目引用的桌面寫作工具。寫論文時可以沿用自己的參考文獻資料，不必逐筆重打出處。",
+    "icon": "https://raw.githubusercontent.com/zettlr/zettlr/HEAD/static/tutorial/de/zettlr.png"
+  },
+  {
+    "repo": "marktext/marktext",
+    "name": "MarkText",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "typora"
+    ],
+    "tagline": "編寫 Markdown 時直接查看文章排版",
+    "summary": "MarkText 是桌面 Markdown 編輯器，在編輯區呈現標題和段落的格式。三大桌面系統都有版本，適合拿來編修本機文字檔。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/marktext/marktext/HEAD/docs/assets/marktext.png?raw=true"
+    ],
+    "icon": "https://raw.githubusercontent.com/marktext/marktext/HEAD/packages/desktop/build/icons/128x128/marktext.png"
+  },
+  {
+    "repo": "pbek/QOwnNotes",
+    "name": "QOwnNotes",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "evernote",
+      "obsidian"
+    ],
+    "tagline": "用一般文字檔管理 Markdown 筆記和待辦事項",
+    "summary": "QOwnNotes 是將每篇筆記存成純文字 Markdown 檔案的桌面記事本。除了整理清單，還能搭配 Nextcloud 或 ownCloud 同步。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/pbek/qownnotes/HEAD/screenshots/screenshot.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/pbek/qownnotes/HEAD/src/images/icons/128x128/apps/QOwnNotes.png"
+  },
+  {
+    "repo": "giuspen/cherrytree",
+    "name": "CherryTree",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "onenote"
+    ],
+    "tagline": "用樹狀目錄整理富文字筆記和程式碼片段",
+    "summary": "CherryTree 是以樹狀結構組織富文字筆記的工具，貼入程式碼時可以標示語法。能把整棵樹或選定的分支匯出成 PDF。",
+    "license": "GPL-3.0-or-later",
+    "screenshots": [
+      "https://raw.githubusercontent.com/giuspen/cherrytree/HEAD/docs/cherrytree-main_window_text.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/giuspen/cherrytree/HEAD/icons/cherrytree.svg"
+  },
+  {
+    "repo": "StandardNotes/app",
+    "name": "Standard Notes",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [
+      "evernote"
+    ],
+    "tagline": "用端對端加密的筆記本保存私人文字與檔案",
+    "summary": "Standard Notes 是可跨裝置使用的加密記事工具。文字和附件可以放在一起，適合保存不希望由同步服務直接讀取的紀錄。",
+    "icon": "https://raw.githubusercontent.com/standardnotes/app/HEAD/packages/desktop/build/icon/Icon-512x512.png"
+  },
+  {
+    "repo": "silverbulletmd/silverbullet",
+    "name": "SilverBullet",
+    "category": "notes",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "notion",
+      "obsidian"
+    ],
+    "tagline": "把 Markdown 筆記整理成能共同編輯的團隊維基",
+    "summary": "SilverBullet 是以 Markdown 檔案為基礎的網頁知識庫。個人能用來記筆記，團隊可一起編修維基頁面，再用 Space Lua 自訂工作流程。",
+    "icon": "https://raw.githubusercontent.com/silverbulletmd/silverbullet/HEAD/client/images/favicon.svg"
+  },
+  {
+    "repo": "usememos/memos",
+    "name": "Memos",
+    "category": "notes",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "把每天的零碎想法依時間排成私人筆記牆",
+    "summary": "Memos 是自架的短筆記服務。每次記下幾句話就會加入個人時間軸，回顧時能依發生順序閱讀。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/usememos/.github/refs/heads/main/assets/previews/timeline-light.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/usememos/memos/HEAD/web/public/logo.svg"
+  },
+  {
+    "repo": "siyuan-note/siyuan",
+    "name": "SiYuan",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "notion",
+      "obsidian",
+      "evernote"
+    ],
+    "tagline": "引用其他筆記裡的特定段落來串連想法",
+    "summary": "SiYuan 是以區塊管理內容的筆記軟體，也叫思源筆記。可以直接引用另一篇筆記裡的一個段落，沿著反向連結查回有哪些文件用到了它。",
+    "icon": "https://raw.githubusercontent.com/siyuan-note/siyuan/HEAD/app/src/assets/icon256.png"
+  },
+  {
+    "repo": "TriliumNext/Trilium",
+    "name": "Trilium Notes",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted",
+      "web",
+      "android"
+    ],
+    "alternativeTo": [
+      "evernote",
+      "onenote"
+    ],
+    "tagline": "用多層筆記樹整理長期累積的個人知識",
+    "summary": "Trilium Notes 是將筆記按主題逐層展開的個人知識管理工具。可以安裝桌面版，也能架設伺服器，從瀏覽器查閱同一套筆記。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/triliumnext/trilium/HEAD/docs/app.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/triliumnext/trilium/HEAD/packages/ckeditor5/src/icons/trilium.svg"
+  },
+  {
+    "repo": "mindolph/Mindolph",
+    "name": "Mindolph",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "xmind"
+    ],
+    "tagline": "把心智圖、文章與圖表分工作區保存在本機",
+    "summary": "Mindolph 是桌面知識管理工具，支援心智圖、Markdown 和 PlantUML。不同專案能各自使用一個工作區，資料留在自己的磁碟。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mindolph/mindolph/HEAD/DemoWorkspace/app_30.png",
+      "https://raw.githubusercontent.com/mindolph/mindolph/HEAD/docs/screenshots/mindmap_light_snippet.jpg",
+      "https://raw.githubusercontent.com/mindolph/mindolph/HEAD/docs/screenshots/markdown1.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/mindolph/mindolph/HEAD/code/mindolph-fx/src/main/resources/icons/app_512.png"
+  },
+  {
+    "repo": "JannisX11/blockbench",
+    "name": "Blockbench",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "替低多邊形模型畫上像素風格的材質",
+    "summary": "Blockbench 是用來製作低多邊形模型的編輯器。作品能匯出為標準格式，交給遊戲引擎、渲染工具或 3D 列印軟體處理。",
+    "icon": "https://raw.githubusercontent.com/jannisx11/blockbench/HEAD/build/icon.png"
+  },
+  {
+    "repo": "freeplane/freeplane",
+    "name": "Freeplane",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "xmind"
+    ],
+    "tagline": "將散落的想法畫成可逐層展開的心智圖",
+    "summary": "Freeplane 是用節點和分支組織想法的心智圖軟體。準備報告時可以調整節點樣式，也能把整理好的內容做成投影片。",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/88552647/170373905-107a46ce-b8e6-4d6c-bf19-e711bfeb6a20.png",
+      "https://user-images.githubusercontent.com/88552647/170373856-7a636373-a783-4fa0-ba27-2ddb39d8ca3c.png",
+      "https://user-images.githubusercontent.com/88552647/170374143-9e65d981-c7ef-456e-8c84-a43abcae3181.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/freeplane/freeplane/HEAD/freeplane_framework/script/freeplane.svg"
+  },
+  {
+    "repo": "Super-Productivity/super-productivity",
+    "name": "Super Productivity",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "web"
+    ],
+    "alternativeTo": [
+      "todoist",
+      "ticktick"
+    ],
+    "tagline": "把今天的待辦清單和每件事的用時放在一起",
+    "summary": "Super Productivity 是結合任務清單和計時功能的離線日程工具。先安排今天的工作，結束後就能對照各項任務實際花了多久。",
+    "icon": "https://raw.githubusercontent.com/super-productivity/super-productivity/HEAD/build/icon.iconset/icon_128x128.png"
+  },
+  {
+    "repo": "ActivityWatch/activitywatch",
+    "name": "ActivityWatch",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "rescuetime"
+    ],
+    "tagline": "自動記錄每天使用電腦的時間分配",
+    "summary": "ActivityWatch 是記錄電腦使用時間的活動追蹤工具。它會區分正在使用的視窗和離開座位的時間，搭配瀏覽器擴充功能還能查看各網站的使用時數。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "vicinaehq/vicinae",
+    "name": "Vicinae",
+    "category": "system",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [
+      "raycast",
+      "alfred"
+    ],
+    "tagline": "在 Linux 快速搜尋應用程式和常用指令",
+    "summary": "Vicinae 是 Linux 桌面啟動器。按快捷鍵叫出搜尋面板後，除了能依名稱啟動應用程式，也可以執行指令或查找剪貼簿紀錄。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/vicinaehq/vicinae/HEAD/extra/screenshot.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/vicinaehq/vicinae/HEAD/extra/vicinae.svg"
+  },
+  {
+    "repo": "espanso/espanso",
+    "name": "Espanso",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "textexpander"
+    ],
+    "tagline": "輸入短代號就能展開常用回覆或固定文字",
+    "summary": "Espanso 是跨平台文字展開工具。把經常重複輸入的句子設成縮寫，打出對應代號時自動替換成全文。",
+    "icon": "https://raw.githubusercontent.com/espanso/espanso/HEAD/espanso/src/res/linux/espanso.png"
+  },
+  {
+    "repo": "hluk/CopyQ",
+    "name": "CopyQ",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "paste"
+    ],
+    "tagline": "將複製過的內容分頁保存並在貼上前編輯",
+    "summary": "CopyQ 是會保留複製紀錄的剪貼簿管理員，能將文字和圖片收進自訂分頁。除了改字後再貼上，也能用指令稿處理重複操作。",
+    "icon": "https://raw.githubusercontent.com/hluk/copyq/HEAD/src/images/icon_128x128.png"
+  },
+  {
+    "repo": "p0deje/Maccy",
+    "name": "Maccy",
+    "category": "productivity",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "paste"
+    ],
+    "tagline": "搜尋 Mac 剪貼簿裡先前複製的文字",
+    "summary": "Maccy 是 Mac 剪貼簿管理工具，可用關鍵字找回先前複製的項目再貼上。需要 macOS Sonoma 14 或更新版本。",
+    "icon": "https://raw.githubusercontent.com/p0deje/maccy/HEAD/Maccy/Assets.xcassets/AppIcon.appiconset/AppIcon%20(Big%20Sur)-128w.png"
+  },
+  {
+    "repo": "LibreOffice/core",
+    "name": "LibreOffice",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "microsoft-office"
+    ],
+    "tagline": "在電腦上編修辦公文件、試算表和簡報",
+    "summary": "LibreOffice 是整合 Writer 文書處理、Calc 試算表和 Impress 簡報等工具的辦公套件。這個儲存庫提供原始碼，想直接安裝可從專案官網取得發行版。",
+    "icon": "https://raw.githubusercontent.com/libreoffice/core/HEAD/android/app/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "ONLYOFFICE/DesktopEditors",
+    "name": "ONLYOFFICE Desktop Editors",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "microsoft-office",
+      "adobe-acrobat"
+    ],
+    "tagline": "用同一套桌面軟體編輯文件、試算表、簡報和 PDF",
+    "summary": "ONLYOFFICE Desktop Editors 是整合文字、試算表和簡報編輯器的桌面辦公套件。還能修改 PDF 或檢視圖表，處理合約時不必另外開啟閱讀器。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/onlyoffice/desktopeditors/HEAD/screenshots/ONLYOFFICE%20Desktop%20Editors.png"
+    ],
+    "useOrgIcon": true
+  },
+  {
+    "repo": "apache/openoffice",
+    "name": "Apache OpenOffice",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "microsoft-office"
+    ],
+    "tagline": "以開放標準格式製作文件、報表和投影片",
+    "summary": "Apache OpenOffice 是延續 OpenOffice.org 專案的辦公套件。可用 Writer 編寫報告、在 Calc 整理數據，再用 Impress 製作投影片，文件可存成開放文件格式。",
+    "icon": "https://raw.githubusercontent.com/apache/openoffice/HEAD/main/odk/docs/images/ooo-main-app_32.png"
+  },
+  {
+    "repo": "KDE/calligra",
+    "name": "Calligra",
+    "category": "productivity",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [
+      "microsoft-office"
+    ],
+    "tagline": "在 Linux 上用同一套辦公工具寫報告和做簡報",
+    "summary": "Calligra 是 KDE 的辦公套件，Words、Sheets 和 Stage 分別處理文件、試算表和簡報。套件依賴 KDE Frameworks，但無須使用 Plasma 桌面。",
+    "icon": "https://raw.githubusercontent.com/kde/calligra/HEAD/logo.png"
+  },
+  {
+    "repo": "CryptPad/cryptpad",
+    "name": "CryptPad",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-docs"
+    ],
+    "tagline": "在端對端加密的線上文件裡共同編輯",
+    "summary": "CryptPad 是支援端對端加密的網頁協作套件。能邀請其他人一起填寫試算表、修改文件或在白板畫圖，也可自行部署協作伺服器。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/cryptpad/cryptpad/HEAD/screenshot.png",
+      "https://raw.githubusercontent.com/cryptpad/cryptpad/HEAD/screenshot-suite.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/cryptpad/cryptpad/HEAD/customize.dist/favicon/favicon_source.svg"
+  },
+  {
+    "repo": "owncloud/core",
+    "name": "ownCloud",
+    "category": "files",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-drive",
+      "dropbox"
+    ],
+    "tagline": "架設能同步和分享檔案的團隊雲端硬碟",
+    "summary": "ownCloud 是能自行架設的檔案同步與分享服務，這裡收錄 Classic 版伺服器。支援 WebDAV，可搭配相容的用戶端存取。",
+    "icon": "https://raw.githubusercontent.com/owncloud/core/HEAD/core/img/favicon.svg"
+  },
+  {
+    "repo": "LibrePhotos/librephotos",
+    "name": "LibrePhotos",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web",
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "google-photos"
+    ],
+    "tagline": "在自己的相簿裡依人物、物件和照片內容搜尋",
+    "summary": "LibrePhotos 是能辨識人臉和畫面中物件的自架相簿。想找一張忘記拍攝日期的照片時，也能用描述內容的方式搜尋。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/librephotos/librephotos/HEAD/apps/docs/static/img/shots/timeline-light.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/librephotos/librephotos/HEAD/apps/desktop/src-tauri/icons/128x128.png"
+  },
+  {
+    "repo": "photoview/photoview",
+    "name": "Photoview",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-photos"
+    ],
+    "tagline": "保留原有照片資料夾，從網頁瀏覽攝影作品",
+    "summary": "Photoview 是給攝影收藏使用的自架相簿。依照原本的目錄結構瀏覽大量高解析度相片，也能改從時間軸回顧。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/photoview/photoview/HEAD/screenshots/timeline.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/photoview/photoview/HEAD/ui/public/photoview-logo.svg"
+  },
+  {
+    "repo": "piwigo/piwigo",
+    "name": "Piwigo",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-photos"
+    ],
+    "tagline": "在網站上管理個人或團隊共用的照片圖庫",
+    "summary": "Piwigo 是可自行架設的網路相簿。照片可以分到多個相簿，管理者也能依使用者或群組設定哪些人看得到私人相簿。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "ente-io/ente",
+    "name": "Ente Photos",
+    "category": "home",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-photos"
+    ],
+    "tagline": "將相片和影片加密備份並跨裝置瀏覽",
+    "summary": "Ente Photos 是採用端對端加密的雲端相簿。使用手機備份拍攝內容，再用電腦或瀏覽器開啟同一批照片。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ente-io/ente/HEAD/.github/assets/photos.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/ente/ente/HEAD/mobile/apps/photos/android/app/src/main/play/listings/en-US/graphics/icon/icon.png"
+  },
+  {
+    "repo": "LycheeOrg/Lychee",
+    "name": "Lychee",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-photos"
+    ],
+    "tagline": "把照片上傳到自己的網站整理並分享相簿",
+    "summary": "Lychee 是能裝在自有伺服器或網站空間的相片管理工具。可上傳、整理和分享照片，部分進階功能另有贊助版本。",
+    "icon": "https://raw.githubusercontent.com/lycheeorg/lychee/HEAD/public/img/logo4.svg"
+  },
+  {
+    "repo": "damonlynch/rapid-photo-downloader",
+    "name": "Rapid Photo Downloader",
+    "category": "files",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從相機、手機和記憶卡匯入照片及影片",
+    "summary": "Rapid Photo Downloader 是在 Linux 匯入照片和影片的桌面工具。可同時從多張記憶卡或相機複製檔案，依拍攝日期重新命名並整理到不同資料夾。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/damonlynch/rapid-photo-downloader/HEAD/.github/mainwindow.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/damonlynch/rapid-photo-downloader/HEAD/data/icons/128x128/apps/rapid-photo-downloader.png"
+  },
+  {
+    "repo": "paperless-ngx/paperless-ngx",
+    "name": "Paperless-ngx",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓掃描後的紙本文件變成可搜尋的電子檔案庫",
+    "summary": "Paperless-ngx 是自架文件管理系統，能把紙本資料的掃描檔整理成線上檔案庫。找單據時可以搜尋文件內容，減少逐頁翻查。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/paperless-ngx/paperless-ngx/main/docs/assets/screenshots/documents-smallcards.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/paperless-ngx/paperless-ngx/HEAD/src-ui/src/icon-192.png"
+  },
+  {
+    "repo": "Stirling-Tools/Stirling-PDF",
+    "name": "Stirling PDF",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "adobe-acrobat",
+      "smallpdf",
+      "ilovepdf"
+    ],
+    "tagline": "編輯、簽署 PDF，替掃描頁面辨識文字",
+    "summary": "Stirling PDF 是能合併、分割和壓縮文件的 PDF 工具，也能遮蔽文字和執行 OCR。可裝在桌面或自行架設，這裡介紹開源核心的功能。",
+    "license": "MIT",
+    "icon": "https://raw.githubusercontent.com/stirling-tools/stirling-pdf/HEAD/frontend/src-tauri/icons/linux/app-128.png"
+  },
+  {
+    "repo": "pdfarranger/pdfarranger",
+    "name": "PDF Arranger",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "alternativeTo": [
+      "smallpdf",
+      "ilovepdf"
+    ],
+    "tagline": "用縮圖拖曳重排、旋轉和裁切 PDF 頁面",
+    "summary": "PDF Arranger 是圖形化的頁面整理工具。可以把不同 PDF 合成一份，也能挑出幾頁另存成新的文件。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/pdfarranger/pdfarranger/main/data/screenshot.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/pdfarranger/pdfarranger/HEAD/data/icons/hicolor/256x256/apps/com.github.jeromerobert.pdfarranger.png"
+  },
+  {
+    "repo": "torakiki/pdfsam",
+    "name": "PDFsam Basic",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "smallpdf",
+      "ilovepdf"
+    ],
+    "tagline": "擷取指定頁面或把兩份 PDF 交錯合併",
+    "summary": "PDFsam Basic 是能分割、合併和旋轉頁面的桌面 PDF 工具。分開掃描文件正反面時，可以用交錯合併還原閱讀順序。",
+    "icon": "https://raw.githubusercontent.com/torakiki/pdfsam/HEAD/pdfsam-basic/src/deb/icon.svg"
+  },
+  {
+    "repo": "JakubMelka/PDF4QT",
+    "name": "PDF4QT",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "alternativeTo": [
+      "acrobat-reader"
+    ],
+    "tagline": "用桌面閱讀器檢查 PDF 並調整文件頁面",
+    "summary": "PDF4QT 是包含文件檢視器與獨立頁面整理工具的 PDF 套件。Windows 與 Linux 使用者也能用隨附的命令列程式處理 PDF。",
+    "icon": "https://raw.githubusercontent.com/jakubmelka/pdf4qt/HEAD/Desktop/128x128/io.github.JakubMelka.Pdf4qt.png"
+  },
+  {
+    "repo": "pdfcpu/pdfcpu",
+    "name": "pdfcpu",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "批次檢查、最佳化與簽署 PDF 文件",
+    "summary": "pdfcpu 是 Go 程式庫和命令列工具，能驗證 PDF 結構、組合文件及加密。適合把固定的文件處理步驟寫進自動化流程。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "ONLYOFFICE/DocumentServer",
+    "name": "ONLYOFFICE Docs",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-docs",
+      "microsoft-office",
+      "adobe-acrobat"
+    ],
+    "tagline": "在自架網站共同編輯文件、試算表和簡報",
+    "summary": "ONLYOFFICE Docs 是支援多人共編文件、試算表和簡報的線上辦公套件，也能處理表單與 PDF。需要部署文件伺服器，適合整合進現有的協作平台。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "GNOME/gimp",
+    "name": "GIMP",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "photoshop"
+    ],
+    "tagline": "用圖層處理照片、修整畫面並合成影像",
+    "summary": "GIMP 是桌面影像編輯器，可以分層修圖並合成多張照片。專案由 GNOME GitLab 維護，GitHub 只提供原始碼鏡像，安裝檔請從 GIMP 官網取得。",
+    "homepage": "https://www.gimp.org/downloads/",
+    "license": "GPL-3.0",
+    "icon": "https://raw.githubusercontent.com/gnome/gimp-data/HEAD/icons/Legacy/256/gimp-wilber.png"
+  },
+  {
+    "repo": "PintaProject/Pinta",
+    "name": "Pinta",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "paint-net"
+    ],
+    "tagline": "用簡潔的桌面繪圖工具畫圖和修改圖片",
+    "summary": "Pinta 是參考 Paint.NET 操作方式的桌面圖像編輯器。可以在不同圖層繪製線條和形狀，再用調色與特效工具修改選取的範圍。",
+    "icon": "https://raw.githubusercontent.com/pintaproject/pinta/HEAD/Pinta.Resources/icons/hicolor/scalable/apps/com.github.PintaProject.Pinta.svg"
+  },
+  {
+    "repo": "viliusle/miniPaint",
+    "name": "miniPaint",
+    "category": "design",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "photoshop",
+      "paint-net"
+    ],
+    "tagline": "在瀏覽器分層修圖、去背和編輯 PSD",
+    "summary": "miniPaint 是免安裝的網頁圖片編輯器，提供圖層、遮色片和濾鏡。能開啟 PSD 檔，修改完成後也能保留圖層存回去。",
+    "license": "MIT",
+    "icon": "https://raw.githubusercontent.com/viliusle/minipaint/HEAD/images/favicon.svg"
+  },
+  {
+    "repo": "penpot/penpot",
+    "name": "Penpot",
+    "category": "design",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "figma",
+      "sketch"
+    ],
+    "tagline": "與團隊一起設計介面、建立元件和互動原型",
+    "summary": "Penpot 是網頁版產品設計工具，讓設計與開發人員共用設計系統。團隊能在同一個空間處理介面原型，也能自行部署整套服務。",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/cce75ad6-f783-473f-8803-da9eb8255fef"
+    ],
+    "icon": "https://raw.githubusercontent.com/penpot/penpot/HEAD/frontend/resources/images/assets/penpot-logo-icon.svg"
+  },
+  {
+    "repo": "GraphiteEditor/Graphite",
+    "name": "Graphite",
+    "category": "design",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "illustrator"
+    ],
+    "tagline": "用圖層和節點反覆調整向量插圖與點陣圖",
+    "summary": "Graphite 是結合向量和點陣圖的二維設計工具。能保留原始素材，回頭修改處理步驟，專案目前仍在早期測試階段。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "SVG-Edit/svgedit",
+    "name": "SVG-Edit",
+    "category": "design",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "illustrator"
+    ],
+    "tagline": "直接在網頁上繪製和修改 SVG 向量圖",
+    "summary": "SVG-Edit 是可在瀏覽器使用的 SVG 編輯器，能製作圖示或修改向量線條。專案目前維護量較少，正在尋找新維護者。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/svg-edit/svgedit/HEAD/docs/screenshot.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/svg-edit/svgedit/HEAD/src/editor/images/logo.svg"
+  },
+  {
+    "repo": "synfig/synfig",
+    "name": "Synfig Studio",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用向量圖和點陣素材製作二維動畫",
+    "summary": "Synfig Studio 是製作二維動畫的桌面軟體。把向量圖或點陣素材分層放好後，設定起點和終點的形狀，就能讓軟體算出中間的變化。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "KDE/kdenlive",
+    "name": "Kdenlive",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "premiere",
+      "filmora"
+    ],
+    "tagline": "將家庭錄影或多段拍攝素材剪成完整影片",
+    "summary": "Kdenlive 是 KDE 的桌面影片剪輯器，可以剪接片段、安排聲音和畫面。專案官網分別提供穩定版和每日實驗版，GitHub 是原始碼鏡像。",
+    "icon": "https://raw.githubusercontent.com/kde/kdenlive/HEAD/data/icons/256-apps-kdenlive.png"
+  },
+  {
+    "repo": "authpass/authpass",
+    "name": "AuthPass",
+    "category": "security",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "1password",
+      "lastpass"
+    ],
+    "tagline": "讓手機和電腦共用 KeePass 格式的密碼庫",
+    "summary": "AuthPass 是跨平台密碼管理器，可以開啟 KeePass 2.x 使用的 KDBX 3.x 檔案。已有密碼庫的人可先確認格式版本再匯入。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/authpass/authpass/HEAD/_docs/authpass-platform-composition.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/authpass/authpass/HEAD/_docs/authpass-logo.svg"
+  },
+  {
+    "repo": "Kunzisoft/KeePassDX",
+    "name": "KeePassDX",
+    "category": "security",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "1password",
+      "lastpass"
+    ],
+    "tagline": "在 Android 編輯密碼庫並自動填寫登入表單",
+    "summary": "KeePassDX 是把登入資料放在單一加密檔案的 Android 密碼管理員。支援 KeePass 格式，能直接從密碼庫把資料填進表單。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Kunzisoft/KeePassDX/master/art/screen.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/kunzisoft/keepassdx/HEAD/app/src/free/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "passbolt/passbolt_api",
+    "name": "Passbolt",
+    "category": "security",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "1password",
+      "lastpass"
+    ],
+    "tagline": "為團隊架設能分享和分配密碼的管理工具",
+    "summary": "Passbolt 是團隊共用的密碼管理系統，能把登入資料分享給指定成員。這裡提供社群版伺服器，部署後再搭配用戶端使用。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/passbolt/passbolt-links/main/assets/readme/passbolt-insitu.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/passbolt/passbolt_api/HEAD/webroot/favicon_128.png"
+  },
+  {
+    "repo": "jitsi/jitsi-meet",
+    "name": "Jitsi Meet",
+    "category": "communication",
+    "platforms": [
+      "selfhosted",
+      "web",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "zoom",
+      "google-meet"
+    ],
+    "tagline": "從瀏覽器加入視訊會議並在會中私下傳訊",
+    "summary": "Jitsi Meet 是支援主流瀏覽器的視訊會議平台。與會者能用聊天室討論或私訊，組織也能架設自己的會議服務。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/jitsi/jitsi-meet/master/readme-img1.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/jitsi/jitsi-meet/HEAD/twa/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "bigbluebutton/bigbluebutton",
+    "name": "BigBlueButton",
+    "category": "education",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "zoom",
+      "google-meet"
+    ],
+    "tagline": "在遠距課堂分享投影片並直接畫上白板註記",
+    "summary": "BigBlueButton 是能讓師生即時分享聲音、視訊和簡報的線上教室。講解時可以在投影片上標示重點，需要先有可連線的教室伺服器。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "miroslavpejic85/mirotalk",
+    "name": "MiroTalk P2P",
+    "category": "communication",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "zoom",
+      "google-meet"
+    ],
+    "tagline": "在瀏覽器裡和小組成員直接視訊通話",
+    "summary": "MiroTalk P2P 是自架的視訊會議服務，利用 WebRTC 讓瀏覽器直接傳送影音。參與者之間採點對點連線，適合小型會議。",
+    "license": "AGPL-3.0",
+    "icon": "https://raw.githubusercontent.com/miroslavpejic85/mirotalk/HEAD/public/images/mirotalk.png"
+  },
+  {
+    "repo": "zulip/zulip",
+    "name": "Zulip",
+    "category": "communication",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "slack",
+      "teams"
+    ],
+    "tagline": "讓群組裡同時進行的討論依主題分開閱讀",
+    "summary": "Zulip 是能按主題追蹤對話的團隊聊天室。每個頻道還能分成不同討論串，隔天回來時可以只讀自己關心的話題。",
+    "icon": "https://raw.githubusercontent.com/zulip/zulip/HEAD/web/images/zulip-logo.svg"
+  },
+  {
+    "repo": "mattermost/mattermost",
+    "name": "Mattermost",
+    "category": "communication",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "slack",
+      "teams"
+    ],
+    "tagline": "在自己的伺服器整合團隊對話和語音會議",
+    "summary": "Mattermost 是自架協作平台，除了文字討論也支援通話和螢幕分享。這裡收錄開源核心，企業版功能另有授權。",
+    "license": "AGPL-3.0",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/7205829/136107976-7a894c9e-290a-490d-8501-e5fdbfc3785a.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/mattermost/mattermost/HEAD/e2e-tests/playwright/asset/mattermost-icon_128x128.png"
+  },
+  {
+    "repo": "RocketChat/Rocket.Chat",
+    "name": "Rocket.Chat",
+    "category": "communication",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "slack",
+      "teams"
+    ],
+    "tagline": "在自家伺服器建立可調整的團隊通訊平台",
+    "summary": "Rocket.Chat 是可自行架設的團隊通訊平台，能把專案對話分到不同頻道，或用私訊個別聯絡。社群版可以自架，企業版目錄採用不同授權。",
+    "license": "MIT",
+    "icon": "https://raw.githubusercontent.com/rocketchat/rocket.chat/HEAD/apps/meteor/_public/images/logo/icon.svg"
+  },
+  {
+    "repo": "element-hq/element-web",
+    "name": "Element",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [
+      "slack"
+    ],
+    "tagline": "從電腦或瀏覽器參與 Matrix 的群組對話",
+    "summary": "Element 是 Matrix 的網頁和桌面聊天用戶端。要先有 Matrix 帳號和可用的伺服器，才能加入聊天室收發訊息。",
+    "icon": "https://raw.githubusercontent.com/element-hq/element-web/HEAD/apps/desktop/build/icon.png"
+  },
+  {
+    "repo": "signalapp/Signal-Desktop",
+    "name": "Signal Desktop",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "whatsapp"
+    ],
+    "tagline": "在電腦接續手機上的 Signal 訊息",
+    "summary": "Signal Desktop 是電腦版即時通訊工具。需要先連結 Android 或 iOS 上的 Signal，之後就能用鍵盤回覆訊息。",
+    "icon": "https://raw.githubusercontent.com/signalapp/signal-desktop/HEAD/build/icons/png/256x256.png"
+  },
+  {
+    "repo": "signalapp/Signal-Android",
+    "name": "Signal Android",
+    "category": "communication",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "whatsapp"
+    ],
+    "tagline": "在 Android 手機用網路收發私人訊息",
+    "summary": "Signal Android 是專為 Android 手機設計的即時通訊軟體。可透過 Wi-Fi 或行動網路傳送端對端加密訊息、建立群組和進行視訊通話，對方也需要使用 Signal。",
+    "icon": "https://raw.githubusercontent.com/signalapp/signal-android/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "TigerVNC/tigervnc",
+    "name": "TigerVNC",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "teamviewer",
+      "anydesk"
+    ],
+    "tagline": "連線到另一台電腦並直接操作遠端桌面",
+    "summary": "TigerVNC 是包含伺服器和檢視器的遠端桌面軟體，讓程式在遠端主機執行並將畫面送回本機。需要在遠端準備好 VNC 服務，再從檢視器連線。",
+    "icon": "https://raw.githubusercontent.com/tigervnc/tigervnc/HEAD/media/tigervnc.svg"
+  },
+  {
+    "repo": "FreeRDP/FreeRDP",
+    "name": "FreeRDP",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [
+      "microsoft-remote-desktop"
+    ],
+    "tagline": "透過 RDP 連回辦公室或家裡的電腦",
+    "summary": "FreeRDP 是遠端桌面通訊協定的開源實作。目標電腦需提供 RDP 服務，連線後就能使用安裝在那台電腦上的軟體。",
+    "icon": "https://raw.githubusercontent.com/freerdp/freerdp/HEAD/resources/FreeRDP_Icon_256px.png"
+  },
+  {
+    "repo": "Ylianst/MeshCentral",
+    "name": "MeshCentral",
+    "category": "network",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "teamviewer",
+      "anydesk"
+    ],
+    "tagline": "從網頁集中管理和遠端操作多台電腦",
+    "summary": "MeshCentral 是可自行架設的遠端裝置管理平台。替電腦安裝代理程式後，管理者可以從瀏覽器操作遠端桌面、開啟終端機或傳送檔案。",
+    "icon": "https://raw.githubusercontent.com/meshcentral-org/meshcentral/HEAD/public/favicon-303x303.png"
+  },
+  {
+    "repo": "hoppscotch/hoppscotch",
+    "name": "Hoppscotch",
+    "category": "developer",
+    "platforms": [
+      "web",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "postman"
+    ],
+    "tagline": "在瀏覽器組合 API 請求並檢查伺服器回應",
+    "summary": "Hoppscotch 是網頁版 API 測試工具，可選擇 HTTP 方法、填寫參數並檢視回應。團隊也能自行部署服務。",
+    "icon": "https://raw.githubusercontent.com/hoppscotch/hoppscotch/HEAD/packages/hoppscotch-common/public/icon.png"
+  },
+  {
+    "repo": "usebruno/bruno",
+    "name": "Bruno",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "postman"
+    ],
+    "tagline": "把 API 測試集合存成團隊能一起管理的本機檔案",
+    "summary": "Bruno 是桌面 API 用戶端，將請求集合寫進專案資料夾。能以 YAML 保存設定，讓同事透過版本控制一起檢查修改。",
+    "license": "MIT",
+    "screenshots": [
+      "https://raw.githubusercontent.com/usebruno/bruno/HEAD/assets/images/landing-2-light.png#gh-dark-mode-only"
+    ],
+    "useOrgIcon": true
+  },
+  {
+    "repo": "Kong/insomnia",
+    "name": "Insomnia",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "postman"
+    ],
+    "tagline": "整理 REST、GraphQL 和 gRPC 的 API 測試",
+    "summary": "Insomnia 是能管理 REST、GraphQL 和 gRPC 請求的跨平台 API 用戶端，也能測試 WebSocket。後端尚未完成時，可搭配模擬伺服器準備測試回應。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/kong/insomnia/HEAD/packages/insomnia/src/ui/images/insomnia-logo.svg"
+  },
+  {
+    "repo": "YaakApp/app",
+    "name": "Yaak",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "postman"
+    ],
+    "tagline": "用同一個桌面工具測試一般和串流 API",
+    "summary": "Yaak 是支援 REST、GraphQL 和 gRPC 的 API 用戶端。要測試持續送出的訊息時，也可以開啟 SSE 或 WebSocket 連線。",
+    "icon": "https://raw.githubusercontent.com/mountain-loop/yaak/HEAD/crates-tauri/yaak-app-client/icons/release/128x128.png"
+  },
+  {
+    "repo": "kanboard/kanboard",
+    "name": "Kanboard",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "trello"
+    ],
+    "tagline": "用精簡的專案看板追蹤每件工作的狀態",
+    "summary": "Kanboard 是自架的看板式專案管理軟體，能把工作按階段排在不同欄位。專案目前以維護既有功能為主。",
+    "icon": "https://raw.githubusercontent.com/kanboard/kanboard/HEAD/assets/img/favicon.png"
+  },
+  {
+    "repo": "wekan/wekan",
+    "name": "WeKan",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "trello"
+    ],
+    "tagline": "和同事在共用看板上移動任務卡片",
+    "summary": "WeKan 是多人協作的網頁看板，能把待辦事項拆成卡片。個人可以規劃旅程，團隊則能在自架的看板追蹤進度。",
+    "icon": "https://raw.githubusercontent.com/wekan/wekan/HEAD/public/svg-etc/wekan-logo-256.svg"
+  },
+  {
+    "repo": "makeplane/plane",
+    "name": "Plane",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "trello",
+      "jira"
+    ],
+    "tagline": "把問題追蹤、開發週期和產品路線圖放在一起",
+    "summary": "Plane 是可自行部署的專案管理工具。先整理問題清單，再分配到不同開發週期，從路線圖查看接下來的安排。",
+    "icon": "https://raw.githubusercontent.com/makeplane/plane/HEAD/apps/web/public/icons/icon-192x192.png"
+  },
+  {
+    "repo": "bram2w/baserow",
+    "name": "Baserow",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "airtable"
+    ],
+    "tagline": "不用寫程式就能建立多人共用的線上資料庫",
+    "summary": "Baserow 是可用表格介面建置應用程式的線上資料庫，團隊成員能一起編輯欄位和記錄。可選擇託管服務或自行部署，這裡介紹開源核心。",
+    "license": "MIT",
+    "screenshots": [
+      "https://raw.githubusercontent.com/bram2w/baserow/HEAD/docs/assets/screenshot.png",
+      "https://raw.githubusercontent.com/bram2w/baserow/HEAD/docs/assets/screenshot_kuma.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/baserow/baserow/HEAD/web-frontend/modules/core/static/img/baserow-icon.svg"
+  },
+  {
+    "repo": "gristlabs/grist-core",
+    "name": "Grist",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "airtable"
+    ],
+    "tagline": "用試算表介面連結不同資料表的紀錄",
+    "summary": "Grist 是結合關聯式資料庫和試算表的工具。可以將客戶和訂單分開建表，再透過欄位把同一位客戶的訂單連起來。",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/11277225/228914729-ae581352-b37a-4ca8-b220-b1463dd1ade0.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/gristlabs/grist-core/HEAD/static/icons/favicon.png"
+  },
+  {
+    "repo": "teableio/teable",
+    "name": "Teable",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "airtable"
+    ],
+    "tagline": "用熟悉的表格介面管理 PostgreSQL 資料",
+    "summary": "Teable 是能自架的資料管理平台，以 PostgreSQL 保存表格內容。可用同一份資料建立工作流程，部分企業功能需要另行授權。",
+    "license": "AGPL-3.0",
+    "icon": "https://raw.githubusercontent.com/teableio/teable/HEAD/apps/nextjs-app/public/images/favicon/favicon.svg"
+  },
+  {
+    "repo": "docmost/docmost",
+    "name": "Docmost",
+    "category": "notes",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "notion",
+      "confluence"
+    ],
+    "tagline": "讓同事即時共編維基頁面和內部文件",
+    "summary": "Docmost 是能自行架設的團隊知識庫。成員可以一起編輯同一份文件，將討論結果整理成可持續更新的維基頁面。",
+    "icon": "https://raw.githubusercontent.com/docmost/docmost/HEAD/apps/client/public/icons/app-icon-192x192.png"
+  },
+  {
+    "repo": "toeverything/AFFiNE",
+    "name": "AFFiNE",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "notion",
+      "miro"
+    ],
+    "tagline": "在同一個工作區切換文字文件和自由繪製的白板",
+    "summary": "AFFiNE 是以本機資料為主的寫作和規劃工具。能在文件和白板之間整理想法，部分後端與原生程式碼另有授權。",
+    "license": "MIT",
+    "icon": "https://raw.githubusercontent.com/toeverything/affine/HEAD/packages/frontend/core/public/favicon-192.png"
+  },
+  {
+    "repo": "danny-avila/LibreChat",
+    "name": "LibreChat",
+    "category": "ai",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "chatgpt"
+    ],
+    "tagline": "架設能共用專案指示和參考檔案的 AI 聊天室",
+    "summary": "LibreChat 是可自行部署的 AI 對話介面，需連接模型服務。分享專案後成員能共用檔案與指示，個人對話則要另行分享。",
+    "icon": "https://raw.githubusercontent.com/librechat-ai/librechat/HEAD/client/public/assets/icon-192x192.png"
+  },
+  {
+    "repo": "slackhq/nebula",
+    "name": "Nebula",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓不同地點的電腦連進同一個私人網路",
+    "summary": "Nebula 是跨平台虛擬網路工具，可以把分散各地的主機連接起來。需要替參與的電腦安裝並設定網路節點。",
+    "icon": null
+  },
+  {
+    "repo": "adam-p/markdown-here",
+    "name": "Markdown Here",
+    "category": "productivity",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "寫信時先用 Markdown 排版再轉成郵件格式",
+    "summary": "Markdown Here 是可將 Markdown 草稿轉成排版郵件的瀏覽器與 Thunderbird 擴充套件。信中有程式碼時，也能標示不同語法。",
+    "icon": "https://raw.githubusercontent.com/adam-p/markdown-here/HEAD/src/common/images/icon128.png"
+  },
+  {
+    "repo": "aria2/aria2",
+    "name": "aria2",
+    "category": "download",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "internet-download-manager"
+    ],
+    "tagline": "從多個來源分段下載同一個大型檔案",
+    "summary": "aria2 是命令列下載工具，可同時從多個來源取得檔案。除了 HTTP 和 FTP，也能處理 BitTorrent 與 Metalink。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "GopeedLab/gopeed",
+    "name": "Gopeed",
+    "category": "download",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [
+      "internet-download-manager"
+    ],
+    "tagline": "集中管理一般下載、磁力連結和 FTP 資料夾",
+    "summary": "Gopeed 是跨平台下載管理器，可處理 HTTP、FTP 和 BitTorrent 等協定。除了電腦和手機，也有網頁介面可用。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/gopeedlab/gopeed/HEAD/_docs/img/ui-concept-en.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/gopeedlab/gopeed/HEAD/ui/flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "subhra74/xdm",
+    "name": "Xtreme Download Manager",
+    "category": "download",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "internet-download-manager"
+    ],
+    "tagline": "從瀏覽器接手大型檔案並在中斷後續傳",
+    "summary": "Xtreme Download Manager 是能與瀏覽器整合的桌面下載管理器，簡稱 XDM。遇到網路中斷時，可以接續支援續傳的下載任務，也能管理種子檔。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/subhra74/xdm/HEAD/screenshots/main-window.webp",
+      "https://raw.githubusercontent.com/subhra74/xdm/HEAD/screenshots/new-download.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/subhra74/xdm/HEAD/browser-extension/chrome-extension/icon128.png"
+  },
+  {
+    "repo": "rclone/rclone",
+    "name": "Rclone",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在本機和多家雲端硬碟之間搬移或同步資料夾",
+    "summary": "Rclone 是支援多種雲端儲存服務的命令列工具。設定好遠端位置後，可以用相同方式將不同雲端的檔案同步回電腦。",
+    "icon": "https://raw.githubusercontent.com/rclone/rclone/HEAD/graphics/logo/logo_symbol/logo_symbol_color_128px.png"
+  },
+  {
+    "repo": "restic/restic",
+    "name": "restic",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "替多台電腦的工作資料建立可還原的備份",
+    "summary": "restic 是支援加密與去重複儲存的命令列備份工具。第一次備份後只需保存新增或變動的資料，還原時可以選擇快照中的單一檔案或整個目錄。",
+    "icon": "https://raw.githubusercontent.com/restic/restic/HEAD/doc/logo/logo.png"
+  },
+  {
+    "repo": "kopia/kopia",
+    "name": "Kopia",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "為重要資料夾保留不同時間點的備份快照",
+    "summary": "Kopia 是檔案備份和還原工具。需要找回先前的內容時，可以從不同時間點的快照選擇要還原的版本。",
+    "icon": "https://raw.githubusercontent.com/kopia/kopia/HEAD/app/public/logo192.png"
+  },
+  {
+    "repo": "nextcloud/desktop",
+    "name": "Nextcloud Desktop",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把 Nextcloud 雲端檔案同步到電腦資料夾",
+    "summary": "Nextcloud Desktop 是將 Nextcloud 雲端檔案同步到電腦資料夾的桌面用戶端。使用前需有可連線的 Nextcloud 伺服器和帳號。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/nextcloud/desktop/HEAD/doc/images/main_dialog_christine.png"
+    ],
+    "useOrgIcon": true
+  },
+  {
+    "repo": "winmerge/winmerge",
+    "name": "WinMerge",
+    "category": "files",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "beyond-compare"
+    ],
+    "tagline": "並排比較兩份檔案或資料夾並合併修改",
+    "summary": "WinMerge 是 Windows 的圖形比對工具，會標出檔案內容和資料夾之間的差異。可以逐段檢查要保留的變更，再合併版本。",
+    "icon": "https://raw.githubusercontent.com/winmerge/winmerge/HEAD/Src/res/LogoImages/WinMergeLogo.png"
+  },
+  {
+    "repo": "KDE/kdiff3",
+    "name": "KDiff3",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "beyond-compare"
+    ],
+    "tagline": "比對多個文字檔，整理三方合併的差異",
+    "summary": "KDiff3 是檔案比對及合併工具，適合處理有共同基礎版本的修改。能從 KDE Dolphin 或 Windows 檔案總管的選單開啟。",
+    "icon": "https://raw.githubusercontent.com/kde/kdiff3/HEAD/logo.png"
+  },
+  {
+    "repo": "Genymobile/scrcpy",
+    "name": "scrcpy",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從電腦看見 Android 手機畫面並操作手機",
+    "summary": "scrcpy 是透過 USB 或網路將 Android 畫面投放到電腦的工具，能用鍵盤和滑鼠操作手機。結束連線後，手機不必保留配套應用程式。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/genymobile/scrcpy/HEAD/assets/screenshot-debian-600.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/genymobile/scrcpy/HEAD/app/data/scrcpy.svg"
+  },
+  {
+    "repo": "wez/wezterm",
+    "name": "WezTerm",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在一個終端機裡同時處理多個命令列工作",
+    "summary": "WezTerm 是以 Rust 開發的跨平台終端機。它以顯示卡加速畫面繪製，並內建多工功能，能在同一個環境管理多個工作階段。",
+    "license": "MIT",
+    "icon": "https://raw.githubusercontent.com/wezterm/wezterm/HEAD/assets/icon/wezterm-icon.svg"
+  },
+  {
+    "repo": "schollz/croc",
+    "name": "croc",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用一組短碼在兩台電腦之間直接傳送資料夾",
+    "summary": "croc 是跨電腦傳檔的命令列工具，能處理單一檔案或整份資料夾。傳送端提供連線代碼，接收端輸入代碼取回檔案。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/schollz/croc/HEAD/web/src/assets/croc.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/schollz/croc/HEAD/web/public/branding/croc-logo-256.png"
+  },
+  {
+    "repo": "magic-wormhole/magic-wormhole",
+    "name": "Magic Wormhole",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在兩台電腦間用短代碼交接大型檔案",
+    "summary": "Magic Wormhole 是附有程式庫的命令列傳檔工具。兩端用同一組短碼建立連線後，可以傳送檔案或整個目錄。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "doublecmd/doublecmd",
+    "name": "Double Commander",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "directory-opus",
+      "total-commander"
+    ],
+    "tagline": "同時開啟來源和目的資料夾來整理檔案",
+    "summary": "Double Commander 是參考 Total Commander 操作方式的雙窗格檔案管理員。可以左右並排或上下堆疊兩個目錄，方便對照內容。",
+    "icon": "https://raw.githubusercontent.com/doublecmd/doublecmd/HEAD/pixmaps/mainicon/papirus/doublecmd.svg"
+  },
+  {
+    "repo": "WinDirStat/windirstat",
+    "name": "WinDirStat",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "treesize"
+    ],
+    "tagline": "找出 Windows 電腦裡最占空間的資料夾",
+    "summary": "WinDirStat 是用矩形樹狀圖呈現檔案大小的 Windows 磁碟空間分析工具。也能掃描網路分享位置與透過 MTP 連接的裝置。",
+    "icon": "https://raw.githubusercontent.com/windirstat/windirstat/HEAD/windirstat/logos/logo_256px.png"
+  },
+  {
+    "repo": "microsoft/winget-cli",
+    "name": "WinGet",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "從 Windows 套件來源搜尋和安裝軟體",
+    "summary": "WinGet 是 Windows 套件管理工具，能查詢可用軟體並從命令列安裝。預設來源包括 Microsoft Store 和社群維護的套件清單。",
+    "icon": null
+  },
+  {
+    "repo": "PowerShell/PowerShell",
+    "name": "PowerShell",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把重複的電腦管理工作寫成自動化指令稿",
+    "summary": "PowerShell 是跨平台命令列環境與指令稿語言。管線能直接傳遞物件，例如列出執行中的程式後，依記憶體用量排序並匯出報表。",
+    "icon": "https://raw.githubusercontent.com/powershell/powershell/HEAD/assets/StoreLogo.png"
+  },
+  {
+    "repo": "AutoHotkey/AutoHotkey",
+    "name": "AutoHotkey",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "keyboard-maestro"
+    ],
+    "tagline": "把重複的 Windows 操作綁到自訂快捷鍵",
+    "summary": "AutoHotkey 是使用指令稿建立巨集的工具。可以替常用操作指定按鍵組合，讓一個快捷鍵接續執行多個步驟。",
+    "icon": "https://raw.githubusercontent.com/autohotkey/autohotkey/HEAD/source/resources/icons.svg"
+  },
+  {
+    "repo": "Flow-Launcher/Flow.Launcher",
+    "name": "Flow Launcher",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "raycast",
+      "alfred"
+    ],
+    "tagline": "在 Windows 同時搜尋檔案、程式和書籤",
+    "summary": "Flow Launcher 是能用鍵盤叫出的快速搜尋工具。除了啟動桌面程式，還能透過社群外掛擴充搜尋來源。",
+    "icon": "https://raw.githubusercontent.com/flow-launcher/flow.launcher/HEAD/Artworks/Logo/logo128.png"
+  },
+  {
+    "repo": "Wox-launcher/Wox",
+    "name": "Wox",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "raycast",
+      "alfred"
+    ],
+    "tagline": "用快捷鍵搜尋檔案、啟動程式和找回剪貼內容",
+    "summary": "Wox 是跨平台桌面啟動器，可顯示檔案預覽與剪貼簿歷程。想加入其他查詢功能時，可以安裝外掛。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/wox-launcher/wox/HEAD/screenshots/readme-widgets.webp",
+      "https://raw.githubusercontent.com/wox-launcher/wox/HEAD/screenshots/readme-file-preview.webp",
+      "https://raw.githubusercontent.com/wox-launcher/wox/HEAD/screenshots/interactive_shell.webp",
+      "https://raw.githubusercontent.com/wox-launcher/wox/HEAD/screenshots/readme-clipboard.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/wox-launcher/wox/HEAD/www/docs/public/favicon-192x192.png"
+  },
+  {
+    "repo": "dremin/RetroBar",
+    "name": "RetroBar",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "把 Windows 工作列換成早期版本的樣式",
+    "summary": "RetroBar 是替換 Windows 工作列外觀的工具。可選擇 Windows 95、2000、XP 或 Vista 等年代的操作介面。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/dremin/retrobar/master/retrobar-preview.png"
+    ],
+    "icon": null
+  },
+  {
+    "repo": "rocksdanister/lively",
+    "name": "Lively Wallpaper",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "wallpaper-engine"
+    ],
+    "tagline": "把影片和動畫放到 Windows 桌面當動態桌布",
+    "summary": "Lively Wallpaper 是 Windows 動態桌布工具。可以把影片、動畫或網頁設成桌面背景，在全螢幕執行遊戲時暫停播放。",
+    "icon": "https://raw.githubusercontent.com/lively-community/lively/HEAD/assets/icons/icon-lively-300.png"
+  },
+  {
+    "repo": "TranslucentTB/TranslucentTB",
+    "name": "TranslucentTB",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "調整 Windows 工作列的透明程度和顏色",
+    "summary": "TranslucentTB 是 Windows 工作列外觀調整工具，能將背景設為透明或半透明，並用選色器調整色彩。適用於 Windows 10 和 Windows 11。",
+    "icon": "https://raw.githubusercontent.com/translucenttb/translucenttb/HEAD/AppPackage/Assets-Release/Square44x44Logo.targetsize-256.png"
+  },
+  {
+    "repo": "LibreHardwareMonitor/LibreHardwareMonitor",
+    "name": "Libre Hardware Monitor",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "hwmonitor"
+    ],
+    "tagline": "查看電腦溫度、風扇轉速和硬體負載",
+    "summary": "Libre Hardware Monitor 是能讀取主機板和處理器感測器的 Windows 硬體監測工具。可以一起觀察溫度、電壓和時脈，對照高負載時的變化。",
+    "icon": "https://raw.githubusercontent.com/librehardwaremonitor/librehardwaremonitor/HEAD/LibreHardwareMonitorLib/Resources/packageicon.png"
+  },
+  {
+    "repo": "processhacker/processhacker",
+    "name": "System Informer",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "追蹤 Windows 上的程式和系統資源用量",
+    "summary": "System Informer 是系統監測與除錯工具，可查看執行中程式占用的資源。需要 Windows 10 或更新的系統。",
+    "icon": "https://raw.githubusercontent.com/winsiderss/systeminformer/HEAD/SystemInformer/resources/systeminformer.png"
+  },
+  {
+    "repo": "hiyohiyo/CrystalDiskInfo",
+    "name": "CrystalDiskInfo",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "查看電腦內接硬碟和固態硬碟的裝置資訊",
+    "summary": "CrystalDiskInfo 是 Windows 的磁碟資訊工具，可讀取 PATA 和 SATA 裝置。USB、RAID 和 NVMe 的支援程度依硬體而異。",
+    "icon": null
+  },
+  {
+    "repo": "navidrome/navidrome",
+    "name": "Navidrome",
+    "category": "media",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "spotify"
+    ],
+    "tagline": "把自己的音樂收藏架成隨身可聽的串流服務",
+    "summary": "Navidrome 是網頁音樂伺服器，讓你離開家後仍能串流播放家中的曲庫。音樂檔要自行準備，服務本身沒有訂閱曲庫。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/navidrome/navidrome/master/.github/screenshots/ss-mobile-album-view.png",
+      "https://raw.githubusercontent.com/navidrome/navidrome/master/.github/screenshots/ss-mobile-player.png",
+      "https://raw.githubusercontent.com/navidrome/navidrome/master/.github/screenshots/ss-desktop-player.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/navidrome/navidrome/HEAD/resources/logo-192x192.png"
+  },
+  {
+    "repo": "advplyr/audiobookshelf",
+    "name": "Audiobookshelf",
+    "category": "media",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "在自己的伺服器整理有聲書和 Podcast",
+    "summary": "Audiobookshelf 是自架的有聲書與 Podcast 播放服務。可以從網頁打開書庫，接續先前聽到的進度。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/audiobookshelf/audiobookshelf/master/images/DemoLibrary.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/audiobookshelf/audiobookshelf/HEAD/images/Logo.png"
+  },
+  {
+    "repo": "agersant/polaris",
+    "name": "Polaris",
+    "category": "media",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "spotify"
+    ],
+    "tagline": "依歌手、專輯或原有資料夾串流播放自己的音樂",
+    "summary": "Polaris 是自架音樂串流伺服器，能按歌手、專輯、曲風或檔案目錄瀏覽收藏。家人可以各自建立播放清單，音樂檔需自行準備，服務沒有附帶訂閱曲庫。",
+    "icon": "https://raw.githubusercontent.com/agersant/polaris/HEAD/res/branding/logo/logo_outline_thick_64.png"
+  },
+  {
+    "repo": "lizardbyte/sunshine",
+    "name": "Sunshine",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "parsec"
+    ],
+    "tagline": "把家用電腦的遊戲畫面串流到其他裝置",
+    "summary": "Sunshine 是裝在遊戲電腦上的串流主機，支援多種顯示卡的硬體編碼。接收端需要搭配 Moonlight 才能遊玩。",
+    "icon": "https://raw.githubusercontent.com/sunshinestream/sunshine/HEAD/sunshine.svg"
+  },
+  {
+    "repo": "moonlight-stream/moonlight-qt",
+    "name": "Moonlight",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "parsec"
+    ],
+    "tagline": "從筆電連回遊戲主機，接收畫面並遠端操作",
+    "summary": "Moonlight 是遊戲串流用戶端，能連接 Sunshine 或相容的 GameStream 主機。遊戲實際在遠端電腦執行，這裡提供桌面版本。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "jellyfin/jellyfin-desktop",
+    "name": "Jellyfin Desktop",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦播放 Jellyfin 影音庫裡的高畫質影片",
+    "summary": "Jellyfin Desktop 是支援硬體解碼和音訊直通的桌面影音播放器，能減少部分影片在伺服器轉檔的需求。使用前要先有可連線的 Jellyfin 伺服器。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/jellyfin/jellyfin-desktop/HEAD/screenshots/video_player.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/jellyfin/jellyfin-desktop/HEAD/resources/images/icon.svg"
+  },
+  {
+    "repo": "DonutWare/Fladder",
+    "name": "Fladder",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "把 Jellyfin 影音同步到裝置上離線播放",
+    "summary": "Fladder 是 Jellyfin 的跨平台用戶端，能直接串流或先同步影片。出門前可以先備好要看的內容，來源需是自己的 Jellyfin 影音庫。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/DonutWare/Fladder/develop/assets/marketing/screenshots/Mobile/Details.png?raw=true",
+      "https://raw.githubusercontent.com/DonutWare/Fladder/develop/assets/marketing/screenshots/Mobile/Dashboard.png?raw=true",
+      "https://raw.githubusercontent.com/DonutWare/Fladder/develop/assets/marketing/screenshots/Mobile/Details_2.png?raw=true"
+    ],
+    "icon": "https://raw.githubusercontent.com/donutware/fladder/HEAD/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "Anuken/Mindustry",
+    "name": "Mindustry",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "一邊規劃資源生產線，一邊布置防守砲塔",
+    "summary": "Mindustry 是結合工廠自動化與塔防的即時策略遊戲。除了決定在哪裡設防，也要安排資源如何從生產端送到前線。",
+    "icon": "https://raw.githubusercontent.com/anuken/mindustry/HEAD/android/res/mipmap-xxxhdpi/ic_launcher.webp"
+  },
+  {
+    "repo": "OpenTTD/OpenTTD",
+    "name": "OpenTTD",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在模擬地圖上規劃交通路線和經營運輸公司",
+    "summary": "OpenTTD 是延續 Transport Tycoon Deluxe 玩法的運輸模擬遊戲。玩家在城鎮和產業之間建立路線，安排客貨運輸。",
+    "license": "GPL-2.0",
+    "icon": "https://raw.githubusercontent.com/openttd/openttd/HEAD/media/openttd.svg"
+  },
+  {
+    "repo": "wesnoth/wesnoth",
+    "name": "The Battle for Wesnoth",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在奇幻戰場上輪流調動部隊完成戰役",
+    "summary": "The Battle for Wesnoth 是奇幻背景的回合制戰術遊戲，玩家能在六角形地圖上調動部隊，利用地形安排攻守。除了單人戰役，也能在線上與其他玩家對戰。",
+    "icon": "https://raw.githubusercontent.com/wesnoth/wesnoth/HEAD/packaging/icons/hicolor/128x128/apps/wesnoth-icon.png"
+  },
+  {
+    "repo": "Warzone2100/warzone2100",
+    "name": "Warzone 2100",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在三維戰場指揮部隊，挑戰劇情或多人對戰",
+    "summary": "Warzone 2100 是即時策略遊戲，可跟著單人戰役推進故事。想直接練習戰術，也有離線遭遇戰和線上多人模式。",
+    "icon": "https://raw.githubusercontent.com/warzone2100/warzone2100/HEAD/icons/warzone2100.png"
+  },
+  {
+    "repo": "supertuxkart/stk-code",
+    "name": "SuperTuxKart",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在風格各異的賽道上駕駛卡丁車競速",
+    "summary": "SuperTuxKart 是卡丁車競速遊戲。可以一路撿道具干擾對手，或開啟分割畫面，讓幾位玩家共用一台電腦比賽。",
+    "license": "GPL-3.0",
+    "icon": "https://raw.githubusercontent.com/supertuxkart/stk-code/HEAD/android/icon.png"
+  },
+  {
+    "repo": "SuperTux/supertux",
+    "name": "SuperTux",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "帶著企鵝一路奔跑跳躍，闖過不同世界",
+    "summary": "SuperTux 是橫向捲軸的平台動作遊戲。玩家需要抓準起跳時機越過障礙，也能從上方跳到敵人身上通過關卡。",
+    "icon": "https://raw.githubusercontent.com/supertux/supertux/HEAD/data/images/engine/icons/supertux.png"
+  },
+  {
+    "repo": "Endless-Sky/endless-sky",
+    "name": "Endless Sky",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在星系之間載客、做買賣和升級太空船",
+    "summary": "Endless Sky 是能自由探索星系的太空遊戲。透過貿易和任務賺取報酬後，可以換船或改裝現有引擎和武器。",
+    "icon": "https://raw.githubusercontent.com/endless-sky/endless-sky/HEAD/icons/icon_128x128.png"
+  },
+  {
+    "repo": "stellarium/stellarium",
+    "name": "Stellarium",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦模擬夜空，預習今晚能看到的星象",
+    "summary": "Stellarium 是桌面天文館，能模擬肉眼觀察到的天空。也可以切換成望遠鏡視角，在出門觀星前熟悉天體的位置。",
+    "license": "GPL-2.0",
+    "icon": "https://raw.githubusercontent.com/stellarium/stellarium/HEAD/data/icons/128x128/stellarium.png"
+  },
+  {
+    "repo": "CelestiaProject/Celestia",
+    "name": "Celestia",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從地球出發，在三維太空裡觀察天體",
+    "summary": "Celestia 是即時太空模擬程式。可以拖曳視角繞著地球觀察，或拉遠距離找出月球和背景星空的相對位置。",
+    "license": "GPL-2.0",
+    "icon": "https://raw.githubusercontent.com/celestiaproject/celestia/HEAD/celestia-logo.png"
+  },
+  {
+    "repo": "qgis/QGIS",
+    "name": "QGIS",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "arcgis"
+    ],
+    "tagline": "把地理資料疊在地圖上分析並製作專題地圖",
+    "summary": "QGIS 是桌面地理資訊系統，能將向量圖層疊在衛星影像上。可以依欄位設定分級顏色，排入圖例、比例尺和標題後再匯出地圖。",
+    "icon": "https://raw.githubusercontent.com/qgis/qgis/HEAD/linux/icons/qgis-icon128x128.png"
+  },
+  {
+    "repo": "JASP-stats/jasp-desktop",
+    "name": "JASP",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "spss"
+    ],
+    "tagline": "用圖形介面對資料做傳統和貝氏統計分析",
+    "summary": "JASP 是不必先寫程式就能操作的統計軟體。支援頻率學派與貝氏方法，適合在同一份資料上對照不同分析方式。",
+    "icon": "https://raw.githubusercontent.com/jasp-stats/jasp-desktop/HEAD/Tools/windows/msix/Assets/Square44x44Logo.targetsize-256.png"
+  },
+  {
+    "repo": "jamovi/jamovi",
+    "name": "jamovi",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "spss"
+    ],
+    "tagline": "在試算表整理研究資料後直接進行統計分析",
+    "summary": "jamovi 是將資料表和分析結果並排顯示的統計軟體。介面參考 SPSS 的使用習慣，也能提供對應的 R 語法。",
+    "license": "AGPL-3.0",
+    "icon": "https://raw.githubusercontent.com/jamovi/jamovi/HEAD/platform/app-icon.svg"
+  },
+  {
+    "repo": "home-assistant/core",
+    "name": "Home Assistant",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "用家中的主機集中控制智慧家庭裝置",
+    "summary": "Home Assistant 是以本機控制為主的家庭自動化系統。先在家中主機接入感測器與燈具，再設定觸發條件，例如日落後有人進門才開燈。",
+    "icon": "https://raw.githubusercontent.com/home-assistant/core/HEAD/tests/components/image_upload/logo.png"
+  },
+  {
+    "repo": "domoticz/domoticz",
+    "name": "Domoticz",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "從家用主機控制燈具和查看溫度感測器",
+    "summary": "Domoticz 是家庭自動化系統，可監看感測器讀數及控制燈具與開關。除了桌上型電腦，也能使用 Raspberry Pi 當作控制主機。",
+    "icon": "https://raw.githubusercontent.com/domoticz/domoticz/HEAD/www/images/logo192.png"
+  },
+  {
+    "repo": "Koenkk/zigbee2mqtt",
+    "name": "Zigbee2MQTT",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "將不同品牌的 Zigbee 裝置接到家中自動化系統",
+    "summary": "Zigbee2MQTT 是讓 Zigbee 裝置透過 MQTT 收發訊息的橋接服務，能回報感測器讀數或接收開關指令。需要準備相容的 Zigbee 介面和 MQTT 服務。",
+    "icon": "https://raw.githubusercontent.com/koenkk/zigbee2mqtt/HEAD/images/logo.png"
+  },
+  {
+    "repo": "Mealie-recipes/mealie",
+    "name": "Mealie",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "paprika"
+    ],
+    "tagline": "從網址匯入食譜，安排一週菜單和採買清單",
+    "summary": "Mealie 是自架的家庭食譜管理工具，能從料理網頁抓取食材和做法。也能手動加入家傳食譜，接著安排餐點與採買清單。",
+    "icon": "https://raw.githubusercontent.com/mealie-recipes/mealie/HEAD/dev/favicon.png"
+  },
+  {
+    "repo": "Grocy/grocy",
+    "name": "Grocy",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "管理家中食材庫存、購物清單和家事分工",
+    "summary": "Grocy 是用瀏覽器操作的家庭管理系統，需自行架設。可以先查食材庫存再規劃菜單，也能把家事列成待辦清單。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/grocy/grocy/master/.github/publication_assets/shoppinglist.png",
+      "https://raw.githubusercontent.com/grocy/grocy/master/.github/publication_assets/mealplan.png",
+      "https://raw.githubusercontent.com/grocy/grocy/master/.github/publication_assets/stock.png",
+      "https://raw.githubusercontent.com/grocy/grocy/master/.github/publication_assets/chores.png"
+    ],
+    "useOrgIcon": true
+  },
+  {
+    "repo": "actualbudget/actual",
+    "name": "Actual Budget",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "ynab"
+    ],
+    "tagline": "在本機記錄個人預算並跨裝置同步變更",
+    "summary": "Actual Budget 是採用信封預算法的個人記帳工具。先把可用資金分配給餐費、房租等類別，每筆支出都會扣減該類別的餘額。帳目可存於本機，也能透過伺服器同步。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/actualbudget/actual/HEAD//demo.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/actualbudget/actual/HEAD/packages/mobile-client/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "firefly-iii/firefly-iii",
+    "name": "Firefly III",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "quicken"
+    ],
+    "tagline": "在自己的伺服器記錄收入、支出和消費去向",
+    "summary": "Firefly III 是自架的個人記帳系統，可追蹤每筆收入和花費。想整合其他工具時，也有 REST API 可用。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/firefly-iii/firefly-iii/develop/.github/assets/img/imac-complete.png",
+      "https://raw.githubusercontent.com/firefly-iii/firefly-iii/develop/.github/assets/img/ipad-complete.png",
+      "https://raw.githubusercontent.com/firefly-iii/firefly-iii/develop/.github/assets/img/iphone-complete.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/firefly-iii/firefly-iii/HEAD/public/images/logo.png"
+  },
+  {
+    "repo": "gnucash/gnucash",
+    "name": "GnuCash",
+    "category": "business",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "quicken"
+    ],
+    "tagline": "用複式簿記整理個人或小型公司的帳目",
+    "summary": "GnuCash 是桌面會計軟體，以複式簿記記錄交易的借貸雙方。若需要線上查詢股價與匯率，還要安裝 Perl 等套件。",
+    "license": "GPL-2.0",
+    "icon": "https://raw.githubusercontent.com/gnucash/gnucash/HEAD/data/pixmaps/hicolor/128x128/apps/gnucash-icon.png"
+  },
+  {
+    "repo": "moneymanagerex/moneymanagerex",
+    "name": "Money Manager Ex",
+    "category": "business",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "quicken",
+      "ynab"
+    ],
+    "tagline": "整理個人收支、編列預算並預估現金流",
+    "summary": "Money Manager Ex 是能記錄收支並對照預算和實際花費的桌面記帳工具。也可以用現金流預測檢視接下來的收支安排。",
+    "icon": "https://raw.githubusercontent.com/moneymanagerex/moneymanagerex/HEAD/resources/mmexlogo.png"
+  },
+  {
+    "repo": "frappe/erpnext",
+    "name": "ERPNext",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓採購、庫存和會計共用同一套企業資料",
+    "summary": "ERPNext 是可自行部署的企業資源規劃系統。公司能在同一個平台處理會計、採購和庫存，減少部門間重複登錄資料。",
+    "icon": "https://raw.githubusercontent.com/frappe/erpnext/HEAD/erpnext/public/images/erpnext-logo.svg"
+  },
+  {
+    "repo": "Dolibarr/dolibarr",
+    "name": "Dolibarr",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "把客戶聯絡資料、報價、訂單和庫存串在一起",
+    "summary": "Dolibarr 是整合客戶關係與企業資源管理的網頁系統。可以從建立聯絡資料開始，接續處理報價、訂單和庫存，也能管理行程。",
+    "icon": "https://raw.githubusercontent.com/dolibarr/dolibarr/HEAD/htdocs/theme/dolibarr.png"
+  },
+  {
+    "repo": "apache/superset",
+    "name": "Apache Superset",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "tableau",
+      "power-bi"
+    ],
+    "tagline": "把資料庫查詢結果做成團隊共用的互動圖表",
+    "summary": "Apache Superset 是能探索資料並將多張圖表組成互動儀表板的網頁版商業分析工具。部署服務後還需連接要分析的資料來源。",
+    "icon": "https://raw.githubusercontent.com/apache/superset/HEAD/superset-frontend/src/assets/images/favicon.png"
+  },
+  {
+    "repo": "mozilla-mobile/firefox-ios",
+    "name": "Firefox for iOS",
+    "category": "network",
+    "platforms": [
+      "ios"
+    ],
+    "alternativeTo": [
+      "chrome"
+    ],
+    "tagline": "在 iPhone 或 iPad 使用 Firefox 瀏覽網頁",
+    "summary": "Firefox for iOS 是為 iPhone 和 iPad 設計的 Firefox 瀏覽器，可同步書籤和開啟中的分頁。這個專案也維護 Firefox Focus，兩款程式都能從 App Store 安裝。",
+    "icon": "https://raw.githubusercontent.com/mozilla-mobile/firefox-ios/HEAD/firefox-ios/Client/Assets/AppIcons.xcassets/AppIcon.appiconset/appstore.png"
+  },
+  {
+    "repo": "brave/brave-browser",
+    "name": "Brave Browser",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "chrome"
+    ],
+    "tagline": "瀏覽網頁時按網站調整廣告和追蹤阻擋設定",
+    "summary": "Brave Browser 是內建廣告和追蹤阻擋功能的跨平台網頁瀏覽器。這個儲存庫集中提供瀏覽器發行版、問題追蹤與使用文件，實際開發在另一個程式碼庫進行。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "zen-browser/desktop",
+    "name": "Zen Browser",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "chrome"
+    ],
+    "tagline": "在側邊欄依工作區分類分頁，並排閱讀多個網頁",
+    "summary": "Zen Browser 是以 Firefox 為基礎的桌面瀏覽器。可以把分頁按工作區分組，從側邊欄切換專案，或用分割檢視並排閱讀網頁。",
+    "icon": "https://raw.githubusercontent.com/zen-browser/desktop/HEAD/configs/branding/release/logo128.png"
+  },
+  {
+    "repo": "uBlockOrigin/uBOL-home",
+    "name": "uBlock Origin Lite",
+    "category": "network",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "adguard"
+    ],
+    "tagline": "用瀏覽器內建的過濾機制阻擋網頁廣告",
+    "summary": "uBlock Origin Lite 是將過濾規則交給瀏覽器執行的輕量廣告阻擋擴充套件。過濾時無須常駐背景程序，支援 Chrome、Firefox、Edge 和 Safari。",
+    "icon": "https://raw.githubusercontent.com/ublockorigin/ubol-home/HEAD/firefox/img/icon_128.png"
+  },
+  {
+    "repo": "gorhill/uBlock",
+    "name": "uBlock Origin",
+    "category": "network",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "adguard"
+    ],
+    "tagline": "自行選擇過濾清單來阻擋廣告和追蹤內容",
+    "summary": "uBlock Origin 是能調整規則的網頁內容過濾擴充套件。若預設規則擋到需要的內容，可以取消部分清單或替網站調整設定。",
+    "icon": "https://raw.githubusercontent.com/gorhill/ublock/HEAD/src/img/ublock.svg"
+  },
+  {
+    "repo": "bitwarden/android",
+    "name": "Bitwarden Android",
+    "category": "security",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "1password",
+      "lastpass"
+    ],
+    "tagline": "在 Android 手機和平板取用 Bitwarden 密碼庫",
+    "summary": "Bitwarden Android 是可在 Android 手機與平板共用密碼庫的密碼管理員。系統至少需要 Android 10，介面支援直向和橫向顯示。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "bitwarden/ios",
+    "name": "Bitwarden iOS",
+    "category": "security",
+    "platforms": [
+      "ios"
+    ],
+    "alternativeTo": [
+      "1password",
+      "lastpass"
+    ],
+    "tagline": "在 iPhone 管理密碼並搭配驗證器登入",
+    "summary": "Bitwarden iOS 是在 iPhone 上保存和填入登入資料的密碼管理員。這個專案也提供獨立的 Bitwarden Authenticator，用來產生雙重驗證所需的代碼。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/bitwarden/ios/HEAD/.github/images/ios-light.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/bitwarden/ios/HEAD/Bitwarden/Application/Support/Assets.xcassets/AppIcon.appiconset/Icon-1024.png"
+  },
+  {
+    "repo": "thunderbird/thunderbird-android",
+    "name": "Thunderbird for Android",
+    "category": "communication",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "outlook"
+    ],
+    "tagline": "把多個信箱的郵件集中在手機收件匣",
+    "summary": "Thunderbird for Android 是能在 Android 手機管理多個郵件帳號的收信軟體。可切換到統一收件匣，依序處理不同信箱收到的來信。",
+    "icon": "https://raw.githubusercontent.com/thunderbird/thunderbird-android/HEAD/app-thunderbird/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "M66B/FairEmail",
+    "name": "FairEmail",
+    "category": "communication",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "outlook"
+    ],
+    "tagline": "在 Android 收發不同郵件服務的信件",
+    "summary": "FairEmail 是支援 IMAP、POP3 和 SMTP 的 Android 郵件程式。郵件伺服器支援 IMAP IDLE 時，也能即時收到新信通知。",
+    "icon": "https://raw.githubusercontent.com/m66b/fairemail/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "tutao/tutanota",
+    "name": "Tuta Mail",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [
+      "gmail"
+    ],
+    "tagline": "用內建端對端加密的信箱跨裝置收發郵件",
+    "summary": "Tuta Mail 是提供加密通訊的電子郵件服務。可從手機、桌面和網頁登入 Tuta 信箱，在不同裝置接續處理信件。",
+    "icon": "https://raw.githubusercontent.com/tutao/tutanota/HEAD/resources/desktop-icons/icon/512.png"
+  },
+  {
+    "repo": "FossifyOrg/Gallery",
+    "name": "Fossify Gallery",
+    "category": "home",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機分類照片、裁切圖片和找回誤刪相片",
+    "summary": "Fossify Gallery 是能瀏覽手機照片與影片的 Android 相簿。內建編輯器能裁切、旋轉、縮放和套用濾鏡，也有復原誤刪項目的功能。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Gallery/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/gallery/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/gallery/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/gallery/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png"
+    ]
+  },
+  {
+    "repo": "FossifyOrg/File-Manager",
+    "name": "Fossify File Manager",
+    "category": "files",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "整理手機資料夾、壓縮檔案並建立常用捷徑",
+    "summary": "Fossify File Manager 是支援搜尋、排序和壓縮檔案的 Android 檔案管理員。可以設定開啟時顯示的資料夾，將常用位置加入最愛。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/File-Manager/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/file-manager/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/file-manager/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/file-manager/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/4_en-US.png"
+    ]
+  },
+  {
+    "repo": "FossifyOrg/Calendar",
+    "name": "Fossify Calendar",
+    "category": "productivity",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "google-calendar"
+    ],
+    "tagline": "替重複行程設定規則並同步手機行事曆",
+    "summary": "Fossify Calendar 是能設定活動長度、提醒時間和重複規則的 Android 行事曆。可配合 Google 日曆、Outlook 或 Nextcloud 等服務同步行程。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Calendar/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/calendar/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/4_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/calendar/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/calendar/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png"
+    ]
+  },
+  {
+    "repo": "FossifyOrg/Contacts",
+    "name": "Fossify Contacts",
+    "category": "communication",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "搜尋通訊錄並按群組管理手機聯絡人",
+    "summary": "Fossify Contacts 是 Android 通訊錄工具，可以選擇聯絡人頁面顯示哪些欄位。將家人或同事分組後，能依群組聯絡成員。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Contacts/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/contacts/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/contacts/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/contacts/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png"
+    ]
+  },
+  {
+    "repo": "FossifyOrg/Phone",
+    "name": "Fossify Phone",
+    "category": "communication",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "換用能自訂介面主題的 Android 撥號程式",
+    "summary": "Fossify Phone 是 Android 撥號程式，提供無廣告的通話介面。能從通話紀錄回撥、將常用聯絡人加入最愛，並調整撥號介面的主題。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Phone/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/phone/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/phone/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/phone/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png"
+    ]
+  },
+  {
+    "repo": "FossifyOrg/Messages",
+    "name": "Fossify Messages",
+    "category": "communication",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Android 備份簡訊並封鎖不想收到的訊息",
+    "summary": "Fossify Messages 是手機簡訊管理工具。能封鎖不需要的來訊，換機前也可以先把簡訊備份起來。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Messages/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/messages/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/messages/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/messages/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png"
+    ]
+  },
+  {
+    "repo": "FossifyOrg/Voice-Recorder",
+    "name": "Fossify Voice Recorder",
+    "category": "media",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "隨手錄下語音備忘或突然想到的旋律",
+    "summary": "Fossify Voice Recorder 是 Android 語音錄音工具。能在螢幕關閉時繼續錄音，錄完再從清單播放、重新命名或分享音檔。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Voice-Recorder/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/voice-recorder/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/voice-recorder/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/voice-recorder/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png"
+    ]
+  },
+  {
+    "repo": "FossifyOrg/Clock",
+    "name": "Fossify Clock",
+    "category": "productivity",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "用手機設定多組鬧鐘並以碼表記錄時間",
+    "summary": "Fossify Clock 是整合鬧鐘、倒數計時器和碼表的 Android 時鐘。早上可以分別設定幾組響鈴時間，運動時則切換到碼表計時。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Clock/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/clock/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/clock/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/clock/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png"
+    ]
+  },
+  {
+    "repo": "FossifyOrg/Music-Player",
+    "name": "Fossify Music Player",
+    "category": "media",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "poweramp"
+    ],
+    "tagline": "播放手機裡的音樂並用等化器調整音色",
+    "summary": "Fossify Music Player 是能離線播放手機曲庫的 Android 音樂播放器。內建等化器，可依耳機和音樂類型調整不同頻段的音量。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Music-Player/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/music-player/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/music-player/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/music-player/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png"
+    ]
+  },
+  {
+    "repo": "FossifyOrg/Notes",
+    "name": "Fossify Notes",
+    "category": "notes",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "google-keep"
+    ],
+    "tagline": "把採買清單和隨手筆記放上手機主畫面",
+    "summary": "Fossify Notes 是 Android 上的快速記事工具。寫好購物清單後，可用彩色桌面小工具把內容放在主畫面提醒自己。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Notes/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/notes/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/notes/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/notes/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png"
+    ]
+  },
+  {
+    "repo": "AntennaPod/AntennaPod",
+    "name": "AntennaPod",
+    "category": "media",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "pocket-casts"
+    ],
+    "tagline": "在 Android 集中管理和收聽 Podcast 節目",
+    "summary": "AntennaPod 是 Android Podcast 播放器。可以訂閱 RSS 節目、把不同節目的單集排進播放佇列，並在出門前下載供離線收聽。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/AntennaPod/StoreMetadata/main/listings/en-US/graphics/phone-screenshots/00.png",
+      "https://raw.githubusercontent.com/AntennaPod/StoreMetadata/main/listings/en-US/graphics/phone-screenshots/01.png",
+      "https://raw.githubusercontent.com/AntennaPod/StoreMetadata/main/listings/en-US/graphics/phone-screenshots/02.png",
+      "https://raw.githubusercontent.com/AntennaPod/StoreMetadata/main/listings/en-US/graphics/phone-screenshots/03.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/antennapod/antennapod/HEAD/ui/common/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "breezy-weather/breezy-weather",
+    "name": "Breezy Weather",
+    "category": "home",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機同時查看降雨預報、空氣品質和花粉資訊",
+    "summary": "Breezy Weather 是將目前觀測、短時預報和天氣警報整理成圖表的 Android 天氣工具。除了氣溫和降水，也能選擇顯示空氣品質與花粉資料。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/breezy-weather/breezy-weather/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/01-main-header-light.png",
+      "https://raw.githubusercontent.com/breezy-weather/breezy-weather/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/03-main-blocks-1.png",
+      "https://raw.githubusercontent.com/breezy-weather/breezy-weather/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/04-main-blocks-2.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/breezy-weather/breezy-weather/HEAD/app/src/main/ic_launcher-playstore.png"
+  },
+  {
+    "repo": "osmandapp/OsmAnd",
+    "name": "OsmAnd",
+    "category": "network",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "google-maps"
+    ],
+    "tagline": "事先下載地圖，離線查路線和使用導航",
+    "summary": "OsmAnd 是以 OpenStreetMap 為基礎的手機地圖工具。出發前先準備所在地區的圖資，在連線不穩時仍可查閱地圖和規劃路線。",
+    "license": "GPL-3.0",
+    "icon": "https://raw.githubusercontent.com/osmandapp/osmand/HEAD/OsmAnd/res/mipmap-xxxhdpi/icon.png"
+  },
+  {
+    "repo": "organicmaps/organicmaps",
+    "name": "Organic Maps",
+    "category": "network",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "google-maps"
+    ],
+    "tagline": "離線查看健行步道、單車路線和行車導航",
+    "summary": "Organic Maps 是能在沒有網路時使用已下載圖資的 GPS 導航工具，地圖資料來自 OpenStreetMap。步行、騎車或開車都能使用，介面沒有廣告。",
+    "license": "Apache-2.0",
+    "icon": "https://raw.githubusercontent.com/organicmaps/organicmaps/HEAD/android/libs/branding/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "nextcloud/notes-android",
+    "name": "Nextcloud Notes",
+    "category": "notes",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "google-keep"
+    ],
+    "tagline": "用 Android 手機讀寫 Nextcloud 上的筆記",
+    "summary": "Nextcloud Notes 是從 Android 手機讀寫 Nextcloud 筆記的用戶端。需要先有提供筆記功能的 Nextcloud 帳號，再從手機存取伺服器裡的筆記。",
+    "icon": "https://raw.githubusercontent.com/nextcloud/notes-android/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "zed-industries/zed",
+    "name": "Zed",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "vscode",
+      "sublime-text"
+    ],
+    "tagline": "和其他開發者即時共同編輯程式碼",
+    "summary": "Zed 是支援多人協作的桌面程式碼編輯器。可以邀請同伴在同一份程式碼上工作，三大桌面系統都有安裝版本。",
+    "license": "GPL-3.0-or-later",
+    "screenshots": [
+      "https://raw.githubusercontent.com/zed-industries/zed/HEAD/assets/readme/screenshot.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/zed-industries/zed/HEAD/crates/zed/resources/app-icon.png"
+  },
+  {
+    "repo": "CodeEditApp/CodeEdit",
+    "name": "CodeEdit",
+    "category": "developer",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "vscode",
+      "sublime-text"
+    ],
+    "tagline": "在 Mac 編寫程式並搜尋整個專案的文字",
+    "summary": "CodeEdit 是專為 macOS 開發的程式碼編輯器。編寫時支援語法標示和自動完成，改名時能跨整個專案搜尋與取代。",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/806104/162766170-60f3b95a-ca30-4015-a3e3-a605df78b98a.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/codeeditapp/codeedit/HEAD/.github/CodeEdit-Icon-128%402x.png"
+  },
+  {
+    "repo": "jupyterlab/jupyterlab",
+    "name": "JupyterLab",
+    "category": "education",
+    "platforms": [
+      "web",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在互動式筆記本裡整合程式、計算結果和說明",
+    "summary": "JupyterLab 是以 Jupyter Notebook 為基礎的運算環境。能在瀏覽器裡逐段執行程式並保留結果，需要連線至本機或遠端啟動的服務。",
+    "icon": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/HEAD/jupyterlab.svg"
+  },
+  {
+    "repo": "ksnip/ksnip",
+    "name": "ksnip",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "snagit"
+    ],
+    "tagline": "擷取畫面後加註解，還能重新安排游標位置",
+    "summary": "ksnip 是跨平台截圖工具，能在擷取的畫面上加上標示。滑鼠游標可作為獨立註記移動或移除，方便製作操作示意圖。",
+    "icon": "https://raw.githubusercontent.com/ksnip/ksnip/HEAD/icons/ksnip.svg"
+  },
+  {
+    "repo": "M2Team/NanaZip",
+    "name": "NanaZip",
+    "category": "files",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "winrar",
+      "winzip"
+    ],
+    "tagline": "在 Windows 檔案總管建立和解開壓縮檔",
+    "summary": "NanaZip 是從 7-Zip 衍生的 Windows 壓縮工具，可從檔案總管的快顯選單操作。專案另提供安裝封裝，核心元件沿用上游授權。",
+    "license": "MIT",
+    "screenshots": [
+      "https://raw.githubusercontent.com/m2team/nanazip/HEAD/Documents/ContextMenu.png",
+      "https://raw.githubusercontent.com/m2team/nanazip/HEAD/Documents/MainWindowLightMode.png",
+      "https://raw.githubusercontent.com/m2team/nanazip/HEAD/Documents/MainWindowDarkMode.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/m2team/nanazip/HEAD/Documents/Website/src/assets/images/NanaZip.svg"
+  },
+  {
+    "repo": "owncloud/ocis",
+    "name": "ownCloud Infinite Scale",
+    "category": "files",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "dropbox",
+      "google-drive"
+    ],
+    "tagline": "讓組織成員從不同裝置同步和分享檔案",
+    "summary": "ownCloud Infinite Scale 是讓組織成員同步與分享文件的檔案平台，伺服器程式與 ownCloud Classic 分開維護。可在組織內部署，再讓成員用相容的用戶端存取檔案。",
+    "icon": null
+  },
+  {
+    "repo": "qBittorrent/qBittorrent",
+    "name": "qBittorrent",
+    "category": "download",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "utorrent"
+    ],
+    "tagline": "用桌面下載管理器處理多個 BitTorrent 任務",
+    "summary": "qBittorrent 是採用 Qt 介面的 BitTorrent 用戶端，能管理不同檔案的傳輸。專案會替發布的執行檔與原始碼封裝簽章。",
+    "license": "GPL-2.0-or-later",
+    "icon": "https://raw.githubusercontent.com/qbittorrent/qbittorrent/HEAD/dist/unix/menuicons/128x128/apps/qbittorrent.png"
+  },
+  {
+    "repo": "tannerhelland/PhotoDemon",
+    "name": "PhotoDemon",
+    "category": "design",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "photoshop",
+      "paint-net"
+    ],
+    "tagline": "免安裝就能在 Windows 分層修圖和編輯文字",
+    "summary": "PhotoDemon 是可攜式相片編輯器，能保留可修改的文字圖層，也能在不破壞原圖的情況下調整圖層。解壓縮就能使用，原生版本僅支援 Windows。",
+    "license": "BSD-2-Clause",
+    "icon": "https://raw.githubusercontent.com/tannerhelland/photodemon/HEAD/Resources/Assets/pd_icons_new.ico"
+  },
+  {
+    "repo": "koel/koel",
+    "name": "Koel",
+    "category": "media",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "spotify"
+    ],
+    "tagline": "把自己的音樂庫搬上網，依條件建立播放清單",
+    "summary": "Koel 是自架音樂串流服務，會掃描你提供的音樂檔，依收藏建立一般或智慧播放清單。可以從瀏覽器收聽，也能搭配手機版 Koel Player，曲庫需自行準備。",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/8056274/115028055-bc02a280-9ec4-11eb-991c-69cd2a45b69c.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/koel/koel/HEAD/docs/public/logo.svg"
+  },
+  {
+    "repo": "open-pencil/open-pencil",
+    "name": "OpenPencil",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [
+      "figma",
+      "sketch"
+    ],
+    "tagline": "直接開啟 Figma 設計稿並編修介面圖層",
+    "summary": "OpenPencil 是能讀寫 .fig 檔的設計編輯器，也能開啟部分 Sketch 文件。可以在瀏覽器或桌面版修改介面，再匯出 SVG、PDF 或網頁程式碼。",
+    "icon": "https://raw.githubusercontent.com/open-pencil/open-pencil/HEAD/tests/e2e/brand/icons.spec.ts-snapshots/brand-app-icon-dark-openpencil-darwin.png"
+  },
+  {
+    "repo": "evolus/pencil",
+    "name": "Pencil Project",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "figma",
+      "sketch"
+    ],
+    "tagline": "用現成介面元件繪製網站與應用程式線框圖",
+    "summary": "Pencil Project 是桌面線框圖和原型設計工具。從元件庫拖出按鈕、輸入欄和卡片，再將元件連到另一頁，就能試走網站的操作流程。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/evolus/pencil/HEAD/screenshot.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/evolus/pencil/HEAD/app/build/icons/128x128.png"
+  }
+]

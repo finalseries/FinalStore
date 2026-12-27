@@ -1,0 +1,69 @@
+import type { Metadata } from "next";
+
+import { PageTitle } from "@/components/site/section";
+import { site } from "@/lib/site";
+
+export const metadata: Metadata = { title: "關於", description: `${site.name} 的資料來源、收錄標準和下載方式。` };
+
+const link = "font-medium text-primary underline underline-offset-4";
+
+export default function AboutPage() {
+  return (
+    <>
+      <PageTitle title={`關於 ${site.name}`}>幫你從正在用的軟體，找到可以接手的開源軟體。</PageTitle>
+      <div className="page-x py-10">
+        <div className="max-w-[68ch] space-y-9 text-[17px] leading-[1.8] [&_h2]:mb-1 [&_h2]:text-2xl [&_h2]:font-extrabold">
+          <section>
+            <h2>下載</h2>
+            <p>
+              按下載會直接連到原作者在 GitHub 發布的檔案，本站不存放、也不轉送安裝檔。GitHub 有提供 SHA256
+              時會一起列出，你可以用它確認檔案沒有損壞或被換掉。
+            </p>
+          </section>
+          <section>
+            <h2>收錄標準</h2>
+            <p>
+              只收使用開源授權、而且沒有封存的專案。軟體清單和中文介紹由 AI 協助整理，可能有錯。本站沒有逐一檢查程式碼，被收錄不代表安全保證，安裝前請先看過原專案。
+            </p>
+          </section>
+          <section>
+            <h2>「可以取代」的意思</h2>
+            <p>指能做到那個軟體的主要用途，不代表功能完全相同，也不保證能開啟原本的檔案。</p>
+          </section>
+          <section>
+            <h2>資料來源</h2>
+            <ul className="list-disc space-y-1 pl-6">
+              <li>版本、檔案、星數和授權來自 GitHub。</li>
+              <li>
+                自架服務參考{" "}
+                <a className={link} href="https://github.com/awesome-selfhosted/awesome-selfhosted-data">
+                  awesome-selfhosted
+                </a>
+                ，採用{" "}
+                <a className={link} href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh-hant">
+                  CC BY-SA 3.0
+                </a>{" "}
+                授權。
+              </li>
+              <li>
+                中文推薦紀錄來自{" "}
+                <a className={link} href="https://hellogithub.com/">
+                  HelloGitHub
+                </a>
+                ，本站只記錄期數和連結。
+              </li>
+              <li>
+                替代品參考{" "}
+                <a className={link} href="https://openalternative.co/">
+                  OpenAlternative
+                </a>{" "}
+                的公開清單。
+              </li>
+            </ul>
+            <p className="mt-2">軟體名稱和圖示屬於各自的作者。</p>
+          </section>
+        </div>
+      </div>
+    </>
+  );
+}
