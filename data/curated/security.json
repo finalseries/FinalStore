@@ -166,5 +166,53 @@
       "https://raw.githubusercontent.com/bitwarden/ios/HEAD/.github/images/ios-light.png"
     ],
     "icon": "https://raw.githubusercontent.com/bitwarden/ios/HEAD/Bitwarden/Application/Support/Assets.xcassets/AppIcon.appiconset/Icon-1024.png"
+  },
+  {
+    "repo": "dani-garcia/vaultwarden",
+    "name": "Vaultwarden",
+    "category": "security",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "自架能搭配 Bitwarden 使用的密碼庫",
+    "summary": "Vaultwarden 是相容於 Bitwarden 官方用戶端的第三方密碼管理伺服器。家人可繼續使用熟悉的手機程式和瀏覽器擴充功能，把密碼庫同步到自家的主機。",
+    "icon": "https://raw.githubusercontent.com/dani-garcia/vaultwarden/HEAD/resources/vaultwarden-icon.svg"
+  },
+  {
+    "repo": "nilsteampassnet/TeamPass",
+    "name": "Teampass",
+    "category": "security",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "1password",
+      "lastpass"
+    ],
+    "tagline": "按資料夾分配團隊共用密碼的權限",
+    "summary": "Teampass 是讓團隊在自家伺服器保管密碼的工具。管理者可以依角色指定成員能開啟哪些資料夾，成員也有自己的私人資料夾，無須把所有帳密混在一起。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/nilsteampassnet/TeamPass/HEAD/docs/_media/tp3_subfolders_1.png",
+      "https://raw.githubusercontent.com/nilsteampassnet/TeamPass/HEAD/docs/_media/tp3_features_roles_3.png"
+    ]
+  },
+  {
+    "repo": "beemdevelopment/Aegis",
+    "name": "Aegis Authenticator",
+    "category": "security",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Android 產生登入驗證碼並備份",
+    "summary": "Aegis Authenticator 是在 Android 上產生雙重驗證碼的應用程式。可以掃描 QR Code 加入帳號，或從其他驗證器匯入既有項目，再將加密的保險庫自動備份到指定位置。",
+    "icon": "https://raw.githubusercontent.com/beemdevelopment/Aegis/HEAD/metadata/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/beemdevelopment/Aegis/HEAD/metadata/en-US/images/phoneScreenshots/screenshot1.png",
+      "https://raw.githubusercontent.com/beemdevelopment/Aegis/HEAD/metadata/en-US/images/phoneScreenshots/screenshot2.png",
+      "https://raw.githubusercontent.com/beemdevelopment/Aegis/HEAD/metadata/en-US/images/phoneScreenshots/screenshot3.png"
+    ]
   }
 ]

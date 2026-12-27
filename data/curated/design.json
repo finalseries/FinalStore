@@ -377,5 +377,90 @@
       "https://raw.githubusercontent.com/evolus/pencil/HEAD/screenshot.png"
     ],
     "icon": "https://raw.githubusercontent.com/evolus/pencil/HEAD/app/build/icons/128x128.png"
+  },
+  {
+    "repo": "T8RIN/ImageToolbox",
+    "name": "Image Toolbox",
+    "category": "design",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機裁切照片、去背和編輯拍攝資訊",
+    "summary": "Image Toolbox 是 Android 上的圖片處理工具。分享照片前，可以先裁掉多餘的背景，再檢查並修改檔案裡的 EXIF 拍攝資訊。",
+    "icon": "https://raw.githubusercontent.com/T8RIN/ImageToolbox/HEAD/core/resources/src/main/ic_launcher-playstore.png"
+  },
+  {
+    "repo": "amiaoapp/PicLite",
+    "name": "PicLite",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "批次壓縮圖片，拖動分隔線比較畫質",
+    "summary": "PicLite 是在本機壓縮、縮放和轉換圖片的工具。拖入整個資料夾後，可先查看不同格式的實際檔案大小，再拉動分隔線比較壓縮前後的細節。",
+    "icon": "https://raw.githubusercontent.com/amiaoapp/PicLite/HEAD/build/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/amiaoapp/PicLite/HEAD/docs/images/studio-workbench.png",
+      "https://raw.githubusercontent.com/amiaoapp/PicLite/HEAD/docs/images/appearance-settings.png"
+    ]
+  },
+  {
+    "repo": "PixiEditor/PixiEditor",
+    "name": "PixiEditor",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "aseprite"
+    ],
+    "tagline": "繪製像素角色，在時間軸逐格製作動畫",
+    "summary": "PixiEditor 是結合像素畫、筆刷繪圖和向量工具的二維編輯器。製作遊戲角色時，可以在時間軸逐格畫動作，也能把圖層和特效接成節點來調整畫面。",
+    "icon": "https://raw.githubusercontent.com/PixiEditor/PixiEditor/HEAD/assets/flatpak/icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/nnakocaj/supreme-train/main/timeline1.png",
+      "https://raw.githubusercontent.com/nnakocaj/supreme-train/main/node.png"
+    ]
+  },
+  {
+    "repo": "DayuanJiang/next-ai-draw-io",
+    "name": "Next AI Draw.io",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "lucidchart"
+    ],
+    "tagline": "用文字描述流程，再到圖面上修改細節",
+    "summary": "Next AI Draw.io 是用對話產生可編輯圖表的繪圖工具。描述步驟後，能在 draw.io 畫布拖曳方塊，或只選幾個圖形請 AI 修改。線上試用有額度限制，可另填自己的 API 金鑰。",
+    "icon": "https://raw.githubusercontent.com/DayuanJiang/next-ai-draw-io/HEAD/resources/icon.png"
+  },
+  {
+    "repo": "d2lang/d2",
+    "name": "D2",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "用文字描述節點和連線，自動排成圖表",
+    "summary": "D2 是把文字檔轉成圖表的命令列工具。寫下各節點的連接關係，它會安排位置並輸出 SVG，也能在瀏覽器即時預覽編輯結果。",
+    "useOrgIcon": true
   }
 ]

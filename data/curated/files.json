@@ -340,5 +340,343 @@
     "tagline": "讓組織成員從不同裝置同步和分享檔案",
     "summary": "ownCloud Infinite Scale 是讓組織成員同步與分享文件的檔案平台，伺服器程式與 ownCloud Classic 分開維護。可在組織內部署，再讓成員用相容的用戶端存取檔案。",
     "icon": null
+  },
+  {
+    "repo": "mickael-kerjean/filestash",
+    "name": "Filestash",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用瀏覽器管理 NAS、SFTP 和雲端硬碟的檔案",
+    "summary": "Filestash 是能連接多種儲存空間的網頁檔案管理員。架好服務後，家中共享的網路資料夾、遠端的 SFTP 伺服器和 S3 雲端儲存空間都能從瀏覽器開啟。",
+    "icon": "https://raw.githubusercontent.com/mickael-kerjean/filestash/HEAD/public/assets/logo/app_icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mickael-kerjean/filestash_images/HEAD/.assets/photo.jpg"
+    ]
+  },
+  {
+    "repo": "ArchiveBox/ArchiveBox",
+    "name": "ArchiveBox",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "把網頁內容和畫面存成可離線查看的檔案",
+    "summary": "ArchiveBox 是用來保存網頁的封存工具。同一個網址可以留下 HTML、整頁截圖和 PDF 等多份副本，日後即使原站改版，仍能用瀏覽器或閱讀器開啟舊資料。",
+    "icon": "https://raw.githubusercontent.com/ArchiveBox/ArchiveBox/HEAD/publicsite/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ArchiveBox/ArchiveBox/HEAD/docs/images/snapshot-view-googledocs-desktop.png",
+      "https://raw.githubusercontent.com/ArchiveBox/ArchiveBox/HEAD/docs/images/snapshot-view-git-desktop.png"
+    ]
+  },
+  {
+    "repo": "drakkan/sftpgo",
+    "name": "SFTPGo",
+    "category": "files",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "架設能用瀏覽器存取的檔案傳輸伺服器",
+    "summary": "SFTPGo 是可自架的檔案傳輸伺服器。社群版包含網頁檔案管理介面，也支援 SFTP 和 WebDAV，收到的檔案可以放在本機磁碟或雲端儲存空間。",
+    "icon": "https://raw.githubusercontent.com/drakkan/sftpgo/HEAD/windows-installer/icon.ico"
+  },
+  {
+    "repo": "sxyazi/yazi",
+    "name": "Yazi",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機裡快速瀏覽和管理檔案",
+    "summary": "Yazi 是在終端機裡操作的檔案管理員。在支援圖片顯示的終端機可以直接預覽圖片，搬移大量檔案時也能查看工作進度或取消操作。",
+    "icon": null
+  },
+  {
+    "repo": "spacedriveapp/spacedrive",
+    "name": "Spacedrive",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "跨硬碟和裝置搜尋所有檔案",
+    "summary": "Spacedrive 是能替多個儲存裝置建立索引的檔案管理工具。即使外接硬碟已經拔掉，仍可查詢之前建立的清單，確認檔案放在哪裡。Windows 版仍屬測試性質，建議先備份資料。",
+    "icon": "https://raw.githubusercontent.com/spacedriveapp/spacedrive/HEAD/apps/mobile/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/spacedriveapp/spacedrive/HEAD/docs/public/SDGridView.webp"
+    ]
+  },
+  {
+    "repo": "C4illin/ConvertX",
+    "name": "ConvertX",
+    "category": "files",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在自架網頁批次轉換多種檔案格式",
+    "summary": "ConvertX 是用瀏覽器操作的自架轉檔工具。它把圖片、電子書等格式需要的轉換程式放在同一個介面，能一次處理多個檔案，也支援分開建立使用者帳號。",
+    "icon": "https://raw.githubusercontent.com/C4illin/ConvertX/HEAD/public/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/C4illin/ConvertX/HEAD/images/preview.png"
+    ]
+  },
+  {
+    "repo": "Peergos/Peergos",
+    "name": "Peergos",
+    "category": "files",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-drive"
+    ],
+    "tagline": "加密保存檔案並指定他人能讀取的範圍",
+    "summary": "Peergos 是採用端對端加密的檔案儲存與分享服務。可以單獨分享一份文件，也可以把整個資料夾的連結傳給協作者。可自行架設或使用官方付費空間。",
+    "icon": "https://raw.githubusercontent.com/Peergos/Peergos/HEAD/assets/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Peergos/Peergos/HEAD/assets/images.jpg"
+    ]
+  },
+  {
+    "repo": "Sync-in/server",
+    "name": "Sync-in",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "dropbox"
+    ],
+    "tagline": "用團隊空間分享檔案並同步到電腦",
+    "summary": "Sync-in 是自架的團隊檔案同步平台。可以替不同專案建立空間，分別設定成員與訪客的權限。伺服器上的檔案仍保留一般檔案格式，能直接從檔案系統讀取。",
+    "icon": "https://raw.githubusercontent.com/Sync-in/server/HEAD/frontend/src/assets/favicon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Sync-in/assets/HEAD/server-dark.png"
+    ]
+  },
+  {
+    "repo": "gtsteffaniak/filebrowser",
+    "name": "FileBrowser Quantum",
+    "category": "files",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "從同一個網頁搜尋多處資料夾的檔案",
+    "summary": "FileBrowser Quantum 是可連接多個檔案來源的自架網頁檔案管理員。管理者能指定要納入或排除的資料夾，使用者輸入關鍵字時就會看到搜尋結果陸續更新。",
+    "icon": "https://raw.githubusercontent.com/gtsteffaniak/filebrowser/HEAD/frontend/public/img/icons/favicon.png"
+  },
+  {
+    "repo": "lsd-rs/lsd",
+    "name": "lsd",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用顏色、圖示和樹狀清單辨認檔案",
+    "summary": "lsd 是用來列出資料夾內容的命令列工具。可以用樹狀清單一次看清子資料夾的層次，並用顏色區分檔案類型。要顯示圖示，終端機還得選用包含對應符號的字型。",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/lsd-rs/lsd/assets/screen_lsd.png"
+    ]
+  },
+  {
+    "repo": "rsyncOSX/RsyncUI",
+    "name": "RsyncUI",
+    "category": "files",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Mac 用圖形介面設定資料夾同步",
+    "summary": "RsyncUI 是替 macOS 上的 rsync 同步工具加上圖形介面的應用程式。常用的同步工作可以分開保存，各自設定參數，下次執行就不用重新輸入整串指令。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/rsyncOSX/RsyncUI/HEAD/images/rsyncui.png"
+    ]
+  },
+  {
+    "repo": "ayoisaiah/f2",
+    "name": "F2",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "先預覽再批次更改檔案和資料夾名稱",
+    "summary": "F2 是批次重新命名檔案與資料夾的命令列工具。預設只列出修改前後的名稱，確認結果符合預期再執行。改錯時也可以復原上一次的操作。",
+    "icon": null
+  },
+  {
+    "repo": "papra-hq/papra",
+    "name": "Papra",
+    "category": "files",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "從掃描文件裡搜尋收據和保固資料",
+    "summary": "Papra 是能從圖片和掃描檔擷取文字的文件管理工具。把收據和保固書存進去，即使忘了當初的檔名，也能輸入文件上的文字找回原件。",
+    "icon": "https://raw.githubusercontent.com/papra-hq/papra/HEAD/apps/docs/public/favicon-96x96.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/papra-hq/papra/HEAD/.github/papra-screenshot.png"
+    ]
+  },
+  {
+    "repo": "Forceu/Gokapi",
+    "name": "Gokapi",
+    "category": "files",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "wetransfer"
+    ],
+    "tagline": "分享檔案並設定下載幾次後自動刪除",
+    "summary": "Gokapi 是自架的臨時檔案分享服務。上傳時可以決定檔案保留幾天，或限制可供下載的次數。達到限制後，伺服器會自動移除檔案。",
+    "homepage": "https://gokapi.readthedocs.io/en/stable/",
+    "icon": "https://raw.githubusercontent.com/Forceu/Gokapi/HEAD/internal/webserver/web/static/defaultFavicon.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/d805a88b-dc74-4c39-bed6-ec31b9c3e17f",
+      "https://github.com/user-attachments/assets/a6565cf8-bd2d-4027-a150-673aa93d4502",
+      "https://github.com/user-attachments/assets/cbc738e4-75ae-4647-8178-da735f74a86f"
+    ]
+  },
+  {
+    "repo": "cloudreve/cloudreve",
+    "name": "Cloudreve",
+    "category": "files",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "google-drive"
+    ],
+    "tagline": "架設自己的網路硬碟",
+    "summary": "Cloudreve 是可以把本機硬碟、OneDrive 和 S3 等空間接在一起的自架網路硬碟。能從網頁翻閱電子書、播放影片或查看壓縮檔內容，也可以替分享連結設定到期日。",
+    "icon": "https://raw.githubusercontent.com/cloudreve/frontend/HEAD/public/static/img/logo192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/cloudreve/docs/HEAD/images/homepage.png"
+    ]
+  },
+  {
+    "repo": "9001/copyparty",
+    "name": "copyparty",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "把電腦資料夾開放給其他裝置上傳和下載",
+    "summary": "copyparty 是讓電腦充當檔案伺服器的分享工具。其他裝置用瀏覽器就能傳檔，大檔案中途斷線也能接著傳。啟動前要留意開放的資料夾和讀寫權限。",
+    "icon": "https://raw.githubusercontent.com/9001/copyparty/HEAD/docs/logo-sq.svg",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/241032/129636211-abd20fa2-a953-4366-9423-1c88ebb96ba9.png",
+      "https://user-images.githubusercontent.com/241032/129635374-e5136e01-470a-49b1-a762-848e8a4c9cdc.png"
+    ]
+  },
+  {
+    "repo": "keven1024/015",
+    "name": "015",
+    "category": "files",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用取件碼分享暫存的檔案與文字",
+    "summary": "015 是能暫存檔案和文字的自架分享網站。把簡短的取件碼告訴對方就能交接資料，分享時還可以加上密碼、限制下載次數或指定失效時間。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/keven1024/015/HEAD/.github/image/0.png",
+      "https://raw.githubusercontent.com/keven1024/015/HEAD/.github/image/1.png"
+    ]
+  },
+  {
+    "repo": "jgm/pandoc",
+    "name": "Pandoc",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把同一份稿件轉成網頁、文件或電子書",
+    "summary": "Pandoc 是能轉換多種文件格式的命令列工具。同一份 Markdown 稿件可以轉成 Word 文件交給編輯，或輸出成 HTML 網頁和 EPUB 電子書。",
+    "icon": null
+  },
+  {
+    "repo": "Koimsurai/Arke",
+    "name": "Arke",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "alternativeTo": [
+      "total-commander"
+    ],
+    "tagline": "Windows 上反應快速的雙窗格檔案總管",
+    "summary": "Arke 是支援雙窗格和垂直分頁的檔案管理員。可以讓左右兩邊同步切換資料夾，比較兩處的檔案。主要提供 Windows 版，Linux 版還在預覽階段。",
+    "icon": "https://raw.githubusercontent.com/Koimsurai/Arke/HEAD/crates/app/assets/brand/arke.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Koimsurai/Arke/HEAD/.github/assets/split-view.webp",
+      "https://raw.githubusercontent.com/Koimsurai/Arke/HEAD/.github/assets/quick-look.webp",
+      "https://raw.githubusercontent.com/Koimsurai/Arke/HEAD/.github/assets/context-menu.webp"
+    ]
+  },
+  {
+    "repo": "thtbee/nectarlink",
+    "name": "NectarLink",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [
+      "phone-link"
+    ],
+    "tagline": "在電腦看手機通知並互傳檔案和剪貼簿內容",
+    "summary": "NectarLink 是連接 Android 手機與電腦的工具。兩邊都裝好程式後，可以在電腦查看手機通知、傳送照片，或直接貼上手機複製的文字。支援 Windows 和 Linux，Mac 版仍在預覽階段。",
+    "icon": "https://raw.githubusercontent.com/thtbee/nectarlink/HEAD/assets/brand/icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/thtbee/nectarlink/HEAD/docs/screenshots/desktop-glass-home.png",
+      "https://raw.githubusercontent.com/thtbee/nectarlink/HEAD/docs/screenshots/desktop-bloom-settings.png",
+      "https://raw.githubusercontent.com/thtbee/nectarlink/HEAD/docs/screenshots/desktop-apps.png"
+    ]
   }
 ]

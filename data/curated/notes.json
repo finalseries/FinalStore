@@ -337,5 +337,153 @@
     "tagline": "用 Android 手機讀寫 Nextcloud 上的筆記",
     "summary": "Nextcloud Notes 是從 Android 手機讀寫 Nextcloud 筆記的用戶端。需要先有提供筆記功能的 Nextcloud 帳號，再從手機存取伺服器裡的筆記。",
     "icon": "https://raw.githubusercontent.com/nextcloud/notes-android/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "streetwriters/notesnook",
+    "name": "Notesnook",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [
+      "evernote"
+    ],
+    "tagline": "跨裝置同步經過端對端加密的筆記",
+    "summary": "Notesnook 是支援端對端加密的筆記軟體。筆記會先在裝置上加密再同步，從網頁剪下的資料也能和自己寫的內容收在一起。",
+    "icon": "https://raw.githubusercontent.com/streetwriters/notesnook/HEAD/resources/icon.png"
+  },
+  {
+    "repo": "requarks/wiki",
+    "name": "Wiki.js",
+    "category": "notes",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "confluence"
+    ],
+    "tagline": "架設團隊可以共同維護的維基網站",
+    "summary": "Wiki.js 是用來建立內部手冊或公開知識庫的維基軟體。成員可以用 Markdown 編寫頁面，由管理者決定哪些內容開放閱讀、哪些只供團隊編修。",
+    "icon": "https://raw.githubusercontent.com/requarks/wiki/HEAD/frontend/public/_assets/logo-wikijs.svg"
+  },
+  {
+    "repo": "refactoringhq/tolaria",
+    "name": "Tolaria",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "ios"
+    ],
+    "alternativeTo": [
+      "obsidian"
+    ],
+    "tagline": "用純文字檔整理筆記並保留每次修改",
+    "summary": "Tolaria 是以 Markdown 檔案建立個人知識庫的筆記工具。每個筆記庫都用 Git 記錄版本，想換編輯器時直接開啟原檔即可。iPhone 和 iPad 版需透過 TestFlight 試用。",
+    "icon": "https://raw.githubusercontent.com/refactoringhq/tolaria/HEAD/public/icon-512.png"
+  },
+  {
+    "repo": "vnotex/vnote",
+    "name": "VNote",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在筆記本裡編寫文章、心智圖和待辦清單",
+    "summary": "VNote 是能管理多種文件的桌面筆記軟體。可以先用內建的心智圖編輯器拆解題目，再撰寫 Markdown 筆記，將後續工作列成有期限的清單。",
+    "icon": "https://raw.githubusercontent.com/vnotex/vnote/HEAD/src/data/core/logo/256x256/vnote.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/vnotex/vnote/HEAD/pics/vnote-md.png",
+      "https://raw.githubusercontent.com/vnotex/vnote/HEAD/pics/vnote-mindmap.png",
+      "https://raw.githubusercontent.com/vnotex/vnote/HEAD/pics/vnote-pdf.png"
+    ]
+  },
+  {
+    "repo": "tianma-if/edgeever",
+    "name": "EdgeEver",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "evernote"
+    ],
+    "tagline": "把網頁摘錄、心智圖和白板收進筆記",
+    "summary": "EdgeEver 是可自行架設同步服務的跨裝置筆記軟體。能把從網頁擷取的內容放進筆記，再用白板畫草圖，或整理成心智圖。",
+    "icon": "https://raw.githubusercontent.com/tianma-if/edgeever/HEAD/apps/desktop/assets/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/tianma-if/edgeever/HEAD/assets/readme/edgeever-hero-v8-en.png",
+      "https://raw.githubusercontent.com/tianma-if/edgeever/HEAD/assets/readme/edgeever-table-hero-en.png"
+    ]
+  },
+  {
+    "repo": "hedgedoc/hedgedoc",
+    "name": "HedgeDoc",
+    "category": "notes",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用連結邀人共寫筆記，再切換成投影片",
+    "summary": "HedgeDoc 是可自行架設的即時 Markdown 共筆工具。把筆記連結交給與會者就能一起補充內容，討論完還能切到簡報模式逐頁展示。",
+    "icon": "https://raw.githubusercontent.com/hedgedoc/hedgedoc/HEAD/frontend/public/icons/android-chrome-512x512.png"
+  },
+  {
+    "repo": "blinkospace/blinko",
+    "name": "Blinko",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "隨手記下想法，再讓 AI 找出相關筆記",
+    "summary": "Blinko 是把零碎靈感存成卡片的自架筆記工具。輸入時可用 Markdown 排版，日後想不起原來的措辭，也能用 AI 依內容找回相關卡片。",
+    "icon": "https://raw.githubusercontent.com/blinkospace/blinko/HEAD/app/app-icon.png"
+  },
+  {
+    "repo": "writefreely/writefreely",
+    "name": "WriteFreely",
+    "category": "notes",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "用會自動存稿的編輯器寫部落格",
+    "summary": "WriteFreely 是以長文寫作為主的部落格系統。用一個帳號就能經營多個網誌，將文章釘選成固定頁面，還能讓其他支援 ActivityPub 的站台追蹤更新。",
+    "icon": "https://raw.githubusercontent.com/writefreely/writefreely/HEAD/static/img/touch-icon-180.png"
+  },
+  {
+    "repo": "typemill/typemill",
+    "name": "Typemill",
+    "category": "notes",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用 Markdown 檔案架設說明文件網站",
+    "summary": "Typemill 是把文章存成 Markdown 檔案的自架出版工具。適合將產品手冊或操作說明整理成網站，同一批內容也能用來製作電子書，部分外掛另行收費。",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/typemill/typemill/HEAD/typemill-editor.webp"
+    ]
   }
 ]

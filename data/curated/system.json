@@ -249,5 +249,333 @@
     "tagline": "查看電腦內接硬碟和固態硬碟的裝置資訊",
     "summary": "CrystalDiskInfo 是 Windows 的磁碟資訊工具，可讀取 PATA 和 SATA 裝置。USB、RAID 和 NVMe 的支援程度依硬體而異。",
     "icon": null
+  },
+  {
+    "repo": "OliveTin/OliveTin",
+    "name": "OliveTin",
+    "category": "system",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "把常用的伺服器指令做成網頁按鈕",
+    "summary": "OliveTin 是把常用伺服器指令放到網頁上執行的工具。管理者預先設定好備份程序後，其他人只要從選單挑出資料夾，再按按鈕就能開始備份。",
+    "icon": "https://raw.githubusercontent.com/OliveTin/OliveTin/HEAD/frontend/OliveTinLogo-180px.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/OliveTin/OliveTin/HEAD/var/marketing/screenshots/dashboard.png",
+      "https://raw.githubusercontent.com/OliveTin/OliveTin/HEAD/var/marketing/screenshots/argument-form.png",
+      "https://raw.githubusercontent.com/OliveTin/OliveTin/HEAD/var/marketing/screenshots/logs.png"
+    ]
+  },
+  {
+    "repo": "KrishKrosh/TrackWeight",
+    "name": "TrackWeight",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "用 MacBook 軌跡板估算物品重量",
+    "summary": "TrackWeight 是利用 MacBook 軌跡板壓力感測器估算重量的小工具。需要支援力度觸控的機型，量測時手指得一直輕觸板面，按壓力道也會影響讀值。",
+    "icon": "https://raw.githubusercontent.com/KrishKrosh/TrackWeight/HEAD/TrackWeight/Assets.xcassets/AppIcon.appiconset/icon_256x256.png"
+  },
+  {
+    "repo": "wzh4869/AppPorts",
+    "name": "AppPorts",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "把 Mac 大型程式搬到外接硬碟",
+    "summary": "AppPorts 是將 Mac 應用程式和相關資料移到外接儲存裝置的工具。原來的位置會留下啟動圖示，接上硬碟後仍可從 Finder 或 Dock 開啟程式。",
+    "icon": "https://raw.githubusercontent.com/wzh4869/AppPorts/HEAD/assets/appports-icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/wzh4869/AppPorts/HEAD/assets/screenshots/appports-overview-showcase.webp",
+      "https://raw.githubusercontent.com/wzh4869/AppPorts/HEAD/assets/screenshots/appports-app-data-showcase.webp"
+    ]
+  },
+  {
+    "repo": "hanxi/cups-web",
+    "name": "CUPS Web",
+    "category": "system",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在瀏覽器預覽文件並排程列印",
+    "summary": "CUPS Web 是替 CUPS 列印系統提供網頁介面的自架工具。上傳 PDF、Office 文件或圖片後能先看列印效果，常印的文件也能從歷史紀錄再次送印。",
+    "homepage": "https://hanxi.cc/cups-web/",
+    "icon": "https://raw.githubusercontent.com/hanxi/cups-web/HEAD/website/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hanxi/cups-web/HEAD/docs/screenshots/print-preview-desktop.png"
+    ]
+  },
+  {
+    "repo": "oomol-lab/LockIME",
+    "name": "LockIME",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "依 Mac 程式或網址固定輸入法",
+    "summary": "LockIME 是放在 Mac 選單列的輸入法管理工具。可以讓程式碼編輯器固定使用英文，另外替常用網站指定中文輸入法，誤按切換鍵時也會自動切回。",
+    "icon": "https://raw.githubusercontent.com/oomol-lab/LockIME/HEAD/docs/images/appicon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/oomol-lab/LockIME/HEAD/docs/images/settings-general-en-light.png",
+      "https://raw.githubusercontent.com/oomol-lab/LockIME/HEAD/docs/images/settings-app-rules-en-light.png",
+      "https://raw.githubusercontent.com/oomol-lab/LockIME/HEAD/docs/images/settings-url-rules-en-light.png"
+    ]
+  },
+  {
+    "repo": "pranshuparmar/witr",
+    "name": "witr",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "追查是哪個程式啟動了背景工作",
+    "summary": "witr 是沿著啟動順序追查程序來源的命令列工具。只知道某個連接埠被占用時，也可以從埠號查起，逐層看到背後是哪個程式或服務啟動了它。",
+    "icon": null,
+    "screenshots": [
+      "https://github.com/user-attachments/assets/cd3beeca-6a89-4477-a6b7-9522b3160a25"
+    ]
+  },
+  {
+    "repo": "runtipi/runtipi",
+    "name": "Runtipi",
+    "category": "system",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "從應用商店安裝家用伺服器軟體",
+    "summary": "Runtipi 是架在家用主機上的應用程式管理面板。在網頁裡挑選想用的服務，就能交給它安裝和更新，省下逐一設定 Docker 容器的工夫。",
+    "icon": "https://raw.githubusercontent.com/runtipi/runtipi/HEAD/packages/frontend/public/tipi.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/runtipi/runtipi/HEAD/screenshots/appstore.png"
+    ]
+  },
+  {
+    "repo": "eythaann/Seelen-UI",
+    "name": "Seelen UI",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "替換 Windows 工作列並自動排列視窗",
+    "summary": "Seelen UI 是能重新安排 Windows 桌面配置的工具。可以只換上自訂工作列和程式啟動列，也能啟用平鋪功能，讓剛開啟的視窗自動排好位置。",
+    "homepage": "https://seelen.io/",
+    "icon": "https://raw.githubusercontent.com/eythaann/Seelen-UI/HEAD/src/static/icons/app/icon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/eythaann/Seelen-UI/HEAD/documentation/images/settings_preview.png"
+    ]
+  },
+  {
+    "repo": "AnalogJ/scrutiny",
+    "name": "Scrutiny",
+    "category": "system",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "從網頁追蹤多顆硬碟的健康變化",
+    "summary": "Scrutiny 是集中顯示硬碟健康資訊的自架儀表板。它會保留硬碟回報的 S.M.A.R.T. 數值，方便回頭查看長期趨勢，發現異常時也能送出通知。",
+    "icon": "https://raw.githubusercontent.com/AnalogJ/scrutiny/HEAD/webapp/frontend/src/android-icon-192x192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/AnalogJ/scrutiny/HEAD/docs/dashboard.png"
+    ]
+  },
+  {
+    "repo": "MonitorControl/MonitorControl",
+    "name": "MonitorControl",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "用 Mac 鍵盤調整外接螢幕亮度和音量",
+    "summary": "MonitorControl 是從 Mac 控制外接顯示器的工具。可以用鍵盤或選單列滑桿調整亮度，支援的螢幕還能跟著內建螢幕一起變亮或變暗。",
+    "icon": "https://raw.githubusercontent.com/MonitorControl/MonitorControl/HEAD/MonitorControl/Assets.xcassets/AppIcon.appiconset/Icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/MonitorControl/MonitorControl/HEAD/.github/pref_1.png",
+      "https://raw.githubusercontent.com/MonitorControl/MonitorControl/HEAD/.github/pref_2.png"
+    ]
+  },
+  {
+    "repo": "iDescriptor/iDescriptor",
+    "name": "iDescriptor",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從電腦查看 iPhone 電池資訊和相片",
+    "summary": "iDescriptor 是在桌面電腦管理 iPhone 和 iPad 的工具。透過 USB 或無線網路連上裝置後，可以查看電池資訊、瀏覽相簿，還能把手機畫面投放到電腦。",
+    "icon": "https://raw.githubusercontent.com/iDescriptor/iDescriptor/HEAD/packaging/shared/resources/app-icon/icon-256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/iDescriptor/iDescriptor/HEAD/resources/repo/win.dark.acrylic.png",
+      "https://raw.githubusercontent.com/iDescriptor/iDescriptor/HEAD/resources/repo/battery.png",
+      "https://raw.githubusercontent.com/iDescriptor/iDescriptor/HEAD/resources/repo/gallery.png"
+    ]
+  },
+  {
+    "repo": "sveinbjornt/Sloth",
+    "name": "Sloth",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "查出 Mac 上哪些程式正在使用檔案",
+    "summary": "Sloth 是列出 Mac 各個程序已開啟資源的檢視器。想知道檔案被誰占用時，可以從清單找出對應程式，展開後還能查看它使用的資料夾和網路連線。",
+    "icon": "https://raw.githubusercontent.com/sveinbjornt/Sloth/HEAD/assets/SlothIcon.iconset/icon_512x512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/sveinbjornt/Sloth/HEAD/resources/sloth_screenshot1.jpg",
+      "https://raw.githubusercontent.com/sveinbjornt/Sloth/HEAD/resources/sloth_screenshot2.jpg"
+    ]
+  },
+  {
+    "repo": "debugtheworldbot/keyStats",
+    "name": "KeyStats",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "統計每天打字次數和滑鼠移動距離",
+    "summary": "KeyStats 是記錄鍵盤和滑鼠使用量的桌面小工具。一天結束時，除了看按了幾次鍵、點了幾次滑鼠，也能知道游標總共移動了多遠。",
+    "icon": "https://raw.githubusercontent.com/debugtheworldbot/keyStats/HEAD/KeyStats/Assets.xcassets/AppIcon.appiconset/ICON-iOS-Default-256x256%401x.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/85c0b483-ad4a-458c-8bf4-c4f054b951bb",
+      "https://github.com/user-attachments/assets/b363093e-9aad-4d8a-8b12-1918ef843b3f"
+    ]
+  },
+  {
+    "repo": "brunodev85/winlator",
+    "name": "Winlator",
+    "category": "system",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Android 上執行部分 Windows 軟體",
+    "summary": "Winlator 是讓 Android 手機和平板執行部分 Windows 軟體的相容工具。它結合 Wine 和處理器指令轉譯技術，實際能否運作取決於程式和裝置，有些軟體還需另外調整執行環境。",
+    "icon": "https://raw.githubusercontent.com/brunodev85/winlator-app/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "IceWhaleTech/CasaOS",
+    "name": "CasaOS",
+    "category": "system",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "把家用電腦變成能裝應用程式的私人雲端",
+    "summary": "CasaOS 是裝在 Linux 主機上的個人雲端管理介面。打開網頁就能整理磁碟和檔案、從商店安裝應用程式，並用桌面小工具查看主機資源用量。",
+    "icon": "https://raw.githubusercontent.com/IceWhaleTech/CasaOS-UI/HEAD/public/img/icon/android-chrome-512x512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/IceWhaleTech/CasaOS/HEAD/snapshot-dark.jpg"
+    ]
+  },
+  {
+    "repo": "iAmCorey/birth",
+    "name": "Birth",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "查明 Mac 登入時自動執行的程式來源",
+    "summary": "Birth 是集中管理 Mac 登入項目和背景服務的工具。清單會列出每一項的開發者簽署資訊和執行狀態，方便辨認來源後再決定要停用或移除哪些項目。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/iAmCorey/birth/HEAD/pic/2.webp"
+    ]
+  },
+  {
+    "repo": "Dr-Noob/cpufetch",
+    "name": "cpufetch",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機查詢處理器架構和規格",
+    "summary": "cpufetch 是把處理器資訊和文字繪成的標誌並排顯示的小工具。能顯示的項目依處理器架構和作業系統而異，在 Android 上使用則需要準備終端機環境。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/Dr-Noob/cpufetch/HEAD/pictures/epyc.png",
+      "https://raw.githubusercontent.com/Dr-Noob/cpufetch/HEAD/pictures/exynos.jpg"
+    ]
+  },
+  {
+    "repo": "exelban/stats",
+    "name": "Stats",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Mac 選單列查看系統資源用量",
+    "summary": "Stats 是常駐 Mac 選單列的系統監測工具。可以按需要開啟處理器、記憶體或網路流量等顯示項目，關掉不常看的感測器模組也能減少耗電。",
+    "icon": null
+  },
+  {
+    "repo": "Ray-lea/Argus",
+    "name": "Argus",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "回查電腦變慢時哪些程式最忙",
+    "summary": "Argus 是能保留資源使用歷程的 Windows 工作管理員。電腦恢復正常後，仍可點選曲線上的尖峰，查出當時最忙的程序。把檔案拖進視窗，也能找出正在占用它的程式。",
+    "icon": "https://raw.githubusercontent.com/Ray-lea/Argus/HEAD/resources/logo.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Ray-lea/Argus/HEAD/docs/images/screenshot-dark.png"
+    ]
+  },
+  {
+    "repo": "pengchujin/aerial-tv",
+    "name": "Aerial",
+    "category": "system",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "用手機整理 Android TV 首頁",
+    "summary": "Aerial 是讓 Android TV 首頁只顯示應用程式和桌布的啟動器。掃描電視上的 QR Code，就能在手機排列圖示、建立資料夾，還能把常用的 HDMI 輸入放上首頁。",
+    "icon": "https://raw.githubusercontent.com/pengchujin/aerial-tv/HEAD/docs/brand/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/pengchujin/aerial-tv/HEAD/site/img/home.jpg",
+      "https://raw.githubusercontent.com/pengchujin/aerial-tv/HEAD/site/img/grid.jpg",
+      "https://raw.githubusercontent.com/pengchujin/aerial-tv/HEAD/site/img/folder.jpg"
+    ]
+  },
+  {
+    "repo": "mgth/LittleBigMouse",
+    "name": "Little Big Mouse",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓滑鼠游標跨越不同解析度的螢幕時對齊",
+    "summary": "Little Big Mouse 是校正多螢幕之間游標移動位置的工具。把 4K 和 Full HD 螢幕並排時，可以依實際擺放位置調整游標跨過邊界後的落點。Linux 版仍在實驗階段。",
+    "homepage": "https://littlebigmouse.mgth.fr/",
+    "icon": "https://raw.githubusercontent.com/mgth/LittleBigMouse/HEAD/LittleBigMouse.Ui/LittleBigMouse.Ui.Avalonia/Assets/Icon/lbm_logo.svg"
   }
 ]

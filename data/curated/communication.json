@@ -234,5 +234,348 @@
       "https://raw.githubusercontent.com/fossifyorg/messages/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png",
       "https://raw.githubusercontent.com/fossifyorg/messages/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png"
     ]
+  },
+  {
+    "repo": "binwiederhier/ntfy",
+    "name": "ntfy",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "用一行指令把通知推播到手機",
+    "summary": "ntfy 是能從指令稿發送通知的推播服務。讓手機訂閱一個主題，再在備份指令稿末尾加上發送指令，檔案備份完就能收到通知。可以使用官方服務，也能自架。",
+    "icon": "https://raw.githubusercontent.com/binwiederhier/ntfy/HEAD/web/public/static/images/ntfy.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/binwiederhier/ntfy/HEAD/.github/images/screenshot-web-detail.png",
+      "https://raw.githubusercontent.com/binwiederhier/ntfy/HEAD/.github/images/screenshot-phone-main.jpg",
+      "https://raw.githubusercontent.com/binwiederhier/ntfy/HEAD/.github/images/screenshot-phone-detail.jpg"
+    ]
+  },
+  {
+    "repo": "knadh/listmonk",
+    "name": "listmonk",
+    "category": "communication",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "mailchimp"
+    ],
+    "tagline": "管理訂閱名單並分批寄送電子報",
+    "summary": "listmonk 是自架的電子報發送工具。可以把讀者分成不同名單，寄信時選擇要通知的對象。架設時需要 PostgreSQL 資料庫，發信還要接上郵件服務。",
+    "icon": "https://raw.githubusercontent.com/knadh/listmonk/HEAD/static/public/static/favicon.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/689b5fbb-dd25-4956-a36f-e3226a65f9c4"
+    ]
+  },
+  {
+    "repo": "LemmyNet/lemmy",
+    "name": "Lemmy",
+    "category": "communication",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "reddit"
+    ],
+    "tagline": "類似 Reddit 的分散式討論社群",
+    "summary": "Lemmy 是以分享連結和討論文章為主的社群論壇軟體。用一個站台的帳號就能訂閱其他互通站台的討論區，在文章下方留言或投票。",
+    "icon": "https://raw.githubusercontent.com/LemmyNet/lemmy-ui/HEAD/src/assets/icons/favicon.svg"
+  },
+  {
+    "repo": "discourse/discourse",
+    "name": "Discourse",
+    "category": "communication",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "架設功能完整的社群論壇",
+    "summary": "Discourse 是結合主題討論與即時聊天的論壇系統。成員可以在聊天室交換想法，也能另開主題讓之後加入的人接著討論。站長可以自行架站或選用官方代管。",
+    "icon": "https://raw.githubusercontent.com/discourse/discourse/HEAD/public/images/default-apple-touch-icon.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/abaaf30f-0cfb-4505-a530-6f8e5a43d24b"
+    ]
+  },
+  {
+    "repo": "umputun/remark42",
+    "name": "Remark42",
+    "category": "communication",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "disqus"
+    ],
+    "tagline": "在自己的網站嵌入可分層回覆的留言區",
+    "summary": "Remark42 是能嵌入部落格文章的自架留言系統。讀者可用電子郵件或社群帳號登入，站長也能開放匿名留言。從 Disqus 搬家時可以匯入舊留言。",
+    "icon": "https://raw.githubusercontent.com/umputun/remark42/HEAD/site/static/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/umputun/remark42/HEAD/screenshots/comments.png"
+    ]
+  },
+  {
+    "repo": "pixelfed/pixelfed",
+    "name": "Pixelfed",
+    "category": "communication",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "instagram"
+    ],
+    "tagline": "沒有廣告的照片分享社群",
+    "summary": "Pixelfed 是以照片為主的社群平台。首頁會依發文時間排列追蹤對象的照片，想接觸新作品時再切換到探索頁。也能把自己的代表作整理成作品集。",
+    "icon": "https://raw.githubusercontent.com/pixelfed/pixelfed/HEAD/public/img/pwa/icon-192.png"
+  },
+  {
+    "repo": "flarum/flarum",
+    "name": "Flarum",
+    "category": "communication",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在自己的網站開設可擴充的論壇",
+    "summary": "Flarum 是能裝在 PHP 網站空間的討論區軟體。版面會隨手機或電腦的螢幕大小調整，管理者可以依社群需要安裝擴充套件。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "mastodon/mastodon",
+    "name": "Mastodon",
+    "category": "communication",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "twitter"
+    ],
+    "tagline": "不受單一公司控制的社群平台",
+    "summary": "Mastodon 是由多個獨立站台互相連接的社群平台。選一個站台註冊後，就能閱讀其他站台使用者的近況，也可在貼文附上照片或影片。",
+    "icon": "https://raw.githubusercontent.com/mastodon/mastodon/HEAD/app/javascript/icons/apple-touch-icon-180x180.png"
+  },
+  {
+    "repo": "fluxerapp/fluxer",
+    "name": "Fluxer",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "discord"
+    ],
+    "tagline": "用語音頻道和朋友聊天並分享螢幕",
+    "summary": "Fluxer 是給朋友和社群使用的即時通訊軟體。除了在文字頻道開討論串或發起投票，也可以加入語音頻道，把螢幕畫面和聲音一起分享給其他人。",
+    "icon": "https://raw.githubusercontent.com/fluxerapp/fluxer/HEAD/fluxer_static/web/apple-touch-icon.png"
+  },
+  {
+    "repo": "roundcube/roundcubemail",
+    "name": "Roundcube Webmail",
+    "category": "communication",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "outlook"
+    ],
+    "tagline": "替現有信箱架設網頁收信介面",
+    "summary": "Roundcube Webmail 是用瀏覽器收發郵件的用戶端。需要先有支援 IMAP 的信箱，架好後就能在網頁上整理郵件資料夾、搜尋舊信和維護通訊錄。",
+    "icon": "https://raw.githubusercontent.com/roundcube/roundcubemail/HEAD/skins/elastic/images/logo.svg"
+  },
+  {
+    "repo": "cinnyapp/cinny",
+    "name": "Cinny",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "用瀏覽器或桌面程式加入 Matrix 聊天室",
+    "summary": "Cinny 是 Matrix 即時通訊網路的聊天用戶端。有 Matrix 帳號就能在官方網頁登入，常用自己的電腦也可以安裝桌面版。網頁版也可以自行架設。",
+    "icon": "https://raw.githubusercontent.com/cinnyapp/cinny/HEAD/public/res/apple/apple-touch-icon-114x114.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/cinnyapp/cinny-site/HEAD/assets/preview2-light.png"
+    ]
+  },
+  {
+    "repo": "apache/answer",
+    "name": "Apache Answer",
+    "category": "communication",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "把社群成員的提問和解答整理成知識庫",
+    "summary": "Apache Answer 是用來架設問答社群的軟體。團隊可以把反覆遇到的問題和解法留在站上，供其他成員查閱，也能用外掛增加功能。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/apache/answer/HEAD/docs/img/screenshot.png"
+    ]
+  },
+  {
+    "repo": "pentacent/keila",
+    "name": "Keila",
+    "category": "communication",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "mailchimp"
+    ],
+    "tagline": "製作電子報訂閱表單並用現有信箱寄信",
+    "summary": "Keila 是能建立訂閱表單和寄送電子報的工具。讀者不多時可以用自己的信箱寄送，名單變長後再接上 Amazon SES 或其他大量寄信服務。",
+    "icon": null
+  },
+  {
+    "repo": "isso-comments/isso",
+    "name": "Isso",
+    "category": "communication",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "disqus"
+    ],
+    "tagline": "替部落格加上能先審核再公開的留言區",
+    "summary": "Isso 是用 SQLite 保存讀者回覆的自架留言系統。讀者可以用 Markdown 排版，在送出後的一段時間內修改留言。站長開啟審核後，待審的內容會先隱藏。",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://user-images.githubusercontent.com/10212877/167268553-3f30b448-25ff-4850-afef-df2f2e599c93.png"
+    ]
+  },
+  {
+    "repo": "screego/server",
+    "name": "Screego",
+    "category": "communication",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "在瀏覽器裡和同事即時分享螢幕",
+    "summary": "Screego 是專門傳送螢幕畫面的工具。多人可以在同一個房間分享各自的畫面，適合一起檢查程式碼或比對操作步驟。需要語音討論時得另開通話。",
+    "icon": "https://raw.githubusercontent.com/screego/server/HEAD/ui/src/logo.png"
+  },
+  {
+    "repo": "debiki/talkyard",
+    "name": "Talkyard",
+    "category": "communication",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "在同一個社群收集提案、投票和解答",
+    "summary": "Talkyard 是把論壇、問答和即時聊天放在一起的社群軟體。成員可以為想要的功能投票，讓管理者按票數查看提案。遇到有明確解法的問題，發問者也能標出採用的答案。",
+    "icon": null,
+    "screenshots": [
+      "https://user-images.githubusercontent.com/7477359/44306101-0041eb80-a388-11e8-92e8-b8d417c47139.jpg"
+    ]
+  },
+  {
+    "repo": "simplex-chat/simplex-chat",
+    "name": "SimpleX Chat",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "whatsapp"
+    ],
+    "tagline": "不需要電話號碼和帳號的加密通訊",
+    "summary": "SimpleX Chat 是不需要公開使用者名稱或電話號碼的即時通訊軟體。可以當面掃描對方手機上的 QR Code，也能把邀請連結傳給朋友，建立連線後開始聊天。",
+    "icon": "https://raw.githubusercontent.com/simplex-chat/simplex-chat/HEAD/website/src/img/icon.svg"
+  },
+  {
+    "repo": "NodeBB/NodeBB",
+    "name": "NodeBB",
+    "category": "communication",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "架設能即時更新的討論區",
+    "summary": "NodeBB 是保留傳統看板分區方式的論壇軟體。管理者可以按主題劃分看板和子分類，成員閱讀討論串時也能即時收到新回覆的通知。",
+    "icon": "https://raw.githubusercontent.com/NodeBB/NodeBB/HEAD/public/images/touch/192.png"
+  },
+  {
+    "repo": "misskey-dev/misskey",
+    "name": "Misskey",
+    "category": "communication",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "twitter"
+    ],
+    "tagline": "能用表情符號回應的分散式社群平台",
+    "summary": "Misskey 是可以自行架站的分散式社群平台。除了發文和追蹤其他站台的使用者，還能用站內的自訂表情符號回應貼文，讓社群有自己慣用的反應圖案。",
+    "icon": "https://raw.githubusercontent.com/misskey-dev/misskey/HEAD/packages/backend/assets/apple-touch-icon.png"
+  },
+  {
+    "repo": "lin-snow/Ech0",
+    "name": "Ech0",
+    "category": "communication",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在自己的網站發短文並開放留言",
+    "summary": "Ech0 是把短文、連結和影音依時間排列的自架微網誌。讀者可以透過 RSS 追蹤更新，站主則能決定是否開放留言。",
+    "icon": "https://raw.githubusercontent.com/lin-snow/Ech0/HEAD/web/public/Ech0.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lin-snow/Ech0/HEAD/docs/imgs/screenshot.png"
+    ]
+  },
+  {
+    "repo": "gethopp/hopp",
+    "name": "Hopp",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "tuple"
+    ],
+    "tagline": "和遠端夥伴分享畫面一起寫程式",
+    "summary": "Hopp 是為結對程式設計打造的螢幕分享軟體。選取夥伴就能開始協作，不必每次傳會議連結。團隊可以自架後端，Windows 用戶端仍在早期測試階段。",
+    "icon": "https://raw.githubusercontent.com/gethopp/hopp/HEAD/tauri/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/gethopp/hopp/HEAD/docs/src/assets/view.png"
+    ]
   }
 ]

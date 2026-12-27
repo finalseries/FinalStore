@@ -269,5 +269,163 @@
       "https://raw.githubusercontent.com/breezy-weather/breezy-weather/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/04-main-blocks-2.png"
     ],
     "icon": "https://raw.githubusercontent.com/breezy-weather/breezy-weather/HEAD/app/src/main/ic_launcher-playstore.png"
+  },
+  {
+    "repo": "donetick/donetick",
+    "name": "Donetick",
+    "category": "home",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "安排家事輪班，按完成日期排下次清掃",
+    "summary": "Donetick 是可以和家人分攤家事的任務清單。倒垃圾能設定固定日期輪流負責，清洗濾網則可從實際洗完那天起算下次提醒。",
+    "icon": "https://raw.githubusercontent.com/donetick/donetick/HEAD/assets/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/donetick/donetick/HEAD/assets/screenshot.png"
+    ]
+  },
+  {
+    "repo": "HoshinoSuzumi/chronoframe",
+    "name": "ChronoFrame",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "沿著拍攝時間和地圖瀏覽旅行相簿",
+    "summary": "ChronoFrame 是能依時間與地點展示照片的網路相簿。上傳時會讀取照片中的拍攝資訊，有座標的照片可從地圖找回，也能直接播放原況照片。",
+    "icon": "https://raw.githubusercontent.com/HoshinoSuzumi/chronoframe/HEAD/apps/self-hosted/public/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/HoshinoSuzumi/chronoframe/HEAD/docs/images/screenshot1.png",
+      "https://raw.githubusercontent.com/HoshinoSuzumi/chronoframe/HEAD/docs/images/screenshot2.png",
+      "https://raw.githubusercontent.com/HoshinoSuzumi/chronoframe/HEAD/docs/images/screenshot3.png"
+    ]
+  },
+  {
+    "repo": "blakeblackshear/frigate",
+    "name": "Frigate",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在家中主機辨識攝影機拍到的物件",
+    "summary": "Frigate 是在本機分析網路攝影機畫面的錄影系統。它會先找出畫面中有動靜的區域，再針對那些地方辨識物件。可與 Home Assistant 整合，官方建議搭配顯示卡或 AI 加速器。",
+    "icon": "https://raw.githubusercontent.com/blakeblackshear/frigate/HEAD/web/images/branding/favicon.svg"
+  },
+  {
+    "repo": "open-wanderer/wanderer",
+    "name": "wanderer",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "收藏走過的 GPS 軌跡並規劃新路線",
+    "summary": "wanderer 是能自行架設的戶外路線資料庫。把登山或騎車時錄下的軌跡上傳，補上路線資料後就能用條件篩選。下次出發前還可以在地圖上規劃新路線，分享給同行的人。",
+    "icon": "https://raw.githubusercontent.com/open-wanderer/wanderer/HEAD/docs/public/favicon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/open-wanderer/wanderer/HEAD/docs/src/assets/hero.png"
+    ]
+  },
+  {
+    "repo": "liketrek/TREK",
+    "name": "TREK",
+    "category": "home",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "和旅伴在地圖上排路線並記錄分帳",
+    "summary": "TREK 是能讓旅伴一起編排行程的自架旅行規劃工具。大家可以同步在地圖上調整路線，把訂房資訊和共同支出放在同一趟旅行裡。手機版需要連到一台 TREK 伺服器。",
+    "icon": "https://raw.githubusercontent.com/liketrek/TREK/HEAD/client/fastlane/metadata/android/en-US/images/icon.png"
+  },
+  {
+    "repo": "teslamate-org/teslamate",
+    "name": "TeslaMate",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "回顧特斯拉的行車路線與電池狀況",
+    "summary": "TeslaMate 是替特斯拉車主記錄車輛資料的自架服務。可以從地圖回顧每趟行駛路線，再用圖表查看電池健康狀況。資料保存在自己的 PostgreSQL 資料庫裡。",
+    "icon": "https://raw.githubusercontent.com/teslamate-org/teslamate/HEAD/grafana/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/teslamate-org/teslamate/HEAD/website/static/screenshots/web_interface.png",
+      "https://raw.githubusercontent.com/teslamate-org/teslamate/HEAD/website/static/screenshots/battery-health.png"
+    ]
+  },
+  {
+    "repo": "evcc-io/evcc",
+    "name": "evcc",
+    "category": "home",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用家中多餘的太陽能替電動車充電",
+    "summary": "evcc 是管理家用電力和電動車充電的系統。接上相容的電表和充電設備後，系統會先扣除家中用電，再依剩餘的太陽能發電量調整充電功率。",
+    "icon": "https://raw.githubusercontent.com/evcc-io/evcc/HEAD/assets/public/meta/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/evcc-io/evcc/HEAD/assets/github/screenshot.webp"
+    ]
+  },
+  {
+    "repo": "GladysAssistant/Gladys",
+    "name": "Gladys Assistant",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在家中主機整合照明、暖氣和攝影機",
+    "summary": "Gladys Assistant 是可以裝在小型電腦、NAS 或 Raspberry Pi 上的智慧家庭系統。家裡的燈具、暖氣和攝影機可集中到同一個儀表板，支援本機控制的設備不必經由雲端操作。",
+    "icon": "https://raw.githubusercontent.com/GladysAssistant/Gladys/HEAD/front/src/assets/icons/favicon-96x96.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/GladysAssistant/Gladys/HEAD/.github/images/gladys-dashboard-en.webp"
+    ]
+  },
+  {
+    "repo": "Veirt/weathr",
+    "name": "weathr",
+    "category": "home",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機用文字動畫看當地天氣",
+    "summary": "weathr 是把即時天氣資料畫成文字動畫的終端機程式。它可以自動判斷所在地，依照當地時間切換日夜，遇到下雨、下雪或雷雨時也會換上相應的畫面。",
+    "icon": null
+  },
+  {
+    "repo": "Freika/dawarich",
+    "name": "Dawarich",
+    "category": "home",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "把歷年定位紀錄串成旅行時間軸",
+    "summary": "Dawarich 是能在自己伺服器保存位置歷程的工具。匯入 Google 地圖時間軸或 GPX 軌跡後，可以按旅程回顧走過的路線，統計造訪過的國家、城市和總里程。",
+    "icon": "https://raw.githubusercontent.com/Freika/dawarich/HEAD/public/icon-192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Freika/dawarich/HEAD/screenshots/timeline.png",
+      "https://raw.githubusercontent.com/Freika/dawarich/HEAD/screenshots/insights.png"
+    ]
   }
 ]

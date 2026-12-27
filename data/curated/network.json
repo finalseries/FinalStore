@@ -297,5 +297,230 @@
     "summary": "Organic Maps 是能在沒有網路時使用已下載圖資的 GPS 導航工具，地圖資料來自 OpenStreetMap。步行、騎車或開車都能使用，介面沒有廣告。",
     "license": "Apache-2.0",
     "icon": "https://raw.githubusercontent.com/organicmaps/organicmaps/HEAD/android/libs/branding/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "thedevs-network/kutt",
+    "name": "Kutt",
+    "category": "network",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "bitly"
+    ],
+    "tagline": "替短網址設定密碼和到期時間",
+    "summary": "Kutt 是能使用自訂網域的縮網址服務。分享有期限的活動資訊時，可以指定連結何時失效，之後再回來看點閱統計。",
+    "icon": "https://raw.githubusercontent.com/thedevs-network/kutt/HEAD/static/images/favicon-196x196.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/b74fab78-5e80-4f57-8425-f0cc73e9c68d",
+      "https://github.com/user-attachments/assets/a75d2430-8074-4ce4-93ec-d8bdfd75d917"
+    ]
+  },
+  {
+    "repo": "searxng/searxng",
+    "name": "SearXNG",
+    "category": "network",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "一次查詢多個搜尋引擎的結果",
+    "summary": "SearXNG 是將多個搜尋引擎的結果合併顯示的網路搜尋工具。可以直接選用公開站台，也能自己架設，決定要向哪些來源查詢。",
+    "icon": "https://raw.githubusercontent.com/searxng/searxng/HEAD/searx/static/themes/simple/img/favicon.png"
+  },
+  {
+    "repo": "gnmyt/MySpeed",
+    "name": "MySpeed",
+    "category": "network",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "定時測量家中網速並查看長期變化",
+    "summary": "MySpeed 是能排程執行的自架網路測速工具。選好測速服務和間隔後，就能從統計圖比較不同時段的網速與延遲，找出連線常變慢的時間。",
+    "icon": "https://raw.githubusercontent.com/gnmyt/MySpeed/HEAD/web/public/assets/img/logo.png"
+  },
+  {
+    "repo": "NginxProxyManager/nginx-proxy-manager",
+    "name": "Nginx Proxy Manager",
+    "category": "network",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "從網頁設定自架服務的網域和憑證",
+    "summary": "Nginx Proxy Manager 是以圖形介面管理反向代理的工具。家裡有幾個網站時，可以把各個網域指向對應的服務，並在同一個後台申請 Let's Encrypt 憑證。",
+    "icon": "https://raw.githubusercontent.com/NginxProxyManager/nginx-proxy-manager/HEAD/frontend/public/images/logo-256.png"
+  },
+  {
+    "repo": "louislam/uptime-kuma",
+    "name": "Uptime Kuma",
+    "category": "network",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "uptimerobot"
+    ],
+    "tagline": "網站連不上時接收通知並公布狀態",
+    "summary": "Uptime Kuma 是自行架設的網站可用性監測工具。除了接收服務中斷通知，還能為不同網站各建一個狀態頁，讓訪客自行查看連線情形。",
+    "icon": "https://raw.githubusercontent.com/louislam/uptime-kuma/HEAD/public/icon.png",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/1336778/212262296-e6205815-ad62-488c-83ec-a5b0d0689f7c.jpg"
+    ]
+  },
+  {
+    "repo": "jason5ng32/MyIP",
+    "name": "MyIP",
+    "category": "network",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "查詢對外 IP 並測試網路連線",
+    "summary": "MyIP 是可直接從網頁使用的網路檢測工具。它會向多個來源查詢目前的對外 IP，也能測量網速、查看不同網站能否連上。",
+    "icon": "https://raw.githubusercontent.com/jason5ng32/MyIP/HEAD/public/logos/logo.svg"
+  },
+  {
+    "repo": "AdguardTeam/AdGuardHome",
+    "name": "AdGuard Home",
+    "category": "network",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "adguard"
+    ],
+    "tagline": "替家裡多台裝置一起過濾廣告網域",
+    "summary": "AdGuard Home 是在家用網路裡過濾廣告和追蹤網域的 DNS 伺服器。把裝置的網域查詢交給它處理，連無法安裝瀏覽器擴充套件的智慧電視也能套用相同規則。",
+    "icon": "https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/HEAD/client_v2/public/assets/apple-touch-icon.png"
+  },
+  {
+    "repo": "m1k1o/neko",
+    "name": "Neko",
+    "category": "network",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "和朋友遠端共用同一個瀏覽器",
+    "summary": "Neko 是在 Docker 容器裡執行的遠端瀏覽器。參與者各自從網頁連進來，就能一起看影片或操作同一個網頁，適合線上示範。",
+    "icon": "https://raw.githubusercontent.com/m1k1o/neko/HEAD/client/public/apple-touch-icon.png"
+  },
+  {
+    "repo": "theopfr/somo",
+    "name": "somo",
+    "category": "network",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "列出電腦上各程式占用的連接埠",
+    "summary": "somo 是在 Linux 和 macOS 終端機查看網路連線的工具。表格會列出程式名稱、連接埠和連線狀態，可以依埠號篩選，也能按欄位排序。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/theopfr/somo/HEAD/images/somo-example.png",
+      "https://raw.githubusercontent.com/theopfr/somo/HEAD/images/somo-compact-example.png"
+    ]
+  },
+  {
+    "repo": "YOURLS/YOURLS",
+    "name": "YOURLS",
+    "category": "network",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "bitly"
+    ],
+    "tagline": "用自己的網域經營短網址服務",
+    "summary": "YOURLS 是以 PHP 架設的縮網址工具。短連結和點閱紀錄都留在自己的伺服器上，除了內建統計，也能安裝外掛擴充功能。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "GyulyVGC/sniffnet",
+    "name": "Sniffnet",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "即時查看電腦的網路流量和連線去向",
+    "summary": "Sniffnet 是用圖表呈現電腦網路流量的桌面工具。選定要觀察的網路介面後，可以看出流量何時增加，再依條件篩選連線，查看正在交換資料的網域。",
+    "icon": "https://raw.githubusercontent.com/GyulyVGC/sniffnet/HEAD/resources/logos/raw/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/GyulyVGC/sniffnet/HEAD/resources/repository/pages/overview.png",
+      "https://raw.githubusercontent.com/GyulyVGC/sniffnet/HEAD/resources/repository/pages/inspect.png",
+      "https://raw.githubusercontent.com/GyulyVGC/sniffnet/HEAD/resources/repository/pages/notifications.png"
+    ]
+  },
+  {
+    "repo": "TechnitiumSoftware/DnsServer",
+    "name": "Technitium DNS Server",
+    "category": "network",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用網頁管理家中網路的網域查詢",
+    "summary": "Technitium DNS Server 是可以自行架設的 DNS 伺服器。除了替家中裝置查詢網站位址，也能在網頁後台管理自己的網域紀錄，或套用廣告網域封鎖清單。",
+    "icon": null
+  },
+  {
+    "repo": "tanrax/maza-ad-blocking",
+    "name": "Maza",
+    "category": "network",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦上替不同瀏覽器封鎖廣告網域",
+    "summary": "Maza 是透過修改系統 hosts 檔來攔截廣告網域的命令列工具。設定會影響整台電腦，使用前宜先備份原檔。若要一併比對所有子網域，還需搭配本機 DNS 服務。",
+    "icon": null
+  },
+  {
+    "repo": "electerm/electerm",
+    "name": "electerm",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [
+      "termius",
+      "securecrt"
+    ],
+    "tagline": "在同一個介面連線主機和傳送檔案",
+    "summary": "electerm 是整合 SSH 終端機、檔案傳輸和遠端桌面的連線工具。管理不同主機時，可以把常用連線存成書籤，透過 WebDAV 等服務在裝置間同步。",
+    "icon": "https://raw.githubusercontent.com/electerm/electerm-resource/HEAD/build-res/linux/512x512.png"
+  },
+  {
+    "repo": "lollipopkit/ServerBox",
+    "name": "ServerBox",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "termius"
+    ],
+    "tagline": "從手機或電腦查看主機狀態並遠端登入",
+    "summary": "ServerBox 是把多台伺服器的狀態圖表和遠端連線放在一起的管理工具。看到某台主機的負載異常時，可以直接開啟 SSH 終端機檢查，也能透過跳板主機連線。",
+    "icon": "https://raw.githubusercontent.com/lollipopkit/ServerBox/HEAD/assets/app_icon.png"
   }
 ]

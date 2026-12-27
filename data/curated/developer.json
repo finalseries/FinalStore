@@ -365,5 +365,670 @@
       "https://user-images.githubusercontent.com/806104/162766170-60f3b95a-ca30-4015-a3e3-a605df78b98a.png"
     ],
     "icon": "https://raw.githubusercontent.com/codeeditapp/codeedit/HEAD/.github/CodeEdit-Icon-128%402x.png"
+  },
+  {
+    "repo": "stablyai/orca",
+    "name": "Orca",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "同時管理多個 AI 程式設計助理",
+    "summary": "Orca 是集中操作 Claude Code、Codex 等程式設計助理的桌面工具。可以在對話介面和終端機之間切換，離開座位後也能用配對的手機回覆助理的提問。",
+    "icon": "https://raw.githubusercontent.com/stablyai/orca/HEAD/mobile/assets/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/stablyai/orca/HEAD/docs/assets/readme-hero.jpg",
+      "https://raw.githubusercontent.com/stablyai/orca/HEAD/docs/assets/readme-features/bots.poster.jpg",
+      "https://raw.githubusercontent.com/stablyai/orca/HEAD/docs/assets/readme-features/chat-or-terminal.poster.jpg"
+    ]
+  },
+  {
+    "repo": "lutzroeder/netron",
+    "name": "Netron",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "打開模型檔，查看神經網路的結構",
+    "summary": "Netron 是把機器學習模型畫成節點圖的檢視器。用瀏覽器或桌面版打開 ONNX、TensorFlow Lite 等模型檔，就能沿著連線查看各層的輸入和輸出。",
+    "icon": "https://raw.githubusercontent.com/lutzroeder/netron/HEAD/publish/icon.png"
+  },
+  {
+    "repo": "thomiceli/opengist",
+    "name": "Opengist",
+    "category": "developer",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "分享程式碼片段並保留修改紀錄",
+    "summary": "Opengist 是以 Git 保存程式碼片段的自架網站。貼上內容後可選擇公開、限有連結的人瀏覽或設為私人，日後也能用 Git 下載和更新。",
+    "icon": "https://raw.githubusercontent.com/thomiceli/opengist/HEAD/docs/public/favicon.svg"
+  },
+  {
+    "repo": "anomalyco/opencode",
+    "name": "OpenCode",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機或桌面使用的 AI 程式設計助理",
+    "summary": "OpenCode 是能在終端機或桌面使用的 AI 程式設計助理。可以先用唯讀模式查閱專案、整理修改計畫，確認方向後再切換到能編輯檔案的模式。",
+    "icon": "https://raw.githubusercontent.com/anomalyco/opencode/HEAD/packages/desktop/apps/desktop/assets/icon-prod/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/anomalyco/opencode/HEAD/services/site/public/v1/docs/assets/lander/screenshot.png"
+    ]
+  },
+  {
+    "repo": "farion1231/cc-switch",
+    "name": "CC Switch",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "集中切換程式設計助理的模型服務",
+    "summary": "CC Switch 是管理 Claude Code、Codex 等工具設定的桌面程式。填好各家服務的連線資料後，就能從清單切換，也能選擇要把哪些擴充工具同步給不同助理。",
+    "icon": "https://raw.githubusercontent.com/farion1231/cc-switch/HEAD/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/farion1231/cc-switch/HEAD/assets/release-notes/v4.0.0/main-en.png",
+      "https://raw.githubusercontent.com/farion1231/cc-switch/HEAD/assets/release-notes/v4.0.0/agg-en.png",
+      "https://raw.githubusercontent.com/farion1231/cc-switch/HEAD/assets/release-notes/v4.0.0/session-en.png"
+    ]
+  },
+  {
+    "repo": "pingdotgg/t3code",
+    "name": "T3 Code",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "從手機接續電腦上的 AI 程式設計工作",
+    "summary": "T3 Code 是集中操作多種程式設計助理的應用程式。Claude Code 或 Codex 等助理在你的電腦上執行，離開桌面後仍可從手機查看同一段對話，確認是否進行下一步。",
+    "icon": "https://raw.githubusercontent.com/pingdotgg/t3code/HEAD/assets/prod/t3-black-web-icon-512x512.png"
+  },
+  {
+    "repo": "go-gitea/gitea",
+    "name": "Gitea",
+    "category": "developer",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "自架 Git 服務，和夥伴一起審查程式碼",
+    "summary": "Gitea 是可以自己架設的 Git 代管服務。從提出問題、把工作排進看板，到檢查別人送來的修改，都能留在同一個專案裡。",
+    "icon": "https://raw.githubusercontent.com/go-gitea/gitea/HEAD/public/assets/img/logo.png"
+  },
+  {
+    "repo": "halo-dev/halo",
+    "name": "Halo",
+    "category": "developer",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用佈景主題和外掛架設個人網站",
+    "summary": "Halo 是能自行架設的網站內容管理系統。寫部落格或整理知識庫時，可以從應用市集挑選版面，再用外掛擴充功能，部分主題和外掛需另付費。",
+    "icon": "https://raw.githubusercontent.com/halo-dev/halo/HEAD/ui/src/assets/logo.png"
+  },
+  {
+    "repo": "libredb/libredb-studio",
+    "name": "LibreDB Studio",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "navicat",
+      "datagrip"
+    ],
+    "tagline": "在瀏覽器查資料庫並把結果做成圖表",
+    "summary": "LibreDB Studio 是提供網頁介面的資料庫管理工具。把它架在資料庫所在的網路，就能用瀏覽器編寫查詢、篩選結果，還能把資料轉成樞紐分析表。三大桌面系統都能在本機啟動服務，Linux 另有桌面版。",
+    "icon": "https://raw.githubusercontent.com/libredb/libredb-studio/HEAD/desktop/src-tauri/icons/icon.png"
+  },
+  {
+    "repo": "drawdb-io/drawdb",
+    "name": "drawDB",
+    "category": "developer",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "畫出資料表關係並產生 SQL 指令",
+    "summary": "drawDB 是在瀏覽器操作的資料庫結構設計工具。可以從既有的 SQL 檔匯入資料表，調整欄位和關聯後再匯出建表指令，使用線上編輯器無須註冊。",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/drawdb-io/drawdb/HEAD/drawdb.png"
+    ]
+  },
+  {
+    "repo": "gogs/gogs",
+    "name": "Gogs",
+    "category": "developer",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用單一執行檔架設私人 Git 站台",
+    "summary": "Gogs 是能在個人主機上運作的 Git 代管軟體。專案提供多種系統和處理器架構的執行檔，也內建 SSH 伺服器，方便在小型電腦上架站。",
+    "icon": "https://raw.githubusercontent.com/gogs/gogs/HEAD/public/img/favicon.png"
+  },
+  {
+    "repo": "nushell/nushell",
+    "name": "Nushell",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在命令列像整理表格一樣篩選檔案",
+    "summary": "Nushell 是能將指令結果當作表格處理的命令列環境。列出資料夾內容後，可以直接依類型篩選、按檔案大小排序，省去拆解每一行文字的步驟。",
+    "icon": "https://raw.githubusercontent.com/nushell/nushell/HEAD/assets/icons/nushell-original.png"
+  },
+  {
+    "repo": "kovidgoyal/kitty",
+    "name": "kitty",
+    "category": "developer",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機分割視窗並直接檢視圖片",
+    "summary": "kitty 是利用顯示卡繪製畫面的終端機。除了用分頁和分割視窗安排工作，還能用隨附的圖片檢視工具，在指令輸出旁查看圖片。",
+    "icon": "https://raw.githubusercontent.com/kovidgoyal/kitty/HEAD/logo/kitty.png"
+  },
+  {
+    "repo": "t8y2/dbx",
+    "name": "DBX",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "navicat",
+      "datagrip"
+    ],
+    "tagline": "直接編輯資料表，儲存前預覽 SQL",
+    "summary": "DBX 是兼有桌面版和自架網頁版的資料庫用戶端。修改表格裡的值後，可先查看即將執行的 SQL 指令，也能把查詢結果複製成 Markdown 表格或匯出成試算表。",
+    "icon": "https://raw.githubusercontent.com/t8y2/dbx/HEAD/src-tauri/icons/icon.png"
+  },
+  {
+    "repo": "xtool-org/xtool",
+    "name": "xtool",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從 Swift 專案建置 iOS 程式",
+    "summary": "xtool 是把 Swift 套件專案建置成 iOS 應用程式的命令列工具。它能接著替程式簽署並安裝到裝置上，在 Windows 使用時需要透過 WSL。",
+    "icon": "https://raw.githubusercontent.com/xtool-org/xtool/HEAD/Linux/xtool.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/xtool-org/xtool/HEAD/Documentation/xtool.docc/Resources/Cover.png"
+    ]
+  },
+  {
+    "repo": "o2sh/onefetch",
+    "name": "Onefetch",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機查看 Git 專案的語言分布",
+    "summary": "Onefetch 是讀取本機 Git 儲存庫並整理專案統計的命令列工具。離線就能查看程式語言的使用比例，也能把文件和資料檔一起算進去。",
+    "icon": "https://raw.githubusercontent.com/o2sh/onefetch/HEAD/assets/onefetch.ico",
+    "screenshots": [
+      "https://raw.githubusercontent.com/o2sh/onefetch/HEAD/assets/screenshot-1.png",
+      "https://raw.githubusercontent.com/o2sh/onefetch/HEAD/assets/screenshot-2.png"
+    ]
+  },
+  {
+    "repo": "WeblateOrg/weblate",
+    "name": "Weblate",
+    "category": "developer",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "在網頁上協作翻譯軟體介面",
+    "summary": "Weblate 是能與版本控制系統同步的軟體翻譯平台。譯者可參考畫面截圖和共用詞彙表，再把譯文直接送回專案，省去來回傳送語言檔的步驟。",
+    "icon": "https://raw.githubusercontent.com/WeblateOrg/weblate/HEAD/weblate/static/logo-1024.png"
+  },
+  {
+    "repo": "sharkdp/bat",
+    "name": "bat",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機讀檔時標出語法和修改處",
+    "summary": "bat 是能在命令列顯示文字檔內容的檢視工具。閱讀原始碼時，不同語法會以顏色區分，行號旁的記號則指出哪些地方和 Git 暫存區不同。",
+    "icon": null
+  },
+  {
+    "repo": "psf/black",
+    "name": "Black",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "自動統一 Python 程式碼的排版",
+    "summary": "Black 是替 Python 程式碼排版的工具。團隊採用同一套格式後，審查修改時較少碰到純粹因空白和換行習慣不同而產生的差異。",
+    "icon": null
+  },
+  {
+    "repo": "carloscuesta/gitmoji-cli",
+    "name": "gitmoji-cli",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "替 Git 提交訊息挑選表情符號",
+    "summary": "gitmoji-cli 是在終端機撰寫 Git 提交訊息的互動工具。輸入關鍵字就能找出代表這次修改的圖示，也可以設成每次提交時自動詢問。",
+    "icon": null,
+    "screenshots": [
+      "https://user-images.githubusercontent.com/7629661/41189947-1de56124-6bd6-11e8-9567-e7f1a8e99500.png",
+      "https://user-images.githubusercontent.com/7629661/41189878-d24a3b78-6bd4-11e8-8d47-c8edf3b87e53.png"
+    ]
+  },
+  {
+    "repo": "sjjian/openhare",
+    "name": "openhare",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "alternativeTo": [
+      "navicat",
+      "datagrip"
+    ],
+    "tagline": "在桌面撰寫 SQL 並請 AI 解釋查詢",
+    "summary": "openhare 是支援多種資料庫的桌面 SQL 用戶端。讀不懂既有查詢時，可以請內建的 AI 助手說明用途。執行被標為高風險的指令前，程式會要求再次確認。",
+    "icon": "https://raw.githubusercontent.com/sjjian/openhare/HEAD/client/assets/icons/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/sjjian/openhare/HEAD/product.png"
+    ]
+  },
+  {
+    "repo": "dandavison/delta",
+    "name": "delta",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機並排比對 Git 修改前後的程式碼",
+    "summary": "delta 是替 Git 差異比對結果加上語法顏色的檢視器。可以把修改前後的內容排在左右兩欄，長行會自動折行，還能用按鍵跳到下一段變更。",
+    "icon": null,
+    "screenshots": [
+      "https://user-images.githubusercontent.com/52205/86275526-76792100-bba1-11ea-9e78-6be9baa80b29.png",
+      "https://user-images.githubusercontent.com/52205/87230973-412eb900-c381-11ea-8aec-cc200290bd1b.png"
+    ]
+  },
+  {
+    "repo": "alipay/SoloPi",
+    "name": "SoloPi",
+    "category": "developer",
+    "platforms": [
+      "macos",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "錄下 Android 手機操作並反覆測試",
+    "summary": "SoloPi 是在 Android 實機上錄製和重播操作步驟的測試工具。可以指定哪些文字或畫面必須出現，測完再從報告查看哪一步和預期不同。另有適用於 Apple 晶片 Mac 的桌面用戶端。",
+    "icon": "https://raw.githubusercontent.com/alipay/SoloPi/HEAD/solopi-app/assets/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/alipay/SoloPi/HEAD/readme-assets/solopi-harness/on-device-home.png",
+      "https://raw.githubusercontent.com/alipay/SoloPi/HEAD/readme-assets/solopi-harness/on-device-cases.png",
+      "https://raw.githubusercontent.com/alipay/SoloPi/HEAD/readme-assets/solopi-harness/on-device-performance.png"
+    ]
+  },
+  {
+    "repo": "AlDanial/cloc",
+    "name": "cloc",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "分開統計程式碼、註解和空白行數",
+    "summary": "cloc 是能依程式語言統計原始碼行數的命令列工具。除了計算一個資料夾有多少行程式，也可以比較兩個版本，分別看出程式碼和註解增減了多少。",
+    "icon": null
+  },
+  {
+    "repo": "coder/code-server",
+    "name": "code-server",
+    "category": "developer",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "vscode"
+    ],
+    "tagline": "用瀏覽器連到自己的 VS Code 開發環境",
+    "summary": "code-server 是把 VS Code 部署在遠端主機上的工具。專案和開發環境留在主機上，換一台電腦或改用平板時，從瀏覽器連回去就能接著編輯。",
+    "icon": "https://raw.githubusercontent.com/coder/code-server/HEAD/src/browser/media/pwa-icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/coder/code-server/HEAD/docs/assets/screenshot-1.png",
+      "https://raw.githubusercontent.com/coder/code-server/HEAD/docs/assets/screenshot-2.png"
+    ]
+  },
+  {
+    "repo": "Wisser/Jailer",
+    "name": "Jailer",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從資料庫匯出保留關聯的部分資料",
+    "summary": "Jailer 是從關聯式資料庫擷取一小部分資料的桌面工具。挑出幾筆訂單後，可以連同相關的顧客和商品資料一起匯出，方便準備能重現問題的測試資料。",
+    "icon": "https://raw.githubusercontent.com/Wisser/Jailer/HEAD/admin/jailer.png"
+  },
+  {
+    "repo": "antonmedv/fx",
+    "name": "fx",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機逐層查看和轉換 JSON",
+    "summary": "fx 是能以互動方式瀏覽 JSON 資料的命令列工具。收到一大份巢狀回應時，可以先展開感興趣的部分，再用 JavaScript 運算式取出需要的欄位。",
+    "icon": null
+  },
+  {
+    "repo": "coleifer/sqlite-web",
+    "name": "sqlite-web",
+    "category": "developer",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "從瀏覽器開啟和編輯 SQLite 資料庫",
+    "summary": "sqlite-web 是以 Python 啟動的 SQLite 網頁管理工具。指定電腦上的資料庫檔案後，就能在瀏覽器查看資料表、修改欄位，或匯入和匯出 CSV 檔。",
+    "icon": null
+  },
+  {
+    "repo": "orhun/git-cliff",
+    "name": "git-cliff",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從 Git 提交紀錄整理版本更新說明",
+    "summary": "git-cliff 是讀取 Git 歷程並產生更新日誌的工具。可以依提交訊息把新功能和錯誤修正分開列出，也能自訂辨識規則和發布時的排版。",
+    "icon": "https://raw.githubusercontent.com/orhun/git-cliff/HEAD/website/static/img/git-cliff.png"
+  },
+  {
+    "repo": "wagoodman/dive",
+    "name": "dive",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "逐層檢查 Docker 映像檔占用的空間",
+    "summary": "dive 是拆開容器映像檔、逐層查看內容的終端機工具。在左側選取其中一層，右側的檔案樹就會標出新增、修改和刪除的檔案，方便找出重複占用空間的地方。",
+    "icon": null
+  },
+  {
+    "repo": "givanz/Vvveb",
+    "name": "Vvveb",
+    "category": "developer",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "拖放元件設計網站和網路商店",
+    "summary": "Vvveb 是內建視覺化網頁編輯器的網站管理系統。除了拖放元件安排版面，還能在後台管理商品選項、折價券和訂閱，並為不同語言製作各自的頁面。",
+    "icon": null
+  },
+  {
+    "repo": "gitui-org/gitui",
+    "name": "GitUI",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機逐行挑選要提交的 Git 變更",
+    "summary": "GitUI 是用鍵盤操作的 Git 介面。當同一個檔案裡混著幾項修改時，可以只把選定的幾行放入暫存區，再分次提交。",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/gitui-org/gitui/HEAD/assets/light-theme.png"
+    ]
+  },
+  {
+    "repo": "azimuttapp/azimutt",
+    "name": "Azimutt",
+    "category": "developer",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "從大型資料庫挑出相關資料表畫關聯圖",
+    "summary": "Azimutt 是用來探索資料庫結構和內容的視覺化工具。可以從一張表開始，沿著外部索引鍵找出相關資料，只在圖上保留需要的欄位，再替它們加上說明。",
+    "icon": "https://raw.githubusercontent.com/azimuttapp/azimutt/HEAD/assets/azimutt-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/azimuttapp/azimutt/HEAD/assets/azimutt-screenshot.png"
+    ]
+  },
+  {
+    "repo": "sharkdp/hexyl",
+    "name": "hexyl",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用顏色區分檔案裡的各類位元組",
+    "summary": "hexyl 是在終端機用十六進位顯示檔案內容的檢視器。零值、空白和可列印字元各有不同顏色，方便從二進位檔案裡辨認文字片段。",
+    "icon": null
+  },
+  {
+    "repo": "massivemadness/Squircle-CE",
+    "name": "Squircle CE",
+    "category": "developer",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "quickedit"
+    ],
+    "tagline": "用手機編輯程式碼和管理 Git 分支",
+    "summary": "Squircle CE 是結合檔案管理和版本控制的 Android 程式碼編輯器。可以從手機開啟遠端檔案，也能在編輯器內切換 Git 分支、提交修改並推送到遠端。",
+    "icon": "https://raw.githubusercontent.com/massivemadness/Squircle-CE/HEAD/.github/images/svg/ic_launcher_web.svg"
+  },
+  {
+    "repo": "antonmedv/gitmal",
+    "name": "Gitmal",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把 Git 儲存庫轉成可瀏覽的靜態網站",
+    "summary": "Gitmal 是將 Git 專案輸出成靜態網頁的命令列工具。把產生的資料夾放到網站上，讀者就能查看檔案樹、帶有語法標示的原始碼和提交紀錄。",
+    "icon": "https://raw.githubusercontent.com/antonmedv/gitmal/HEAD/img/gitmal-color-logo.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/antonmedv/gitmal/HEAD/img/gitmal-screenshot-file-tree.webp",
+      "https://raw.githubusercontent.com/antonmedv/gitmal/HEAD/img/gitmal-screenshot-code-highlighting.webp"
+    ]
+  },
+  {
+    "repo": "liriliri/aya",
+    "name": "AYA",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從電腦查看 Android 畫面和執行紀錄",
+    "summary": "AYA 是替 Android 除錯工具 ADB 提供圖形介面的桌面程式。連上手機後，可以一邊看畫面，一邊檢查應用程式的執行紀錄、記憶體用量和畫面更新率。",
+    "icon": "https://raw.githubusercontent.com/liriliri/aya/HEAD/build/icon.png"
+  },
+  {
+    "repo": "abhimanyu003/sttr",
+    "name": "sttr",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從命令列批次轉換文字和命名格式",
+    "summary": "sttr 是能從檔案或鍵盤讀入文字的命令列轉換工具。要把一組欄位名稱改成駝峰式命名，或改用底線、連字號分隔單字時，可以直接指定想要的格式。",
+    "icon": "https://raw.githubusercontent.com/abhimanyu003/sttr/HEAD/media/logo.png"
+  },
+  {
+    "repo": "ghostty-org/ghostty",
+    "name": "Ghostty",
+    "category": "developer",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "採用系統原生介面的快速終端機",
+    "summary": "Ghostty 是分別採用 macOS 和 Linux 原生介面元件的終端機。可以把同一個專案的幾個工作並排顯示，再替分頁改名或上色，方便在專案間切換。",
+    "icon": "https://raw.githubusercontent.com/ghostty-org/ghostty/HEAD/images/gnome/512.png"
+  },
+  {
+    "repo": "qishibo/AnotherRedisDesktopManager",
+    "name": "Another Redis Desktop Manager",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用樹狀清單瀏覽和編輯 Redis 資料",
+    "summary": "Another Redis Desktop Manager 是管理 Redis 資料的桌面用戶端。可以從樹狀清單尋找特定的鍵，遇到以 JSON 儲存的內容時，能直接展開查看和編輯。",
+    "icon": "https://raw.githubusercontent.com/qishibo/AnotherRedisDesktopManager/HEAD/pack/electron/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/qishibo/img/HEAD/ardm/20260729160531924.png",
+      "https://raw.githubusercontent.com/qishibo/img/HEAD/ardm/20260729160542512.png"
+    ]
+  },
+  {
+    "repo": "Orange-OpenSource/hurl",
+    "name": "Hurl",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用純文字寫下連續的 API 測試步驟",
+    "summary": "Hurl 是從文字檔依序送出 HTTP 請求的命令列工具。例如可以先從回應取出新建項目的編號，再帶入下一次查詢，檢查傳回的內容是否符合預期。",
+    "icon": "https://raw.githubusercontent.com/Orange-OpenSource/hurl/HEAD/bin/windows/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Orange-OpenSource/hurl/HEAD/docs/assets/img/home-waterfall-light.png"
+    ]
+  },
+  {
+    "repo": "zealdocs/zeal",
+    "name": "Zeal",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "alternativeTo": [
+      "dash-docs"
+    ],
+    "tagline": "下載程式開發文件，離線搜尋用法",
+    "summary": "Zeal 是能離線查閱程式語言和框架文件的桌面工具。先下載需要的 Dash 格式文件集，查詢時就能選定一種語言，或同時在幾套文件裡找同一個名稱。",
+    "icon": "https://raw.githubusercontent.com/zealdocs/zeal/HEAD/assets/freedesktop/512-apps-zeal.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/zealdocs/media/main/screenshots/windows/readme-light.png"
+    ]
+  },
+  {
+    "repo": "Acode-Foundation/Acode",
+    "name": "Acode",
+    "category": "developer",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "quickedit"
+    ],
+    "tagline": "用手機寫網頁並立即預覽效果",
+    "summary": "Acode 是能在手機和平板上編輯程式碼的應用程式。修改網頁後，可以開啟瀏覽器預覽，用內建的 JavaScript 主控台查看訊息，或切到終端機執行指令。",
+    "icon": "https://raw.githubusercontent.com/Acode-Foundation/Acode/HEAD/res/logo_1.png"
   }
 ]

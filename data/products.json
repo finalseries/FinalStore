@@ -959,5 +959,225 @@
     "aliases": [
       "uTorrent"
     ]
+  },
+  {
+    "slug": "deepl",
+    "name": "DeepL",
+    "kind": "文字翻譯",
+    "aliases": [
+      "DeepL 翻譯"
+    ]
+  },
+  {
+    "slug": "docusign",
+    "name": "DocuSign",
+    "kind": "電子簽署",
+    "aliases": [
+      "Docusign eSignature"
+    ]
+  },
+  {
+    "slug": "visualping",
+    "name": "Visualping",
+    "kind": "網頁變動通知",
+    "aliases": []
+  },
+  {
+    "slug": "instapaper",
+    "name": "Instapaper",
+    "kind": "稍後閱讀",
+    "aliases": []
+  },
+  {
+    "slug": "typeform",
+    "name": "Typeform",
+    "kind": "線上問卷",
+    "aliases": []
+  },
+  {
+    "slug": "feedly",
+    "name": "Feedly",
+    "kind": "RSS 閱讀器",
+    "aliases": []
+  },
+  {
+    "slug": "otter-ai",
+    "name": "Otter.ai",
+    "kind": "會議轉錄",
+    "aliases": [
+      "Otter"
+    ]
+  },
+  {
+    "slug": "doodle",
+    "name": "Doodle",
+    "kind": "會議時間投票",
+    "aliases": []
+  },
+  {
+    "slug": "toggl-track",
+    "name": "Toggl Track",
+    "kind": "工時追蹤",
+    "aliases": [
+      "Toggl"
+    ]
+  },
+  {
+    "slug": "canny",
+    "name": "Canny",
+    "kind": "產品意見收集",
+    "aliases": []
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "kind": "AI 搜尋",
+    "aliases": [
+      "Perplexity AI"
+    ]
+  },
+  {
+    "slug": "calendly",
+    "name": "Calendly",
+    "kind": "線上預約",
+    "aliases": []
+  },
+  {
+    "slug": "linktree",
+    "name": "Linktree",
+    "kind": "個人連結頁",
+    "aliases": []
+  },
+  {
+    "slug": "mailchimp",
+    "name": "Mailchimp",
+    "kind": "電子報行銷",
+    "aliases": [
+      "MailChimp"
+    ]
+  },
+  {
+    "slug": "reddit",
+    "name": "Reddit",
+    "kind": "社群討論區",
+    "aliases": []
+  },
+  {
+    "slug": "disqus",
+    "name": "Disqus",
+    "kind": "網站留言系統",
+    "aliases": []
+  },
+  {
+    "slug": "instagram",
+    "name": "Instagram",
+    "kind": "照片社群",
+    "aliases": [
+      "IG"
+    ]
+  },
+  {
+    "slug": "google-analytics",
+    "name": "Google Analytics",
+    "kind": "網站流量分析",
+    "aliases": [
+      "GA4",
+      "Google 分析"
+    ]
+  },
+  {
+    "slug": "twitter",
+    "name": "X",
+    "kind": "短文社群",
+    "aliases": [
+      "Twitter",
+      "推特"
+    ]
+  },
+  {
+    "slug": "discord",
+    "name": "Discord",
+    "kind": "社群語音聊天",
+    "aliases": []
+  },
+  {
+    "slug": "quickbooks",
+    "name": "QuickBooks",
+    "kind": "中小企業會計",
+    "aliases": [
+      "Intuit QuickBooks"
+    ]
+  },
+  {
+    "slug": "salesforce",
+    "name": "Salesforce",
+    "kind": "客戶關係管理",
+    "aliases": [
+      "Sales Cloud"
+    ]
+  },
+  {
+    "slug": "eventbrite",
+    "name": "Eventbrite",
+    "kind": "活動報名與售票",
+    "aliases": []
+  },
+  {
+    "slug": "help-scout",
+    "name": "Help Scout",
+    "kind": "客服共用信箱",
+    "aliases": [
+      "HelpScout"
+    ]
+  },
+  {
+    "slug": "zendesk",
+    "name": "Zendesk",
+    "kind": "客服工單管理",
+    "aliases": []
+  },
+  {
+    "slug": "wetransfer",
+    "name": "WeTransfer",
+    "kind": "大檔案分享",
+    "aliases": []
+  },
+  {
+    "slug": "customer-io",
+    "name": "Customer.io",
+    "kind": "自動化行銷",
+    "aliases": [
+      "Customerio"
+    ]
+  },
+  {
+    "slug": "phone-link",
+    "name": "Microsoft Phone Link",
+    "kind": "手機與電腦連結",
+    "aliases": [
+      "手機連結",
+      "Your Phone",
+      "Phone Link"
+    ]
+  },
+  {
+    "slug": "bitly",
+    "name": "Bitly",
+    "kind": "短網址管理",
+    "aliases": []
+  },
+  {
+    "slug": "tuple",
+    "name": "Tuple",
+    "kind": "遠端結對程式設計",
+    "aliases": []
+  },
+  {
+    "slug": "dash-docs",
+    "name": "Dash",
+    "kind": "離線開發文件查詢",
+    "aliases": [
+      "Dash for macOS"
+    ]
   }
 ]

@@ -73,5 +73,19 @@
     "summary": "qBittorrent 是採用 Qt 介面的 BitTorrent 用戶端，能管理不同檔案的傳輸。專案會替發布的執行檔與原始碼封裝簽章。",
     "license": "GPL-2.0-or-later",
     "icon": "https://raw.githubusercontent.com/qbittorrent/qbittorrent/HEAD/dist/unix/menuicons/128x128/apps/qbittorrent.png"
+  },
+  {
+    "repo": "icloud-photos-downloader/icloud_photos_downloader",
+    "name": "iCloud Photos Downloader",
+    "category": "download",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把 iCloud 照片批次下載到本機",
+    "summary": "iCloud Photos Downloader 是從命令列下載 iCloud 相片圖庫的工具。可以在筆電或 NAS 上執行，將雲端照片整批存到自己的硬碟。",
+    "icon": null
   }
 ]

@@ -170,5 +170,126 @@
     "tagline": "在星系之間載客、做買賣和升級太空船",
     "summary": "Endless Sky 是能自由探索星系的太空遊戲。透過貿易和任務賺取報酬後，可以換船或改裝現有引擎和武器。",
     "icon": "https://raw.githubusercontent.com/endless-sky/endless-sky/HEAD/icons/icon_128x128.png"
+  },
+  {
+    "repo": "Droid-Deck/DroidDeck",
+    "name": "DroidDeck",
+    "category": "games",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機上使用 Steam 遊戲模式",
+    "summary": "DroidDeck 是把 Steam 遊戲模式和 Linux 桌面帶到 Android 的工具。安裝前要先核對手機的圖形處理器，主要支援特定 Adreno 機型，其他晶片的相容性仍在測試。",
+    "icon": "https://raw.githubusercontent.com/Droid-Deck/DroidDeck/HEAD/app/src/main/res/drawable-nodpi/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Droid-Deck/DroidDeck/HEAD/docs/releases/media/0.6.7/ubuntu-desktop-discover.jpg"
+    ]
+  },
+  {
+    "repo": "rommapp/romm",
+    "name": "RomM",
+    "category": "games",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "整理遊戲映像檔並同步不同裝置的存檔",
+    "summary": "RomM 是用來管理個人遊戲映像檔收藏的自架平台。掃描資料夾後可從多個來源補齊遊戲資訊，部分遊戲能直接在瀏覽器執行。換裝置時也能同步遊戲存檔和模擬器的即時存檔。",
+    "icon": "https://raw.githubusercontent.com/rommapp/romm/HEAD/frontend/public/favicon.svg"
+  },
+  {
+    "repo": "palemoky/fight-the-landlord",
+    "name": "鬥地主",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機連線打牌或和電腦對戰",
+    "summary": "鬥地主是用鍵盤在終端機裡玩的三人撲克牌遊戲。可以連線和其他玩家同桌，也能找電腦對手練習出牌。對局中途斷線還能重新連回牌桌。",
+    "icon": "https://raw.githubusercontent.com/palemoky/fight-the-landlord/HEAD/docs/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/palemoky/fight-the-landlord/HEAD/docs/lobby.png",
+      "https://raw.githubusercontent.com/palemoky/fight-the-landlord/HEAD/docs/in-game.png"
+    ]
+  },
+  {
+    "repo": "doublespeakgames/adarkroom",
+    "name": "A Dark Room",
+    "category": "games",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "在瀏覽器裡從生火展開文字冒險",
+    "summary": "A Dark Room 是以文字和少量按鈕推進的冒險遊戲。醒來時四周一片漆黑，眼前能做的事只有生火。網頁版提供繁體中文，可以邊讀敘述邊決定下一步行動。",
+    "homepage": "https://adarkroom.doublespeakgames.com/",
+    "icon": null
+  },
+  {
+    "repo": "louis-e/arnis",
+    "name": "Arnis",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把現實街區和地形做成方塊遊戲地圖",
+    "summary": "Arnis 是把真實地理資料轉成遊戲世界的地圖產生器。它會依照 OpenStreetMap 等來源重建街道、建築和地形，產出的世界可用於 Minecraft 或 Luanti 等遊戲。",
+    "icon": "https://raw.githubusercontent.com/louis-e/arnis/HEAD/assets/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/louis-e/arnis/HEAD/assets/git/gui.png"
+    ]
+  },
+  {
+    "repo": "PCSX2/pcsx2",
+    "name": "PCSX2",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦執行 PlayStation 2 遊戲",
+    "summary": "PCSX2 是在電腦上模擬 PlayStation 2 主機的軟體。使用前需要準備從自己持有的主機取得的 BIOS 檔案，遊戲也要另外自備。",
+    "icon": "https://raw.githubusercontent.com/PCSX2/pcsx2/HEAD/bin/resources/icons/AppIconLarge.png"
+  },
+  {
+    "repo": "yairm210/Unciv",
+    "name": "Unciv",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在回合制地圖上建立城市和發展文明",
+    "summary": "Unciv 是以《文明帝國 V》玩法為基礎的回合制策略遊戲。玩家要探索地圖、建立城市並安排科技研究。畫面以簡潔的圖示呈現，也能安裝模組改變玩法。",
+    "homepage": "https://yairm210.github.io/Unciv/",
+    "icon": "https://raw.githubusercontent.com/yairm210/Unciv/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/yairm210/Unciv/HEAD/extraImages/GithubPreviewImage.jpg"
+    ]
+  },
+  {
+    "repo": "lutris/lutris",
+    "name": "Lutris",
+    "category": "games",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Linux 集中啟動不同商店的遊戲",
+    "summary": "Lutris 是能整合 Steam、GOG 和 Humble Bundle 收藏的 Linux 遊戲管理員。它會把遊戲和所需的模擬器或相容工具放在同一個介面，讓玩家從一份清單啟動不同年代的遊戲。",
+    "icon": "https://raw.githubusercontent.com/lutris/lutris/HEAD/share/icons/hicolor/128x128/apps/net.lutris.Lutris.png"
   }
 ]

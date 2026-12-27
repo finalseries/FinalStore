@@ -245,5 +245,145 @@
     "tagline": "架設能共用專案指示和參考檔案的 AI 聊天室",
     "summary": "LibreChat 是可自行部署的 AI 對話介面，需連接模型服務。分享專案後成員能共用檔案與指示，個人對話則要另行分享。",
     "icon": "https://raw.githubusercontent.com/librechat-ai/librechat/HEAD/client/public/assets/icon-192x192.png"
+  },
+  {
+    "repo": "mudler/LocalAI",
+    "name": "LocalAI",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "lm-studio"
+    ],
+    "tagline": "在自己電腦上執行對話、繪圖和語音模型",
+    "summary": "LocalAI 是在個人電腦或伺服器上執行 AI 模型的工具。透過內建介面就能聊天或產生圖片，沒有獨立顯示卡也能執行部分模型。Windows 桌面版仍在測試。",
+    "icon": "https://raw.githubusercontent.com/mudler/LocalAI/HEAD/website/static/img/brand/android-chrome-512x512.png"
+  },
+  {
+    "repo": "openclaw/openclaw",
+    "name": "OpenClaw",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "從常用的通訊軟體交辦工作給 AI",
+    "summary": "OpenClaw 是在自己電腦上運作的 AI 助理。連上 Telegram 或 Discord 後，就能在聊天室交辦工作。若選用雲端模型，提問內容仍會傳給該服務商。",
+    "icon": "https://raw.githubusercontent.com/openclaw/openclaw/HEAD/apps/linux/src-tauri/icons/icon.png"
+  },
+  {
+    "repo": "Zackriya-Solutions/meetily",
+    "name": "Meetily",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "otter-ai"
+    ],
+    "tagline": "在電腦上錄下會議並整理成摘要",
+    "summary": "Meetily 是能把會議錄音轉成逐字稿和摘要的桌面助理。轉錄可在本機完成，摘要則能選用透過 Ollama 執行的模型，或交給雲端服務處理。",
+    "icon": "https://raw.githubusercontent.com/Zackriya-Solutions/meetily/HEAD/frontend/public/icon_128x128.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Zackriya-Solutions/meetily/HEAD/docs/home.png",
+      "https://raw.githubusercontent.com/Zackriya-Solutions/meetily/HEAD/docs/summary.png"
+    ]
+  },
+  {
+    "repo": "khoj-ai/khoj",
+    "name": "Khoj",
+    "category": "ai",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓 AI 同時查找私人文件和網頁資料",
+    "summary": "Khoj 是可自行架設的個人資料查詢助理。把筆記、PDF 和 Word 文件加入索引後，提問時就能一併搜尋網路資料。使用前要接上本機模型或雲端模型服務。",
+    "icon": "https://raw.githubusercontent.com/khoj-ai/khoj/HEAD/src/interface/web/public/assets/icons/khoj_lantern_512x512.png"
+  },
+  {
+    "repo": "ItzCrazyKns/Vane",
+    "name": "Vane",
+    "category": "ai",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "perplexity"
+    ],
+    "tagline": "搜尋網頁或論文，整理附有出處的回答",
+    "summary": "Vane 是需要自行架設的 AI 搜尋工具。提問時能把範圍限定在學術論文、討論區或指定網站，再沿著回答中的引用連結核對原文。",
+    "icon": "https://raw.githubusercontent.com/ItzCrazyKns/Vane/HEAD/public/icon.png"
+  },
+  {
+    "repo": "ChatGPTNextWeb/NextChat",
+    "name": "NextChat",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "chatgpt"
+    ],
+    "tagline": "用同一個介面和不同 AI 模型聊天",
+    "summary": "NextChat 是能切換多家模型服務的聊天軟體。可以把翻譯或校稿時常用的指示做成範本，下次開新對話時直接套用。自行架設時需設定模型服務的 API 金鑰。",
+    "icon": "https://raw.githubusercontent.com/ChatGPTNextWeb/NextChat/HEAD/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ChatGPTNextWeb/NextChat/HEAD/docs/images/settings.png",
+      "https://raw.githubusercontent.com/ChatGPTNextWeb/NextChat/HEAD/docs/images/more.png",
+      "https://raw.githubusercontent.com/ChatGPTNextWeb/NextChat/HEAD/docs/images/cover.png"
+    ]
+  },
+  {
+    "repo": "debpalash/VoiceStudio",
+    "name": "VoiceStudio",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "在本機把文字製成旁白或把錄音轉成文字",
+    "summary": "VoiceStudio 是結合語音合成和錄音轉寫的製作工具。下載需要的模型後，可在裝置上離線處理語音，製作有聲書時還能把多段文字排入佇列依序朗讀。",
+    "icon": "https://raw.githubusercontent.com/debpalash/VoiceStudio/HEAD/electron/build/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/debpalash/VoiceStudio/HEAD/docs/media/electron/voice-cloning.webp",
+      "https://raw.githubusercontent.com/debpalash/VoiceStudio/HEAD/docs/media/electron/dubbing.webp"
+    ]
+  },
+  {
+    "repo": "moeru-ai/airi",
+    "name": "AIRI",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "和能開口回話的桌面虛擬角色聊天",
+    "summary": "AIRI 是能用語音交談的虛擬夥伴軟體。可以載入 Live2D 或 VRM 角色，選擇對話模型和語音合成服務，讓角色用指定的聲音回話。",
+    "icon": "https://raw.githubusercontent.com/moeru-ai/airi/HEAD/packages/stage-ui/public/favicon.svg"
   }
 ]

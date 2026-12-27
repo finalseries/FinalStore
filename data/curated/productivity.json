@@ -583,5 +583,473 @@
     "tagline": "擷取畫面後加註解，還能重新安排游標位置",
     "summary": "ksnip 是跨平台截圖工具，能在擷取的畫面上加上標示。滑鼠游標可作為獨立註記移動或移除，方便製作操作示意圖。",
     "icon": "https://raw.githubusercontent.com/ksnip/ksnip/HEAD/icons/ksnip.svg"
+  },
+  {
+    "repo": "LibreTranslate/LibreTranslate",
+    "name": "LibreTranslate",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "deepl"
+    ],
+    "tagline": "架設能離線翻譯文字的網頁",
+    "summary": "LibreTranslate 是可以自己架設的網頁翻譯工具。裝好需要的翻譯模型後，即使中斷對外網路也能翻譯，適合處理想留在內部的文字。",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://github.com/user-attachments/assets/457696b5-dbff-40ab-a18e-7bfb152c5121"
+    ]
+  },
+  {
+    "repo": "suitenumerique/docs",
+    "name": "La Suite Docs",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-docs"
+    ],
+    "tagline": "和同事即時共寫文件與會議紀錄",
+    "summary": "La Suite Docs 是可自行架設的多人文件編輯器。開會時能一起補上決議、留言討論，也可以用 Markdown 輸入內容，會後再匯出成 Word 文件。",
+    "icon": "https://raw.githubusercontent.com/suitenumerique/docs/HEAD/src/frontend/apps/impress/public/assets/icon-docs.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/suitenumerique/docs/HEAD/documentation/assets/transcripts.png"
+    ]
+  },
+  {
+    "repo": "sissbruecker/linkding",
+    "name": "linkding",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "raindrop"
+    ],
+    "tagline": "用標籤整理書籤，替網頁加上筆記",
+    "summary": "linkding 是架在自己伺服器上的書籤管理工具。收藏網址時會自動帶入標題和摘要，還能加上 Markdown 筆記，記下日後要回來看的原因。",
+    "icon": "https://raw.githubusercontent.com/sissbruecker/linkding/HEAD/bookmarks/static/logo-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/sissbruecker/linkding/HEAD/docs/public/linkding-screenshot.png"
+    ]
+  },
+  {
+    "repo": "dgtlmoon/changedetection.io",
+    "name": "changedetection.io",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "visualping"
+    ],
+    "tagline": "追蹤網頁上的價格或文字變動",
+    "summary": "changedetection.io 是定期比對網頁內容並發出通知的工具。追蹤商品時可以只選價格或庫存欄位，其他位置換了廣告就不會跟著跳出提醒。",
+    "icon": "https://raw.githubusercontent.com/dgtlmoon/changedetection.io/HEAD/changedetectionio/static/favicons/android-chrome-256x256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/dgtlmoon/changedetection.io/HEAD/docs/restock-overview.png",
+      "https://raw.githubusercontent.com/dgtlmoon/changedetection.io/HEAD/docs/screenshot-diff.png",
+      "https://raw.githubusercontent.com/dgtlmoon/changedetection.io/HEAD/docs/price-tracking.jpeg"
+    ]
+  },
+  {
+    "repo": "wallabag/wallabag",
+    "name": "wallabag",
+    "category": "productivity",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "instapaper"
+    ],
+    "tagline": "先存下網頁，稍後在手機閱讀內文",
+    "summary": "wallabag 是把網頁存起來稍後閱讀的服務。它會抽出文章正文，讓你換到手機接著讀時少受彈出視窗干擾。可以自行安裝伺服器，也有官方代管方案。",
+    "icon": "https://raw.githubusercontent.com/wallabag/wallabag/HEAD/web/img/appicon/apple-touch-icon-144.png"
+  },
+  {
+    "repo": "heyform/heyform",
+    "name": "HeyForm",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "typeform"
+    ],
+    "tagline": "製作會依照答案跳題的線上問卷",
+    "summary": "HeyForm 是以一問一答方式呈現的表單製作工具。設好條件後，就能按前一題的答案決定接著問什麼，也能讓填答者從圖片中選擇或上傳檔案。",
+    "icon": "https://raw.githubusercontent.com/heyform/heyform/HEAD/packages/webapp/public/static/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/heyform/heyform/HEAD/assets/images/screenshot.png"
+    ]
+  },
+  {
+    "repo": "linkwarden/linkwarden",
+    "name": "Linkwarden",
+    "category": "productivity",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "raindrop"
+    ],
+    "tagline": "和夥伴收藏連結並留存網頁副本",
+    "summary": "Linkwarden 是可以多人共用的網頁收藏庫。加入連結時能一併保存截圖和 PDF，即使原文下架，也有當時的頁面可供查證。",
+    "icon": "https://raw.githubusercontent.com/linkwarden/linkwarden/HEAD/apps/web/public/android-chrome-512x512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/linkwarden/linkwarden/HEAD/assets/linkwarden-hero.png",
+      "https://raw.githubusercontent.com/linkwarden/linkwarden/HEAD/assets/mobile_apps.png"
+    ]
+  },
+  {
+    "repo": "colanode/colanode",
+    "name": "Colanode",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "notion"
+    ],
+    "tagline": "在同一個工作區聊天、寫文件和排看板",
+    "summary": "Colanode 是結合即時通訊、文件和資料表的協作軟體。編輯結果會先寫進本機，斷線時仍能繼續整理資料，連線恢復後再與伺服器同步。",
+    "icon": "https://raw.githubusercontent.com/colanode/colanode/HEAD/assets/images/colanode-logo.png"
+  },
+  {
+    "repo": "FreshRSS/FreshRSS",
+    "name": "FreshRSS",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "feedly"
+    ],
+    "tagline": "架設自己的 RSS 閱讀器",
+    "summary": "FreshRSS 是可讓多個帳號分別管理訂閱的 RSS 閱讀器。除了在網頁上替文章加標籤，也能用相容的手機閱讀器連回自己的伺服器。",
+    "icon": "https://raw.githubusercontent.com/FreshRSS/FreshRSS/HEAD/p/themes/icons/favicon-256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/FreshRSS/FreshRSS/HEAD/docs/img/FreshRSS-screenshot.png"
+    ]
+  },
+  {
+    "repo": "languagetool-org/languagetool",
+    "name": "LanguageTool",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "grammarly"
+    ],
+    "tagline": "檢查多種語言的拼字與文法錯誤",
+    "summary": "LanguageTool 是能校對英文、德文、法文等多種語言的寫作工具。除了拼錯的字，也會標出部分用字和文法問題。可在官網貼上文字檢查，或自行架設校對服務。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "fastrepl/anarlog",
+    "name": "anarlog",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "otter-ai"
+    ],
+    "tagline": "從電腦音訊整理會議逐字稿和筆記",
+    "summary": "anarlog 是能在電腦上轉錄會議內容的記事工具。它直接擷取裝置音訊，無須邀請錄音機器人加入會議。筆記存在本機，即時轉錄則有機型限制。",
+    "icon": "https://raw.githubusercontent.com/fastrepl/anarlog/HEAD/apps/web/public/icon-512x512.png"
+  },
+  {
+    "repo": "miniflux/v2",
+    "name": "Miniflux",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "feedly"
+    ],
+    "tagline": "介面精簡、會移除追蹤參數的 RSS 閱讀器",
+    "summary": "Miniflux 是支援 RSS、Atom 和 JSON Feed 的網頁閱讀器。開啟文章時會清除網址中的追蹤參數，碰到只提供摘要的網站，還能嘗試抓取全文。自行架設需準備 PostgreSQL 資料庫。",
+    "icon": "https://raw.githubusercontent.com/miniflux/v2/HEAD/internal/ui/static/bin/icon-120.png"
+  },
+  {
+    "repo": "RSS-Bridge/rss-bridge",
+    "name": "RSS-Bridge",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "替沒有訂閱功能的網站產生 RSS",
+    "summary": "RSS-Bridge 是把網頁更新轉成訂閱來源的工具。從清單選擇支援的網站，填好要追蹤的內容，再把產生的網址貼進平常用的閱讀器。",
+    "icon": "https://raw.githubusercontent.com/RSS-Bridge/rss-bridge/HEAD/static/favicon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/RSS-Bridge/rss-bridge/HEAD/static/screenshot-1.png",
+      "https://raw.githubusercontent.com/RSS-Bridge/rss-bridge/HEAD/static/screenshot-4.png"
+    ]
+  },
+  {
+    "repo": "go-vikunja/vikunja",
+    "name": "Vikunja",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "todoist",
+      "ticktick"
+    ],
+    "tagline": "用清單、看板和甘特圖安排待辦事項",
+    "summary": "Vikunja 是可供個人和團隊共用的任務管理工具。平日照清單逐項處理，安排長期計畫時可把同一批任務切換成甘特圖，查看各項工作的時間安排。",
+    "icon": "https://raw.githubusercontent.com/go-vikunja/vikunja/HEAD/desktop/icon.png"
+  },
+  {
+    "repo": "lukevella/rallly",
+    "name": "Rallly",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "doodle"
+    ],
+    "tagline": "讓大家投票選出方便碰面的時間",
+    "summary": "Rallly 是用投票敲定聚會或會議時間的排程工具。主辦人列出幾個可選時段並分享連結，受邀者不必註冊就能勾出有空的時間。",
+    "icon": "https://raw.githubusercontent.com/lukevella/rallly/HEAD/assets/images/app-icon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lukevella/rallly/HEAD/assets/images/screenshot.png"
+    ]
+  },
+  {
+    "repo": "daya0576/beaverhabits",
+    "name": "Beaver Habit Tracker",
+    "category": "productivity",
+    "platforms": [
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "streaks"
+    ],
+    "tagline": "記下每天做過的事，回顧習慣變化",
+    "summary": "Beaver Habit Tracker 是讓你記下哪些日子做過某件事的習慣追蹤工具。開始記錄前不用先訂每週次數，iPhone 和 iPad 版也能離線使用。",
+    "icon": "https://raw.githubusercontent.com/daya0576/beaverhabits/HEAD/statics/images/apple-touch-icon.png"
+  },
+  {
+    "repo": "huginn/huginn",
+    "name": "Huginn",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓網站上的新消息自動觸發後續動作",
+    "summary": "Huginn 是能自行架設的網路自動化工具。可以把讀取資料、篩選和寄信串在一起，例如從幾個網站的 RSS 訂閱裡挑出特定主題，每天早上彙整成一封信。",
+    "icon": "https://raw.githubusercontent.com/huginn/huginn/HEAD/public/apple-touch-icon-180x180.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/huginn/huginn/HEAD/doc/imgs/your-agents.png",
+      "https://raw.githubusercontent.com/huginn/huginn/HEAD/doc/imgs/diagram.png"
+    ]
+  },
+  {
+    "repo": "Molunerfinn/PicGo",
+    "name": "PicGo",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "上傳圖片並自動複製可貼進文章的連結",
+    "summary": "PicGo 是替寫作者上傳圖片的桌面工具。把截圖貼進上傳視窗，傳送完畢後，剪貼簿裡就會換成圖片網址或可直接貼進文章的 Markdown 語法。",
+    "icon": "https://raw.githubusercontent.com/Molunerfinn/PicGo/HEAD/public/squareLogo.png"
+  },
+  {
+    "repo": "glanceapp/glance",
+    "name": "Glance",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "把訂閱文章、天氣與頻道更新排成首頁",
+    "summary": "Glance 是可以自行架設的個人資訊首頁。用設定檔安排各區塊的位置，就能並排查看天氣預報、RSS 文章和 YouTube 頻道新影片。",
+    "icon": "https://raw.githubusercontent.com/glanceapp/glance/HEAD/internal/glance/static/app-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/glanceapp/glance/HEAD/docs/images/readme-main-image.png",
+      "https://raw.githubusercontent.com/glanceapp/glance/HEAD/docs/images/mobile-preview.png"
+    ]
+  },
+  {
+    "repo": "jarun/buku",
+    "name": "buku",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用命令列搜尋和整理不同瀏覽器的書籤",
+    "summary": "buku 是在終端機裡操作的書籤管理程式。可以匯入瀏覽器收藏的網址，再用關鍵字和標籤找回需要的頁面。偏好用滑鼠操作時，還能另外啟動網頁介面。",
+    "icon": null
+  },
+  {
+    "repo": "cjpais/Handy",
+    "name": "Handy",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "按下快捷鍵，直接用說話的方式輸入文字",
+    "summary": "Handy 是可以離線使用的桌面語音輸入工具。游標停在郵件或聊天視窗的輸入欄時，按快捷鍵說話，辨識好的文字就會填到原處。",
+    "icon": "https://raw.githubusercontent.com/cjpais/Handy/HEAD/src-tauri/icons/icon.png"
+  },
+  {
+    "repo": "0x2E/fusion",
+    "name": "Fusion",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "feedly"
+    ],
+    "tagline": "輕巧的自架 RSS 閱讀器",
+    "summary": "Fusion 是可自行架設的 RSS 閱讀器。可以用全文搜尋找舊文章，或設規則過濾不想看的標題。即使日後刪掉訂閱來源，加過書籤的文章仍會保留。",
+    "icon": "https://raw.githubusercontent.com/0x2E/fusion/HEAD/frontend/public/icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/0x2E/fusion/HEAD/assets/article_list_light.png",
+      "https://raw.githubusercontent.com/0x2E/fusion/HEAD/assets/article_detail_light.png"
+    ]
+  },
+  {
+    "repo": "go-shiori/shiori",
+    "name": "Shiori",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "instapaper"
+    ],
+    "tagline": "收藏網址時一併保存可離線閱讀的文章",
+    "summary": "Shiori 是兼有命令列和網頁介面的書籤工具。遇到能擷取內文的網站，它會嘗試留下離線副本，之後可選擇閱讀純內文或查看封存的頁面。",
+    "icon": "https://raw.githubusercontent.com/go-shiori/shiori/HEAD/docs/assets/logos/shiori-logo-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/go-shiori/shiori/HEAD/docs/assets/screenshots/cover.png",
+      "https://raw.githubusercontent.com/go-shiori/shiori/HEAD/docs/assets/screenshots/comparison.png"
+    ]
+  },
+  {
+    "repo": "denho/faved",
+    "name": "Faved",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "raindrop"
+    ],
+    "tagline": "用多層標籤整理從瀏覽器匯入的書籤",
+    "summary": "Faved 是為大量書籤設計的自架收藏工具。匯入時會把原先的資料夾階層轉成巢狀標籤，查找上層主題時也能一併列出子標籤的連結。",
+    "icon": "https://raw.githubusercontent.com/denho/faved/HEAD/frontend/public/favicons/icon-192x192.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/24b08a59-61dd-48a4-a954-d58375fb3c57"
+    ]
+  },
+  {
+    "repo": "mulaRahul/keyviz",
+    "name": "Keyviz",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在教學畫面上顯示按鍵和滑鼠動作",
+    "summary": "Keyviz 是示範電腦操作時用來顯示按鍵的工具。除了快捷鍵，滑鼠點擊和滾輪動作也能顯示在游標旁。Linux 版要自行編譯，適用於 X11 桌面。",
+    "icon": "https://raw.githubusercontent.com/mulaRahul/keyviz/HEAD/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mulaRahul/keyviz/HEAD/previews/settings.png"
+    ]
+  },
+  {
+    "repo": "LinkStackOrg/LinkStack",
+    "name": "LinkStack",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "linktree"
+    ],
+    "tagline": "把作品集和社群帳號放在同一個連結頁",
+    "summary": "LinkStack 是製作個人連結頁的網站工具。選好佈景主題，再把作品集、商店和社群帳號排成按鈕，就能用一個網址分享所有入口。",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/LinkStackOrg/stargazer/main/preview.png",
+      "https://raw.githubusercontent.com/LinkStackOrg/Magic-Kingdom/main/preview.png"
+    ]
+  },
+  {
+    "repo": "asciimoo/nogon",
+    "name": "Nogon",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用內文搜尋讀過的網頁和本機檔案",
+    "summary": "Nogon 是能替瀏覽過的網頁和個人檔案建立全文索引的搜尋工具。裝上瀏覽器擴充套件後，網頁內容會送到你指定的 Nogon 伺服器，日後只記得文中一句話也能搜尋。",
+    "icon": "https://raw.githubusercontent.com/asciimoo/nogon/HEAD/webui/app/static/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/asciimoo/nogon/HEAD/webui/website/src/lib/assets/screenshot.png"
+    ]
   }
 ]

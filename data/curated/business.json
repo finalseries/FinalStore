@@ -242,5 +242,559 @@
     "tagline": "把資料庫查詢結果做成團隊共用的互動圖表",
     "summary": "Apache Superset 是能探索資料並將多張圖表組成互動儀表板的網頁版商業分析工具。部署服務後還需連接要分析的資料來源。",
     "icon": "https://raw.githubusercontent.com/apache/superset/HEAD/superset-frontend/src/assets/images/favicon.png"
+  },
+  {
+    "repo": "docusealco/docuseal",
+    "name": "DocuSeal",
+    "category": "business",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "docusign"
+    ],
+    "tagline": "在 PDF 放上欄位，請多人填寫簽名",
+    "summary": "DocuSeal 是製作線上簽署表單的工具。把簽名、日期或勾選框放到 PDF 的指定位置，再把欄位分給不同的人，對方用手機就能填完送出。",
+    "icon": "https://raw.githubusercontent.com/docusealco/docuseal/HEAD/public/apple-touch-icon.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/8344a341-96cf-4df3-aaae-5458a21a65b3"
+    ]
+  },
+  {
+    "repo": "kanbn/kan",
+    "name": "Kan",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "trello"
+    ],
+    "tagline": "可匯入 Trello 資料的團隊看板",
+    "summary": "Kan 是讓團隊用卡片安排工作的專案看板。可以匯入既有的 Trello 看板，沿用熟悉的分類方式，再從活動紀錄查閱每張卡片改過什麼。",
+    "icon": "https://raw.githubusercontent.com/kanbn/kan/HEAD/apps/web/public/icon-512.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/8490104a-cd5d-49de-afc2-152fd8a93119"
+    ]
+  },
+  {
+    "repo": "opf/openproject",
+    "name": "OpenProject",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "jira"
+    ],
+    "tagline": "用甘特圖安排專案日程與分工",
+    "summary": "OpenProject 是可自行架設的專案管理系統。規劃時能用甘特圖安排工期，執行時再用看板追蹤工作與程式錯誤。官方另提供付費的雲端服務。",
+    "icon": "https://raw.githubusercontent.com/opf/openproject/HEAD/app/assets/images/apple-touch-icon-120x120.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/opf/openproject/HEAD/GitHub-tab-new.png"
+    ]
+  },
+  {
+    "repo": "Leantime/leantime",
+    "name": "Leantime",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "trello"
+    ],
+    "tagline": "把專案目標、工作進度和工時放在一起",
+    "summary": "Leantime 是從規劃目標到記錄工時都能用的專案管理工具。同一批工作可用看板或行事曆檢視，也能把討論後的決定寫進專案維基。",
+    "icon": "https://raw.githubusercontent.com/Leantime/leantime/HEAD/public/assets/images/icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Leantime/leantime/HEAD/public/assets/images/Screenshots/mywork-v3.5.png",
+      "https://raw.githubusercontent.com/Leantime/leantime/HEAD/public/assets/images/Screenshots/timeline.png",
+      "https://raw.githubusercontent.com/Leantime/leantime/HEAD/public/assets/images/Screenshots/calendar.png"
+    ]
+  },
+  {
+    "repo": "kimai/kimai",
+    "name": "Kimai",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "toggl-track"
+    ],
+    "tagline": "依客戶和專案記錄工時並製作請款單",
+    "summary": "Kimai 是適合接案者和團隊的工時計算工具。可以切換計時器記錄不同案子的工作時間，結算時再依工時製作請款單或匯出明細。",
+    "icon": "https://raw.githubusercontent.com/kimai/kimai/HEAD/public/apple-touch-icon.png"
+  },
+  {
+    "repo": "usekaneo/kaneo",
+    "name": "Kaneo",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "trello"
+    ],
+    "tagline": "用看板管理團隊專案和子任務",
+    "summary": "Kaneo 是適合小組協作的專案管理工具。每項工作可拆成子任務，註明要先等哪件事完成，還能依程式碼儲存庫的活動自動移動卡片。",
+    "icon": "https://raw.githubusercontent.com/usekaneo/kaneo/HEAD/apps/web/public/web-app-manifest-512x512.png"
+  },
+  {
+    "repo": "solidtime-io/solidtime",
+    "name": "solidtime",
+    "category": "business",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "toggl-track"
+    ],
+    "tagline": "按客戶、專案和成員分別計算工時費用",
+    "summary": "solidtime 是給接案者和工作室使用的工時管理軟體。同一個案子裡，不同成員可以有不同費率，原本在 Toggl 或 Clockify 記的工時也能匯入。",
+    "icon": "https://raw.githubusercontent.com/solidtime-io/solidtime/HEAD/public/favicons/android-chrome-512x512.png"
+  },
+  {
+    "repo": "documenso/documenso",
+    "name": "Documenso",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "docusign"
+    ],
+    "tagline": "寄出待簽文件並追蹤簽署進度",
+    "summary": "Documenso 是線上文件簽署工具。上傳合約後可指定收件人與簽名位置，再寄出邀請，從文件頁面查看還有哪些合約尚未簽完。",
+    "icon": "https://raw.githubusercontent.com/documenso/documenso/HEAD/apps/docs/public/apple-touch-icon.png"
+  },
+  {
+    "repo": "getfider/fider",
+    "name": "Fider",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "canny"
+    ],
+    "tagline": "收集功能建議，讓使用者投票",
+    "summary": "Fider 是收集產品意見的網站工具。使用者能提出新需求，也能替已有的建議投票，讓開發團隊知道哪些改動受到最多人關注。",
+    "icon": "https://raw.githubusercontent.com/getfider/fider/HEAD/etc/logo-small.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/getfider/fider/HEAD/etc/fidergithub.png"
+    ]
+  },
+  {
+    "repo": "alextselegidis/easyappointments",
+    "name": "Easy!Appointments",
+    "category": "business",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "calendly"
+    ],
+    "tagline": "依服務項目和人員班表開放線上預約",
+    "summary": "Easy!Appointments 是能與既有網站整合的自架預約系統。店家可以替不同服務人員安排工作時段，預約後用電子郵件通知顧客，並與 Google 日曆同步。",
+    "icon": "https://raw.githubusercontent.com/alextselegidis/easyappointments/HEAD/assets/img/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/alextselegidis/easyappointments/HEAD/screenshot.png"
+    ]
+  },
+  {
+    "repo": "getredash/redash",
+    "name": "Redash",
+    "category": "business",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "tableau",
+      "power-bi"
+    ],
+    "tagline": "將查詢結果做成圖表並設定通知",
+    "summary": "Redash 是讓團隊從瀏覽器查詢資料和製作圖表的分析工具。熟悉 SQL 的人寫好查詢後，可以把結果做成儀表板分享給同事，也可設定數值達到指定條件時發出通知。",
+    "homepage": "https://redash.io/",
+    "icon": "https://raw.githubusercontent.com/getredash/redash/HEAD/client/app/assets/images/favicon-96x96.png"
+  },
+  {
+    "repo": "mayswind/ezbookkeeping",
+    "name": "ezBookkeeping",
+    "category": "business",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "quicken"
+    ],
+    "tagline": "匯入收支明細並自訂圖表分析花費",
+    "summary": "ezBookkeeping 是可自行架設的個人記帳工具。除了逐筆記錄日常開銷，也能匯入其他來源的帳目，再按條件找出交易。想比較不同時期的花費時，可以自行選擇圖表要呈現的項目。",
+    "icon": "https://raw.githubusercontent.com/mayswind/ezbookkeeping/HEAD/public/img/ezbookkeeping-192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/wiki/mayswind/ezbookkeeping/img/desktop/en.png",
+      "https://raw.githubusercontent.com/wiki/mayswind/ezbookkeeping/img/mobile/en.png"
+    ]
+  },
+  {
+    "repo": "plausible/analytics",
+    "name": "Plausible Analytics",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-analytics"
+    ],
+    "tagline": "不用 Cookie 也能統計網站流量",
+    "summary": "Plausible Analytics 是把網站流量集中在單一儀表板的分析工具。站長可以查看訪客從哪裡來、哪些頁面最常被閱讀，統計時不使用 Cookie。社群版可自架，另有官方代管服務。",
+    "icon": "https://raw.githubusercontent.com/plausible/docs/HEAD/static/img/plausible-analytics-icon-top.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/plausible/analytics/HEAD/.github/plausible-analytics-dashboard.webp"
+    ]
+  },
+  {
+    "repo": "matomo-org/matomo",
+    "name": "Matomo",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-analytics"
+    ],
+    "tagline": "在自己的伺服器查看網站即時流量",
+    "summary": "Matomo 是可以自行保管訪客資料的網站分析系統。自架時要準備支援 PHP 和 MySQL 的主機，再把追蹤程式碼貼到網站，就能從報表查看即時造訪情形。",
+    "icon": "https://raw.githubusercontent.com/matomo-org/matomo/HEAD/plugins/CoreHome/images/favicon.png"
+  },
+  {
+    "repo": "allinurl/goaccess",
+    "name": "GoAccess",
+    "category": "business",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從網站存取紀錄產生即時流量報表",
+    "summary": "GoAccess 是直接讀取網頁伺服器存取紀錄的分析工具。可以在終端機查看持續更新的統計結果，或輸出成 HTML 報表給其他人用瀏覽器閱讀。",
+    "icon": "https://raw.githubusercontent.com/allinurl/goaccess/HEAD/resources/goaccess.svg"
+  },
+  {
+    "repo": "ghostfolio/ghostfolio",
+    "name": "Ghostfolio",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "檢視股票、基金和加密貨幣的持有比重",
+    "summary": "Ghostfolio 是個人投資組合追蹤工具。匯入交易紀錄後，就能查看股票、ETF 和加密貨幣各占多少比重，也能選擇不同期間比較含股息的報酬。",
+    "icon": "https://raw.githubusercontent.com/ghostfolio/ghostfolio/HEAD/apps/client/src/assets/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ghostfolio/ghostfolio/HEAD/apps/client/src/assets/images/screenshot.png"
+    ]
+  },
+  {
+    "repo": "openemr/openemr",
+    "name": "OpenEMR",
+    "category": "business",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "把診所預約、電子病歷和帳務放在一起",
+    "summary": "OpenEMR 是供醫療院所使用的電子病歷與診所管理系統。櫃檯可以安排看診時間，診所人員則能在同一套系統管理病歷和電子帳單。",
+    "icon": "https://raw.githubusercontent.com/openemr/openemr/HEAD/public/images/logos/core/menu/primary/logo.svg"
+  },
+  {
+    "repo": "bigcapitalhq/bigcapital",
+    "name": "Bigcapital",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "quickbooks"
+    ],
+    "tagline": "替小型公司記帳、管理庫存和編製報表",
+    "summary": "Bigcapital 是整合會計和庫存管理的商用軟體。從開立銷售發票到查看資產負債表，都能在網頁上處理。開源版可自行部署，部分企業功能另有授權。",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/bigcapitalhq/bigcapital/HEAD/screenshots/accounts-chart.png",
+      "https://raw.githubusercontent.com/bigcapitalhq/bigcapital/HEAD/screenshots/balance-sheet.png",
+      "https://raw.githubusercontent.com/bigcapitalhq/bigcapital/HEAD/screenshots/new-invoice.png"
+    ]
+  },
+  {
+    "repo": "espocrm/espocrm",
+    "name": "EspoCRM",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "salesforce"
+    ],
+    "tagline": "從潛在客戶一路追蹤到成交後的服務",
+    "summary": "EspoCRM 是整理客戶資料與銷售機會的管理系統。業務人員可以從一筆潛在客戶資料開始，陸續記下聯絡人和商機，售後的客服案件也能留在同一套系統裡。",
+    "icon": "https://raw.githubusercontent.com/espocrm/espocrm/HEAD/client/img/favicon-196.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/d0806394-3691-43a1-83a5-16ad2e7314e2"
+    ]
+  },
+  {
+    "repo": "frappe/helpdesk",
+    "name": "Frappe Helpdesk",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "zendesk"
+    ],
+    "tagline": "依案件類型和客服人員工作量分派工單",
+    "summary": "Frappe Helpdesk 是讓客戶和客服人員各有操作介面的工單系統。客戶可以自行提出問題，團隊則能按優先順序、問題類型或工作量自動分派，並追蹤是否在約定時間內回覆。",
+    "icon": "https://raw.githubusercontent.com/frappe/helpdesk/HEAD/desk/public/manifest/apple-icon-180.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/frappe/helpdesk/HEAD/.github/AgentListView.png",
+      "https://raw.githubusercontent.com/frappe/helpdesk/HEAD/.github/TicketAnalytics.png",
+      "https://raw.githubusercontent.com/frappe/helpdesk/HEAD/.github/CustomerTicketView.png"
+    ]
+  },
+  {
+    "repo": "relaticle/relaticle",
+    "name": "Relaticle",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "請 AI 助理整理商機和建立待辦事項",
+    "summary": "Relaticle 是內建 AI 助理的客戶關係管理工具。跟進一筆商機時，可以請內建的 Rela 一併更改銷售階段、建立待辦事項和新增筆記，確認提議後才套用修改。",
+    "icon": "https://raw.githubusercontent.com/relaticle/relaticle/HEAD/public/favicon-96x96.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Relaticle/relaticle/HEAD/public/images/github-preview-light.png"
+    ]
+  },
+  {
+    "repo": "aptabase/aptabase",
+    "name": "Aptabase",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "了解使用者怎麼使用你的 App",
+    "summary": "Aptabase 是讓軟體作者了解使用情形的分析服務。軟體作者先在程式裡加入對應的開發套件，才能在儀表板查看統計。它以每次使用的工作階段為單位，不替使用者建立固定識別碼。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "letsrevel/revel-backend",
+    "name": "Revel",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "eventbrite"
+    ],
+    "tagline": "替社團活動販售門票並管理會員資格",
+    "summary": "Revel 是給社團、場館和獨立表演者用的活動售票平台。除了單場門票，也能安排系列活動和會員方案。線上售票的款項直接進入主辦方自己的 Stripe 帳戶。",
+    "icon": "https://raw.githubusercontent.com/letsrevel/revel-backend/HEAD/src/mcp_server/static/mcp/revel-icon-192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/letsrevel/revel-backend/HEAD/docs/screenshots/2026-10/event-detail-page.png",
+      "https://raw.githubusercontent.com/letsrevel/revel-backend/HEAD/docs/screenshots/2026-10/ticket-tiers.png",
+      "https://raw.githubusercontent.com/letsrevel/revel-backend/HEAD/docs/screenshots/2026-10/seat-selection.png"
+    ]
+  },
+  {
+    "repo": "freescout-help-desk/freescout",
+    "name": "FreeScout",
+    "category": "business",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "help-scout",
+      "zendesk"
+    ],
+    "tagline": "讓多位客服從共用信箱接手回信",
+    "summary": "FreeScout 是能接上現有電子郵件帳號的自架客服信箱。同事可以在信件旁留下客戶看不到的內部筆記，把同一件事的多封來信合併起來再回覆。",
+    "icon": "https://raw.githubusercontent.com/freescout-help-desk/freescout/HEAD/public/img/logo-icon-150.png"
+  },
+  {
+    "repo": "taleshape-com/shaper",
+    "name": "Shaper",
+    "category": "business",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用 SQL 製作圖表並定期產出報表",
+    "summary": "Shaper 是用 SQL 查詢定義圖表的自架報表工具。寫查詢時就能指定橫軸資料和圖表種類，之後可排程產出報表，或用設有密碼的連結分享給客戶。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "ellite/Wallos",
+    "name": "Wallos",
+    "category": "business",
+    "platforms": [
+      "android",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "整理每月訂閱支出並在扣款前收到提醒",
+    "summary": "Wallos 是專門追蹤訂閱費用的工具。把影音平台和軟體會員費依類別登錄，就能在行事曆查看付款日期。Android 版可以單獨使用，連上自架服務後也能設定電子郵件等扣款提醒。",
+    "icon": "https://raw.githubusercontent.com/ellite/Wallos/HEAD/images/icon/apple-touch-icon-180.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ellite/Wallos/HEAD/screenshots/wallos-subscriptions-light.png",
+      "https://raw.githubusercontent.com/ellite/Wallos/HEAD/screenshots/wallos-dashboard-light.png",
+      "https://raw.githubusercontent.com/ellite/Wallos/HEAD/screenshots/wallos-calendar.png"
+    ]
+  },
+  {
+    "repo": "zammad/zammad",
+    "name": "Zammad",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "zendesk"
+    ],
+    "tagline": "彙整來自電話、郵件和社群的客服案件",
+    "summary": "Zammad 是把不同聯絡管道合併管理的客服系統。無論客戶從電子郵件、線上聊天、電話或社群網站提出問題，客服團隊都能透過網頁追蹤案件的處理情形。",
+    "icon": "https://raw.githubusercontent.com/zammad/zammad/HEAD/public/assets/frontend/app-icon-192.png"
+  },
+  {
+    "repo": "rybbit-io/rybbit",
+    "name": "Rybbit",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-analytics"
+    ],
+    "tagline": "分析網站流量並重播訪客操作",
+    "summary": "Rybbit 是可以回放網站操作過程的分析平台。先把註冊或結帳流程拆成幾個步驟，從漏斗圖找出流失最多的地方，再回看訪客當時怎麼操作。",
+    "icon": "https://raw.githubusercontent.com/rybbit-io/rybbit/HEAD/client/src/app/icon.svg",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/7988ba04-64ee-4410-9972-847d278efa2f",
+      "https://github.com/user-attachments/assets/52643121-4f4d-4bbe-9910-2516226bf421",
+      "https://github.com/user-attachments/assets/153585d5-7ff6-43bb-8bf6-fecfbe240ef8"
+    ]
+  },
+  {
+    "repo": "umami-software/umami",
+    "name": "Umami",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-analytics"
+    ],
+    "tagline": "簡潔且重視隱私的網站流量分析",
+    "summary": "Umami 是分析網站和線上產品使用情形的工具。除了查看哪些管道帶來訪客，也能追蹤有多少人完成指定動作，以及之後是否再回來使用。可以自架或直接使用雲端版。",
+    "icon": "https://raw.githubusercontent.com/umami-software/umami/HEAD/public/apple-touch-icon.png"
+  },
+  {
+    "repo": "mathesar-foundation/mathesar",
+    "name": "Mathesar",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "airtable"
+    ],
+    "tagline": "用表格編輯 PostgreSQL 資料",
+    "summary": "Mathesar 是直接連接 PostgreSQL 的網頁資料管理工具。團隊成員不必寫查詢指令，就能在表格中篩選和修改紀錄。每個人能讀寫哪些內容，沿用資料庫本身的權限設定。",
+    "icon": "https://raw.githubusercontent.com/mathesar-foundation/mathesar/HEAD/mathesar/static/non-code/icons/favicon-180x180.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mathesar-foundation/mathesar/HEAD/assets/readme/screenshots/03-schema-page.png",
+      "https://raw.githubusercontent.com/mathesar-foundation/mathesar/HEAD/assets/readme/screenshots/04-table-inspector.png",
+      "https://raw.githubusercontent.com/mathesar-foundation/mathesar/HEAD/assets/readme/screenshots/06-relationship-creation.png"
+    ]
+  },
+  {
+    "repo": "dittofeed/dittofeed",
+    "name": "Dittofeed",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "customer-io"
+    ],
+    "tagline": "依顧客的操作安排後續郵件和推播",
+    "summary": "Dittofeed 是用來安排自動化顧客訊息的行銷工具。接入顧客資料後，可以按條件分組，例如讓剛註冊的會員收到歡迎信，再依後續操作決定是否發送提醒。",
+    "icon": "https://raw.githubusercontent.com/dittofeed/dittofeed/HEAD/packages/dashboard/public/favicon.png"
+  },
+  {
+    "repo": "we-promise/sure",
+    "name": "Sure",
+    "category": "business",
+    "platforms": [
+      "macos",
+      "android",
+      "ios",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "quicken"
+    ],
+    "tagline": "在自己的主機整理帳戶並用手機查餘額",
+    "summary": "Sure 是由社群接手 Maybe Finance 程式碼開發的個人財務管理工具。架好伺服器後，可用瀏覽器整理帳戶和交易紀錄，出門時再從手機查看餘額。",
+    "icon": "https://raw.githubusercontent.com/we-promise/sure/HEAD/public/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/we-promise/sure/HEAD/docs/screenshots/dashboard-light.webp"
+    ]
+  },
+  {
+    "repo": "TryGhost/Ghost",
+    "name": "Ghost",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "經營訂閱網站，將文章寄成電子報",
+    "summary": "Ghost 是結合網站出版、電子報和會員管理的寫作平台。作者可以把文章寄給訂戶，也能提供付費內容。除了自行架站，還能選用官方的付費代管服務。",
+    "icon": "https://raw.githubusercontent.com/TryGhost/Ghost/HEAD/clients/admin/src/assets/images/ghost-orb.png"
   }
 ]

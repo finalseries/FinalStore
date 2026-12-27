@@ -299,5 +299,63 @@
     "tagline": "在互動式筆記本裡整合程式、計算結果和說明",
     "summary": "JupyterLab 是以 Jupyter Notebook 為基礎的運算環境。能在瀏覽器裡逐段執行程式並保留結果，需要連線至本機或遠端啟動的服務。",
     "icon": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/HEAD/jupyterlab.svg"
+  },
+  {
+    "repo": "Anxcye/anx-reader",
+    "name": "Anx Reader",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "對照原文和譯文閱讀電子書",
+    "summary": "Anx Reader 是可以並排顯示原文與譯文的電子書閱讀器。讀到一半換裝置，可用 WebDAV 同步書籍、筆記和進度，讀完還能按章節整理畫線內容。",
+    "icon": "https://raw.githubusercontent.com/Anxcye/anx-reader/HEAD/android/app/src/main/ic_launcher-playstore.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Anxcye/anx-reader/HEAD/docs/images/wide1.png",
+      "https://raw.githubusercontent.com/Anxcye/anx-reader/HEAD/docs/images/wide3.png",
+      "https://raw.githubusercontent.com/Anxcye/anx-reader/HEAD/docs/images/wide6.png"
+    ]
+  },
+  {
+    "repo": "Kareadita/Kavita",
+    "name": "Kavita",
+    "category": "education",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "把家裡的漫畫和電子書架成線上書庫",
+    "summary": "Kavita 是能與家人分享漫畫、小說和 PDF 的閱讀伺服器。瀏覽器裡就能翻頁或連續捲動閱讀，也能替不同帳號指定可以打開的書庫。",
+    "homepage": "https://www.kavitareader.com/",
+    "icon": "https://raw.githubusercontent.com/Kareadita/Kavita/HEAD/UI/Web/src/assets/icons/apple-touch-icon.png"
+  },
+  {
+    "repo": "overleaf/overleaf",
+    "name": "Overleaf Community Edition",
+    "category": "education",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "和研究夥伴在瀏覽器共編 LaTeX 論文",
+    "summary": "Overleaf Community Edition 是可自行架設的線上 LaTeX 編輯器。多人能同時修改論文原稿，對照旁邊的 PDF 預覽檢查排版。社群版適合彼此信任的成員共用。",
+    "homepage": "https://www.overleaf.com/",
+    "icon": "https://raw.githubusercontent.com/overleaf/overleaf/HEAD/services/web/public/apple-touch-icon.png"
+  },
+  {
+    "repo": "hefengbao/jingmo",
+    "name": "京墨",
+    "category": "education",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機查閱古典詩文、成語和節氣",
+    "summary": "京墨是收錄古典文學和民俗資料的 Android 閱讀工具。除了查字詞與詩文名句，還能翻閱歇後語、繞口令和傳統色彩等主題。資料取自網路，正式引用前宜再核對原典。",
+    "icon": "https://raw.githubusercontent.com/hefengbao/jingmo/HEAD/app/src/main/ic_launcher-playstore.png"
   }
 ]

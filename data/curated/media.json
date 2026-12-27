@@ -625,5 +625,119 @@
       "https://user-images.githubusercontent.com/8056274/115028055-bc02a280-9ec4-11eb-991c-69cd2a45b69c.png"
     ],
     "icon": "https://raw.githubusercontent.com/koel/koel/HEAD/docs/public/logo.svg"
+  },
+  {
+    "repo": "clangen/musikcube",
+    "name": "musikcube",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [
+      "foobar2000"
+    ],
+    "tagline": "在終端機用鍵盤挑歌和播放音樂",
+    "summary": "musikcube 是在文字終端機裡操作的音樂播放器。用鍵盤就能瀏覽曲庫和切換歌曲，也能把電腦當成串流伺服器，用配套的 Android 程式遙控播放。",
+    "icon": "https://raw.githubusercontent.com/clangen/musikcube/HEAD/src/musikcube/data/linux/share/icons/hicolor/128x128/apps/musikcube.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/clangen/clangen-projects-static/master/musikcube/screenshots/windows.png",
+      "https://raw.githubusercontent.com/clangen/clangen-projects-static/master/musikcube/screenshots/linux.png",
+      "https://raw.githubusercontent.com/clangen/clangen-projects-static/master/musikcube/screenshots/android.png"
+    ]
+  },
+  {
+    "repo": "mediacms-io/mediacms",
+    "name": "MediaCMS",
+    "category": "media",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "架設能上傳影片和附加多語字幕的網站",
+    "summary": "MediaCMS 是用來經營影音分享網站的內容管理系統。上傳影片後可轉出多種解析度，並附上不同語言的字幕檔，讓觀眾自行選擇。",
+    "icon": "https://raw.githubusercontent.com/mediacms-io/mediacms/HEAD/static/favicons/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mediacms-io/mediacms/HEAD/docs/images/index.jpg",
+      "https://raw.githubusercontent.com/mediacms-io/mediacms/HEAD/docs/images/video.jpg"
+    ]
+  },
+  {
+    "repo": "Tosencen/XMSLEEP",
+    "name": "XMSLEEP",
+    "category": "media",
+    "platforms": [
+      "android",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "混合雨聲、營火聲等環境音並定時停止",
+    "summary": "XMSLEEP 是能混合多種自然聲音的白噪音播放器。可以在雨聲裡加一點貓咪呼嚕聲，睡前再設倒數計時。除了 Android 應用程式，也能直接在網頁播放。",
+    "icon": "https://raw.githubusercontent.com/Tosencen/XMSLEEP/HEAD/docs/img/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Tosencen/XMSLEEP/HEAD/docs/screenshots/1.jpg",
+      "https://raw.githubusercontent.com/Tosencen/XMSLEEP/HEAD/docs/screenshots/2.jpg",
+      "https://raw.githubusercontent.com/Tosencen/XMSLEEP/HEAD/docs/screenshots/5.jpg"
+    ]
+  },
+  {
+    "repo": "owncast/owncast",
+    "name": "Owncast",
+    "category": "media",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "架設自己的直播頻道和觀眾聊天室",
+    "summary": "Owncast 是讓個人經營直播網站的串流伺服器。從 OBS 等直播軟體把影音傳到伺服器，觀眾就能在你的網站看直播並加入聊天室。",
+    "icon": "https://raw.githubusercontent.com/owncast/owncast/HEAD/static/favicon.png"
+  },
+  {
+    "repo": "Chocobozzz/PeerTube",
+    "name": "PeerTube",
+    "category": "media",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "經營自己的影音站並跨站追蹤頻道",
+    "summary": "PeerTube 是由多個獨立網站互相連通的影片分享平台。你可以加入現有網站或自己架站，觀眾則能從其他相連的網站追蹤你的頻道。",
+    "icon": "https://raw.githubusercontent.com/Chocobozzz/PeerTube/HEAD/client/src/assets/images/icons/icon-192x192.png"
+  },
+  {
+    "repo": "mopidy/mopidy",
+    "name": "Mopidy",
+    "category": "media",
+    "platforms": [
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用手機遙控家裡的電腦播放音樂",
+    "summary": "Mopidy 是能從其他裝置遙控的音樂伺服器。把主機接上喇叭，就能用相容的手機程式或網頁介面點播硬碟裡的歌，也可透過擴充套件收聽網路電台。",
+    "icon": "https://raw.githubusercontent.com/mopidy/mopidy/HEAD/docs/images/logo.png"
+  },
+  {
+    "repo": "blackcandy-org/blackcandy",
+    "name": "Black Candy",
+    "category": "media",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "把家中電腦的音樂庫串流到手機",
+    "summary": "Black Candy 是把自有音樂檔案送到不同裝置播放的串流伺服器。架設時指定存放音樂的資料夾，之後便能在瀏覽器或官方手機程式裡選專輯來聽。",
+    "icon": "https://raw.githubusercontent.com/blackcandy-org/blackcandy/HEAD/app/assets/images/logo.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/blackcandy-org/blackcandy/HEAD/docs/images/screenshot_main.png"
+    ]
   }
 ]
