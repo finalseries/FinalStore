@@ -462,5 +462,256 @@
     "tagline": "用文字描述節點和連線，自動排成圖表",
     "summary": "D2 是把文字檔轉成圖表的命令列工具。寫下各節點的連接關係，它會安排位置並輸出 SVG，也能在瀏覽器即時預覽編輯結果。",
     "useOrgIcon": true
+  },
+  {
+    "repo": "CyberTimon/RapidRAW",
+    "name": "RapidRAW",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [
+      "lightroom",
+      "capture-one"
+    ],
+    "tagline": "調整相機 RAW 照片的色彩和局部明暗",
+    "summary": "RapidRAW 是運用顯示卡加速的 RAW 相片編輯器。想單獨調整天空或前景，可以用遮色片圈出範圍，修改時會保留相機原始檔。",
+    "icon": "https://raw.githubusercontent.com/CyberTimon/RapidRAW/HEAD/src-tauri/icons/icon.png"
+  },
+  {
+    "repo": "tixl3d/tixl",
+    "name": "TiXL",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "製作能隨音樂即時變化的動態圖像",
+    "summary": "TiXL 是結合節點和關鍵影格的動態圖像製作軟體。可以把聲音訊號接到畫面效果，讓圖形跟著音樂變化，再用時間軸安排其他動作。",
+    "icon": "https://raw.githubusercontent.com/tixl3d/tixl/HEAD/Installer/macOS/AppIcon.png"
+  },
+  {
+    "repo": "danielgatis/rembg",
+    "name": "rembg",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "批次移除照片背景，留下透明底的主體",
+    "summary": "rembg 是能從命令列操作的圖片去背工具。可以把整個資料夾的商品照交給它處理，省去逐張描邊的步驟。第一次選用模型時要先下載所需檔案。",
+    "icon": null
+  },
+  {
+    "repo": "woodti/noda",
+    "name": "Noda",
+    "category": "design",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Mac 的無限白板畫流程圖和心智圖",
+    "summary": "Noda 是在本機繪製圖表的 Mac 白板工具。討論構想時可以先用手繪風格勾出流程，定稿時再換成線條工整的樣式，也能把表格放在圖旁一起整理。",
+    "icon": "https://raw.githubusercontent.com/woodti/noda/HEAD/docs/assets/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/woodti/noda/HEAD/docs/assets/style-sketchy.png",
+      "https://raw.githubusercontent.com/woodti/noda/HEAD/docs/assets/style-blueprint.png"
+    ]
+  },
+  {
+    "repo": "nexu-io/open-design",
+    "name": "OpenDesign",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "用 AI 製作網站原型與簡報",
+    "summary": "OpenDesign 是以對話製作互動網頁和投影片的設計工作區。做原型時可以一邊預覽一邊修改，做簡報時則能連同講者備註一起檢查。Linux 使用者需從原始碼執行或改用網頁版。",
+    "icon": "https://raw.githubusercontent.com/nexu-io/open-design/HEAD/apps/web/public/app-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/nexu-io/open-design/HEAD/docs/screenshots/product-tour/home-workspace-2026-09-30-220844.png",
+      "https://raw.githubusercontent.com/nexu-io/open-design/HEAD/docs/screenshots/product-tour/all-projects-2026-09-30-220900.webp",
+      "https://raw.githubusercontent.com/nexu-io/open-design/HEAD/docs/screenshots/product-tour/design-systems-stripe-2026-09-30-220910.png"
+    ]
+  },
+  {
+    "repo": "lovasoa/whitebophir",
+    "name": "WBO",
+    "category": "design",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "miro",
+      "figjam"
+    ],
+    "tagline": "在瀏覽器開一塊白板讓大家即時共畫",
+    "summary": "WBO 是多人能同時塗寫的線上白板。分享同一塊白板的網址，遠端夥伴就能看見彼此加上的線條和註記。自行架站時，畫面會以 SVG 檔保存。",
+    "icon": "https://raw.githubusercontent.com/lovasoa/whitebophir/HEAD/client-data/apple-touch-icon.png",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/552629/59915737-a386e580-941d-11e9-81ff-db9e37f140db.png",
+      "https://user-images.githubusercontent.com/552629/120919822-dc2c3200-c6bb-11eb-94cd-57a4254fbe0a.png"
+    ]
+  },
+  {
+    "repo": "manyfold3d/manyfold",
+    "name": "Manyfold",
+    "category": "design",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "整理和預覽準備列印的 3D 模型",
+    "summary": "Manyfold 是為 3D 列印愛好者設計的自架模型庫。它會掃描硬碟上的模型檔，讓你依作者或標籤分組，在瀏覽器旋轉預覽後再決定要印哪一個。",
+    "icon": "https://raw.githubusercontent.com/manyfold3d/manyfold/HEAD/logo.png"
+  },
+  {
+    "repo": "ishubin/schemio",
+    "name": "Schemio",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "繪製能點選、跳轉和回應滑鼠的互動圖表",
+    "summary": "Schemio 是能替圖形設定互動行為的圖表編輯器。畫完系統架構圖後，可以讓讀者點選其中一個方塊打開詳細圖，或將游標移到圖形上觸發其他動作。",
+    "icon": "https://raw.githubusercontent.com/ishubin/schemio/HEAD/design/app-icons/icons/all/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ishubin/schemio/HEAD/docs/schemio-screenshot.png",
+      "https://raw.githubusercontent.com/ishubin/schemio/HEAD/docs/schemio-screenshot-2.png"
+    ]
+  },
+  {
+    "repo": "isixe/bg2x",
+    "name": "bg2x",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦上用 AI 放大照片與插畫",
+    "summary": "bg2x 是能在瀏覽器裡執行的圖片放大工具。照片、動漫插畫和有壓縮痕跡的圖片可選用不同模型，一次處理多張時也能打包成 ZIP 下載。",
+    "icon": null
+  },
+  {
+    "repo": "huxingyi/dust3d",
+    "name": "Dust3D",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "為遊戲角色和 3D 列印建立立體模型",
+    "summary": "Dust3D 是能從建模接著做到骨架設定的三維設計軟體。製作角色時可在程式內展開貼圖座標、安排動作，再把模型匯出成 GLB 檔。",
+    "icon": "https://raw.githubusercontent.com/huxingyi/dust3d/HEAD/ci/appimage/dust3d.png"
+  },
+  {
+    "repo": "HaD0Yun/CozyClay",
+    "name": "CozyClay 3D Studio",
+    "category": "design",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在瀏覽器用 3D 場景預演分鏡和運鏡",
+    "summary": "CozyClay 3D Studio 是在拍攝或製作動畫前規劃鏡頭的工具。可以擺放角色、調整姿勢與攝影機位置，再匯出參考影片。開源版需在本機啟動服務，搭配 Chromium 系列瀏覽器操作。",
+    "icon": "https://raw.githubusercontent.com/HaD0Yun/CozyClay/HEAD/public/icons/icon-512.png"
+  },
+  {
+    "repo": "Lymphatus/caesium-image-compressor",
+    "name": "Caesium Image Compressor",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "壓縮照片檔案並調整圖片尺寸",
+    "summary": "Caesium Image Compressor 是縮小 JPG、PNG 和 WebP 圖片檔案的工具。寄信前可以保留原有像素尺寸，只調整壓縮程度，也能連同解析度一起降低。",
+    "icon": "https://raw.githubusercontent.com/Lymphatus/caesium-image-compressor/HEAD/resources/icons/logo.png"
+  },
+  {
+    "repo": "jark006/JarkViewer",
+    "name": "JarkViewer",
+    "category": "design",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "acdsee"
+    ],
+    "tagline": "在電腦看圖、加註記和批次處理照片",
+    "summary": "JarkViewer 是免安裝的 Windows 圖片瀏覽器。從手機拍的 HEIC、原況照片到相機 RAW 檔都能開啟，選好照片後也能直接加註記或批次處理。",
+    "icon": "https://raw.githubusercontent.com/jark006/JarkViewer/HEAD/JarkViewer/file/aboutIcon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/jark006/JarkViewer/HEAD/images/preview.png"
+    ]
+  },
+  {
+    "repo": "PhotoFlare/photoflare",
+    "name": "Photoflare",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "paint-net"
+    ],
+    "tagline": "用筆刷和濾鏡修圖，批次調整多張照片",
+    "summary": "Photoflare 是處理日常照片和簡單繪圖的桌面編輯器。可以用筆刷手動補畫、套用濾鏡或調整色彩，碰到多張照片需要相同處理時也能批次執行。",
+    "icon": "https://raw.githubusercontent.com/PhotoFlare/photoflare/HEAD/installers/deb/DEBIAN/usr/share/icons/hicolor/256x256/apps/photoflare.png"
+  },
+  {
+    "repo": "oxipng/oxipng",
+    "name": "Oxipng",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從命令列無損壓縮 PNG 圖片和動畫",
+    "summary": "Oxipng 是在終端機縮小 PNG 和 APNG 檔案的工具。它會利用多個處理器核心嘗試不同的壓縮方式，適合一次整理整批網站圖片。",
+    "icon": null
+  },
+  {
+    "repo": "Djdefrag/QualityScaler",
+    "name": "QualityScaler",
+    "category": "design",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "用 AI 放大照片和影片並減少雜訊",
+    "summary": "QualityScaler 是用顯示卡提高圖片與影片解析度的 Windows 工具。除了放大畫面，也能減少雜訊。使用前要確認顯示卡支援 DirectX 12，且至少有 4 GB 顯示卡記憶體。",
+    "icon": "https://raw.githubusercontent.com/Djdefrag/QualityScaler/HEAD/Assets/logo.png"
   }
 ]

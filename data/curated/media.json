@@ -739,5 +739,253 @@
     "screenshots": [
       "https://raw.githubusercontent.com/blackcandy-org/blackcandy/HEAD/docs/images/screenshot_main.png"
     ]
+  },
+  {
+    "repo": "beetbox/beets",
+    "name": "beets",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用命令列整理音樂檔案和專輯資訊",
+    "summary": "beets 是在終端機管理音樂收藏的工具。匯入整張專輯時會比對曲目資料，讓你確認後再修正標籤，也能找出曲庫裡重複的歌曲。",
+    "homepage": "https://beets.io/",
+    "icon": "https://raw.githubusercontent.com/beetbox/beets/HEAD/docs/_static/beets_logo_nobg.png"
+  },
+  {
+    "repo": "openutau/OpenUtau",
+    "name": "OpenUtau",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "輸入音符和歌詞，編輯虛擬歌手的歌聲",
+    "summary": "OpenUtau 是能搭配 UTAU 音源使用的歌聲合成編輯器。填入歌詞後，可以逐音調整發音，再用曲線改變唱腔。需要完整混音時，可把人聲交給其他音訊軟體處理。",
+    "homepage": "https://www.openutau.com/",
+    "icon": "https://raw.githubusercontent.com/openutau/OpenUtau/HEAD/Logo/openutau.svg"
+  },
+  {
+    "repo": "FuzzyGrim/Yamtrack",
+    "name": "Yamtrack",
+    "category": "media",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "追蹤影集、閱讀和遊戲的進度",
+    "summary": "Yamtrack 是自己架設的觀影、閱讀和遊戲進度紀錄簿。除了評分和寫心得，也能記下重看次數，並把接下來要推出的作品同步到行事曆。",
+    "homepage": "https://fuzzygrim.github.io/Yamtrack/",
+    "icon": "https://raw.githubusercontent.com/FuzzyGrim/Yamtrack/HEAD/src/static/favicon/android-chrome-512x512.png"
+  },
+  {
+    "repo": "sergree/matchering",
+    "name": "Matchering",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "比照參考音檔調整音樂的響度和音色",
+    "summary": "Matchering 是用參考音檔進行母帶後製的工具。放入自己的混音和參考錄音後，它會比對響度、頻率分布和立體聲寬度。網頁版直接在瀏覽器處理音訊。",
+    "icon": "https://raw.githubusercontent.com/sergree/matchering/HEAD/landing/assets/apple-touch-icon.png"
+  },
+  {
+    "repo": "FoxxMD/multi-scrobbler",
+    "name": "multi-scrobbler",
+    "category": "media",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "把不同播放器的聆聽紀錄彙整到同一處",
+    "summary": "multi-scrobbler 是替多個音樂服務轉送播放紀錄的自架工具。平常在不同播放器聽歌，仍可把曲目紀錄集中送到 Last.fm 或 ListenBrainz，保留完整的聆聽歷史。",
+    "icon": "https://raw.githubusercontent.com/FoxxMD/multi-scrobbler/HEAD/assets/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/FoxxMD/multi-scrobbler/HEAD/docsite/public/img/msDash.png",
+      "https://raw.githubusercontent.com/FoxxMD/multi-scrobbler/HEAD/docsite/public/img/msTransform.png"
+    ]
+  },
+  {
+    "repo": "rockbenben/subtitle-translator",
+    "name": "Subtitle Translator",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "批次翻譯影片字幕並保留原本的時間軸",
+    "summary": "Subtitle Translator 是能一次處理多份字幕檔的翻譯工具。它會分開處理時間碼和對白，翻完可輸出雙語字幕。選取的台詞會傳到你設定的翻譯服務。",
+    "icon": "https://raw.githubusercontent.com/rockbenben/subtitle-translator/HEAD/public/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/rockbenben/subtitle-translator/HEAD/public/img/subtitle-translator-en.webp",
+      "https://raw.githubusercontent.com/rockbenben/subtitle-translator/HEAD/public/img/subtitle-translator-en-result.webp"
+    ]
+  },
+  {
+    "repo": "madeofpendletonwool/PinePods",
+    "name": "PinePods",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "pocket-casts"
+    ],
+    "tagline": "架設自己的 Podcast 訂閱和播放服務",
+    "summary": "PinePods 是集中管理 Podcast 的自架伺服器。家人可以各自保留訂閱、收聽紀錄和待播清單，從電腦換到手機時也能接著聽。",
+    "icon": "https://raw.githubusercontent.com/madeofpendletonwool/PinePods/HEAD/web/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/madeofpendletonwool/PinePods/HEAD/images/screenshots/homepage.webp",
+      "https://raw.githubusercontent.com/madeofpendletonwool/PinePods/HEAD/images/screenshots/podcast-page.webp",
+      "https://raw.githubusercontent.com/madeofpendletonwool/PinePods/HEAD/images/screenshots/feed.webp"
+    ]
+  },
+  {
+    "repo": "ravachol/kew",
+    "name": "kew",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機搜尋曲庫並播放音樂",
+    "summary": "kew 是能依照搜尋字詞建立播放清單的終端機音樂播放器。輸入歌手、專輯或曲名的一部分就能開始聽，也支援無縫播放，適合收聽連續錄製的現場專輯。",
+    "icon": null
+  },
+  {
+    "repo": "bjarneo/cliamp",
+    "name": "cliamp",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機聽音樂、網路電台和 Podcast",
+    "summary": "cliamp 是能播放本機檔案和網路串流的終端機播放器。除了聽電台和 Podcast，也能連到家中的 Navidrome、Plex 或 Jellyfin 曲庫挑歌。",
+    "homepage": "https://cliamp.stream/",
+    "icon": "https://raw.githubusercontent.com/bjarneo/cliamp/HEAD/site/public/logo.svg"
+  },
+  {
+    "repo": "AzuraCast/AzuraCast",
+    "name": "AzuraCast",
+    "category": "media",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "架設網路廣播電台並安排節目播出時間",
+    "summary": "AzuraCast 是透過網頁管理網路電台的自架軟體。把音檔整理成播放清單後，可以替早晨和晚間各排不同節目，到了指定時段就自動播出。",
+    "icon": "https://raw.githubusercontent.com/AzuraCast/AzuraCast/HEAD/resources/icon.png"
+  },
+  {
+    "repo": "ACAne0320/Tomoru",
+    "name": "Tomoru",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "替外語影片、直播和遊戲即時加上雙語字幕",
+    "summary": "Tomoru 是把電腦播放的語音辨識並翻譯成字幕的工具。遇到沒有字幕的直播也能邊看邊讀，選用本機辨識和翻譯模型時可離線運作。",
+    "icon": "https://raw.githubusercontent.com/ACAne0320/Tomoru/HEAD/site/public/assets/icon-512.png"
+  },
+  {
+    "repo": "chidiwilliams/buzz",
+    "name": "Buzz",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把錄音和影片離線轉成逐字稿或字幕",
+    "summary": "Buzz 是在個人電腦上執行的語音轉文字工具。能讀取影音檔或即時辨識麥克風收音，整理好的結果可存成純文字，也能匯出帶時間碼的 SRT 或 VTT 字幕。",
+    "icon": "https://raw.githubusercontent.com/chidiwilliams/buzz/HEAD/buzz/assets/buzz-icon-1024.png"
+  },
+  {
+    "repo": "ANYNC/TaskbarLyrics",
+    "name": "TaskbarLyrics",
+    "category": "media",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Windows 工作列顯示同步歌詞",
+    "summary": "TaskbarLyrics 是在 Windows 工作列逐行顯示歌詞的桌面工具。能否順利捲動取決於播放器提供的時間資訊，部分播放器還要另行設定才能同步。",
+    "icon": "https://raw.githubusercontent.com/ANYNC/TaskbarLyrics/HEAD/TaskbarLyrics.App/Assets/AppIcon/TaskbarLyrics.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ANYNC/TaskbarLyrics/HEAD/docs/images/promo/taskbarlyrics-dual-mode-showcase.png"
+    ]
+  },
+  {
+    "repo": "ZTFtrue/MonsterMusic",
+    "name": "MonsterMusic",
+    "category": "media",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "poweramp"
+    ],
+    "tagline": "在 Android 離線播放音樂和同步歌詞",
+    "summary": "MonsterMusic 是能離線播放手機音樂檔的 Android 應用程式。可以用等化器細調頻段，遇到有時間標記的歌詞，還能拖到想重聽的那一句。",
+    "icon": "https://raw.githubusercontent.com/ZTFtrue/MonsterMusic/HEAD/metadata/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ZTFtrue/MonsterMusic/HEAD/Picture/cover.jpg",
+      "https://raw.githubusercontent.com/ZTFtrue/MonsterMusic/HEAD/Picture/equalizer.jpg",
+      "https://raw.githubusercontent.com/ZTFtrue/MonsterMusic/HEAD/Picture/lyrics.png"
+    ]
+  },
+  {
+    "repo": "kushalpandya/Petrichor",
+    "name": "Petrichor",
+    "category": "media",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Mac 離線聽音樂並建立智慧播放清單",
+    "summary": "Petrichor 是播放 Mac 本機音樂檔的播放器。可以設定曲目要符合或排除哪些條件，讓符合偏好的歌曲自動組成清單，播放時也能查看同步歌詞。",
+    "icon": "https://raw.githubusercontent.com/kushalpandya/Petrichor/HEAD/Resources/Assets.xcassets/DefaultAppIcon.imageset/AppIcon.png"
+  },
+  {
+    "repo": "Harrison-Yuan/Voxril",
+    "name": "Voxril",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦分離人聲與伴奏，錄製自己的翻唱",
+    "summary": "Voxril 是在本機處理翻唱和人聲分離的音訊工具。可以把人聲與伴奏分別存檔，或開啟即時模式，跟著伴奏唱歌並調整麥克風收音的音準。",
+    "icon": "https://raw.githubusercontent.com/Harrison-Yuan/Voxril/HEAD/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Harrison-Yuan/Voxril/HEAD/docs/screenshots/one-click-cover.jpg",
+      "https://raw.githubusercontent.com/Harrison-Yuan/Voxril/HEAD/docs/screenshots/vocal-separation.jpg"
+    ]
   }
 ]

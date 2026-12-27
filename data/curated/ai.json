@@ -385,5 +385,51 @@
     "tagline": "和能開口回話的桌面虛擬角色聊天",
     "summary": "AIRI 是能用語音交談的虛擬夥伴軟體。可以載入 Live2D 或 VRM 角色，選擇對話模型和語音合成服務，讓角色用指定的聲音回話。",
     "icon": "https://raw.githubusercontent.com/moeru-ai/airi/HEAD/packages/stage-ui/public/favicon.svg"
+  },
+  {
+    "repo": "LearningCircuit/local-deep-research",
+    "name": "Local Deep Research",
+    "category": "ai",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "perplexity"
+    ],
+    "tagline": "讓 AI 搜尋多個來源並撰寫附出處的報告",
+    "summary": "Local Deep Research 是能自行架設的資料研究助理。你可以指定搜尋引擎和語言模型，讓它針對問題搜尋資料，再從報告中的引文查回來源。",
+    "icon": "https://raw.githubusercontent.com/LearningCircuit/local-deep-research/HEAD/src/local_deep_research/web/static/favicon.png"
+  },
+  {
+    "repo": "Sylinko/Everywhere",
+    "name": "Everywhere",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從使用中的視窗叫出 AI 解讀畫面",
+    "summary": "Everywhere 是能參考目前視窗內容的桌面 AI 助理。遇到看不懂的畫面或段落時，可以就地選取內容提問，也能指定本機檔案讓它查找資料。",
+    "icon": "https://raw.githubusercontent.com/Sylinko/Everywhere/HEAD/img/Everywhere.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/e14ee25d-0225-4633-ad60-e53c433d40d0",
+      "https://github.com/user-attachments/assets/7fabfcc8-3ab3-4368-ba95-ef11a932cbc1"
+    ]
+  },
+  {
+    "repo": "leemysw/yovoice",
+    "name": "yovoice",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦用 AI 製作配音和音樂",
+    "summary": "yovoice 是在本機合成語音和製作音樂的桌面工具。要試聽廣播劇腳本，可以匯入文字或字幕，逐句指定角色和說話情緒，再產生各段配音。",
+    "icon": "https://raw.githubusercontent.com/leemysw/yovoice/HEAD/desktop/linux/resources/yovoice.png"
   }
 ]

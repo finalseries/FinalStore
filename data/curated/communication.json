@@ -577,5 +577,315 @@
     "screenshots": [
       "https://raw.githubusercontent.com/gethopp/hopp/HEAD/docs/src/assets/view.png"
     ]
+  },
+  {
+    "repo": "0xZhangKe/Fread",
+    "name": "Fread",
+    "category": "communication",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機上集中閱讀不同社群的貼文",
+    "summary": "Fread 是整合多種社群來源的 Android 閱讀程式。能在同一個應用程式裡看 Mastodon、Bluesky 的貼文，也能加入平常追蹤的 RSS 網站。",
+    "icon": "https://raw.githubusercontent.com/0xZhangKe/Fread/HEAD/app/src/main/ic_launcher-playstore.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/0xZhangKe/Fread/HEAD/screenshot/screenshot.jpg"
+    ]
+  },
+  {
+    "repo": "ChatLab/ChatLab",
+    "name": "ChatLab",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "匯入聊天紀錄，分析對話和互動習慣",
+    "summary": "ChatLab 是在電腦上檢視和分析聊天紀錄的工具。匯入後能用圖表查看群組活動，也能接上 AI 模型，針對過去的對話內容提問。",
+    "icon": "https://raw.githubusercontent.com/ChatLab/ChatLab/HEAD/apps/desktop/build/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ChatLab/ChatLab/HEAD/public/images/intro_en.png"
+    ]
+  },
+  {
+    "repo": "weechat/weechat",
+    "name": "WeeChat",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機加入 IRC 頻道聊天",
+    "summary": "WeeChat 是用鍵盤在終端機操作的聊天室用戶端。它把 IRC 等通訊功能做成可以分別載入的外掛，還能用指令稿調整操作方式。在 Windows 上需要透過 WSL 或 Cygwin 執行。",
+    "icon": "https://raw.githubusercontent.com/weechat/weechat/HEAD/icons/256x256/weechat.png"
+  },
+  {
+    "repo": "s1t5/mail-archiver",
+    "name": "Mail-Archiver",
+    "category": "communication",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "定期封存多個信箱並搜尋舊郵件",
+    "summary": "Mail-Archiver 是能按排程從多個帳號保存郵件的自架系統。查到一封舊信後可以連同附件一起預覽，也能只挑選需要的信件匯出，帶到其他郵件程式閱讀。",
+    "homepage": "https://mail-archiver.org/",
+    "icon": "https://raw.githubusercontent.com/s1t5/mail-archiver/HEAD/wwwroot/icons/icon-192x192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/s1t5/mail-archiver/HEAD/Screenshots/dashboard.jpg"
+    ]
+  },
+  {
+    "repo": "phpbb/phpbb",
+    "name": "phpBB",
+    "category": "communication",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在網站架設分區討論的傳統論壇",
+    "summary": "phpBB 是用 PHP 架設的網路論壇系統。站長可以依主題開設多個討論區，再按會員群組決定誰能閱讀、發文或管理各區的文章。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "the-djmaze/snappymail",
+    "name": "SnappyMail",
+    "category": "communication",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "outlook"
+    ],
+    "tagline": "自架網頁信箱收發電子郵件",
+    "summary": "SnappyMail 是從 RainLoop 社群版延伸而來的網頁郵件用戶端。架設時不必另外維護資料庫，連上既有的郵件服務後就能從瀏覽器收發信件。",
+    "icon": "https://raw.githubusercontent.com/the-djmaze/snappymail/HEAD/snappymail/v/0.0.0/static/apple-touch-icon.png"
+  },
+  {
+    "repo": "friendica/friendica",
+    "name": "Friendica",
+    "category": "communication",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "自架能與多個社群平台互通的社交網站",
+    "summary": "Friendica 是能和其他獨立站台交流的社群網站軟體。除了和 Mastodon、Pixelfed 等平台的使用者互動，也可以把部落格和 RSS 訂閱內容收進同一條動態消息。",
+    "icon": "https://raw.githubusercontent.com/friendica/friendica/HEAD/images/friendica.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/friendica/friendica/HEAD/images/screenshots/friendica-2023-12-frio-desktop.png",
+      "https://raw.githubusercontent.com/friendica/friendica/HEAD/images/screenshots/friendica-2023-10-frio-mobile-timeline-dark-blue.png",
+      "https://raw.githubusercontent.com/friendica/friendica/HEAD/images/screenshots/friendica-2023-10-frio-mobile-options-light-blue.png"
+    ]
+  },
+  {
+    "repo": "aozorae/Edgechat",
+    "name": "EdgeChat",
+    "category": "communication",
+    "platforms": [
+      "android",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Cloudflare 架設群組聊天室",
+    "summary": "EdgeChat 是部署在自己 Cloudflare 帳號下的團隊通訊工具。成員可以在群組或私訊裡傳文字、語音和檔案。若原本就在用 Telegram，也能把兩邊的群組串起來互傳訊息。",
+    "icon": "https://raw.githubusercontent.com/aozorae/Edgechat/HEAD/frontend/public/icon-192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/aozorae/Edgechat/HEAD/assets/previews/chat-home.png",
+      "https://raw.githubusercontent.com/aozorae/Edgechat/HEAD/assets/previews/admin-dashboard.png"
+    ]
+  },
+  {
+    "repo": "Livinglist/Hacki",
+    "name": "Hacki",
+    "category": "communication",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機閱讀 Hacker News",
+    "summary": "Hacki 是 Android 和 iOS 上的 Hacker News 閱讀器。遇到很長的留言串，可以在串內搜尋，也能直接跳回某則回覆所針對的上層留言。再次打開文章時會標出上次之後的新留言。",
+    "icon": "https://raw.githubusercontent.com/Livinglist/Hacki/HEAD/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Livinglist/Hacki/HEAD/assets/new_screenshots/hacki_01.png",
+      "https://raw.githubusercontent.com/Livinglist/Hacki/HEAD/assets/new_screenshots/hacki_04.png",
+      "https://raw.githubusercontent.com/Livinglist/Hacki/HEAD/assets/new_screenshots/hacki_05.png"
+    ]
+  },
+  {
+    "repo": "bluesky-social/social-app",
+    "name": "Bluesky",
+    "category": "communication",
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [
+      "twitter"
+    ],
+    "tagline": "發表短文並自選動態消息的社群平台",
+    "summary": "Bluesky 是能用手機或瀏覽器發文、追蹤作者和參與討論的社群平台。除了追蹤名單，也能訂閱其他人製作的動態消息來源，依照自己感興趣的主題切換閱讀內容。",
+    "icon": "https://raw.githubusercontent.com/bluesky-social/social-app/HEAD/bskyweb/static/apple-touch-icon.png"
+  },
+  {
+    "repo": "balzack/databag",
+    "name": "Databag",
+    "category": "communication",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "whatsapp"
+    ],
+    "tagline": "自架能傳訊息和視訊通話的聊天室",
+    "summary": "Databag 是能讓不同伺服器上的帳號互相聯絡的即時通訊軟體。訊息依照討論主題整理，同一群人可以分開談不同的事。若通話雙方無法直接連線，還要另外準備中繼伺服器。",
+    "icon": "https://raw.githubusercontent.com/balzack/databag/HEAD/doc/icon_v2.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/balzack/databag/HEAD/doc/mobile.png",
+      "https://raw.githubusercontent.com/balzack/databag/HEAD/doc/browser.png"
+    ]
+  },
+  {
+    "repo": "Foundry376/Mailspring",
+    "name": "Mailspring",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "outlook"
+    ],
+    "tagline": "在電腦整合多個信箱、行事曆和聯絡人",
+    "summary": "Mailspring 是支援 Gmail、Outlook 和其他 IMAP 信箱的桌面郵件程式。可以在處理來信時查看行事曆和聯絡人，也能依照自己的工作習慣調整側邊欄和檢視方式。",
+    "icon": "https://raw.githubusercontent.com/Foundry376/Mailspring/HEAD/app/build/resources/linux/icons/256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Foundry376/Mailspring/HEAD/screenshots/mail.webp",
+      "https://raw.githubusercontent.com/Foundry376/Mailspring/HEAD/screenshots/calendar.webp",
+      "https://raw.githubusercontent.com/Foundry376/Mailspring/HEAD/screenshots/themes/nightfall.webp"
+    ]
+  },
+  {
+    "repo": "quackduck/devzat",
+    "name": "Devzat",
+    "category": "communication",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用終端機連上文字聊天室",
+    "summary": "Devzat 是能用 SSH 連線參加的聊天室。選好顯示名稱連上服務後，就能切換房間和其他人交談，也可以私訊個別成員。電腦有 SSH 用戶端就能加入。",
+    "icon": null,
+    "screenshots": [
+      "https://user-images.githubusercontent.com/38882631/115499526-a4d70280-a280-11eb-8723-817f54eccf3e.png"
+    ]
+  },
+  {
+    "repo": "simple-login/app",
+    "name": "SimpleLogin",
+    "category": "communication",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "hide-my-email"
+    ],
+    "tagline": "用電子郵件別名隱藏常用信箱",
+    "summary": "SimpleLogin 是替電子郵件地址建立別名的轉寄服務。註冊不同網站時可以各用一個別名，來信仍會送進平常的信箱。某個地址開始收到垃圾信時，單獨停用它就好。",
+    "icon": "https://raw.githubusercontent.com/simple-login/app/HEAD/static/logo-without-text.svg"
+  },
+  {
+    "repo": "anonaddy/anonaddy",
+    "name": "addy.io",
+    "category": "communication",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "hide-my-email"
+    ],
+    "tagline": "建立信箱別名並轉寄郵件給指定收件人",
+    "summary": "addy.io 是能替不同電子郵件別名指定轉寄信箱的服務。可以替購物和工作各設一組地址，選擇要轉寄給誰。回覆轉寄信時也能沿用原本的別名。",
+    "icon": "https://raw.githubusercontent.com/anonaddy/anonaddy/HEAD/public/apple-touch-icon.png"
+  },
+  {
+    "repo": "CodyTseng/jumble",
+    "name": "Jumble",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "閱讀不同 Nostr 社群的貼文動態",
+    "summary": "Jumble 是用來瀏覽 Nostr 社群貼文的用戶端。貼文分散在不同的中繼站，使用者可以選擇想看的來源。社群自行架站時也能先替成員整理好幾組來源清單。",
+    "icon": "https://raw.githubusercontent.com/CodyTseng/jumble/HEAD/public/apple-touch-icon.png"
+  },
+  {
+    "repo": "cypht-org/cypht",
+    "name": "Cypht",
+    "category": "communication",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "outlook"
+    ],
+    "tagline": "自架網頁郵件程式統一收發多個信箱",
+    "summary": "Cypht 是把多個郵件帳號合併到同一個畫面的網頁用戶端。可以保留原來的信箱和資料夾，集中閱讀、回信和整理郵件。除了 IMAP，也支援 JMAP 和部分 Exchange 服務。",
+    "homepage": "https://cypht.org/",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/cypht-org/cypht-website/HEAD/static/img/home/message_list_light.webp"
+    ]
+  },
+  {
+    "repo": "wireapp/wire-desktop",
+    "name": "Wire Desktop",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "alternativeTo": [
+      "slack"
+    ],
+    "tagline": "在電腦上用加密訊息和通話與團隊協作",
+    "summary": "Wire Desktop 是 Wire 團隊通訊服務的桌面用戶端。登入組織使用的 Wire 帳號，就能從電腦和同事交談、傳送檔案或加入通話。這個版本提供給 Windows 和 Mac 使用者。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "liaoliao666/v2ex",
+    "name": "V2Fun",
+    "category": "communication",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機瀏覽 V2EX 社群文章和回覆",
+    "summary": "V2Fun 是為 V2EX 討論社群製作的第三方手機用戶端。可以直接在手機上閱讀主題和回覆，晚上使用時能切換到深色介面。",
+    "icon": "https://raw.githubusercontent.com/liaoliao666/v2ex/HEAD/assets/icon.png"
   }
 ]

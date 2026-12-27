@@ -522,5 +522,171 @@
     "tagline": "從手機或電腦查看主機狀態並遠端登入",
     "summary": "ServerBox 是把多台伺服器的狀態圖表和遠端連線放在一起的管理工具。看到某台主機的負載異常時，可以直接開啟 SSH 終端機檢查，也能透過跳板主機連線。",
     "icon": "https://raw.githubusercontent.com/lollipopkit/ServerBox/HEAD/assets/app_icon.png"
+  },
+  {
+    "repo": "Saffsanity/sill",
+    "name": "Sill",
+    "category": "network",
+    "platforms": [
+      "macos",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "用手機或平板遙控 Mac 視窗",
+    "summary": "Sill 是把 Mac 畫面傳到 iPhone 或 iPad 操作的工具。可以只顯示一個視窗，用觸控或 Apple Pencil 操作，也能接上 USB 線傳送畫面。",
+    "icon": "https://raw.githubusercontent.com/Saffsanity/sill/HEAD/site/icon.svg"
+  },
+  {
+    "repo": "alexjustesen/speedtest-tracker",
+    "name": "Speedtest Tracker",
+    "category": "network",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "定時測試家中網速並記錄變化",
+    "summary": "Speedtest Tracker 是可架在家用主機或 NAS 的定時測速工具。除了上傳和下載速度，還會記下延遲的波動和封包遺失率，數值超出設定範圍時能寄信通知。",
+    "icon": "https://raw.githubusercontent.com/alexjustesen/speedtest-tracker/HEAD/public/img/speedtest-tracker-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/alexjustesen/speedtest-tracker/HEAD/.github/screenshots/dashboard.png"
+    ]
+  },
+  {
+    "repo": "VREMSoftwareDevelopment/WiFiAnalyzer",
+    "name": "WiFiAnalyzer",
+    "category": "network",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "比較家裡各處的無線訊號和頻道擁擠程度",
+    "summary": "WiFiAnalyzer 是用 Android 手機檢查 Wi-Fi 訊號的工具。可以邊走邊看訊號強度隨時間變化，再對照頻道評分，找出附近較少人使用的頻道。",
+    "icon": "https://raw.githubusercontent.com/VREMSoftwareDevelopment/WiFiAnalyzer/HEAD/images/icon.png"
+  },
+  {
+    "repo": "olalie/tapmap",
+    "name": "TapMap",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在世界地圖查看電腦連線的去向",
+    "summary": "TapMap 是把電腦對外連線畫在互動地圖上的桌面工具。可以依應用程式查看連線紀錄，或從每日報表回顧活動。地圖上的位置是依 IP 位址推算的。",
+    "icon": "https://raw.githubusercontent.com/olalie/tapmap/HEAD/src/tapmap/assets/icons/tapmap-256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/olalie/tapmap/HEAD/docs/images/menu_and_insights.png",
+      "https://raw.githubusercontent.com/olalie/tapmap/HEAD/docs/images/application_info.png",
+      "https://raw.githubusercontent.com/olalie/tapmap/HEAD/docs/images/daily_activity_report.png"
+    ]
+  },
+  {
+    "repo": "qutebrowser/qutebrowser",
+    "name": "qutebrowser",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "chrome"
+    ],
+    "tagline": "用鍵盤開啟連結和切換網頁分頁",
+    "summary": "qutebrowser 是把大部分操作交給鍵盤的桌面瀏覽器。按下小寫 f 鍵，頁面上可點選的連結旁就會出現字母提示，依序輸入便能開啟目標。",
+    "icon": "https://raw.githubusercontent.com/qutebrowser/qutebrowser/HEAD/qutebrowser/icons/qutebrowser.svg"
+  },
+  {
+    "repo": "smartdns/smartdns",
+    "name": "SmartDNS",
+    "category": "network",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "替家中裝置挑選回應較快的網站位址",
+    "summary": "SmartDNS 是可架在家用路由器或樹莓派上的 DNS 服務。它會向多個來源查詢同一個網域，再比較各個候選位址的連線速度，將較快的結果傳回裝置。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/smartdns/smartdns/HEAD/doc/smartdns-webui.png"
+    ]
+  },
+  {
+    "repo": "neutrinolabs/xrdp",
+    "name": "xrdp",
+    "category": "network",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓 Linux 桌面接受遠端桌面連線",
+    "summary": "xrdp 是讓其他裝置以 RDP 協定登入 Linux 圖形桌面的伺服器。裝在要被連線的電腦上之後，就能從 Windows 內建的遠端桌面程式登入，並在兩端複製貼上文字。",
+    "homepage": "https://www.xrdp.org/",
+    "icon": null
+  },
+  {
+    "repo": "leekleak/traffic-light",
+    "name": "Traffic Light",
+    "category": "network",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機狀態列看網速並追蹤行動數據用量",
+    "summary": "Traffic Light 是在 Android 上追蹤網路用量的工具。除了用狀態列和小工具看即時流量，還能對照資費方案查看歷史用量。多張 SIM 卡的追蹤功能需要完整版和 Shizuku。",
+    "icon": "https://raw.githubusercontent.com/leekleak/traffic-light/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/leekleak/traffic-light/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot01.png",
+      "https://raw.githubusercontent.com/leekleak/traffic-light/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot04.png"
+    ]
+  },
+  {
+    "repo": "1Remote/1Remote",
+    "name": "1Remote",
+    "category": "network",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "termius"
+    ],
+    "tagline": "用快捷鍵搜尋並開啟常用的遠端連線",
+    "summary": "1Remote 是集中管理 Windows 遠端連線的啟動器。按下 Alt + M 就能叫出搜尋框，開啟存好的遠端桌面、SSH 或 VNC 連線。分頁也能拖成獨立視窗，分放到不同螢幕。",
+    "icon": "https://raw.githubusercontent.com/1Remote/1Remote/HEAD/Ui/Resources/Image/Logo/logo256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/1Remote/PRemoteM/Doc/DocPic/Runner/vnc_runners.jpg"
+    ]
+  },
+  {
+    "repo": "kasmtech/KasmVNC",
+    "name": "KasmVNC",
+    "category": "network",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用瀏覽器連回 Linux 圖形桌面",
+    "summary": "KasmVNC 是將 Linux 桌面或應用程式提供給瀏覽器操作的遠端桌面伺服器。連線端不必另裝程式，但既有的傳統 VNC 檢視器也無法用來連線。",
+    "homepage": "https://www.kasmvnc.com/",
+    "icon": null
+  },
+  {
+    "repo": "oldj/SwitchHosts",
+    "name": "SwitchHosts",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從系統匣切換不同的 hosts 設定",
+    "summary": "SwitchHosts 是將多份主機名稱和 IP 位址對照表分組管理的工具。在測試網站和正式網站之間切換時，可以直接選擇要套用的清單，也能讓遠端清單定期更新。",
+    "icon": "https://raw.githubusercontent.com/oldj/SwitchHosts/HEAD/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/oldj/SwitchHosts/HEAD/screenshots/switchhosts-light.png"
+    ]
   }
 ]

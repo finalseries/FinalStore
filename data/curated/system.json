@@ -577,5 +577,462 @@
     "summary": "Little Big Mouse 是校正多螢幕之間游標移動位置的工具。把 4K 和 Full HD 螢幕並排時，可以依實際擺放位置調整游標跨過邊界後的落點。Linux 版仍在實驗階段。",
     "homepage": "https://littlebigmouse.mgth.fr/",
     "icon": "https://raw.githubusercontent.com/mgth/LittleBigMouse/HEAD/LittleBigMouse.Ui/LittleBigMouse.Ui.Avalonia/Assets/Icon/lbm_logo.svg"
+  },
+  {
+    "repo": "oinkvm/oink",
+    "name": "Oink",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "用同一組鍵盤和滑鼠控制多台電腦",
+    "summary": "Oink 是讓 Windows 電腦和 Mac 共用鍵盤、滑鼠與觸控式軌跡板的工具。電腦連線後可以跨機器拖曳檔案，也能在一台複製文字，到另一台貼上。",
+    "icon": "https://raw.githubusercontent.com/oinkvm/oink/HEAD/apps/oink/src-tauri/icons/icon.png"
+  },
+  {
+    "repo": "RayrenSX/iPhoneMirror",
+    "name": "Mirract",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "把 iPhone 畫面投到電腦並用滑鼠操作",
+    "summary": "Mirract 是把 iPhone 或 iPad 的畫面和聲音傳到 Windows 電腦的投影工具。可用 USB 連線，或在同一個區域網路透過 AirPlay 投影，也支援鍵盤和滑鼠控制。",
+    "icon": "https://raw.githubusercontent.com/RayrenSX/iPhoneMirror/HEAD/src/App/Assets/mirract.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/RayrenSX/iPhoneMirror/HEAD/docs/images/user-guide/mirract-main.jpg"
+    ]
+  },
+  {
+    "repo": "jacklandrin/OnlySwitch",
+    "name": "OnlySwitch",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "把常用的 Mac 開關收進選單列",
+    "summary": "OnlySwitch 是可自行增減項目的 Mac 快捷控制面板。像是簡報前隱藏桌面圖示、暫時讓電腦保持清醒，都可以放進選單列，或指定快捷鍵直接切換。",
+    "icon": "https://raw.githubusercontent.com/jacklandrin/OnlySwitch/HEAD/OnlySwitch/Assets.xcassets/AppIcon.appiconset/icon_256x256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/jacklandrin/OnlySwitch/HEAD/doc/images/onlyswitch-screenshots.png",
+      "https://raw.githubusercontent.com/jacklandrin/OnlySwitch/HEAD/doc/images/onlyswitch-sound-mixer.png"
+    ]
+  },
+  {
+    "repo": "feschber/lan-mouse",
+    "name": "Lan Mouse",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "synergy"
+    ],
+    "tagline": "讓同一組鍵盤和滑鼠操作多台電腦",
+    "summary": "Lan Mouse 是透過區域網路共用鍵鼠的工具。依桌上的實際擺法設定各台電腦的相對位置，游標移到旁邊的螢幕時，就能接著在另一台電腦打字。",
+    "icon": "https://raw.githubusercontent.com/feschber/lan-mouse/HEAD/build-aux/lan-mouse.ico",
+    "screenshots": [
+      "https://raw.githubusercontent.com/feschber/lan-mouse/HEAD/screenshots/dark.png"
+    ]
+  },
+  {
+    "repo": "Ebullioscopic/Atoll",
+    "name": "Atoll",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "從 MacBook 螢幕頂端看計時和播放狀態",
+    "summary": "Atoll 是把 MacBook 螢幕瀏海周圍變成狀態列的工具。計時器和媒體播放資訊平時收在頂端，游標移過去就能展開操作，也支援外接螢幕。",
+    "icon": "https://raw.githubusercontent.com/Ebullioscopic/Atoll/HEAD/DynamicIsland/Assets.xcassets/AppIcon.appiconset/Atoll_1024%20%281%29.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Ebullioscopic/Atoll/HEAD/.github/assets/readme/timer.png",
+      "https://raw.githubusercontent.com/Ebullioscopic/Atoll/HEAD/.github/assets/readme/settings.png"
+    ]
+  },
+  {
+    "repo": "86Box/86Box",
+    "name": "86Box",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "模擬早期個人電腦來執行舊軟體",
+    "summary": "86Box 是重現早期 IBM PC 和相容機硬體的模擬器。可以選擇當年的處理器和各種擴充卡，組出一台虛擬電腦，再安裝 DOS 或早期 Windows 來執行舊程式。",
+    "icon": "https://raw.githubusercontent.com/86Box/86Box/HEAD/src/unix/assets/256x256/net.86box.86Box.png"
+  },
+  {
+    "repo": "runjuu/InputSourcePro",
+    "name": "Input Source Pro",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "切換視窗或網站時自動換輸入法",
+    "summary": "Input Source Pro 是替 Mac 記住不同輸入情境的輸入法切換工具。即使都在同一個瀏覽器，也能指定網址列用英文、常逛的網站用中文，或回到上次離開時的輸入法。",
+    "icon": "https://raw.githubusercontent.com/runjuu/InputSourcePro/HEAD/Input%20Source%20Pro/Resources/Assets.xcassets/AppIcon.appiconset/512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/runjuu/InputSourcePro/HEAD/imgs/settings-general-light.png",
+      "https://raw.githubusercontent.com/runjuu/InputSourcePro/HEAD/imgs/settings-appearance-light.png"
+    ]
+  },
+  {
+    "repo": "Arjun-Ingole/hop",
+    "name": "hop",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "不用隨身碟就能安裝 Linux 雙系統",
+    "summary": "hop 是從 Windows 準備 Linux 雙系統安裝的工具。選好發行版和要分配的空間後，重新開機就能進入安裝程式。過程涉及調整磁碟分割區，請先備份重要檔案。",
+    "icon": "https://raw.githubusercontent.com/Arjun-Ingole/hop/HEAD/assets/brand/hop-icon-256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Arjun-Ingole/hop/HEAD/docs/screenshot.png"
+    ]
+  },
+  {
+    "repo": "lingyired/status-trio",
+    "name": "Status Trio",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "用一個圖示看無線網路、電量和音量",
+    "summary": "Status Trio 是把 Mac 的 Wi-Fi、電池和音量狀態合併顯示的小工具。可以把圖示放在選單列或 Dock，點開後再查看附近的無線網路、電池詳情和已配對的藍牙裝置。",
+    "icon": "https://raw.githubusercontent.com/lingyired/status-trio/HEAD/Support/AppIcon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lingyired/status-trio/HEAD/screenshots/status-trio-menu-bar-instances-panel.jpg",
+      "https://raw.githubusercontent.com/lingyired/status-trio/HEAD/screenshots/menu-bar-airpods.jpg"
+    ]
+  },
+  {
+    "repo": "MMFoundation/WallpaperMachine",
+    "name": "WallpaperMachine",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓 Mac 桌布輪播影片和動態場景",
+    "summary": "WallpaperMachine 是給 Apple 晶片 Mac 使用的動態桌布播放器。可以匯入自己的影片和圖片，替各個螢幕安排不同的播放清單。從 Steam 工作坊下載桌布需要擁有 Wallpaper Engine。",
+    "icon": "https://raw.githubusercontent.com/MMFoundation/WallpaperMachine/HEAD/App/Resources/Assets.xcassets/AppIconDay.imageset/day.png"
+  },
+  {
+    "repo": "gechr/WhichSpace",
+    "name": "WhichSpace",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "從 Mac 選單列切換不同桌面空間",
+    "summary": "WhichSpace 是在選單列顯示 Mac 虛擬桌面的工具。可以點選桌面或在圖示上捲動切換，常用的全螢幕程式和分割顯示組合也能各自指定快捷鍵。",
+    "icon": "https://raw.githubusercontent.com/gechr/WhichSpace/HEAD/Website/static/apple-touch-icon.png"
+  },
+  {
+    "repo": "tanujnotes/Olauncher",
+    "name": "Olauncher",
+    "category": "system",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓手機首頁只留下常用程式的名稱",
+    "summary": "Olauncher 是以文字清單取代圖示的 Android 主畫面啟動器。長按名稱就能更換首頁上的程式，其他應用程式則往上滑再搜尋，適合想減少桌面干擾的人。",
+    "icon": "https://raw.githubusercontent.com/tanujnotes/Olauncher/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+  },
+  {
+    "repo": "pqrs-org/Karabiner-Elements",
+    "name": "Karabiner-Elements",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "替 Mac 的內建鍵盤和外接鍵盤各自改鍵",
+    "summary": "Karabiner-Elements 是自訂 Mac 鍵盤按鍵功能的工具。可以只替某一把外接鍵盤調換按鍵，也能設定組合鍵，讓同一個按鍵在不同應用程式裡執行不同動作。",
+    "icon": "https://raw.githubusercontent.com/pqrs-org/Karabiner-Elements/HEAD/files/icons/v13/KarabinerElements/KarabinerElements.icon/Assets/icon_512x512%402x.png"
+  },
+  {
+    "repo": "henrypp/memreduct",
+    "name": "Mem Reduct",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "查看 Windows 記憶體用量和清理快取",
+    "summary": "Mem Reduct 是監看 Windows 記憶體用量的小工具。可手動清理系統快取和待命記憶體，實際釋出的空間依當時狀況而異。使用清理功能需要系統管理員權限。",
+    "icon": "https://raw.githubusercontent.com/henrypp/memreduct/HEAD/src/res/100.ico",
+    "screenshots": [
+      "https://raw.githubusercontent.com/henrypp/memreduct/HEAD/images/memreduct.png"
+    ]
+  },
+  {
+    "repo": "RamonUnch/AltSnap",
+    "name": "AltSnap",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "按住 Alt 從視窗任一處拖曳或調整大小",
+    "summary": "AltSnap 是改變 Windows 視窗拖曳方式的小工具。按住 Alt 後，在視窗內容區就能用滑鼠移動視窗或改變大小，遇到標題列跑出螢幕的情況也派得上用場。",
+    "icon": "https://raw.githubusercontent.com/RamonUnch/AltSnap/HEAD/media/AltSnap-128.png"
+  },
+  {
+    "repo": "didriksg/Crisp",
+    "name": "Crisp",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "betterdisplay"
+    ],
+    "tagline": "調整 Mac 外接螢幕的文字大小和清晰度",
+    "summary": "Crisp 是從 Mac 選單列管理外接顯示器的工具。覺得文字太小時，可以細調高解析度縮放比例，再把常用的螢幕配置存成預設組合。",
+    "icon": "https://raw.githubusercontent.com/didriksg/Crisp/HEAD/Crisp/Assets.xcassets/AppIcon.appiconset/icon_512.png"
+  },
+  {
+    "repo": "MoFeng2223/BrimDeck",
+    "name": "BrimDeck",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "在螢幕頂端暫放檔案和取用剪貼簿紀錄",
+    "summary": "BrimDeck 是收在 Windows 11 螢幕上緣的工具面板。可以把檔案先拖進去，切換視窗後再拖出來，也能從剪貼簿紀錄找回先前複製的文字和圖片。",
+    "icon": "https://raw.githubusercontent.com/MoFeng2223/BrimDeck/HEAD/docs/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/MoFeng2223/BrimDeck/HEAD/docs/en-US/images/clipboard.png",
+      "https://raw.githubusercontent.com/MoFeng2223/BrimDeck/HEAD/docs/en-US/images/planner.png"
+    ]
+  },
+  {
+    "repo": "AerialWindows/Aerial",
+    "name": "Aerial for Windows",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "用空拍影片當 Windows 螢幕保護程式",
+    "summary": "Aerial for Windows 是輪播空拍、海底和太空影片的螢幕保護程式。可以選擇喜歡的片段並下載供離線播放，也能加入自己的影片，在畫面上疊加時間和日期。",
+    "icon": "https://raw.githubusercontent.com/AerialWindows/Aerial/HEAD/images/icon/icon%20v2.png"
+  },
+  {
+    "repo": "newmarcel/KeepingYouAwake",
+    "name": "KeepingYouAwake",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓 Mac 在指定時間內保持清醒",
+    "summary": "KeepingYouAwake 是從 Mac 選單列暫停自動睡眠的工具。下載大檔案或播放簡報時，可以指定維持清醒的時間，到期就恢復原來的行為。這個功能不適用於闔蓋的 MacBook。",
+    "icon": "https://raw.githubusercontent.com/newmarcel/KeepingYouAwake/HEAD/KeepingYouAwake/AppIcon.icon/Assets/AppIcon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/newmarcel/KeepingYouAwake/HEAD/Extras/Screenshot%402x.jpg"
+    ]
+  },
+  {
+    "repo": "cairoshell/cairoshell",
+    "name": "Cairo Desktop",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "重新整理 Windows 的程式選單和桌面",
+    "summary": "Cairo Desktop 是替換 Windows 桌面環境的工具。可以拖曳程式來自訂分類，工作列也會照這些類別整理視窗。常用資料夾則能放到選單列，直接展開取用檔案。",
+    "homepage": "https://cairodesktop.com/",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "kksimp/Mac.apk",
+    "name": "Mac.apk",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Mac 視窗執行 Android 程式",
+    "summary": "Mac.apk 是讓 Android 應用程式在 Apple 晶片 Mac 上執行的工具。開啟後會有獨立視窗和 Dock 圖示，可以調整大小或旋轉方向。軟體仍在早期測試，安裝前可先查看相容清單。",
+    "icon": "https://raw.githubusercontent.com/kksimp/Mac.apk/HEAD/images/mac_apk_icon_512.png"
+  },
+  {
+    "repo": "keymapperorg/KeyMapper",
+    "name": "Key Mapper",
+    "category": "system",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "替手機音量鍵和遊戲手把設定連續動作",
+    "summary": "Key Mapper 是改變 Android 實體按鍵用途的工具。可以把開啟程式、點按畫面和控制播放串成一組動作，交給手機按鍵或遊戲手把觸發，也能自己加上螢幕按鈕。",
+    "icon": "https://raw.githubusercontent.com/keymapperorg/KeyMapper/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+  },
+  {
+    "repo": "byrencheema/airstats",
+    "name": "AirStats",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "把 Mac 的資源用量放在桌面隨時查看",
+    "summary": "AirStats 是能在 Mac 桌面和選單列顯示系統狀態的工具。把小工具留在桌面，就能邊工作邊看處理器和記憶體負載，想看詳細的程序資訊再展開面板。",
+    "icon": "https://raw.githubusercontent.com/byrencheema/airstats/HEAD/Sources/AirStatUI/Resources/Logo.png"
+  },
+  {
+    "repo": "pdone/FreeControl",
+    "name": "FreeControl",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從電腦操作多台 Android 手機",
+    "summary": "FreeControl 是替手機投影工具 scrcpy 加上圖形介面的桌面程式。可以替每台裝置取別名、分別設定畫質和操作選項，再從清單一次連上多台手機。",
+    "icon": "https://raw.githubusercontent.com/pdone/FreeControl/HEAD/assets/icons/desktop/128x128.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/pdone/FreeControl/HEAD/assets/screenshots/light/devices.png",
+      "https://raw.githubusercontent.com/pdone/FreeControl/HEAD/assets/screenshots/light/apps.png",
+      "https://raw.githubusercontent.com/pdone/FreeControl/HEAD/assets/screenshots/light/video.png"
+    ]
+  },
+  {
+    "repo": "3z9w/3z9wopt",
+    "name": "3z9wOpt",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "ccleaner"
+    ],
+    "tagline": "檢查 Windows 啟動項目和磁碟空間",
+    "summary": "3z9wOpt 是整理 Windows 電腦的免安裝工具。開啟後會先列出啟動項目、可清理檔案和磁碟使用狀況，讓你找出占空間的資料夾，再決定哪些快取和暫存檔要刪除。",
+    "icon": "https://raw.githubusercontent.com/3z9w/3z9wopt/HEAD/design/_assets/%E6%97%A0%E5%90%8D%E5%A4%A7%E5%8F%94-logo-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/3z9w/3z9wopt/HEAD/docs/img/shot-home.jpg",
+      "https://raw.githubusercontent.com/3z9w/3z9wopt/HEAD/docs/img/shot-clean.jpg",
+      "https://raw.githubusercontent.com/3z9w/3z9wopt/HEAD/docs/img/shot-space.jpg"
+    ]
+  },
+  {
+    "repo": "sezanzeb/input-remapper",
+    "name": "Input Remapper",
+    "category": "system",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Linux 改配鍵盤、滑鼠和手把按鍵",
+    "summary": "Input Remapper 是能在 Linux 圖形介面重新指定輸入裝置按鍵的工具。可以把滑鼠側鍵設成一組鍵盤快捷鍵，或讓手把按鈕執行巨集，支援 X11 和 Wayland 桌面。",
+    "icon": "https://raw.githubusercontent.com/sezanzeb/input-remapper/HEAD/data/input-remapper-large.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/sezanzeb/input-remapper/HEAD/readme/screenshot.png",
+      "https://raw.githubusercontent.com/sezanzeb/input-remapper/HEAD/readme/screenshot_2.png"
+    ]
+  },
+  {
+    "repo": "kernalix7/winpodx",
+    "name": "WinPodX",
+    "category": "system",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Linux 開啟 Windows 程式",
+    "summary": "WinPodX 是把 Windows 虛擬機器裡的程式帶到 Linux 桌面的工具。每個程式都能以獨立視窗顯示，也可以釘在工作列上。電腦需要支援硬體虛擬化，並預留安裝 Windows 的空間。",
+    "icon": "https://raw.githubusercontent.com/kernalix7/winpodx/HEAD/packaging/appimage/recipe/winpodx.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kernalix7/winpodx/HEAD/docs/images/gui-dashboard.png",
+      "https://raw.githubusercontent.com/kernalix7/winpodx/HEAD/docs/images/gui-applications.png"
+    ]
+  },
+  {
+    "repo": "peetzweg/opendisplay",
+    "name": "OpenDisplay",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "duet-display"
+    ],
+    "tagline": "把閒置的平板或電腦當成第二個螢幕",
+    "summary": "OpenDisplay 是讓另一台裝置延伸電腦桌面的工具。可以把視窗拖到平板上，讓主螢幕留給手邊的工作。手機和平板用來接收畫面，Windows 的傳送和接收功能仍在測試。",
+    "icon": "https://raw.githubusercontent.com/peetzweg/opendisplay/HEAD/public/logo.png"
+  },
+  {
+    "repo": "etchdroid/etchdroid",
+    "name": "EtchDroid",
+    "category": "system",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "用 Android 手機製作開機隨身碟",
+    "summary": "EtchDroid 是從 Android 裝置把系統映像檔寫入 USB 隨身碟的工具。電腦無法開機時，可以先用手機準備 Linux 安裝碟。寫入會覆蓋隨身碟原有資料，也不支援微軟官方的 Windows ISO。",
+    "icon": "https://raw.githubusercontent.com/etchdroid/etchdroid/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/etchdroid/etchdroid/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/0.png",
+      "https://raw.githubusercontent.com/etchdroid/etchdroid/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/etchdroid/etchdroid/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
+    ]
+  },
+  {
+    "repo": "Devolutions/UniGetUI",
+    "name": "UniGetUI",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在同一個視窗安裝和更新不同來源的軟體",
+    "summary": "UniGetUI 是把多種套件管理工具整合到圖形介面的桌面程式。以 Windows 為例，可以一起搜尋 WinGet、Scoop 和 Chocolatey 的軟體，再從更新清單勾選要升級的項目。",
+    "icon": "https://raw.githubusercontent.com/Devolutions/UniGetUI/HEAD/media/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Devolutions/UniGetUI/HEAD/media/UniGetUI_1.png",
+      "https://raw.githubusercontent.com/Devolutions/UniGetUI/HEAD/media/UniGetUI_2.png",
+      "https://raw.githubusercontent.com/Devolutions/UniGetUI/HEAD/media/UniGetUI_3.png"
+    ]
+  },
+  {
+    "repo": "f-droid/fdroidclient",
+    "name": "F-Droid",
+    "category": "system",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Android 尋找和更新開源應用程式",
+    "summary": "F-Droid 是讓 Android 使用者瀏覽自由及開源軟體的應用程式商店。可以直接從軟體庫下載和安裝程式，之後再回到同一個地方查看有哪些更新。",
+    "icon": "https://raw.githubusercontent.com/f-droid/fdroidclient/HEAD/src/full/fastlane/metadata/android/en-US/images/icon.png"
   }
 ]

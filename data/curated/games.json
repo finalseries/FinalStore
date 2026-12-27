@@ -291,5 +291,187 @@
     "tagline": "在 Linux 集中啟動不同商店的遊戲",
     "summary": "Lutris 是能整合 Steam、GOG 和 Humble Bundle 收藏的 Linux 遊戲管理員。它會把遊戲和所需的模擬器或相容工具放在同一個介面，讓玩家從一份清單啟動不同年代的遊戲。",
     "icon": "https://raw.githubusercontent.com/lutris/lutris/HEAD/share/icons/hicolor/128x128/apps/net.lutris.Lutris.png"
+  },
+  {
+    "repo": "cemu-project/Cemu",
+    "name": "Cemu",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦上模擬 Wii U 主機玩遊戲",
+    "summary": "Cemu 是能在電腦上執行 Wii U 遊戲和玩家自製程式的模擬器。需要使用 64 位元作業系統，想玩的遊戲可先到官網查詢相容情形。",
+    "icon": "https://raw.githubusercontent.com/cemu-project/Cemu/HEAD/src/resource/logo_icon.png"
+  },
+  {
+    "repo": "mgba-emu/mgba",
+    "name": "mGBA",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦玩 Game Boy 系列遊戲",
+    "summary": "mGBA 是支援 Game Boy Advance、Game Boy 和 Game Boy Color 的模擬器。除了能加快遊戲進行速度，遇到要用連接線交換資料的遊戲，還能在同一台電腦模擬連線。",
+    "icon": "https://raw.githubusercontent.com/mgba-emu/mgba/HEAD/res/gba-icon-256.png"
+  },
+  {
+    "repo": "triplea-game/triplea",
+    "name": "TripleA",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "指揮部隊攻防的回合制策略桌遊",
+    "summary": "TripleA 是可以單人遊玩或上網對戰的策略桌遊。玩家能在社群製作的地圖上重現不同時代的戰役，也有奇幻背景的劇本可選。想先熟悉規則，可以找電腦當對手。",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://user-images.githubusercontent.com/12397753/36015523-a4e28a24-0d23-11e8-84c0-c4bd0ee19ce0.png",
+      "https://user-images.githubusercontent.com/12397753/132109225-71e6c02d-425e-4b8d-9537-7ac66baebbfd.jpeg",
+      "https://user-images.githubusercontent.com/12397753/132109223-14a0aa2e-a950-4a5e-9937-3c4b52211cd9.jpeg"
+    ]
+  },
+  {
+    "repo": "cameron-goddard/Minesweeper-Desktop",
+    "name": "Minesweeper Desktop",
+    "category": "games",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Mac 玩可自訂棋盤的踩地雷",
+    "summary": "Minesweeper Desktop 是為 macOS 製作的踩地雷遊戲，仍在早期測試階段。除了標準難度，還能自己設定棋盤大小並更換主題。想專心推理時，可以選擇不必靠猜測過關的模式。",
+    "icon": "https://raw.githubusercontent.com/cameron-goddard/Minesweeper-Desktop/HEAD/Minesweeper/Assets.xcassets/AppIcon.appiconset/Icon512x512RetinaM-128.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/bc9e6aef-65cd-4436-b438-3f5d031bc3e6",
+      "https://github.com/user-attachments/assets/29eb5823-8876-43db-b932-5865852b0fc0",
+      "https://github.com/user-attachments/assets/3bbd95f1-4f8d-40c9-8520-de2f398d433d"
+    ]
+  },
+  {
+    "repo": "ZeroK-RTS/Zero-K",
+    "name": "Zero-K",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "指揮機器人部隊的即時戰略遊戲",
+    "summary": "Zero-K 是以機器人部隊交戰為主的即時戰略遊戲。砲彈會沿著實際軌跡飛行，玩家可以指揮靈活的小型單位閃避慢速砲火。遊玩時要從官網取得含遊戲大廳的安裝包。",
+    "icon": "https://raw.githubusercontent.com/ZeroK-RTS/Zero-K/HEAD/LuaUI/Images/ZK_logo_256.png"
+  },
+  {
+    "repo": "ppy/osu",
+    "name": "osu!",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "跟著節拍點擊畫面目標的音樂遊戲",
+    "summary": "osu! 是配合音樂節奏操作的遊戲。標準玩法要看準時機點擊圓圈、沿著軌道移動游標，並依準確度計分。這裡收錄代號為 lazer 的用戶端，iOS 測試版有名額限制。",
+    "icon": "https://raw.githubusercontent.com/ppy/osu/HEAD/assets/lazer-nuget.png"
+  },
+  {
+    "repo": "chrismaltby/gb-studio",
+    "name": "GB Studio",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用拖放介面製作 Game Boy 遊戲",
+    "summary": "GB Studio 是製作復古掌上型遊戲的桌面編輯器。可以用視覺化指令安排角色動作和事件，完成後匯出成模擬器能讀取的遊戲檔，或製作可在網頁遊玩的版本。",
+    "icon": "https://raw.githubusercontent.com/chrismaltby/gb-studio/HEAD/src/components/ui/icons/app_icon_256.png"
+  },
+  {
+    "repo": "daid/EmptyEpsilon",
+    "name": "EmptyEpsilon",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "和朋友分工駕駛太空船的模擬遊戲",
+    "summary": "EmptyEpsilon 是讓多名玩家一起操作太空船艦橋的模擬遊戲。艦長根據船員回報下令，其他人分別從自己的畫面掌舵、控制武器或管理引擎。Android 版仍在測試。",
+    "icon": "https://raw.githubusercontent.com/daid/EmptyEpsilon/HEAD/android/res/drawable-xhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "andstatus/game2048",
+    "name": "2048 Open Fun Game",
+    "category": "games",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "滑動方塊合併相同數字的益智遊戲",
+    "summary": "2048 Open Fun Game 是把相同數字合成兩倍數值的滑塊遊戲。每次滑動都會帶動整盤方塊，想挑戰更大的數字就要替下一步留出空間。可以不限次數復原，遊戲也會記下重試次數。",
+    "icon": "https://raw.githubusercontent.com/andstatus/game2048/HEAD/game2048-android/src/main/play/listings/en-US/graphics/icon/1.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/andstatus/game2048/HEAD/game2048-android/src/main/play/listings/en-US/graphics/phone-screenshots/1.png",
+      "https://raw.githubusercontent.com/andstatus/game2048/HEAD/game2048-android/src/main/play/listings/en-US/graphics/phone-screenshots/2.png"
+    ]
+  },
+  {
+    "repo": "00-Evan/shattered-pixel-dungeon",
+    "name": "Shattered Pixel Dungeon",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "在隨機生成的地城裡探索和戰鬥",
+    "summary": "Shattered Pixel Dungeon 是回合制地城冒險遊戲。每次重新出發，樓層配置、敵人和找到的道具都會改變，玩家得根據手邊的裝備決定繼續探索或先避開戰鬥。",
+    "icon": "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/HEAD/desktop/src/main/assets/icons/icon_256.png"
+  },
+  {
+    "repo": "pufferpanel/pufferpanel",
+    "name": "PufferPanel",
+    "category": "games",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "從網頁集中管理多台遊戲伺服器",
+    "summary": "PufferPanel 是給遊戲社群使用的自架伺服器管理面板。可以把不同遊戲的伺服器放在同一處管理，讓朋友各自負責一台，或授權幾位成員共同管理同一台。",
+    "icon": "https://raw.githubusercontent.com/pufferpanel/pufferpanel/HEAD/client/frontend/public/img/appicons/128.png"
+  },
+  {
+    "repo": "Ralex91/Razzia",
+    "name": "Razzia",
+    "category": "games",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "kahoot"
+    ],
+    "tagline": "自架讓多人同場作答的問答遊戲",
+    "summary": "Razzia 是供小型活動使用的多人線上問答遊戲。主持人先準備題目，再把遊戲網址和房間代碼交給參加者，等大家從瀏覽器加入後就能開賽。",
+    "icon": "https://raw.githubusercontent.com/Ralex91/Razzia/HEAD/packages/web/public/icon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Ralex91/Razzia/HEAD/.github/previews/1.png"
+    ]
   }
 ]

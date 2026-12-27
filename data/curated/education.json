@@ -357,5 +357,266 @@
     "tagline": "在手機查閱古典詩文、成語和節氣",
     "summary": "京墨是收錄古典文學和民俗資料的 Android 閱讀工具。除了查字詞與詩文名句，還能翻閱歇後語、繞口令和傳統色彩等主題。資料取自網路，正式引用前宜再核對原典。",
     "icon": "https://raw.githubusercontent.com/hefengbao/jingmo/HEAD/app/src/main/ic_launcher-playstore.png"
+  },
+  {
+    "repo": "chrxh/alien",
+    "name": "ALIEN",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "模擬虛擬生物在不同環境中的演化",
+    "summary": "ALIEN 是在顯示卡上運算的人工生命模擬器。你可以在模擬進行中改變物理條件，觀察虛擬生物如何移動和繁衍。執行時需要相容的 NVIDIA 或 AMD 顯示卡，Linux 使用者還得從原始碼編譯。",
+    "icon": "https://raw.githubusercontent.com/chrxh/alien/HEAD/resources/images/alien.ico",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/d176b670-7e22-4cbe-b478-51c886017093",
+      "https://github.com/user-attachments/assets/0b5c8328-31c7-46bb-816c-d4c0e0315f50"
+    ]
+  },
+  {
+    "repo": "mumu-lhl/Ciyue",
+    "name": "Ciyue",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "匯入字典檔，離線查詢多本字典",
+    "summary": "Ciyue 是在電腦和 Android 裝置上查閱本機字典的工具。備妥 MDX、StarDict 或 ZIM 等字典檔後，可以一次比對多本釋義，也能從內文搜尋例句。",
+    "icon": "https://raw.githubusercontent.com/mumu-lhl/Ciyue/HEAD/assets/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mumu-lhl/Ciyue/HEAD/metadata/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/mumu-lhl/Ciyue/HEAD/metadata/en-US/images/phoneScreenshots/5.png"
+    ]
+  },
+  {
+    "repo": "richardr1126/openreader",
+    "name": "OpenReader",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓電腦朗讀電子書，跟著文字同步閱讀",
+    "summary": "OpenReader 是能朗讀 EPUB、PDF 和 Word 文件的閱讀器。播放時可跟著畫面上的文字讀，桌面版還能用本機語音把文件製成有聲書，無須另架伺服器。",
+    "icon": "https://raw.githubusercontent.com/richardr1126/openreader/HEAD/src/app/icon.png"
+  },
+  {
+    "repo": "crocodilestick/Calibre-Web-Automated",
+    "name": "Calibre-Web Automated",
+    "category": "education",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "架設能自動匯入和轉檔的電子書庫",
+    "summary": "Calibre-Web Automated 是能用瀏覽器管理和閱讀電子書的自架服務。把新書放進指定資料夾，它便會收進書庫，還能依照預先設定的規則轉成閱讀器適用的格式。",
+    "icon": "https://raw.githubusercontent.com/crocodilestick/Calibre-Web-Automated/HEAD/cps/static/icon.png"
+  },
+  {
+    "repo": "ciromattia/kcc",
+    "name": "Kindle Comic Converter",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把漫畫轉成適合電子紙閱讀器的尺寸和格式",
+    "summary": "Kindle Comic Converter 是為 Kindle、Kobo 等電子紙裝置整理漫畫的轉檔工具。選好機型後，可將一整本 PDF 或一批圖片重新排成適合螢幕大小的書頁，再輸出 EPUB 或 KEPUB。",
+    "icon": "https://raw.githubusercontent.com/ciromattia/kcc/HEAD/icons/comic2ebook.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ciromattia/kcc/HEAD/images/thumbnail.jpeg"
+    ]
+  },
+  {
+    "repo": "solidSpoon/DashPlayer",
+    "name": "DashPlayer",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "看影片學英文，逐句重播和查單字",
+    "summary": "DashPlayer 是為英語聽力練習設計的影片播放器。可以先隱藏字幕試聽，聽不清楚時再按句重播，或把游標移到生字上查意思。",
+    "icon": "https://raw.githubusercontent.com/solidSpoon/DashPlayer/HEAD/assets/icons/icon.png"
+  },
+  {
+    "repo": "logisim-evolution/logisim-evolution",
+    "name": "Logisim-evolution",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "畫出數位邏輯電路並模擬訊號變化",
+    "summary": "Logisim-evolution 是學習數位電路設計的模擬軟體。接好邏輯閘和導線後，可以改變輸入值觀察輸出，再從時序圖追蹤不同訊號何時發生變化。",
+    "icon": "https://raw.githubusercontent.com/logisim-evolution/logisim-evolution/HEAD/snap/gui/logisim-icon-128.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/logisim-evolution/logisim-evolution/HEAD/docs/img/logisim-evolution-01.png",
+      "https://raw.githubusercontent.com/logisim-evolution/logisim-evolution/HEAD/docs/img/logisim-evolution-03.png"
+    ]
+  },
+  {
+    "repo": "BigDawnGhost/wenyi",
+    "name": "Wenyi",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用 AI 翻譯整本書並統一人名和術語",
+    "summary": "Wenyi 是為小說和長篇著作設計的翻譯軟體。翻譯後面的章節時，模型能參照全書大綱、章節摘要和近期譯文，減少前後用詞不一致的情況。開始前要先設定模型連線。",
+    "icon": "https://raw.githubusercontent.com/BigDawnGhost/wenyi/HEAD/apps/desktop/icons/icon.ico"
+  },
+  {
+    "repo": "wikimedia/wikipedia-ios",
+    "name": "Wikipedia",
+    "category": "education",
+    "platforms": [
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 iPhone 查閱維基百科，離線讀條目",
+    "summary": "Wikipedia 是維基百科的官方 iOS 閱讀程式。規劃旅行或準備報告時，可以把相關條目分別存進閱讀清單，沒有網路也能拿出來查閱。",
+    "icon": "https://raw.githubusercontent.com/wikimedia/wikipedia-ios/HEAD/Wikipedia/wikipedia-app-icon.icon/Assets/w.svg"
+  },
+  {
+    "repo": "DavidVentura/offline-translator",
+    "name": "Translator",
+    "category": "education",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Android 離線翻譯文字、語音和圖片",
+    "summary": "Translator 是把語言模型放在手機上的翻譯程式。出國前先下載語言包，抵達後即使沒有網路，也能翻譯拍下的告示或聽到的句子。",
+    "icon": "https://raw.githubusercontent.com/DavidVentura/offline-translator/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/DavidVentura/offline-translator/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/03_transliteration.png",
+      "https://raw.githubusercontent.com/DavidVentura/offline-translator/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/05_language_packs.png"
+    ]
+  },
+  {
+    "repo": "kiwix/kiwix-tools",
+    "name": "Kiwix Tools",
+    "category": "education",
+    "platforms": [
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "架設讓多台裝置查閱的離線百科網站",
+    "summary": "Kiwix Tools 是整理和搜尋離線資料的命令列工具組。先準備好百科全書等內容的 ZIM 檔，就能在區域網路開放查閱，其他裝置用瀏覽器即可閱讀。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "everydaythingssoftware/citadel",
+    "name": "Citadel",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦管理與 calibre 相容的電子書庫",
+    "summary": "Citadel 是整理電子書檔案與書目資料的桌面工具。編修後的書庫仍能由 calibre 讀取，點開書籍時則會交給電腦上預設的閱讀程式。",
+    "icon": "https://raw.githubusercontent.com/everydaythingssoftware/citadel/HEAD/src-tauri/icons/icon.png"
+  },
+  {
+    "repo": "ClaperCo/Claper",
+    "name": "Claper",
+    "category": "education",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "mentimeter",
+      "slido"
+    ],
+    "tagline": "在簡報中插入即時投票、問答和測驗",
+    "summary": "Claper 是把既有投影片變成互動教材的工具。老師能在特定頁面加入問題，學生用手機掃描 QR Code 或輸入活動代碼就能作答。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "gotson/komga",
+    "name": "Komga",
+    "category": "education",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "架設漫畫和電子書庫，按系列整理閱讀",
+    "summary": "Komga 是能管理漫畫、雜誌和電子書的自架閱讀伺服器。整理好系列和冊次後，可用手機瀏覽器打開書頁，也能搭配 Kobo 閱讀器或 KOReader 同步。",
+    "icon": "https://raw.githubusercontent.com/gotson/komga/HEAD/next-ui/public/android-chrome-512x512.png"
+  },
+  {
+    "repo": "opengeos/GeoLibre",
+    "name": "GeoLibre",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "arcgis"
+    ],
+    "tagline": "在互動地圖上檢視和分析地理資料",
+    "summary": "GeoLibre 是能在瀏覽器或電腦上處理地理資料的工具。可以把同一份資料放進左右連動的地圖，比較不同的顯示方式。網頁版能在裝置上完成地形分析，檔案不用上傳。",
+    "icon": "https://raw.githubusercontent.com/opengeos/GeoLibre/HEAD/apps/geolibre-desktop/public/apple-touch-icon.png"
+  },
+  {
+    "repo": "bndct-devops/tome",
+    "name": "Tome",
+    "category": "education",
+    "platforms": [
+      "ios",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "自架電子書庫並同步閱讀進度",
+    "summary": "Tome 是能和 KOReader 閱讀器搭配使用的電子書管理系統。裝上專用外掛後，在閱讀器讀到一半的書可以從瀏覽器接著看，還能查看每次閱讀花了多久、讀了幾頁。配套的 iPhone 閱讀器仍在測試。",
+    "icon": "https://raw.githubusercontent.com/bndct-devops/tome/HEAD/website/public/favicon-192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/bndct-devops/tome/HEAD/docs/screenshots/home.png",
+      "https://raw.githubusercontent.com/bndct-devops/tome/HEAD/docs/screenshots/book-detail.png",
+      "https://raw.githubusercontent.com/bndct-devops/tome/HEAD/docs/screenshots/stats.png"
+    ]
+  },
+  {
+    "repo": "omeka/Omeka",
+    "name": "Omeka Classic",
+    "category": "education",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "整理數位典藏，策劃線上展覽",
+    "summary": "Omeka Classic 是用來建立數位典藏網站的自架出版系統。可以替老照片、書信和影音逐件填寫作者、日期和來源，再把選出的藏品配上解說，編成一場線上展覽。",
+    "homepage": "https://omeka.org/classic/",
+    "useOrgIcon": true
   }
 ]

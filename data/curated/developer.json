@@ -1030,5 +1030,236 @@
     "tagline": "用手機寫網頁並立即預覽效果",
     "summary": "Acode 是能在手機和平板上編輯程式碼的應用程式。修改網頁後，可以開啟瀏覽器預覽，用內建的 JavaScript 主控台查看訊息，或切到終端機執行指令。",
     "icon": "https://raw.githubusercontent.com/Acode-Foundation/Acode/HEAD/res/logo_1.png"
+  },
+  {
+    "repo": "getagentseal/codeburn",
+    "name": "CodeBurn",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "查看 AI 程式設計工具的用量和費用",
+    "summary": "CodeBurn 是從本機對話紀錄估算 AI 使用費用的工具。它會讀取 Claude Code、Codex 等程式留下的用量資料，讓你按模型、專案或工作內容比對開銷。",
+    "icon": "https://raw.githubusercontent.com/getagentseal/codeburn/HEAD/windows/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/getagentseal/codeburn/HEAD/assets/readme/terminal.png",
+      "https://raw.githubusercontent.com/getagentseal/codeburn/HEAD/assets/readme/optimize.png"
+    ]
+  },
+  {
+    "repo": "Kuddev/pebrel",
+    "name": "Pebrel",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [
+      "termius"
+    ],
+    "tagline": "在電腦或手機連上遠端主機操作終端機",
+    "summary": "Pebrel 是整合本機終端機與遠端連線的工作區。登入 SSH 主機後，能在同一個介面透過 SFTP 收發檔案，也有 Android 版可在外出時使用。",
+    "icon": "https://raw.githubusercontent.com/Kuddev/pebrel/HEAD/extra/logo/nebula.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Kuddev/pebrel/HEAD/docs/screenshots/split-ai-workflows.png"
+    ]
+  },
+  {
+    "repo": "1lck/Lithe-IDEA",
+    "name": "Lithe",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "vscode"
+    ],
+    "tagline": "編輯、執行和除錯程式的輕量開發環境",
+    "summary": "Lithe 是把編輯、執行和除錯放在同一個視窗的開發環境。搜尋專案時可以一起找檔名、函式和操作指令，需要特定語言的建置或除錯功能時再載入外掛。",
+    "icon": null
+  },
+  {
+    "repo": "logdyhq/logdy-core",
+    "name": "Logdy",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在瀏覽器即時篩選本機程式日誌",
+    "summary": "Logdy 是自帶網頁介面的本機日誌檢視器。從命令列指定檔案，或把執行中的程式輸出交給它，就可以在瀏覽器篩選新訊息，並自訂要看的欄位。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "rememberber/MooTool",
+    "name": "MooTool",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在桌面整理 JSON、轉換編碼和時間",
+    "summary": "MooTool 是把開發時常用的資料轉換工具集中在一起的桌面程式。拿到一段難讀的 JSON 可以先整理縮排，再切到其他頁籤換算時間戳記或測試正規表示式。",
+    "icon": "https://raw.githubusercontent.com/rememberber/MooTool/HEAD/next/resources/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/rememberber/MooTool/HEAD/screen_shoot/json_mac_2.png",
+      "https://raw.githubusercontent.com/rememberber/MooTool/HEAD/screen_shoot/encode_mac_2.png"
+    ]
+  },
+  {
+    "repo": "rokartur/rscode",
+    "name": "RSCode",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "vscode"
+    ],
+    "tagline": "沿用 VS Code 的設定和快捷鍵寫程式",
+    "summary": "RSCode 是以 Rust 重新實作 VS Code 操作介面的程式碼編輯器。可以匯入原本的設定，也能執行部分未經修改的 VS Code 擴充套件，常用功能的相容程度可先查閱專案對照表。",
+    "icon": "https://raw.githubusercontent.com/rokartur/rscode/HEAD/port/AppIcon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/rokartur/rscode/HEAD/port/assets/readme-editor.png"
+    ]
+  },
+  {
+    "repo": "podman-desktop/podman-desktop",
+    "name": "Podman Desktop",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "docker-desktop"
+    ],
+    "tagline": "用圖形介面建立和管理容器",
+    "summary": "Podman Desktop 是用圖形介面管理容器和映像檔的桌面程式。初次使用可以由它協助安裝和設定 Podman，之後再從儀表板查看執行中的容器和掛載的儲存空間。",
+    "icon": "https://raw.githubusercontent.com/podman-desktop/podman-desktop/HEAD/buildResources/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/podman-desktop/podman-desktop/HEAD/website/static/img/features/homepage.webp"
+    ]
+  },
+  {
+    "repo": "gitify-app/gitify",
+    "name": "Gitify",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在桌面集中查看不同程式碼平台的通知",
+    "summary": "Gitify 是常駐選單列或系統匣的開發專案通知工具。可以同時連接 GitHub、GitLab 和 Gitea 等平台的帳號，再用篩選條件挑出需要處理的通知。",
+    "icon": "https://raw.githubusercontent.com/gitify-app/gitify/HEAD/assets/images/app-icon.ico"
+  },
+  {
+    "repo": "Zxilly/go-size-analyzer",
+    "name": "go-size-analyzer",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "用方塊圖找出 Go 程式裡最占空間的套件",
+    "summary": "go-size-analyzer 是分析 Go 執行檔大小的工具。把檔案交給網頁版，就能從圖上看出各個套件占了多少空間，本機版還能比較兩次編譯結果的差異。",
+    "icon": null
+  },
+  {
+    "repo": "electron/fiddle",
+    "name": "Electron Fiddle",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "切換 Electron 版本測試同一段程式",
+    "summary": "Electron Fiddle 是用小型範例實驗 Electron 桌面功能的開發工具。從內建範本改幾行程式就能執行，遇到問題還能把範例存成資料夾或 GitHub Gist，方便別人重現。",
+    "icon": "https://raw.githubusercontent.com/electron/fiddle/HEAD/packages/app/assets/icons/fiddle.png"
+  },
+  {
+    "repo": "lakernote/easy-postman",
+    "name": "EasyPostman",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "postman"
+    ],
+    "tagline": "在桌面測試 API 和伺服器負載",
+    "summary": "EasyPostman 是兼做 API 測試和效能測試的桌面工具。平常用來反覆檢查請求和回應，也能用同一組請求模擬多人操作，觀察服務在負載增加後的表現。測試資料預設保存在本機。",
+    "icon": "https://raw.githubusercontent.com/lakernote/easy-postman/HEAD/docs/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lakernote/easy-postman/HEAD/docs/collections.png",
+      "https://raw.githubusercontent.com/lakernote/easy-postman/HEAD/docs/script-snippets.png"
+    ]
+  },
+  {
+    "repo": "livebook-dev/livebook",
+    "name": "Livebook",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在同一本筆記裡執行程式、畫圖和寫說明",
+    "summary": "Livebook 是把 Markdown 說明和可執行的 Elixir 程式放在一起的互動筆記本。分析資料時，可以直接在段落下方顯示表格和地圖，再和夥伴一起編修筆記。",
+    "icon": "https://raw.githubusercontent.com/livebook-dev/livebook/HEAD/rel/app/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/livebook-dev/livebook/HEAD/.github/imgs/welcome.png"
+    ]
+  },
+  {
+    "repo": "joomla/joomla-cms",
+    "name": "Joomla!",
+    "category": "developer",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "架設多語網站並分配文章編輯權限",
+    "summary": "Joomla! 是讓多人共同維護網站的內容管理系統。可以在同一個後台管理不同語言的文章和選單，並按成員的工作分配編輯、審核和發布權限。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "mockoon/mockoon",
+    "name": "Mockoon",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在本機模擬尚未完成的 API 回應",
+    "summary": "Mockoon 是在桌面設計和啟動模擬 API 的工具。後端還沒做好時，前端開發者可以自己設定要傳回的資料和狀態碼，先測試成功或出錯時的畫面，無須另外部署伺服器。",
+    "icon": "https://raw.githubusercontent.com/mockoon/mockoon/HEAD/packages/app/build-res/icon_512x512x32.png"
   }
 ]

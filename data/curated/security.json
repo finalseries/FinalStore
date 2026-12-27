@@ -214,5 +214,107 @@
       "https://raw.githubusercontent.com/beemdevelopment/Aegis/HEAD/metadata/en-US/images/phoneScreenshots/screenshot2.png",
       "https://raw.githubusercontent.com/beemdevelopment/Aegis/HEAD/metadata/en-US/images/phoneScreenshots/screenshot3.png"
     ]
+  },
+  {
+    "repo": "pglombardo/PasswordPusher",
+    "name": "Password Pusher",
+    "category": "security",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "用會到期的連結分享密碼和檔案",
+    "summary": "Password Pusher 是替密碼、文字和檔案建立限時分享連結的服務。可以同時限制開啟次數和有效時間，事後還能查閱存取紀錄。官方提供線上服務，也可自行架設。",
+    "icon": "https://raw.githubusercontent.com/pglombardo/PasswordPusher/HEAD/app/assets/images/android-icon-192x192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/pglombardo/PasswordPusher/HEAD/app/assets/images/features/front-page-large.png",
+      "https://raw.githubusercontent.com/pglombardo/PasswordPusher/HEAD/app/assets/images/features/audit-log-large.png"
+    ]
+  },
+  {
+    "repo": "TrackerControl/tracker-control-android",
+    "name": "TrackerControl",
+    "category": "security",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "找出手機程式使用的追蹤服務",
+    "summary": "TrackerControl 是用來辨認和封鎖 Android 應用程式追蹤活動的工具。它借用系統的 VPN 功能在手機上分析連線，預設不經外部 VPN 伺服器。Google Play 版的封鎖選項較少。",
+    "icon": "https://raw.githubusercontent.com/TrackerControl/tracker-control-android/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/TrackerControl/tracker-control-android/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/TrackerControl/tracker-control-android/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png"
+    ]
+  },
+  {
+    "repo": "irbis-sh/zen-desktop",
+    "name": "Zen",
+    "category": "security",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "adguard"
+    ],
+    "tagline": "替瀏覽器以外的桌面程式過濾廣告",
+    "summary": "Zen 是在整台電腦上過濾廣告和追蹤請求的工具。它透過本機代理伺服器處理不同程式的網路請求，初次使用時會要求安裝根憑證，才能過濾 HTTPS 連線。",
+    "icon": "https://raw.githubusercontent.com/irbis-sh/zen-desktop/HEAD/build/appicon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/irbis-sh/zen-desktop/HEAD/assets/screenshots/main-dark.png",
+      "https://raw.githubusercontent.com/irbis-sh/zen-desktop/HEAD/assets/screenshots/regional-dark.png"
+    ]
+  },
+  {
+    "repo": "jhaals/yopass",
+    "name": "Yopass",
+    "category": "security",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "分享開啟一次就失效的加密訊息",
+    "summary": "Yopass 是能自行架設的加密訊息和檔案分享服務。內容在瀏覽器裡先加密才上傳，分享時可選擇只讓對方讀取一次，或允許在期限內重複開啟。",
+    "icon": "https://raw.githubusercontent.com/jhaals/yopass/HEAD/website/public/apple-touch-icon.png"
+  },
+  {
+    "repo": "aliasvault/aliasvault",
+    "name": "AliasVault",
+    "category": "security",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "1password",
+      "lastpass"
+    ],
+    "tagline": "替不同網站建立專用的信箱別名和密碼",
+    "summary": "AliasVault 是能建立電子郵件別名的密碼管理員。註冊新網站時，可為它產生獨立的收信地址，登入時再由瀏覽器擴充套件填入對應的帳密。除了線上服務，也能自架。",
+    "icon": "https://raw.githubusercontent.com/aliasvault/aliasvault/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/fa5bf64a-704d-4f09-b4e0-0310ab662204",
+      "https://github.com/user-attachments/assets/b5218609-217b-4c8d-8d5d-8c71e19bf057"
+    ]
+  },
+  {
+    "repo": "Bubka/2FAuth",
+    "name": "2FAuth",
+    "category": "security",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "從自架網頁取得各帳號的雙重驗證碼",
+    "summary": "2FAuth 是在瀏覽器管理雙重驗證帳號的自架工具。掃描 QR Code 加入帳號後，可以按用途分組，從手機或電腦登入同一個站台取得驗證碼。",
+    "icon": "https://raw.githubusercontent.com/Bubka/2FAuth/HEAD/public/favicon_lg.png",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/858858/100485897-18c21400-3102-11eb-9c72-ea0b1b46ef2e.png"
+    ]
   }
 ]

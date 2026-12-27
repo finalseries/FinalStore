@@ -24,7 +24,7 @@ export const categoryLabels: Record<CategoryId, string> = {
   developer: "開發工具",
   communication: "通訊",
   business: "商務",
-  home: "智慧家庭",
+  home: "居家生活",
   education: "學習",
   games: "遊戲",
 };

@@ -485,5 +485,230 @@
     "screenshots": [
       "https://raw.githubusercontent.com/typemill/typemill/HEAD/typemill-editor.webp"
     ]
+  },
+  {
+    "repo": "codexu/note-gen",
+    "name": "NoteGen",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "evernote"
+    ],
+    "tagline": "把錄音、截圖和零散想法整理成筆記",
+    "summary": "NoteGen 是先收集素材、再整理成 Markdown 文章的筆記軟體。可以先存一張截圖或一段錄音，事後再決定怎麼編排。想請 AI 協助整理，需先設定模型服務。",
+    "icon": "https://raw.githubusercontent.com/codexu/note-gen/HEAD/src-tauri/icons/icon.png"
+  },
+  {
+    "repo": "tw93/MiaoYan",
+    "name": "妙言 MiaoYan",
+    "category": "notes",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "用 Markdown 寫本機筆記和簡報",
+    "summary": "妙言 MiaoYan 是將筆記存在指定資料夾的 Mac 寫作工具。編輯時能並排預覽排版，還可以插入公式、流程圖，或把內容切成投影片播放。",
+    "icon": "https://raw.githubusercontent.com/tw93/MiaoYan/HEAD/Resources/Images.xcassets/alertIcon.imageset/alertIcon.png"
+  },
+  {
+    "repo": "ZhuJHua/moodiary",
+    "name": "moodiary",
+    "category": "notes",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "用照片和錄音寫日記，回顧心情變化",
+    "summary": "moodiary 是能把文字、照片和影音放在一起的手機日記。每天留下心情紀錄後，可以從日曆翻回原文，或用顏色分布和趨勢圖觀察一段時間的起伏。",
+    "icon": "https://raw.githubusercontent.com/ZhuJHua/moodiary/HEAD/mobile/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ZhuJHua/moodiary/HEAD/res/screenshot/mobile_light_en.webp",
+      "https://raw.githubusercontent.com/ZhuJHua/moodiary/HEAD/res/screenshot/mobile_dark_en.webp"
+    ]
+  },
+  {
+    "repo": "MarkEdit-app/MarkEdit",
+    "name": "MarkEdit",
+    "category": "notes",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Mac 編寫 Markdown 文件",
+    "summary": "MarkEdit 是專門編輯 Markdown 檔案的 Mac 文字編輯器。寫作時可以沿用 GitHub 的標記語法，也能透過「捷徑」或 AppleScript 串接經常重複的編輯工作。",
+    "icon": "https://raw.githubusercontent.com/MarkEdit-app/MarkEdit/HEAD/Icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/MarkEdit-app/MarkEdit/HEAD/Screenshots/03.png",
+      "https://raw.githubusercontent.com/MarkEdit-app/MarkEdit/HEAD/Screenshots/04.png"
+    ]
+  },
+  {
+    "repo": "fccview/jotty",
+    "name": "jotty·page",
+    "category": "notes",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "google-keep"
+    ],
+    "tagline": "在自己的伺服器管理筆記和核對清單",
+    "summary": "jotty·page 是把筆記與可勾選清單放在一起的自架工具。準備出遊時，可以一邊記行程，一邊拖曳調整打包順序，再從進度條確認還有多少東西沒收。",
+    "icon": "https://raw.githubusercontent.com/fccview/jotty/HEAD/public/app-icons/android-chrome-512x512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fccview/jotty/HEAD/public/app-screenshots/notes-view-dark.png",
+      "https://raw.githubusercontent.com/fccview/jotty/HEAD/public/app-screenshots/note-markdown.png"
+    ]
+  },
+  {
+    "repo": "Yu-Core/SwashbucklerDiary",
+    "name": "俠客日記",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "用文字、照片和錄音寫下每天的日記",
+    "summary": "俠客日記是把日記保存在本機的跨平台記事工具。除了插入照片和影音，還能用心智圖或流程圖記下想法，並透過 WebDAV 備份。",
+    "icon": "https://raw.githubusercontent.com/Yu-Core/SwashbucklerDiary/HEAD/src/SwashbucklerDiary.WebAssembly/wwwroot/icon-512.png"
+  },
+  {
+    "repo": "alpha-liu-01/SpeedyNote",
+    "name": "SpeedyNote",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "goodnotes"
+    ],
+    "tagline": "用觸控筆寫筆記，直接在 PDF 講義上註解",
+    "summary": "SpeedyNote 是為觸控筆設計的手寫筆記工具。能把講義和筆跡分層管理，也可以切換到沒有頁面邊界的白板，繼續推演放不下一頁的算式。",
+    "icon": "https://raw.githubusercontent.com/alpha-liu-01/SpeedyNote/HEAD/resources/icons/mainicon-1024.png"
+  },
+  {
+    "repo": "zim-desktop-wiki/zim-desktop-wiki",
+    "name": "Zim",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "obsidian"
+    ],
+    "tagline": "在桌面用互相連結的頁面整理個人筆記",
+    "summary": "Zim 是把筆記組成個人維基的桌面編輯器。每頁都能插入圖片或連往其他筆記，內容則存成資料夾裡的純文字檔，方便另外備份。",
+    "homepage": "https://zim-wiki.org/",
+    "icon": "https://raw.githubusercontent.com/zim-desktop-wiki/zim-desktop-wiki/HEAD/website/files/images/zim64.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/zim-desktop-wiki/zim-desktop-wiki/HEAD/website/files/screenshots/zim-normal.png"
+    ]
+  },
+  {
+    "repo": "flxzt/rnote",
+    "name": "Rnote",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "goodnotes"
+    ],
+    "tagline": "手寫筆記、畫草圖和標註 PDF 文件",
+    "summary": "Rnote 是用向量筆跡記錄手寫內容的繪圖工具。可把圖片或 PDF 講義匯進來做註記，分享時能送出整份文件，也能只圈選某張手繪圖匯成圖片。",
+    "icon": "https://raw.githubusercontent.com/flxzt/rnote/HEAD/crates/rnote-ui/data/icons/scalable/apps/rnote.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/flxzt/rnote/HEAD/crates/rnote-ui/data/screenshots/overview.png",
+      "https://raw.githubusercontent.com/flxzt/rnote/HEAD/crates/rnote-ui/data/screenshots/selection.png",
+      "https://raw.githubusercontent.com/flxzt/rnote/HEAD/crates/rnote-ui/data/screenshots/typewriter.png"
+    ]
+  },
+  {
+    "repo": "Achilng/floral-notepaper",
+    "name": "花箋",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "google-keep"
+    ],
+    "tagline": "把隨手筆記和常用文字釘在桌面",
+    "summary": "花箋是支援 Markdown 的桌面便條紙。寫好待辦清單或常用回覆後，可以切換到預覽模式，把便條固定在螢幕一角，隨時查看和複製。",
+    "icon": "https://raw.githubusercontent.com/Achilng/floral-notepaper/HEAD/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Achilng/floral-notepaper/HEAD/Docs/images/AI%E7%BB%98%E7%94%BB%E6%88%AA%E5%9B%BE.png"
+    ]
+  },
+  {
+    "repo": "Beaver-Notes/Beaver-Notes",
+    "name": "Beaver Notes",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "evernote"
+    ],
+    "tagline": "在本機寫筆記並與夥伴共編文件",
+    "summary": "Beaver Notes 是可在文件中插入表格、手繪圖和數學式的筆記軟體。個人工作區留在裝置上，透過 Beaver Sync 還能加密同步資料，和受邀成員一起編輯。",
+    "icon": "https://raw.githubusercontent.com/Beaver-Notes/Beaver-Notes/HEAD/src-tauri/icons/icon.png"
+  },
+  {
+    "repo": "microfeed/microfeed",
+    "name": "microfeed",
+    "category": "notes",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "把同一份內容發成網站和訂閱摘要",
+    "summary": "microfeed 是架在個人 Cloudflare 帳號裡的內容發布工具。在瀏覽器上傳一系列照片、寫好說明後，就能同時發布成網頁、RSS 和 JSON Feed，讀者可自行選擇閱讀方式。",
+    "icon": "https://raw.githubusercontent.com/microfeed/microfeed/HEAD/public/assets/favicon/apple-touch-icon.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/faedf9e4-59aa-4802-847d-41f2c2ba9581"
+    ]
+  },
+  {
+    "repo": "Mereithhh/vanblog",
+    "name": "VanBlog",
+    "category": "notes",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "架設內建 AI 寫作輔助的部落格",
+    "summary": "VanBlog 是能在文章編輯器內接入 AI 的自架部落格系統。選取一段文字請模型縮寫或翻譯後，可以逐行檢查修改。沒有設定模型時，仍能用 Markdown 或圖文編輯器寫作。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/Mereithhh/vanblog/HEAD/docs/public/assets/v2/admin-editor-light.webp",
+      "https://raw.githubusercontent.com/Mereithhh/vanblog/HEAD/docs/public/assets/v2/agent-split-editor-light.webp",
+      "https://raw.githubusercontent.com/Mereithhh/vanblog/HEAD/docs/public/assets/v2/article-reader-light.webp"
+    ]
   }
 ]

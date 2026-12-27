@@ -1051,5 +1051,351 @@
     "screenshots": [
       "https://raw.githubusercontent.com/asciimoo/nogon/HEAD/webui/website/src/lib/assets/screenshot.png"
     ]
+  },
+  {
+    "repo": "tisfeng/Easydict",
+    "name": "Easydict",
+    "category": "productivity",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Mac 選取文字或截圖查字翻譯",
+    "summary": "Easydict 是能同時查閱多本字典和翻譯服務的 Mac 工具。選取一段原文就能並排比較不同譯法，遇到無法選取的圖片文字也能框選辨識。",
+    "icon": "https://raw.githubusercontent.com/tisfeng/Easydict/HEAD/website/public/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/iShot_2023-05-28_16.32.18-1685262784.png",
+      "https://raw.githubusercontent.com/tisfeng/ImageBed/main/uPic/iShot_2023-05-28_16.32.26-1685262803.png"
+    ]
+  },
+  {
+    "repo": "ayangweb/EcoPaste",
+    "name": "EcoPaste",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "paste"
+    ],
+    "tagline": "搜尋並貼回之前複製的文字、圖片和檔案",
+    "summary": "EcoPaste 是常駐桌面的剪貼簿管理工具。叫出紀錄後可以輸入關鍵字搜尋，按空白鍵先預覽再貼上。內容只存在這台電腦，不會跨裝置同步。",
+    "icon": "https://raw.githubusercontent.com/ayangweb/EcoPaste/HEAD/docs/assets/readme/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ayangweb/EcoPaste/HEAD/docs/assets/readme/panel-macos-en-US-light.png",
+      "https://raw.githubusercontent.com/ayangweb/EcoPaste/HEAD/docs/assets/readme/panel-windows-en-US-dark.png"
+    ]
+  },
+  {
+    "repo": "Jeric-X/SyncClipboard",
+    "name": "SyncClipboard",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓手機和電腦共用剪貼簿與複製紀錄",
+    "summary": "SyncClipboard 是能跨裝置同步文字、圖片和檔案的剪貼簿工具。除了貼上剛複製的內容，也能同步先前的紀錄，找回前幾次複製的資料。iPhone 需搭配「捷徑」使用。",
+    "icon": "https://raw.githubusercontent.com/Jeric-X/SyncClipboard/HEAD/src/SyncClipboard.WinUI3/Assets/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Jeric-X/SyncClipboard/HEAD/docs/image/intro-history-zh-dark.png",
+      "https://raw.githubusercontent.com/Jeric-X/SyncClipboard/HEAD/docs/image/intro-history-zh-light.png"
+    ]
+  },
+  {
+    "repo": "metasequoiaime/msime-windows",
+    "name": "水杉輸入法",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Windows 用拼音、五筆或假名打字",
+    "summary": "水杉輸入法是支援中文和日文的 Windows 輸入工具。中文可選全拼、雙拼或五筆，偶爾要插入日文時，能暫時切換到日文模式再接著打中文。",
+    "icon": "https://raw.githubusercontent.com/metasequoiaime/msime-windows/HEAD/server/assets/settings/msime.png"
+  },
+  {
+    "repo": "CrossPaste/crosspaste-desktop",
+    "name": "CrossPaste",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "在區域網路內跨裝置複製貼上文字和檔案",
+    "summary": "CrossPaste 是讓裝置直接同步剪貼簿內容的工具。配對後不用另架伺服器，就能在另一台裝置貼上圖片、檔案或帶有格式的文字。桌面版還能在本機辨識圖片裡的字。",
+    "icon": "https://raw.githubusercontent.com/CrossPaste/crosspaste-desktop/HEAD/assets/icons/app/crosspaste.png"
+  },
+  {
+    "repo": "Jinjinov/OpenHabitTracker",
+    "name": "OpenHabitTracker",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "streaks"
+    ],
+    "tagline": "記錄日常習慣，安排待辦事項和計時",
+    "summary": "OpenHabitTracker 是結合習慣追蹤、筆記和待辦清單的工具。可以替閱讀或運動設定預計時間並開啟計時器，資料留在裝置上，需要同步時再連到自架伺服器。",
+    "icon": "https://raw.githubusercontent.com/Jinjinov/OpenHabitTracker/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+  },
+  {
+    "repo": "huanfeng/WindInput",
+    "name": "清風輸入法",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "用拼音或五筆打字並自訂常用短語",
+    "summary": "清風輸入法是可自訂輸入方案的中文輸入工具。可在設定畫面調整模糊音和拼音糾錯，也能把常用短語設成開啟網站或啟動程式的指令。",
+    "icon": "https://raw.githubusercontent.com/huanfeng/WindInput/HEAD/assets/logo.png"
+  },
+  {
+    "repo": "evroon/bracket",
+    "name": "Bracket",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "安排比賽賽程、分組和對戰表",
+    "summary": "Bracket 是用來籌辦運動或遊戲賽事的自架系統。可以先分組打循環賽，再接單淘汰賽，也能選擇依每輪結果安排下一輪對手的瑞士制。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/evroon/bracket/HEAD/docs/content/img/bracket-screenshot-design.png",
+      "https://raw.githubusercontent.com/evroon/bracket/HEAD/docs/content/img/builder_preview.png",
+      "https://raw.githubusercontent.com/evroon/bracket/HEAD/docs/content/img/standings_preview.png"
+    ]
+  },
+  {
+    "repo": "zbuzhi/diff-excel",
+    "name": "Diff Excel",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "比對兩份 Excel 表格的數值和公式",
+    "summary": "Diff Excel 是在電腦上比較兩個版本試算表的工具。即使訂單改過排序，也可以指定訂單編號來對齊資料，逐筆查出新增、刪除或改過的內容。Linux 版需自行編譯。",
+    "icon": "https://raw.githubusercontent.com/zbuzhi/diff-excel/HEAD/assets/icon-256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/zbuzhi/diff-excel/HEAD/docs/screenshots/alignment.png",
+      "https://raw.githubusercontent.com/zbuzhi/diff-excel/HEAD/docs/screenshots/row-preview.png"
+    ]
+  },
+  {
+    "repo": "C5H12O5/TextGO",
+    "name": "TextGO",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "選取文字或截圖辨識後套用自訂動作",
+    "summary": "TextGO 是根據文字類型執行不同操作的桌面工具。遇到掃描文件或影片裡無法選取的字，可以先在本機框選辨識，再從工具列挑選處理方式。",
+    "icon": "https://raw.githubusercontent.com/C5H12O5/TextGO/HEAD/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/C5H12O5/TextGO/HEAD/screenshots/new_rule.png",
+      "https://raw.githubusercontent.com/C5H12O5/TextGO/HEAD/screenshots/update_script.png"
+    ]
+  },
+  {
+    "repo": "SteveTheKiller/KillerPDF",
+    "name": "KillerPDF",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [
+      "adobe-acrobat"
+    ],
+    "tagline": "在本機修改 PDF 文字、加註和簽名",
+    "summary": "KillerPDF 是可以直接編修頁面文字的 PDF 編輯器。校稿時能分割畫面對照文件，填表時則可加上簽名或圖章，處理檔案不用註冊帳號。",
+    "icon": "https://raw.githubusercontent.com/SteveTheKiller/KillerPDF/HEAD/Resources/kp-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/SteveTheKiller/KillerPDF/HEAD/docs/readme-two-page.png",
+      "https://raw.githubusercontent.com/SteveTheKiller/KillerPDF/HEAD/docs/readme-markup.png",
+      "https://raw.githubusercontent.com/SteveTheKiller/KillerPDF/HEAD/docs/readme-compare.png"
+    ]
+  },
+  {
+    "repo": "Alan-CRL/Inkeys",
+    "name": "Inkeys",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "在桌面或簡報畫面上手寫標註",
+    "summary": "Inkeys 是教學和演示時用來在螢幕上畫記號的工具。講解 PowerPoint 時能直接圈出重點，需要更多空間演算時再切到白板。",
+    "icon": "https://raw.githubusercontent.com/Alan-CRL/Inkeys/HEAD/%E6%99%BA%E7%BB%98%E6%95%99/src/icon.ico",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Alan-CRL/Inkeys/HEAD/GithubRes/showcase-tools-dark.png"
+    ]
+  },
+  {
+    "repo": "tenngoxars/WeMD",
+    "name": "WeMD",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "用 Markdown 排版微信公眾號文章",
+    "summary": "WeMD 是為微信公眾號製作文章版面的編輯器。選好主題後可以預覽深色模式下的效果，統一中英文間距與標點，再把排好的內容複製到發布頁面。",
+    "icon": "https://raw.githubusercontent.com/tenngoxars/WeMD/HEAD/apps/desktop/src-tauri/icons/icon.png"
+  },
+  {
+    "repo": "oodzchen/rime-desktop",
+    "name": "Rime Desktop",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用圖形介面管理 Rime 輸入法設定",
+    "summary": "Rime Desktop 是調整 Rime 輸入方案的桌面工具。先裝好小狼毫、鼠鬚管或 Linux 版 Rime，就能在視窗內管理設定，省去手動編輯文字設定檔的步驟。",
+    "icon": "https://raw.githubusercontent.com/oodzchen/rime-desktop/HEAD/assets/icons/rime-desktop.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/oodzchen/rime-desktop/HEAD/docs/screenshot.png",
+      "https://raw.githubusercontent.com/oodzchen/rime-desktop/HEAD/docs/screenshot-packages.png"
+    ]
+  },
+  {
+    "repo": "taojy123/KeymouseGo",
+    "name": "KeymouseGo",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "錄下鍵盤和滑鼠操作，讓電腦重複執行",
+    "summary": "KeymouseGo 是能錄製和重播桌面操作的巨集工具。先示範一次點選與輸入的順序，再設定重播次數，適合每次步驟和位置都相同的重複工作。",
+    "homepage": "https://taojy123.github.io/KeymouseGo/",
+    "icon": "https://raw.githubusercontent.com/taojy123/KeymouseGo/HEAD/assets/img/Mondrian.ico",
+    "screenshots": [
+      "https://raw.githubusercontent.com/taojy123/KeymouseGo/HEAD/assets/img/Preview.png"
+    ]
+  },
+  {
+    "repo": "ridafkih/keeper.sh",
+    "name": "Keeper.sh",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "在工作和私人行事曆之間同步行程",
+    "summary": "Keeper.sh 是串接 Google 日曆、Outlook 和 iCloud 等服務的行事曆同步工具。把私人行程同步到公司帳號時，可以只保留時段，另取標題並隱去地點和說明。",
+    "icon": "https://raw.githubusercontent.com/ridafkih/keeper.sh/HEAD/plugins/cursor-plugin/assets/logo.png"
+  },
+  {
+    "repo": "b310-digital/teammapper",
+    "name": "TeamMapper",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "xmind"
+    ],
+    "tagline": "邀請夥伴一起在線上繪製心智圖",
+    "summary": "TeamMapper 是多人可以同時編輯的網頁心智圖工具。每個分支都能加圖片、顏色和參考連結，分享時可按對象選擇只供檢視或開放修改。",
+    "icon": "https://raw.githubusercontent.com/b310-digital/teammapper/HEAD/teammapper-frontend/src/assets/icons/icon-128x128.png"
+  },
+  {
+    "repo": "vladelaina/Catime",
+    "name": "Catime",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Windows 桌面倒數計時和安排番茄鐘",
+    "summary": "Catime 是能在桌面顯示透明計時器的 Windows 工具。工作時可以用番茄鐘區分專注和休息時段，臨時需要倒數也能用快捷鍵操作。",
+    "icon": "https://raw.githubusercontent.com/vladelaina/Catime/HEAD/Images/catime.png"
+  },
+  {
+    "repo": "Gridea-Pro/gridea-pro",
+    "name": "Gridea Pro",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在桌面寫部落格並發布成靜態網站",
+    "summary": "Gridea Pro 是用 Markdown 撰寫和管理部落格的桌面軟體。文章在本機編輯，完成後可直接發布到 GitHub Pages、Vercel 或 Netlify，也能沿用舊版 Gridea 的網站資料。",
+    "icon": "https://raw.githubusercontent.com/Gridea-Pro/gridea-pro/HEAD/frontend/src/assets/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Gridea-Pro/gridea-pro/HEAD/images/showcase-hero.png",
+      "https://raw.githubusercontent.com/Gridea-Pro/gridea-pro/HEAD/images/showcase-features.png"
+    ]
+  },
+  {
+    "repo": "snsogbl/clip-save",
+    "name": "剪存",
+    "category": "productivity",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "paste"
+    ],
+    "tagline": "在 Mac 搜尋剪貼簿裡的文字和截圖",
+    "summary": "剪存是會辨識圖片內文字的 Mac 剪貼簿管理工具。它在本機讀取截圖裡的中英文並加入搜尋索引，之後只要記得畫面上的幾個字，就能找回那張圖。",
+    "icon": "https://raw.githubusercontent.com/snsogbl/clip-save/HEAD/ClipSave/Assets.xcassets/AppIcon.appiconset/icon_128x128.png"
+  },
+  {
+    "repo": "LunarBar-app/LunarBar",
+    "name": "LunarBar",
+    "category": "productivity",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "從 Mac 選單列查農曆、假日和行程",
+    "summary": "LunarBar 是放在 Mac 選單列的月曆。點開日期就能查農曆和公共假日，也能一起查看系統行事曆與提醒事項。",
+    "icon": "https://raw.githubusercontent.com/LunarBar-app/LunarBar/HEAD/Icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/LunarBar-app/LunarBar/HEAD/Screenshots/01.png",
+      "https://raw.githubusercontent.com/LunarBar-app/LunarBar/HEAD/Screenshots/02.png"
+    ]
   }
 ]

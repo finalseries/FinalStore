@@ -796,5 +796,185 @@
     "tagline": "經營訂閱網站，將文章寄成電子報",
     "summary": "Ghost 是結合網站出版、電子報和會員管理的寫作平台。作者可以把文章寄給訂戶，也能提供付費內容。除了自行架站，還能選用官方的付費代管服務。",
     "icon": "https://raw.githubusercontent.com/TryGhost/Ghost/HEAD/clients/admin/src/assets/images/ghost-orb.png"
+  },
+  {
+    "repo": "seatsurfing/seatsurfing",
+    "name": "Seatsurfing",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓同事從網頁預約辦公座位和會議室",
+    "summary": "Seatsurfing 是管理共用辦公空間的預約系統。採用輪流進辦公室的工作方式時，員工可以先從網頁預訂座位。公司可自行架設，也能使用官方代管服務。",
+    "icon": "https://raw.githubusercontent.com/seatsurfing/seatsurfing/HEAD/ui/public/favicon-192.png"
+  },
+  {
+    "repo": "loomio/loomio",
+    "name": "Loomio",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓團隊在線上討論提案、投票和記錄決議",
+    "summary": "Loomio 是協助團體一起做決定的線上工具。成員能在不同時間閱讀提案、陳述理由並投票。討論和最後的決議會留在一起，日後可以搜尋當初做這個決定的原因。",
+    "icon": "https://raw.githubusercontent.com/loomio/loomio/HEAD/ios/LoomioMobile/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+  },
+  {
+    "repo": "LinuxCNC/linuxcnc",
+    "name": "LinuxCNC",
+    "category": "business",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用 Linux 電腦控制車床和銑床",
+    "summary": "LinuxCNC 是讓電腦依照加工程式控制機具的軟體。除了車床和銑床，也能用於雷射切割機、電漿切割機和機械手臂。使用前要確認機具的控制介面能與主機配合。",
+    "homepage": "https://linuxcnc.org/",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "Admidio/admidio",
+    "name": "Admidio",
+    "category": "business",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "管理社團會員名冊和活動報名",
+    "summary": "Admidio 是給社團和協會使用的自架會員管理系統。可以依社團需要增設會員資料欄位，把成員分到不同小組，並按職務決定誰能查看名冊或管理活動。",
+    "icon": "https://raw.githubusercontent.com/Admidio/admidio/HEAD/system/logo/apple-touch-icon.png"
+  },
+  {
+    "repo": "gitroomhq/postiz-app",
+    "name": "Postiz",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "buffer"
+    ],
+    "tagline": "排程發文到多個社群平台並分析成效",
+    "summary": "Postiz 是集中管理社群帳號的發文工具。可以事先替 Instagram、Facebook 和 LinkedIn 等平台安排發布時間，再查看貼文表現。官方提供代管服務，開源版也能裝在自己的伺服器上。",
+    "icon": "https://raw.githubusercontent.com/gitroomhq/postiz-app/HEAD/apps/extension/public/icon-128.png"
+  },
+  {
+    "repo": "OpenRefine/OpenRefine",
+    "name": "OpenRefine",
+    "category": "business",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "整理表格資料並統一不一致的寫法",
+    "summary": "OpenRefine 是在電腦上執行、用瀏覽器操作的資料清理工具。例如同一家公司在名單裡有多種拼法，可以先把相近的名稱分組，逐組確認後統一寫法，再匯出整理好的表格。",
+    "icon": "https://raw.githubusercontent.com/OpenRefine/OpenRefine/HEAD/main/webapp/modules/core/images/logo-gem-126.png"
+  },
+  {
+    "repo": "wealthfolio/wealthfolio",
+    "name": "Wealthfolio",
+    "category": "business",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在本機追蹤多個帳戶的投資組合",
+    "summary": "Wealthfolio 是把投資紀錄保存在自己裝置上的資產管理工具。不用註冊就能手動登錄交易，或匯入券商提供的 CSV 檔案。自動連接券商和跨裝置同步則需要另外訂閱。",
+    "icon": "https://raw.githubusercontent.com/wealthfolio/wealthfolio/HEAD/apps/frontend/public/app-icon-192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/wealthfolio/wealthfolio/HEAD/apps/frontend/public/screenshot.webp"
+    ]
+  },
+  {
+    "repo": "PlotJuggler/PlotJuggler",
+    "name": "PlotJuggler",
+    "category": "business",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "把感測器的連續讀數畫成圖表比對",
+    "summary": "PlotJuggler 是用來檢視即時或已錄製量測資料的繪圖工具。把幾次量測的時間軸對齊，就能疊在同一張圖上比較，還可以放大某一瞬間檢查個別讀數。",
+    "icon": "https://raw.githubusercontent.com/PlotJuggler/PlotJuggler/HEAD/resources/plotjuggler.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/PlotJuggler/PlotJuggler/HEAD/docs/images/anymal.png"
+    ]
+  },
+  {
+    "repo": "SolidInvoice/SolidInvoice",
+    "name": "SolidInvoice",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "invoice2go"
+    ],
+    "tagline": "為接案工作製作報價單和追蹤收款",
+    "summary": "SolidInvoice 是給自由工作者和小型公司的請款工具。可以先寄報價單給客戶，確認合作後開立請款單並接受線上付款。長期合作的案子還能設定定期請款和付款提醒。",
+    "homepage": "https://solidinvoice.co/",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/SolidInvoice/SolidInvoice/HEAD/docs/static/img/dashboard.png",
+      "https://raw.githubusercontent.com/SolidInvoice/SolidInvoice/HEAD/docs/static/img/invoices/invoice-list.png",
+      "https://raw.githubusercontent.com/SolidInvoice/SolidInvoice/HEAD/docs/static/img/invoices/create-invoice-form.png"
+    ]
+  },
+  {
+    "repo": "openfoodfoundation/openfoodnetwork",
+    "name": "Open Food Network",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "開設販售在地農產品的線上市集",
+    "summary": "Open Food Network 是讓農民、合作社和社區共同經營的農產品交易平台。不同農場可以各自開店，也能透過同一個集貨單位把產品賣給附近居民和商家。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "lissy93/domain-locker",
+    "name": "Domain Locker",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "管理多個網域名稱和續約日期",
+    "summary": "Domain Locker 是替網站經營者整理網域資料的工具。把分散在不同註冊商的網域加入清單後，就能查詢各自的到期日，並在需要續約或重要設定發生變更時收到通知。",
+    "icon": "https://raw.githubusercontent.com/lissy93/domain-locker/HEAD/src/assets/icons/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lissy93/domain-locker/HEAD/.github/screenshots/domain-locker-settings-screenshots.png"
+    ]
+  },
+  {
+    "repo": "farmOS/farmOS",
+    "name": "farmOS",
+    "category": "business",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "規劃農場工作並記錄田間作業",
+    "summary": "farmOS 是透過網頁管理農場的工具。農民可以把田區和作物分別建檔，安排接下來的農務，再用工作紀錄回顧每個田區何時播種、施肥或採收。",
+    "useOrgIcon": true
   }
 ]

@@ -678,5 +678,296 @@
       "https://raw.githubusercontent.com/thtbee/nectarlink/HEAD/docs/screenshots/desktop-bloom-settings.png",
       "https://raw.githubusercontent.com/thtbee/nectarlink/HEAD/docs/screenshots/desktop-apps.png"
     ]
+  },
+  {
+    "repo": "transmute-app/transmute",
+    "name": "Transmute",
+    "category": "files",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在自己的伺服器轉換和壓縮各類檔案",
+    "summary": "Transmute 是透過網頁操作的自架轉檔工具。從試算表、文件到字幕和字型都能處理，檔案會在自己的伺服器上轉換，適合不想把原稿交給外部網站的使用者。",
+    "icon": "https://raw.githubusercontent.com/transmute-app/transmute/HEAD/frontend/public/icons/icon-512.png"
+  },
+  {
+    "repo": "chibisafe/chibisafe",
+    "name": "chibisafe",
+    "category": "files",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "自架檔案庫並用連結分享整批檔案",
+    "summary": "chibisafe 是用來收藏和分享檔案的自架服務。可以把照片、影片和文件按資料夾或標籤歸類，再用一個連結分享整個集合，收件人不必逐一開啟多個網址。",
+    "icon": "https://raw.githubusercontent.com/chibisafe/chibisafe/HEAD/apps/frontend/public/apple-touch-icon.png"
+  },
+  {
+    "repo": "DayuanJiang/PecoFence",
+    "name": "PecoFence",
+    "category": "files",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "fences"
+    ],
+    "tagline": "把 Windows 桌面檔案分區整理",
+    "summary": "PecoFence 是將 Windows 桌面圖示分組擺放的工具。可以把同一個專案的檔案和捷徑收進半透明的區塊，切換分頁時就能換到另一組工作資料。",
+    "icon": "https://raw.githubusercontent.com/DayuanJiang/PecoFence/HEAD/crates/app/assets/pecofence.ico",
+    "screenshots": [
+      "https://raw.githubusercontent.com/DayuanJiang/PecoFence/HEAD/docs/assets/plugins.png"
+    ]
+  },
+  {
+    "repo": "mokshablr/gander",
+    "name": "Gander",
+    "category": "files",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機離線開啟辦公文件和影音檔",
+    "summary": "Gander 是 Android 上的多格式檔案檢視器。收到 Word 文件、試算表、簡報或 ZIP 壓縮檔時，都能用同一個程式開啟。閱讀檔案的過程不需要網路。",
+    "icon": "https://raw.githubusercontent.com/mokshablr/gander/HEAD/docs/press/assets/gander-icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mokshablr/gander/HEAD/docs/screenshots/home.png",
+      "https://raw.githubusercontent.com/mokshablr/gander/HEAD/docs/screenshots/pdf.png",
+      "https://raw.githubusercontent.com/mokshablr/gander/HEAD/docs/screenshots/docx.png"
+    ]
+  },
+  {
+    "repo": "XayahSuSuSu/Android-DataBackup",
+    "name": "DataBackup",
+    "category": "files",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "備份 Android 手機的應用程式和資料",
+    "summary": "DataBackup 是能備份 Android 應用程式和資料的工具。它可以分別處理手機上的多個使用者，也支援雲端備份。手機必須已經取得 Root 權限才能使用。",
+    "icon": "https://raw.githubusercontent.com/XayahSuSuSu/Android-DataBackup/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/XayahSuSuSu/Android-DataBackup/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/01.jpg",
+      "https://raw.githubusercontent.com/XayahSuSuSu/Android-DataBackup/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/02.jpg",
+      "https://raw.githubusercontent.com/XayahSuSuSu/Android-DataBackup/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/03.jpg"
+    ]
+  },
+  {
+    "repo": "plainhub/plain-app",
+    "name": "PlainApp",
+    "category": "files",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "從電腦瀏覽器管理手機照片和檔案",
+    "summary": "PlainApp 是讓電腦透過區域網路存取 Android 手機的工具。兩台裝置連上同一個 Wi-Fi 後，在電腦輸入手機顯示的網址，就能看照片、搬移檔案或檢視手機畫面。電腦端不用另外安裝程式。",
+    "icon": "https://raw.githubusercontent.com/plainhub/plain-app/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+  },
+  {
+    "repo": "KnifeLemon/Filee",
+    "name": "Filee",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "拖曳檔案就能在電腦離線轉檔",
+    "summary": "Filee 是跟著滑鼠游標出現的桌面轉檔工具。按住快捷鍵拖動檔案，游標周圍就會列出適用的輸出格式。把檔案放到想要的格式上，轉好的副本會存回原資料夾。Mac 版仍在預覽階段。",
+    "icon": "https://raw.githubusercontent.com/KnifeLemon/Filee/HEAD/src/Filee.App/Assets/Icons/filee.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/KnifeLemon/Filee/HEAD/docs/media/page-toolbar-en.png",
+      "https://raw.githubusercontent.com/KnifeLemon/Filee/HEAD/docs/media/page-home-en.png"
+    ]
+  },
+  {
+    "repo": "tagspaces/tagspaces",
+    "name": "TagSpaces",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "替本機檔案加標籤、分類和搜尋",
+    "summary": "TagSpaces 是不用連上雲端就能整理檔案的管理工具。可以直接把標籤寫進檔名，也能讓標籤另外存檔，保留原來的名稱。找資料時用標籤或部分檔名就能篩選。",
+    "icon": "https://raw.githubusercontent.com/tagspaces/tagspaces/HEAD/web/assets/icon128.png"
+  },
+  {
+    "repo": "MatrixSeven/file-transfer-go",
+    "name": "File Transfer Go",
+    "category": "files",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "用瀏覽器在手機和電腦之間傳送檔案",
+    "summary": "File Transfer Go 是讓兩台裝置透過瀏覽器互傳檔案的工具。傳送端選好檔案或資料夾，對方掃碼或輸入六位數取件碼就能接收。雙方都得保持網頁開啟，傳完後伺服器不會留下可供下載的副本。",
+    "icon": "https://raw.githubusercontent.com/MatrixSeven/file-transfer-go/HEAD/docs/images/swift.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/MatrixSeven/file-transfer-go/HEAD/docs/images/receiving.png",
+      "https://raw.githubusercontent.com/MatrixSeven/file-transfer-go/HEAD/docs/images/transfer.png",
+      "https://raw.githubusercontent.com/MatrixSeven/file-transfer-go/HEAD/docs/images/dashboard.png"
+    ]
+  },
+  {
+    "repo": "diced/zipline",
+    "name": "Zipline",
+    "category": "files",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "自架截圖和檔案上傳分享服務",
+    "summary": "Zipline 是能接收 ShareX 截圖的檔案分享伺服器。可以把上傳的圖片和影片分到不同資料夾、加上標籤，再用短網址分享。也能替分享內容設定密碼。",
+    "icon": "https://raw.githubusercontent.com/diced/zipline/HEAD/public/favicon-128x128.png"
+  },
+  {
+    "repo": "shshemi/tabiew",
+    "name": "Tabiew",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機開啟和查詢試算表資料",
+    "summary": "Tabiew 是能直接讀取 CSV、Excel 和 Parquet 等檔案的表格檢視器。可以用鍵盤在多張表格間移動，輸入關鍵字模糊搜尋，或用 SQL 查出需要的列。",
+    "homepage": "https://github.com/shshemi/tabiew/wiki",
+    "icon": null
+  },
+  {
+    "repo": "modstart-lib/linkandroid",
+    "name": "LinkAndroid",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦操作 Android 手機和管理檔案",
+    "summary": "LinkAndroid 是把 Android 手機畫面投到電腦上操作的桌面程式。手機開啟偵錯功能並授權連線後，就能用滑鼠和鍵盤控制手機，也可以錄製畫面或整理手機裡的檔案。",
+    "icon": "https://raw.githubusercontent.com/modstart-lib/linkandroid/HEAD/logo.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/modstart-lib/linkandroid/HEAD/demo/image/home.png",
+      "https://raw.githubusercontent.com/modstart-lib/linkandroid/HEAD/demo/image/device-wireless-pairing.png",
+      "https://raw.githubusercontent.com/modstart-lib/linkandroid/HEAD/demo/image/device-camera.png"
+    ]
+  },
+  {
+    "repo": "eikek/docspell",
+    "name": "Docspell",
+    "category": "files",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "整理家中掃描文件和電子郵件附件",
+    "summary": "Docspell 是可供家庭或小團隊共用的文件歸檔系統。把紙本掃描檔和郵件裡的文件集中匯入後，可以標記寄件者、加上分類標籤，或自訂欄位記錄文件編號。",
+    "icon": "https://raw.githubusercontent.com/eikek/docspell/HEAD/modules/webapp/src/main/webjar/favicon/android-icon-192x192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/eikek/docspell/HEAD/website/site/content/docs/webapp/dashboards-01_dark.png",
+      "https://raw.githubusercontent.com/eikek/docspell/HEAD/website/site/content/docs/webapp/docspell-curate-1_dark.png",
+      "https://raw.githubusercontent.com/eikek/docspell/HEAD/website/site/content/docs/webapp/custom-fields-03_dark.png"
+    ]
+  },
+  {
+    "repo": "Jasonzhu1207/ZenConverter",
+    "name": "ZenConverter",
+    "category": "files",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機離線轉換圖片和 PDF 格式",
+    "summary": "ZenConverter 是直接在 Android 裝置上轉換檔案格式的工具。可以把幾張相片做成 PDF、合併多份文件，或將圖片轉為其他格式。處理大型影片時要預留足夠的手機空間。",
+    "icon": "https://raw.githubusercontent.com/Jasonzhu1207/ZenConverter/HEAD/app/src/main/res/drawable-nodpi/zenconverter.webp"
+  },
+  {
+    "repo": "LoredCast/filewizard",
+    "name": "File Wizard",
+    "category": "files",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "自架檔案轉換、文字辨識和影音轉錄工具",
+    "summary": "File Wizard 是能在自己主機上處理文件和影音的網頁轉檔工具。除了轉換文件和影音格式，也能辨識掃描 PDF 裡的文字，或把錄音和影片中的對話轉成逐字稿。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/LoredCast/filewizard/HEAD/screenshot.png"
+    ]
+  },
+  {
+    "repo": "PlakarKorp/plakar",
+    "name": "Plakar",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "建立加密檔案備份並還原指定時間的版本",
+    "summary": "Plakar 是能保留多個時間點備份的命令列工具。相同資料只需儲存一份，每次備份後都能檢查內容或選擇要還原的檔案。清理舊備份前可以先預覽哪些版本會被刪除。",
+    "icon": "https://raw.githubusercontent.com/PlakarKorp/plakar/HEAD/ui/web/src/packages/ui/assets/light/logo-icon.svg"
+  },
+  {
+    "repo": "schlagmichdoch/PairDrop",
+    "name": "PairDrop",
+    "category": "files",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "airdrop"
+    ],
+    "tagline": "用瀏覽器在附近的手機和電腦之間傳檔",
+    "summary": "PairDrop 是不必安裝程式的跨裝置傳檔工具。在同一個區域網路裡，雙方開啟網頁就能找到彼此。相隔兩地時，也可以先配對或加入同一個臨時房間傳送檔案。",
+    "icon": "https://raw.githubusercontent.com/schlagmichdoch/PairDrop/HEAD/public/images/apple-touch-icon.png"
+  },
+  {
+    "repo": "tonyantony300/dashbeam",
+    "name": "DashBeam",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "web"
+    ],
+    "alternativeTo": [
+      "wetransfer"
+    ],
+    "tagline": "在裝置之間直接傳送大檔案和資料夾",
+    "summary": "DashBeam 是讓兩台裝置直接交換檔案的傳輸工具。可以用連結或 QR Code 讓對方接收，常用的裝置配對後就不用反覆交換代碼。傳到一半中斷時還能續傳。",
+    "icon": "https://raw.githubusercontent.com/tonyantony300/dashbeam/HEAD/src-tauri/fastlane/metadata/android/en-US/images/icon.png"
+  },
+  {
+    "repo": "indiff/qttabbar",
+    "name": "QTTabBar",
+    "category": "files",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "替 Windows 檔案總管加上分頁和預覽",
+    "summary": "QTTabBar 是擴充 Windows 檔案總管的工具。可以在同一個視窗開啟多個資料夾分頁，將游標移到文字檔或照片上就能預覽內容。這裡收錄 indiff 維護的版本。",
+    "icon": "https://raw.githubusercontent.com/indiff/qttabbar/HEAD/Installer/QTTabBar.ico",
+    "screenshots": [
+      "https://raw.githubusercontent.com/indiff/qttabbar/HEAD/docs/images/win11-enable-on-every-window.png"
+    ]
   }
 ]

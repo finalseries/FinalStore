@@ -1179,5 +1179,104 @@
     "aliases": [
       "Dash for macOS"
     ]
+  },
+  {
+    "slug": "mentimeter",
+    "name": "Mentimeter",
+    "kind": "簡報互動與投票",
+    "aliases": [
+      "Menti"
+    ]
+  },
+  {
+    "slug": "slido",
+    "name": "Slido",
+    "kind": "現場問答與投票",
+    "aliases": [
+      "Sli.do"
+    ]
+  },
+  {
+    "slug": "fences",
+    "name": "Stardock Fences",
+    "kind": "桌面圖示整理",
+    "aliases": [
+      "Fences"
+    ]
+  },
+  {
+    "slug": "family-tree-maker",
+    "name": "Family Tree Maker",
+    "kind": "家譜編修",
+    "aliases": [
+      "FTM"
+    ]
+  },
+  {
+    "slug": "buffer",
+    "name": "Buffer",
+    "kind": "社群貼文排程",
+    "aliases": []
+  },
+  {
+    "slug": "invoice2go",
+    "name": "Invoice2go",
+    "kind": "報價與請款",
+    "aliases": [
+      "Invoice 2go"
+    ]
+  },
+  {
+    "slug": "strava",
+    "name": "Strava",
+    "kind": "運動紀錄",
+    "aliases": [
+      "Strava 運動追蹤"
+    ]
+  },
+  {
+    "slug": "hide-my-email",
+    "name": "Hide My Email",
+    "kind": "電子郵件別名",
+    "aliases": [
+      "隱藏我的電子郵件",
+      "iCloud Hide My Email"
+    ]
+  },
+  {
+    "slug": "kahoot",
+    "name": "Kahoot!",
+    "kind": "多人互動問答",
+    "aliases": [
+      "Kahoot"
+    ]
+  },
+  {
+    "slug": "synergy",
+    "name": "Synergy",
+    "kind": "跨電腦共用鍵鼠",
+    "aliases": [
+      "Synergy 3"
+    ]
+  },
+  {
+    "slug": "docker-desktop",
+    "name": "Docker Desktop",
+    "kind": "桌面容器管理",
+    "aliases": []
+  },
+  {
+    "slug": "betterdisplay",
+    "name": "BetterDisplay",
+    "kind": "Mac 顯示器管理",
+    "aliases": []
+  },
+  {
+    "slug": "duet-display",
+    "name": "Duet Display",
+    "kind": "平板延伸螢幕",
+    "aliases": [
+      "Duet"
+    ]
   }
 ]

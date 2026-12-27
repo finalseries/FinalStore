@@ -427,5 +427,514 @@
       "https://raw.githubusercontent.com/Freika/dawarich/HEAD/screenshots/timeline.png",
       "https://raw.githubusercontent.com/Freika/dawarich/HEAD/screenshots/insights.png"
     ]
+  },
+  {
+    "repo": "pulsejet/memories",
+    "name": "Memories",
+    "category": "home",
+    "platforms": [
+      "android",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "google-photos"
+    ],
+    "tagline": "按拍攝日期瀏覽 Nextcloud 裡的相片",
+    "summary": "Memories 是安裝在 Nextcloud 上的相簿工具。照片和影片會依檔案內的拍攝時間排列，可以從時間軸跳回某次旅行，也有 Android 程式方便在手機上瀏覽。",
+    "icon": "https://raw.githubusercontent.com/pulsejet/memories/HEAD/metadata/en-US/images/icon.png"
+  },
+  {
+    "repo": "Kyonew/DVinyl",
+    "name": "DVinyl",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "掃描條碼，替唱片、書籍和遊戲建立收藏目錄",
+    "summary": "DVinyl 是記錄家中實體收藏的自架工具。用相機掃描條碼，就能從對應的資料庫查找封面和作品資訊。除了書和唱片，也能自己新增收藏類別。",
+    "icon": "https://raw.githubusercontent.com/Kyonew/DVinyl/HEAD/public/ressources/logo.png"
+  },
+  {
+    "repo": "SmilyOrg/photofield",
+    "name": "Photofield",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用能連續縮放的相片牆瀏覽大型圖庫",
+    "summary": "Photofield 是能直接讀取既有相片收藏的自架圖庫。可以先縮小畫面看整面照片，找到想看的區域後一路放大到單張細節，原始檔案仍留在原處。",
+    "icon": "https://raw.githubusercontent.com/SmilyOrg/photofield/HEAD/ui/public/android-chrome-512x512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/SmilyOrg/photofield/HEAD/docs/assets/layouts.png",
+      "https://raw.githubusercontent.com/SmilyOrg/photofield/HEAD/docs/assets/semantic-search.jpg"
+    ]
+  },
+  {
+    "repo": "damongolding/immich-kiosk",
+    "name": "Immich Kiosk",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "把 Immich 相簿變成輪播照片的電子相框",
+    "summary": "Immich Kiosk 是透過瀏覽器輪播 Immich 照片的第三方工具。連上既有的 Immich 伺服器後，可以指定相簿、人物或日期範圍，讓閒置平板展示家人的照片。",
+    "icon": "https://raw.githubusercontent.com/damongolding/immich-kiosk/HEAD/frontend/public/assets/images/android-chrome-512x512.png"
+  },
+  {
+    "repo": "cmintey/wishlist",
+    "name": "Wishlist",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "和親友分享禮物願望清單並認領品項",
+    "summary": "Wishlist 是讓家人朋友互相分享禮物清單的自架網站。可以替親友和同事建立不同群組，大家挑好想送的禮物後先認領，買好再做記號，減少重複送禮的機會。",
+    "icon": "https://raw.githubusercontent.com/cmintey/wishlist/HEAD/static/android-chrome-512x512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/cmintey/wishlist/HEAD/assets/homepage-desktop.png",
+      "https://raw.githubusercontent.com/cmintey/wishlist/HEAD/assets/wishes-mobile.png",
+      "https://raw.githubusercontent.com/cmintey/wishlist/HEAD/assets/wish-form.png"
+    ]
+  },
+  {
+    "repo": "traccar/traccar",
+    "name": "Traccar",
+    "category": "home",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "在地圖上追蹤車輛和物品的位置",
+    "summary": "Traccar 是能接收多種 GPS 定位器資料的追蹤系統。車主可以把車上的定位器接到自架或官方代管的伺服器，再從網頁或手機查看車輛位置。",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/traccar/traccar/HEAD/.github/screenshot.png"
+    ]
+  },
+  {
+    "repo": "sysadminsmedia/homebox",
+    "name": "HomeBox",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "建立家中物品清單並記錄收納位置",
+    "summary": "HomeBox 是替家中物品建檔的自架管理工具。收起不常用的器材時，可以拍張照片，記下放在哪個房間或櫃子。購買日期、價格和保固文件也能跟著物品一起保存。",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/sysadminsmedia/homebox/HEAD/.github/screenshots/2.png",
+      "https://raw.githubusercontent.com/sysadminsmedia/homebox/HEAD/.github/screenshots/3.png"
+    ]
+  },
+  {
+    "repo": "ZoneMinder/zoneminder",
+    "name": "ZoneMinder",
+    "category": "home",
+    "platforms": [
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用 Linux 主機集中監看和錄製攝影機畫面",
+    "summary": "ZoneMinder 是裝在 Linux 主機上的多攝影機監控系統。可以接收網路攝影機的影像，也支援部分 USB 攝影機和影像擷取卡，讓不同來源的畫面都能在同一處查看和錄影。",
+    "homepage": "https://www.zoneminder.com/",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "arnegiacomo/fugleramme",
+    "name": "fugleramme",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "辨識窗外鳥鳴並在螢幕顯示鳥類插畫",
+    "summary": "fugleramme 是會依附近鳥叫聲更新畫面的電子鳥類圖鑑。用麥克風收音，在 Raspberry Pi 等主機上辨識鳥種後，就會把對應的十九世紀鳥類插畫送到電子紙或電視上。",
+    "homepage": "https://arnegiacomo.dev/fugleramme/",
+    "icon": "https://raw.githubusercontent.com/arnegiacomo/fugleramme/HEAD/src/fugleramme/web/static/icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/arnegiacomo/fugleramme/HEAD/docs/assets/few.png",
+      "https://raw.githubusercontent.com/arnegiacomo/fugleramme/HEAD/docs/assets/many.png"
+    ]
+  },
+  {
+    "repo": "Donkie/Spoolman",
+    "name": "Spoolman",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "管理 3D 列印線材庫存和用量",
+    "summary": "Spoolman 是替每卷 3D 列印線材記錄材質、廠牌和重量的自架工具。和 OctoPrint 或 Klipper 的列印環境連接後，能隨列印進度扣掉已用的線材，方便判斷下一件作品夠不夠用。",
+    "homepage": "https://github.com/Donkie/Spoolman/wiki",
+    "icon": "https://raw.githubusercontent.com/Donkie/Spoolman/HEAD/client/public/apple-touch-icon-180x180.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Donkie/Spoolman/HEAD/.github/media/client-screenshot.png",
+      "https://raw.githubusercontent.com/Donkie/Spoolman/HEAD/.github/media/dashboard-screenshot.png",
+      "https://raw.githubusercontent.com/Donkie/Spoolman/HEAD/.github/media/label-designer-screenshot.png"
+    ]
+  },
+  {
+    "repo": "kylecorry31/Trail-Sense",
+    "name": "Trail Sense",
+    "category": "home",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "用手機離線看登山地圖和記錄回程路線",
+    "summary": "Trail Sense 是給健行和露營使用的 Android 離線工具。可以沿途標記地點、記下走過的路，也能把拍下來的紙本地圖當成底圖。開發者提醒，出門仍要準備備用導航裝備。",
+    "icon": "https://raw.githubusercontent.com/kylecorry31/Trail-Sense/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kylecorry31/Trail-Sense/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/kylecorry31/Trail-Sense/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg",
+      "https://raw.githubusercontent.com/kylecorry31/Trail-Sense/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/6.jpg"
+    ]
+  },
+  {
+    "repo": "mainsail-crew/mainsail",
+    "name": "Mainsail",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "從網頁管理 3D 列印工作",
+    "summary": "Mainsail 是給 Klipper 3D 印表機使用的網頁控制台。可以上傳列印檔、安排多件作品的列印順序，還能回頭查看每次列印是否成功和總共用了多少時間。",
+    "icon": "https://raw.githubusercontent.com/mainsail-crew/mainsail/HEAD/public/img/icons/icon-192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mainsail-crew/docs/master/assets/img/screenshot.png"
+    ]
+  },
+  {
+    "repo": "dreeveapp/dreeve",
+    "name": "Dreeve",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "彙整運動紀錄並分析路線和裝備用量",
+    "summary": "Dreeve 是能整合多個運動平台資料的自架分析工具。匯入 Garmin、Strava 或 GPX 紀錄後，可以用熱區圖查看最常走的路線，也能統計每雙跑鞋或每輛單車累積的里程。",
+    "icon": "https://raw.githubusercontent.com/dreeveapp/dreeve/HEAD/public/assets/images/manifest/icon-192.png"
+  },
+  {
+    "repo": "CatimaLoyalty/Android",
+    "name": "Catima",
+    "category": "home",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "把會員卡和集點卡條碼存進手機",
+    "summary": "Catima 是 Android 手機上用來存放會員卡的電子卡夾。可以收錄商店會員卡上的一維條碼或 QR Code，結帳時叫出對應的卡片給店員掃描，沒有網路也能使用。",
+    "icon": "https://raw.githubusercontent.com/CatimaLoyalty/Android/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+  },
+  {
+    "repo": "danielbrendel/hortusfox-web",
+    "name": "HortusFox",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "記錄家中植物的成長和照顧工作",
+    "summary": "HortusFox 是讓多人一起管理植物的自架園藝日誌。先依陽台、書房等位置替盆栽建檔，再用照片和筆記記錄變化，還可以把待辦的照顧工作排進行事曆。",
+    "icon": "https://raw.githubusercontent.com/danielbrendel/hortusfox-web/HEAD/public/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/danielbrendel/hortusfox-web/HEAD/app/resources/gfx/screenshot-desktop.png"
+    ]
+  },
+  {
+    "repo": "cooklang/cookcli",
+    "name": "CookCLI",
+    "category": "home",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用文字食譜規劃菜單和產生採買清單",
+    "summary": "CookCLI 是在命令列管理 Cooklang 文字食譜的工具。選好要做的料理後，可以從食譜整理出需要購買的食材。開啟內建網頁服務，就能在廚房用手機查做法。",
+    "icon": "https://raw.githubusercontent.com/cooklang/cookcli/HEAD/static/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/cooklang/cookcli/HEAD/docs/screenshots/recipe-list.png",
+      "https://raw.githubusercontent.com/cooklang/cookcli/HEAD/docs/screenshots/recipe-detail.png",
+      "https://raw.githubusercontent.com/cooklang/cookcli/HEAD/docs/screenshots/shopping-list.png"
+    ]
+  },
+  {
+    "repo": "fisharebest/webtrees",
+    "name": "webtrees",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "family-tree-maker"
+    ],
+    "tagline": "和家人一起在線上編修家譜",
+    "summary": "webtrees 是可自行架設的家族歷史資料庫。家人可以透過網頁補上親屬關係和家族往事，已有的族譜也能利用通用的 GEDCOM 檔案格式在桌面軟體和網站之間搬移。",
+    "icon": "https://raw.githubusercontent.com/fisharebest/webtrees/HEAD/apple-touch-icon.png"
+  },
+  {
+    "repo": "solectrus/solectrus",
+    "name": "SOLECTRUS",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "追蹤家用太陽能發電量和用電成本",
+    "summary": "SOLECTRUS 是可架在 Raspberry Pi 或 Linux 主機上的太陽能儀表板。它會把發電和用電資料放在一起，除了看當下產生多少電，還能估算電費和節省的金額。",
+    "icon": "https://raw.githubusercontent.com/solectrus/solectrus/HEAD/public/manifest-icon-192.png"
+  },
+  {
+    "repo": "johanohly/AirTrail",
+    "name": "AirTrail",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "記錄搭過的航班並在地圖上回顧航線",
+    "summary": "AirTrail 是整理個人飛行歷程的自架工具。從 Flighty 或 TripIt 等服務匯入舊航班，就能在世界地圖查看飛過的路線。和親友同搭一班飛機時，也可以共用該次航班紀錄。",
+    "homepage": "https://airtrail.johan.ohly.dk/",
+    "icon": "https://raw.githubusercontent.com/johanohly/AirTrail/HEAD/static/icon-192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/johanohly/AirTrail/HEAD/static/showcase/toggle.png"
+    ]
+  },
+  {
+    "repo": "weewx/weewx",
+    "name": "WeeWX",
+    "category": "home",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "收集家用氣象站讀數並製作天氣報表",
+    "summary": "WeeWX 是接收實體氣象站資料的程式。連接相容的設備後，可以自動把觀測值畫成圖，整理出每月和每年的報表，再把結果發布到自己的網站。",
+    "homepage": "https://www.weewx.com/",
+    "icon": null
+  },
+  {
+    "repo": "aunefyren/poenskelisten",
+    "name": "Pønskelisten",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "和親友分享禮物清單並協調誰來買",
+    "summary": "Pønskelisten 是用來安排送禮的自架願望清單。親友認領一件禮物後，其他人能看到它已經有人準備，許願的人卻看不到。碰到較貴的禮物，還可以邀大家一起合送。",
+    "icon": "https://raw.githubusercontent.com/aunefyren/poenskelisten/HEAD/web/assets/logos/logo-192x192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/aunefyren/poenskelisten/HEAD/.github/assets/wishlists.jpg"
+    ]
+  },
+  {
+    "repo": "sassanix/Warracker",
+    "name": "Warracker",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "集中管理商品保固期限和購買憑證",
+    "summary": "Warracker 是管理產品保固和相關文件的自架工具。可以把收據和說明文件附在商品紀錄裡，再列印對應的 QR Code 貼在物品上。需要送修時掃一下就能查到保固資料。",
+    "icon": "https://raw.githubusercontent.com/sassanix/Warracker/HEAD/frontend/img/favicon-512x512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/sassanix/Warracker/HEAD/images/dashboard-grid-2026.png",
+      "https://raw.githubusercontent.com/sassanix/Warracker/HEAD/images/status-dashboard-2026.png"
+    ]
+  },
+  {
+    "repo": "rock-zhang/Shui",
+    "name": "Shui",
+    "category": "home",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦提醒喝水並用手機記錄飲水量",
+    "summary": "Shui 是能在電腦和 Android 手機之間同步的喝水提醒工具。桌面會顯示距離下次休息還有多久，時間到了可以全螢幕提醒。手機配對後，從通知就能記下一次飲水量。",
+    "icon": "https://raw.githubusercontent.com/rock-zhang/Shui/HEAD/src-tauri/icons/icon_256x256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/rock-zhang/Shui/HEAD/public/android-notification-en.png"
+    ]
+  },
+  {
+    "repo": "hovancik/stretchly",
+    "name": "Stretchly",
+    "category": "home",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "定時提醒使用電腦的人起身休息",
+    "summary": "Stretchly 是在電腦背景執行的休息提醒程式。它會穿插短暫停頓和較長的休息時間，開始前先通知你收尾，再顯示閉眼休息或起身伸展等提示。",
+    "icon": "https://raw.githubusercontent.com/hovancik/stretchly/HEAD/stretchly_128x128.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hovancik/stretchly/HEAD/break-preview.png",
+      "https://raw.githubusercontent.com/hovancik/stretchly/HEAD/welcome.png",
+      "https://raw.githubusercontent.com/hovancik/stretchly/HEAD/longbreak.png"
+    ]
+  },
+  {
+    "repo": "openstreetmap/openstreetmap-website",
+    "name": "OpenStreetMap",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "查閱和共同編輯世界各地的街道地圖",
+    "summary": "OpenStreetMap 是由各地參與者共同維護的線上地圖。可以在網站上查閱街道和地點，登入後也能補上附近缺少的道路資訊，或上傳 GPS 軌跡作為繪圖參考。",
+    "icon": "https://raw.githubusercontent.com/openstreetmap/openstreetmap-website/HEAD/app/assets/favicons/apple-touch-icon.png"
+  },
+  {
+    "repo": "endurain-project/endurain",
+    "name": "Endurain",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "strava"
+    ],
+    "tagline": "自架運動日誌並匯入手錶的訓練紀錄",
+    "summary": "Endurain 是讓運動者自行保管訓練資料的追蹤服務。能從 Strava 或 Garmin Connect 帶入活動，也能直接讀取運動裝置記錄的 FIT 檔案，把不同來源的訓練集中查看。",
+    "icon": "https://raw.githubusercontent.com/endurain-project/endurain/HEAD/frontend/public/apple-touch-icon.png"
+  },
+  {
+    "repo": "wavelog/wavelog",
+    "name": "Wavelog",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "記錄與各地業餘無線電台的通聯",
+    "summary": "Wavelog 是給業餘無線電愛好者用的自架通聯紀錄簿。每次和其他電台取得聯繫後，可以從瀏覽器登錄這次通聯，再到地圖查看曾經聯絡過的電台分布。",
+    "icon": "https://raw.githubusercontent.com/wavelog/wavelog/HEAD/assets/icons/android/android-launchericon-192-192.png"
+  },
+  {
+    "repo": "wger-project/wger",
+    "name": "wger",
+    "category": "home",
+    "platforms": [
+      "linux",
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "myfitnesspal"
+    ],
+    "tagline": "安排重量訓練課表並追蹤飲食和體重",
+    "summary": "wger 是結合健身課表和飲食日誌的運動管理工具。安排動作和組數時，可以設定往後如何增加訓練重量。也能記錄吃過的食物、身體圍度和照片，比較不同階段的變化。",
+    "icon": "https://raw.githubusercontent.com/wger-project/wger/HEAD/wger/core/static/images/logos/logo-512.png"
+  },
+  {
+    "repo": "l4rm4nd/VoucherVault",
+    "name": "VoucherVault",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "整理禮物卡、折價券和會員卡",
+    "summary": "VoucherVault 是能自行架設的電子票券夾。用手機掃描條碼就能收錄卡券，兌換時再亮出條碼或 QR Code。禮物卡還可以逐筆記錄使用情形，並設定到期通知。",
+    "icon": "https://raw.githubusercontent.com/l4rm4nd/VoucherVault/HEAD/myapp/static/assets/img/manifest-icon-192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/l4rm4nd/VoucherVault/HEAD/screenshots/dashboard.png",
+      "https://raw.githubusercontent.com/l4rm4nd/VoucherVault/HEAD/screenshots/items.png",
+      "https://raw.githubusercontent.com/l4rm4nd/VoucherVault/HEAD/screenshots/item-details.png"
+    ]
+  },
+  {
+    "repo": "kcal-app/kcal",
+    "name": "kcal",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "myfitnesspal"
+    ],
+    "tagline": "記錄每日飲食並計算自製餐點的營養",
+    "summary": "kcal 是能自己維護食物資料的飲食日誌。經常自己下廚的人可以先把食材組成食譜，吃飯時再按餐次記錄，對照每天的熱量和營養目標。",
+    "icon": "https://raw.githubusercontent.com/kcal-app/kcal/HEAD/public/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kcal-app/kcal/HEAD/screenshots/desktop.png",
+      "https://raw.githubusercontent.com/kcal-app/kcal/HEAD/screenshots/recipes.png",
+      "https://raw.githubusercontent.com/kcal-app/kcal/HEAD/screenshots/journal-entries.png"
+    ]
+  },
+  {
+    "repo": "babybuddy/babybuddy",
+    "name": "Baby Buddy",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "和家人一起記錄餵奶、睡眠和換尿布",
+    "summary": "Baby Buddy 是讓多位照顧者共用的育兒日誌。接手照顧時可以查寶寶上一次喝奶、換尿布和睡覺的時間，也能記下每天趴著活動了多久。",
+    "homepage": "https://docs.baby-buddy.net/",
+    "icon": "https://raw.githubusercontent.com/babybuddy/babybuddy/HEAD/babybuddy/static_src/root/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/babybuddy/babybuddy/HEAD/screenshot.png",
+      "https://raw.githubusercontent.com/babybuddy/babybuddy/HEAD/screenshot_mobile.png"
+    ]
+  },
+  {
+    "repo": "OctoPrint/OctoPrint",
+    "name": "OctoPrint",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "透過網頁控制 3D 印表機並查看列印進度",
+    "summary": "OctoPrint 是用瀏覽器操作家用 3D 印表機的控制軟體。可以從溫度曲線檢查噴頭和熱床狀態，預覽每一層的列印路徑。接上網路攝影機後還能直接查看成品印到哪裡。",
+    "icon": "https://raw.githubusercontent.com/OctoPrint/OctoPrint/HEAD/src/octoprint/static/img/apple-touch-icon-144x144.png"
+  },
+  {
+    "repo": "benjaminjonard/koillection",
+    "name": "Koillection",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "替藏書、郵票和遊戲等實體收藏建檔",
+    "summary": "Koillection 是用來管理各種實體收藏的自架工具。每種收藏都能自行設計要填的欄位，例如替書籍記下版本、替郵票記下發行年份。它沒有預設的資料來源，需要自己填寫或設定擷取方式。",
+    "icon": "https://raw.githubusercontent.com/benjaminjonard/koillection/HEAD/assets/img/logos/koillection.png",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/20560781/168048241-cfcb71ce-c296-4f1b-bbb8-ecfea1e31048.png",
+      "https://user-images.githubusercontent.com/20560781/168048246-53e991d1-77e9-4397-80c4-f1aa82504068.png"
+    ]
   }
 ]
