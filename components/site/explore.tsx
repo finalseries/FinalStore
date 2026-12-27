@@ -1,0 +1,461 @@
+"use client";
+
+import Link from "next/link";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { ArrowLeftIcon, ArrowRightIcon, ChevronDownIcon } from "lucide-react";
+
+import type { ExploreDetails } from "@/app/explore.json/route";
+import { AppIcon } from "@/components/site/app-icon";
+import { FavoriteButton } from "@/components/site/favorite-button";
+import { Button, buttonVariants } from "@/components/ui/button";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuRadioGroup,
+  DropdownMenuRadioItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
+import {
+  CATEGORY_IDS,
+  PLATFORM_IDS,
+  type AppSummary,
+  type CategoryId,
+  type PlatformId,
+  type Product,
+} from "@/lib/catalog/types";
+import { matching, startWalk, walkReducer, type Pool, type Saved, type Step } from "@/lib/explore";
+import { categoryLabels, platformLabels, sourceLabels, starsText } from "@/lib/labels";
+import { lazyJson } from "@/lib/lazy-json";
+import { useIndex, type SearchIndex } from "@/lib/use-index";
+import { cn } from "@/lib/utils";
+
+const useDetails = lazyJson<ExploreDetails>("/explore.json");
+const SEEN = "finalstore:seen";
+const WALK = "finalstore:explore";
+
+/** Fills the screen at every size, so the buttons stay in the same place from one app to the next. */
+const stage =
+  "grid gap-x-8 max-lg:min-h-[calc(100svh-8.5rem)] max-lg:grid-rows-[auto_1fr_auto] lg:h-[calc(100dvh-11.5rem)] lg:max-h-[780px] lg:min-h-[500px] lg:grid-cols-[minmax(0,1fr)_380px] lg:grid-rows-[minmax(0,1fr)_auto]";
+const frame = "relative aspect-[4/3] overflow-hidden rounded-3xl bg-muted lg:row-span-2 lg:aspect-auto";
+
+function stored<T>(storage: "localStorage" | "sessionStorage", key: string): T | null {
+  try {
+    return JSON.parse(window[storage].getItem(key) ?? "null") as T | null;
+  } catch {
+    return null;
+  }
+}
+
+function store(storage: "localStorage" | "sessionStorage", key: string, value: unknown) {
+  try {
+    window[storage].setItem(key, JSON.stringify(value));
+  } catch {
+    // Without storage the page still works; it only forgets the walk afterwards.
+  }
+}
+
+export function Explore(props: { categories: CategoryId[]; platforms: PlatformId[] }) {
+  const { index, failed: indexFailed, retry: retryIndex } = useIndex();
+  const { data: details, failed: detailsFailed, retry: retryDetails } = useDetails();
+
+  if (index && details) return <Explorer index={index} details={details} {...props} />;
+  return (
+    <div className="page-x pt-4 pb-8 sm:pt-6">
+      <h1 className="flex min-h-11 items-center text-[28px] leading-tight font-extrabold">探索</h1>
+      <div className={cn(stage, "mt-4")}>
+        <div className={cn(frame, "grid place-items-center")} role="status">
+          {indexFailed || detailsFailed ? (
+            <div className="text-center">
+              <p>軟體資料載入失敗，請檢查網路。</p>
+              <Button
+                className="mt-4 h-11 rounded-full px-5 text-[15px]"
+                onClick={() => {
+                  retryIndex();
+                  retryDetails();
+                }}
+              >
+                再試一次
+              </Button>
+            </div>
+          ) : (
+            <span className="text-muted-foreground">正在挑選軟體</span>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/** Rendered only in the browser, after both files have loaded, so it can read storage and the address at once. */
+function Explorer({
+  index,
+  details,
+  categories,
+  platforms,
+}: {
+  index: SearchIndex;
+  details: ExploreDetails;
+  categories: CategoryId[];
+  platforms: PlatformId[];
+}) {
+  const pool = useMemo<Pool>(
+    () => ({ apps: index.apps, hasPicture: (id) => (details[id]?.screenshots.length ?? 0) > 0 }),
+    [index, details],
+  );
+  const byId = useMemo(() => new Map(index.apps.map((app) => [app.id, app])), [index]);
+  const [walk, setWalk] = useState(() => {
+    const params = new URLSearchParams(window.location.search);
+    const category = CATEGORY_IDS.find((id) => id === params.get("category")) ?? null;
+    const platform = PLATFORM_IDS.find((id) => id === params.get("platform")) ?? null;
+    const seen = stored<unknown>("localStorage", SEEN);
+    const saved = stored<Saved>("sessionStorage", WALK);
+    return startWalk(pool, {
+      saved: saved && Array.isArray(saved.trail) && saved.filters ? saved : null,
+      seen: Array.isArray(seen) ? seen : [],
+      wanted: params.get("app"),
+      filters: category || platform ? { category, platform } : undefined,
+    });
+  });
+  const step = useCallback((s: Step) => setWalk((w) => walkReducer(pool, w, s)), [pool]);
+
+  const { trail, at, filters, seen, direction } = walk;
+  const app = byId.get(trail[at] ?? "");
+  const upcoming = byId.get(trail[at + 1] ?? "");
+  const total = matching(index.apps, filters);
+  const left = total.filter((a) => !seen.has(a.id)).length;
+
+  useEffect(() => store("localStorage", SEEN, [...seen]), [seen]);
+  useEffect(() => store("sessionStorage", WALK, { trail, at, filters }), [trail, at, filters]);
+
+  // The address names the current app, so it can be shared and survives a visit to the app's own page.
+  const id = app?.id;
+  useEffect(() => {
+    const query = [
+      id && `app=${id}`,
+      filters.category && `category=${filters.category}`,
+      filters.platform && `platform=${filters.platform}`,
+    ].filter(Boolean);
+    window.history.replaceState(null, "", query.length > 0 ? `?${query.join("&")}` : window.location.pathname);
+  }, [id, filters]);
+
+  // Fetch the next pictures early, so the next step feels immediate.
+  useEffect(() => {
+    if (!upcoming) return;
+    for (const src of [upcoming.icon, details[upcoming.id]?.screenshots[0]]) {
+      if (!src) continue;
+      const image = new Image();
+      image.referrerPolicy = "no-referrer";
+      image.src = src;
+    }
+  }, [upcoming, details]);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+      if (e.target instanceof Element && e.target.closest("input, textarea, select, [role=menu], [role=dialog]")) return;
+      if (e.key === "ArrowRight") step({ type: "next" });
+      else if (e.key === "ArrowLeft") step({ type: "previous" });
+      else return;
+      e.preventDefault();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [step]);
+
+  const touch = useRef<{ x: number; y: number } | null>(null);
+  const swipe = {
+    onTouchStart: (e: React.TouchEvent) => {
+      touch.current = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null;
+    },
+    onTouchEnd: (e: React.TouchEvent) => {
+      const from = touch.current;
+      touch.current = null;
+      const to = e.changedTouches[0];
+      if (!from || !to) return;
+      const x = to.clientX - from.x;
+      if (Math.abs(x) < 56 || Math.abs(x) < 1.6 * Math.abs(to.clientY - from.y)) return;
+      step({ type: x < 0 ? "next" : "previous" });
+    },
+  };
+
+  const enter = cn(
+    "animate-in duration-300 ease-out fade-in motion-reduce:animate-none",
+    direction === 1 ? "slide-in-from-right-10" : "slide-in-from-left-10",
+  );
+  const control = "h-13 rounded-2xl px-3 text-base font-bold";
+
+  return (
+    <div className="page-x pt-4 sm:pt-6 lg:pb-8">
+      <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+        <h1 className="mr-3 text-[28px] leading-tight font-extrabold">探索</h1>
+        <Choice
+          label="用途"
+          all="所有用途"
+          value={filters.category}
+          options={categories.map((c) => [c, categoryLabels[c]])}
+          onChange={(category) => step({ type: "filter", filters: { ...filters, category } })}
+        />
+        <Choice
+          label="平台"
+          all="所有平台"
+          value={filters.platform}
+          options={platforms.map((p) => [p, platformLabels[p]])}
+          onChange={(platform) => step({ type: "filter", filters: { ...filters, platform } })}
+        />
+        {left > 0 && (
+          <p className="ml-auto text-[15px] text-muted-foreground tabular-nums max-sm:hidden">
+            還有 {left} 個沒看過
+          </p>
+        )}
+      </div>
+
+      <p aria-live="polite" className="sr-only">
+        {app ? `${app.name}：${app.tagline}` : "符合條件的軟體都看過了"}
+      </p>
+
+      <div className={cn(stage, "mt-4")}>
+        {app ? (
+          <>
+            <div className={frame} {...swipe}>
+              <Picture key={`${at}:${app.id}`} app={app} shots={details[app.id]?.screenshots ?? []} className={enter} />
+            </div>
+            <div className="min-h-0 pt-5 pb-6 lg:overflow-y-auto lg:pt-2" {...swipe}>
+              <About
+                key={`${at}:${app.id}`}
+                app={app}
+                summary={details[app.id]?.summary ?? ""}
+                products={index.products}
+                showIcon={pool.hasPicture(app.id)}
+                className={enter}
+              />
+            </div>
+          </>
+        ) : (
+          <div className={cn(frame, "grid place-items-center p-6 text-center lg:row-span-1 lg:col-span-2")} {...swipe}>
+            <div>
+              <p className="text-2xl font-extrabold">
+                {total.length > 0 ? `這 ${total.length} 個都看過了` : "沒有符合的軟體"}
+              </p>
+              <p className="mt-2 text-muted-foreground">
+                {total.length > 0 ? "可以換個用途或平台，或從頭再看一次。" : "請換個用途或平台。"}
+              </p>
+              {total.length > 0 && (
+                <Button
+                  variant="outline"
+                  className="mt-5 h-12 rounded-full px-6 text-base font-bold"
+                  onClick={() => step({ type: "restart" })}
+                >
+                  再看一次
+                </Button>
+              )}
+            </div>
+          </div>
+        )}
+
+        <div
+          className={cn(
+            "sticky bottom-0 z-10 max-lg:row-start-3 -mx-[clamp(16px,4vw,40px)] grid grid-cols-[52px_52px_1fr_1fr] gap-2 border-t bg-background px-[clamp(16px,4vw,40px)] pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]",
+            "lg:static lg:mx-0 lg:grid-cols-2 lg:gap-3 lg:border-0 lg:p-0 lg:pt-4",
+            !app && "lg:col-start-2",
+          )}
+        >
+          {app && (
+            <>
+              <Link
+                href={`/apps/${app.id}/`}
+                className={cn(
+                  buttonVariants({ variant: "secondary" }),
+                  control,
+                  "bg-primary-soft text-primary hover:bg-primary-soft/70 max-lg:order-3",
+                )}
+              >
+                <span className="lg:hidden">查看</span>
+                <span className="max-lg:hidden">查看與下載</span>
+              </Link>
+              <FavoriteButton
+                id={app.id}
+                name={app.name}
+                className={cn(control, "max-lg:order-2 max-lg:px-0")}
+                labelClassName="max-lg:sr-only"
+              />
+            </>
+          )}
+          <Button
+            variant="secondary"
+            className={cn(control, "max-lg:order-1 max-lg:px-0")}
+            disabled={at === 0}
+            onClick={() => step({ type: "previous" })}
+          >
+            <ArrowLeftIcon aria-hidden className="size-5" />
+            <span className="max-lg:sr-only">上一個</span>
+          </Button>
+          <Button
+            className={cn(control, "max-lg:order-4", !app && "max-lg:col-start-4")}
+            disabled={!app}
+            onClick={() => step({ type: "next" })}
+          >
+            下一個
+            <ArrowRightIcon aria-hidden className="size-5" />
+          </Button>
+          <p className="col-span-2 text-center text-[13px] text-muted-foreground max-lg:hidden">
+            也可以按鍵盤的 ← 和 →
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Picture({ app, shots, className }: { app: AppSummary; shots: string[]; className: string }) {
+  const [broken, setBroken] = useState<string[]>([]);
+  const [chosen, setChosen] = useState<string | null>(null);
+  const [loaded, setLoaded] = useState<string | null>(null);
+  const usable = shots.filter((s) => !broken.includes(s));
+  const shot = usable.find((s) => s === chosen) ?? usable[0];
+
+  return (
+    <div className={cn("absolute inset-0 flex flex-col p-3 sm:p-6", className)}>
+      {/* The icon stands in until the screenshot has arrived, and for apps without one. */}
+      {loaded !== shot && (
+        <div className="absolute inset-0 grid place-items-center">
+          {app.icon && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={app.icon}
+              alt=""
+              referrerPolicy="no-referrer"
+              className="absolute inset-0 size-full scale-150 object-cover opacity-35 blur-3xl saturate-150"
+            />
+          )}
+          <AppIcon app={app} eager className="relative size-32 shadow-xl sm:size-48" />
+        </div>
+      )}
+      {shot && (
+        <div className="grid min-h-0 flex-1 place-items-center">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            key={shot}
+            src={shot}
+            alt={`${app.name} 的畫面`}
+            referrerPolicy="no-referrer"
+            draggable={false}
+            onLoad={() => setLoaded(shot)}
+            onError={() => setBroken((b) => [...b, shot])}
+            className={cn(
+              "max-h-full min-h-0 max-w-full rounded-xl object-contain transition-opacity duration-200 motion-reduce:transition-none",
+              loaded === shot ? "opacity-100" : "opacity-0",
+            )}
+          />
+        </div>
+      )}
+      {usable.length > 1 && (
+        <ul
+          className="relative -mb-2 flex shrink-0 justify-center pt-1 sm:-mb-4 sm:pt-2"
+          aria-label={`${app.name} 的畫面`}
+        >
+          {usable.map((s, i) => (
+            <li key={s}>
+              <button
+                type="button"
+                aria-label={`畫面 ${i + 1}`}
+                aria-pressed={s === shot}
+                onClick={() => setChosen(s)}
+                className="group grid size-9 place-items-center rounded-full outline-none focus-visible:ring-3 focus-visible:ring-ring"
+              >
+                <span className="h-2.5 w-2.5 rounded-full bg-foreground/30 transition-[width] group-hover:bg-foreground/55 group-aria-pressed:w-6 group-aria-pressed:bg-primary motion-reduce:transition-none" />
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
+
+function About({
+  app,
+  summary,
+  products,
+  showIcon,
+  className,
+}: {
+  app: AppSummary;
+  summary: string;
+  products: Product[];
+  /** Without a screenshot the icon already fills the picture. */
+  showIcon: boolean;
+  className: string;
+}) {
+  const replaces = app.alternativeTo.flatMap((slug) => products.find((p) => p.slug === slug) ?? []);
+  const sources = [...new Set(app.sources.map((s) => sourceLabels[s.source]))];
+  return (
+    <div className={className}>
+      <div className="flex items-center gap-4 lg:block">
+        {showIcon && <AppIcon app={app} eager className="size-16 lg:mb-4 lg:size-20" />}
+        <h2 className="min-w-0 text-[26px] leading-tight font-extrabold break-words lg:text-[32px]">
+          {app.name}
+        </h2>
+      </div>
+      <p className="mt-3 text-lg leading-snug font-semibold">{app.tagline}</p>
+      <p className="mt-3 text-base leading-[1.75]">{summary}</p>
+      <dl className="mt-5 grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-1.5 text-[15px]">
+        <dt className="text-muted-foreground">平台</dt>
+        <dd>{app.platforms.map((p) => platformLabels[p]).join("、")}</dd>
+        {replaces.length > 0 && (
+          <>
+            <dt className="text-muted-foreground">可以取代</dt>
+            <dd>{replaces.map((p) => p.name).join("、")}</dd>
+          </>
+        )}
+        {sources.length > 0 && (
+          <>
+            <dt className="text-muted-foreground">推薦來源</dt>
+            <dd>{sources.join("、")}</dd>
+          </>
+        )}
+        <dt className="text-muted-foreground">GitHub</dt>
+        <dd>{starsText(app.stars)}</dd>
+      </dl>
+    </div>
+  );
+}
+
+function Choice<T extends string>({
+  label,
+  all,
+  value,
+  options,
+  onChange,
+}: {
+  label: string;
+  all: string;
+  value: T | null;
+  options: (readonly [T, string])[];
+  onChange: (value: T | null) => void;
+}) {
+  return (
+    <DropdownMenu>
+      <DropdownMenuTrigger
+        render={
+          <Button
+            variant="secondary"
+            aria-label={`${label}：${options.find(([id]) => id === value)?.[1] ?? all}`}
+            className={cn("h-11 rounded-full pr-3 pl-4 text-[15px]", value && "bg-primary-soft text-primary")}
+          />
+        }
+      >
+        {options.find(([id]) => id === value)?.[1] ?? all}
+        <ChevronDownIcon aria-hidden />
+      </DropdownMenuTrigger>
+      <DropdownMenuContent align="start" className="w-auto min-w-44">
+        <DropdownMenuRadioGroup value={value ?? ""} onValueChange={(v) => onChange((v as T) || null)}>
+          {([["", all], ...options] as const).map(([id, text]) => (
+            <DropdownMenuRadioItem key={id} value={id} closeOnClick className="min-h-10 pl-3 text-[15px]">
+              {text}
+            </DropdownMenuRadioItem>
+          ))}
+        </DropdownMenuRadioGroup>
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
+}

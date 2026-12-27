@@ -33,7 +33,7 @@ export function Header() {
               href={item.href}
               aria-current={isCurrent(item.href) ? "page" : undefined}
               className={cn(
-                "flex min-h-11 items-center rounded-lg px-3 font-semibold outline-none hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50",
+                "flex min-h-11 items-center rounded-lg px-2 font-semibold whitespace-nowrap outline-none lg:px-3 hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50",
                 isCurrent(item.href) ? "text-primary" : "text-foreground",
               )}
             >

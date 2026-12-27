@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ShuffleIcon } from "lucide-react";
 
 import { AppGrid } from "@/components/site/app-row";
 import { Elsewhere } from "@/components/site/elsewhere";
@@ -46,8 +47,17 @@ export default function Home() {
   return (
     <>
       <div className="page-x pt-6 pb-2 sm:pt-8">
-        <h1 className="text-[32px] leading-tight font-extrabold sm:text-[40px]">值得一裝的開源軟體</h1>
-        <SearchButton className="mt-4 w-full md:hidden" />
+        <div className="flex flex-wrap items-center justify-between gap-x-6">
+          <h1 className="text-[32px] leading-tight font-extrabold sm:text-[40px]">值得一裝的開源軟體</h1>
+          <SearchButton className="mt-4 w-full md:hidden" />
+          <Link
+            href="/explore/"
+            className="inline-flex h-12 items-center justify-center gap-2.5 rounded-full bg-primary-soft px-6 text-base font-bold text-primary outline-none hover:bg-primary-soft/70 focus-visible:ring-3 focus-visible:ring-ring/50 max-md:mt-3 max-md:w-full"
+          >
+            <ShuffleIcon aria-hidden className="size-5" />
+            隨機探索
+          </Link>
+        </div>
         <div className="mt-5">
           <LeadFeatures features={leadFeatures} />
         </div>

@@ -1,6 +1,6 @@
 # FinalStore
 
-以台灣繁體中文介紹開源軟體。可依平台、用途和常見商用產品尋找替代方案，查看收錄來源、專案授權、版本與下載檔。連結直接指向 GitHub，本站不保存、代理或鏡像安裝檔。
+以台灣繁體中文介紹開源軟體。可依平台、用途和常見商用產品尋找替代方案，也可以在「探索」逐一瀏覽，查看收錄來源、專案授權、版本與下載檔。連結直接指向 GitHub，本站不保存、代理或鏡像安裝檔。
 
 [FinalStore 原始碼](https://github.com/finalseries/FinalStore) 採用 [GNU Affero General Public License 第 3 版](LICENSE)（AGPL-3.0-only）。第三方程式碼和推薦資料各有授權，詳見 [NOTICE.md](NOTICE.md)。
 

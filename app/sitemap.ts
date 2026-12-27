@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/",
     "/apps/",
     "/alternatives/",
+    "/explore/",
     "/self-hosted/",
     "/tags/",
     "/submit/",

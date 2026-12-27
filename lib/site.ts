@@ -8,6 +8,7 @@ export const site = {
 
 export const nav = [
   { href: "/alternatives/", label: "找替代品" },
+  { href: "/explore/", label: "探索" },
   { href: "/apps/", label: "全部軟體" },
   { href: "/rank/", label: "排行榜" },
   { href: "/self-hosted/", label: "自架服務" },
