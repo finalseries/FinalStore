@@ -21,3 +21,78 @@ jobs:
       - run: npm run build
         env:
           NEXT_PUBLIC_SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000' }}
+
+  container:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_PUBLIC_SITE_URL: https://ci.finalstore.example
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Build and start the static image
+        id: start
+        run: |
+          docker build --build-arg NEXT_PUBLIC_SITE_URL="$NEXT_PUBLIC_SITE_URL" -t finalstore:ci .
+          docker run -d --name finalstore -p 127.0.0.1:8080:8080 finalstore:ci
+      - name: Wait for the image health check
+        run: |
+          for attempt in {1..35}; do
+            case "$(docker inspect -f '{{.State.Health.Status}}' finalstore)" in
+              healthy) exit 0 ;;
+              unhealthy) break ;;
+            esac
+            sleep 2
+          done
+          docker inspect -f '{{json .State.Health}}' finalstore
+          exit 1
+      - name: Check the static export through nginx
+        run: |
+          python3 - <<'PY'
+          import gzip, http.client, json, os, re
+
+          origin = os.environ["NEXT_PUBLIC_SITE_URL"]
+
+          def get(path, status=200, cache="no-cache"):
+              conn = http.client.HTTPConnection("127.0.0.1", 8080, timeout=10)
+              conn.request("GET", path, headers={"X-Forwarded-Proto": "https", "Accept-Encoding": "gzip"})
+              response = conn.getresponse()
+              body = response.read()
+              conn.close()
+              headers = response.headers
+              print(path, response.status, headers.get("Cache-Control"))
+              assert response.status == status, path
+              assert headers["Cache-Control"] == cache, path
+              assert headers["X-Content-Type-Options"] == "nosniff", path
+              if headers["Content-Encoding"] == "gzip":
+                  body = gzip.decompress(body)
+              return headers, body.decode("utf-8")
+
+          headers, home = get("/")
+          assert headers.get_content_type() == "text/html"
+          assert get("/apps", 301)[0]["Location"] == "/apps/"
+          assert get("/apps?q=test", 301)[0]["Location"] == "/apps/?q=test"
+          get("/apps/")
+          headers, index = get("/search-index.json")
+          assert headers.get_content_type() == "application/json"
+          assert headers["Content-Encoding"] == "gzip"
+          app = json.loads(index)["apps"][0]
+          path = "/apps/" + app["id"] + "/"
+          assert origin + path in get(path)[1]
+          assert "找不到這個頁面" in get("/no-such-page/", 404)[1]
+          headers, sitemap = get("/sitemap.xml")
+          assert headers.get_content_type() in {"text/xml", "application/xml"}
+          assert "<loc>" + origin + "/</loc>" in sitemap
+          assert get("/robots.txt")[0].get_content_type() == "text/plain"
+          chunk = re.search(r'src="(/_next/static/chunks/[^"?]+\.js)', home)
+          assert chunk, "No Next.js chunk found in the home page"
+          get(chunk[1], cache="public, max-age=31536000, immutable")
+          get("/_next/static/chunks/0123456789abc.js", 404)
+          PY
+      - name: Show nginx logs on failure
+        if: failure() && steps.start.outcome == 'success'
+        run: docker logs finalstore
+      - name: Remove the test container
+        if: always() && steps.start.outcome == 'success'
+        run: docker rm -f finalstore

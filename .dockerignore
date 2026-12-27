@@ -1,0 +1,28 @@
+# Send only the static build inputs. Exclude .git, .next, out, caches and local tooling.
+**
+!package.json
+!package-lock.json
+!tsconfig.json
+!next.config.ts
+!nginx.conf
+!app/
+!app/**
+!components/
+!components/**
+!lib/
+!lib/**
+!public/
+!public/**
+!data/catalog.json
+
+# Also exclude local files nested inside an included directory.
+**/node_modules
+**/.git
+**/.next
+**/.env*
+**/.npmrc
+**/*.pem
+**/*.key
+**/*.log
+**/*.tmp
+**/*.tsbuildinfo

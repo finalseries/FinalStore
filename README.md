@@ -15,6 +15,14 @@ npm run dev
 
 網站預設在 http://localhost:3000 啟動。正式建置前，將 `NEXT_PUBLIC_SITE_URL` 設為網站的完整網址。Next.js 使用靜態匯出、結尾斜線與未經伺服器最佳化的圖片。執行 `npm run build` 後，將 `out/` 放到能提供目錄首頁的靜態主機即可。建置使用已提交的目錄，無須提供 GitHub 權杖。
 
+## 部署到 Coolify
+
+1. 連接私有儲存庫的 `main` 分支，建置方式選 `Dockerfile`，使用專案根目錄的 `Dockerfile`。
+2. 將網域設為 `https://store.finalseries.app`，並將 `NEXT_PUBLIC_SITE_URL=https://store.finalseries.app` 設為建置時可用的變數。網址結尾不要加斜線。更換站址後需重新建置，才能更新網站地圖和標準網址。
+3. 將容器連接埠（Ports Exposes）設為 `8080`，由 Traefik 透過 HTTP 轉送，無須對外發布主機連接埠。部署後確認容器狀態為 `healthy`，並檢查 `/sitemap.xml` 的網址。
+
+建置時需要連線到 npm 和 Google Fonts。執行時只由 nginx 提供靜態檔案，無須設定 GitHub 權杖。
+
 ## 更新資料
 
 ```powershell
