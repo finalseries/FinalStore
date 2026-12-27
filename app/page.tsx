@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { AppGrid } from "@/components/site/app-row";
+import { Elsewhere } from "@/components/site/elsewhere";
 import { LeadFeatures, MoreFeatures } from "@/components/site/featured";
 import { ProductGrid } from "@/components/site/product-card";
 import { SearchButton } from "@/components/site/search";
@@ -9,6 +10,7 @@ import { getProducts, getRecentlyRecommended, getRecentlyUpdated, getRising, get
 import { CATEGORY_IDS } from "@/lib/catalog/types";
 import { everyday, leadFeatures, moreFeatures } from "@/lib/features";
 import { categoryLabels, formatDate, starsText } from "@/lib/labels";
+import { byRecommended, sourceCount } from "@/lib/recommended";
 
 /** Products most people here know. */
 const known = [
@@ -30,6 +32,7 @@ export default function Home() {
   const products = getProducts();
   const summaries = getSummaries();
   const recommended = getRecentlyRecommended(9);
+  const mostRecommended = [...summaries].sort(byRecommended).slice(0, 9);
   const rising = getRising(9);
   // Without a release, updatedAt is only the last push, which is not a new version.
   const released = getRecentlyUpdated(Infinity)
@@ -49,6 +52,14 @@ export default function Home() {
           <LeadFeatures features={leadFeatures} />
         </div>
       </div>
+
+      <Section
+        title="最多人推薦"
+        description="同時被好幾份清單和週刊推薦的軟體。"
+        more={{ href: "/rank/recommended/", label: "看排行榜" }}
+      >
+        <AppGrid apps={mostRecommended} note={(app) => `${sourceCount(app)} 個來源推薦，${starsText(app.stars)}`} />
+      </Section>
 
       <Section title="常用工具" more={{ href: "/apps/", label: `看全部 ${summaries.length} 套` }}>
         <AppGrid apps={everyday.flatMap((id) => summaries.find((a) => a.id === id) ?? [])} />
@@ -75,11 +86,15 @@ export default function Home() {
       )}
 
       {rising ? (
-        <Section title="這週竄升最快" description="過去 7 天增加的 GitHub 星數。">
+        <Section
+          title="這週竄升最快"
+          description="過去 7 天增加的 GitHub 星數。"
+          more={{ href: "/rank/rising/", label: "看排行榜" }}
+        >
           <AppGrid apps={rising} note={(app) => `一週增加 ${starsText(app.starsWeek ?? 0)}`} />
         </Section>
       ) : (
-        <Section title="剛發布新版" more={{ href: "/apps/?sort=updated", label: "看更多" }}>
+        <Section title="剛發布新版" more={{ href: "/rank/updated/", label: "看更多" }}>
           <AppGrid
             apps={released}
             note={(app) => [app.version, formatDate(app.updatedAt)].filter(Boolean).join("，")}
@@ -102,6 +117,10 @@ export default function Home() {
             </li>
           ))}
         </ul>
+      </Section>
+
+      <Section title="還想找更多？" description="這些網站也常介紹開源軟體。">
+        <Elsewhere />
       </Section>
     </>
   );

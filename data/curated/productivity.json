@@ -1,0 +1,587 @@
+[
+  {
+    "repo": "AppFlowy-IO/AppFlowy",
+    "name": "AppFlowy",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "notion",
+      "trello"
+    ],
+    "tagline": "把專案文件、看板和待辦事項放在同一處",
+    "summary": "AppFlowy 是能編寫文件和團隊維基的工作區。可以用看板追蹤待辦事項，或在資料庫裡替個別任務加上屬性與留言。",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/1c12d629-40a0-4f35-9451-97498cf31a25",
+      "https://github.com/user-attachments/assets/388224f4-0792-4e75-96d1-f1c671b298a3",
+      "https://github.com/user-attachments/assets/0cff82d3-3e40-4057-a5fa-b2e9be8dd863",
+      "https://github.com/user-attachments/assets/ae0cadf2-bb6f-496e-8f84-4916dce1fa62"
+    ],
+    "icon": "https://raw.githubusercontent.com/appflowy-io/appflowy/HEAD/frontend/appflowy_flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "ShareX/ShareX",
+    "name": "ShareX",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "snagit"
+    ],
+    "tagline": "擷取螢幕、錄製 GIF 並分享標註過的畫面",
+    "summary": "ShareX 是 Windows 螢幕擷取工具，能錄製指定區域並輸出 GIF。回報程式問題時，可以在截圖上標出出錯的位置，再自動上傳並複製連結。",
+    "icon": "https://raw.githubusercontent.com/sharex/sharex/HEAD/ShareX.HelpersLib/Resources/ShareX_Logo.png"
+  },
+  {
+    "repo": "flameshot-org/flameshot",
+    "name": "Flameshot",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "snagit"
+    ],
+    "tagline": "框選螢幕畫面後直接在截圖上加註解",
+    "summary": "Flameshot 是能在擷取畫面時加註解的截圖工具。框選範圍後就可加上箭頭或文字，完成的圖片可存到本機或上傳到 Imgur。",
+    "icon": "https://raw.githubusercontent.com/flameshot-org/flameshot/HEAD/data/img/hicolor/128x128/apps/flameshot.png"
+  },
+  {
+    "repo": "greenshot/greenshot",
+    "name": "Greenshot",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "snagit"
+    ],
+    "tagline": "快速截取視窗或指定區域並遮住敏感資訊",
+    "summary": "Greenshot 是 Windows 截圖工具，能擷取整個桌面、單一視窗或指定區域。內建編輯器可以反白重點，也能遮住姓名和帳號再分享。",
+    "icon": "https://raw.githubusercontent.com/greenshot/greenshot/HEAD/src/Greenshot/icons/applicationIcon/Greenshot.svg"
+  },
+  {
+    "repo": "mg-chao/snow-shot",
+    "name": "Snow Shot",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "alternativeTo": [
+      "snagit"
+    ],
+    "tagline": "捲動擷取長頁面並把參考圖片釘在桌面上",
+    "summary": "Snow Shot 是支援捲動擷取的截圖工具。能把跨越多個畫面的網頁接成長圖，加上註解後再釘在其他視窗上方。",
+    "license": "GPL-3.0-or-later",
+    "icon": "https://raw.githubusercontent.com/mg-chao/snow-shot/HEAD/snow_shot/resources/app-icon.svg"
+  },
+  {
+    "repo": "karakeep-app/karakeep",
+    "name": "Karakeep",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "raindrop"
+    ],
+    "tagline": "把書籤、隨手筆記、圖片和 PDF 收在一起",
+    "summary": "Karakeep 是自架書籤和資料收藏工具。可以把網頁連結、圖片、PDF 和隨手筆記放在同一份清單，用標籤串起同一主題的資料。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/karakeep-app/karakeep/HEAD/screenshots/homepage.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/karakeep-app/karakeep/HEAD/apps/web/public/icons/logo-128.png"
+  },
+  {
+    "repo": "stranslate/stranslate",
+    "name": "STranslate",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Windows 桌面辨識圖片文字並翻譯",
+    "summary": "STranslate 是 Windows 桌面翻譯工具。遇到不能選取文字的圖片或視窗，可先框選畫面，以 OCR 辨識文字再翻譯。",
+    "icon": "https://raw.githubusercontent.com/stranslate/stranslate/HEAD/images/favicon.svg"
+  },
+  {
+    "repo": "friesi23/mhabit",
+    "name": "Table Habit",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "streaks"
+    ],
+    "tagline": "用每日紀錄和成長圖表追蹤小習慣",
+    "summary": "Table Habit 是用每日紀錄追蹤習慣的手機應用程式，可以從分數和成長圖表觀察變化。需要跨裝置使用時，可透過 WebDAV 同步。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/friesi23/mhabit/HEAD/docs/README/images/feature-hero-showcase.png",
+      "https://raw.githubusercontent.com/friesi23/mhabit/HEAD/docs/README/images/feature-growth-chart.webp",
+      "https://raw.githubusercontent.com/friesi23/mhabit/HEAD/docs/README/images/feature-sync-settings.png",
+      "https://raw.githubusercontent.com/friesi23/mhabit/HEAD/docs/README/images/feature-customization-01.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/friesi23/mhabit/HEAD/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "iib0011/omni-tools",
+    "name": "OmniTools",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "架設一套能處理圖片、影片和 PDF 的網頁工具",
+    "summary": "OmniTools 是可自架的網頁工具箱。能在瀏覽器裡調整圖片大小、轉換影片格式或合併 PDF，檔案留在使用者的裝置上。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/iib0011/omni-tools/HEAD/docs-images/img.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/iib0011/omni-tools/HEAD/public/favicon.svg"
+  },
+  {
+    "repo": "heyputer/puter",
+    "name": "Puter",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "在瀏覽器開啟可自行架設的雲端桌面",
+    "summary": "Puter 是能自行架設的網頁桌面環境。在瀏覽器開啟檔案管理員就能整理雲端文件，再用桌面上的應用程式開啟和編輯檔案。",
+    "icon": "https://raw.githubusercontent.com/heyputer/puter/HEAD/src/docs/src/assets/favicon/android-icon-192x192.png"
+  },
+  {
+    "repo": "automattic/harper",
+    "name": "Harper",
+    "category": "productivity",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "grammarly"
+    ],
+    "tagline": "寫英文時找出句子裡可能的文法問題",
+    "summary": "Harper 是可在本機執行的英文文法檢查工具。搭配編輯器外掛，能在寫作時標出拼字錯誤與重複用字，無須把草稿送到遠端服務。",
+    "icon": "https://raw.githubusercontent.com/automattic/harper/HEAD/harper-desktop/src-tauri/icons/128x128.png"
+  },
+  {
+    "repo": "pdfcrafttool/pdfcraft",
+    "name": "PDFCraft",
+    "category": "productivity",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "smallpdf",
+      "ilovepdf"
+    ],
+    "tagline": "留在瀏覽器裡合併、拆分和壓縮 PDF",
+    "summary": "PDFCraft 是在瀏覽器裡執行的 PDF 編輯工具。能合併多份文件、拆出指定頁面或壓縮檔案，處理時無須將文件上傳到伺服器。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/pdfcrafttool/pdfcraft/HEAD/public/images/workflow-editor-screenshot.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/pdfcrafttool/pdfcraft/HEAD/src-tauri/icons/ios/AppIcon-512%402x.png"
+  },
+  {
+    "repo": "SumatraPDFreader/sumatrapdf",
+    "name": "SumatraPDF",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "acrobat-reader"
+    ],
+    "tagline": "用一套 Windows 閱讀器打開 PDF、電子書和漫畫",
+    "summary": "SumatraPDF 是支援 PDF、EPUB 和 MOBI 的 Windows 閱讀器。下載的漫畫若是 CBZ 或 CBR 封裝，也可以直接開啟。",
+    "icon": "https://raw.githubusercontent.com/sumatrapdfreader/sumatrapdf/HEAD/src/gfx/appx/SumatraPDF_StoreLogo_150x150.png"
+  },
+  {
+    "repo": "freeplane/freeplane",
+    "name": "Freeplane",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "xmind"
+    ],
+    "tagline": "將散落的想法畫成可逐層展開的心智圖",
+    "summary": "Freeplane 是用節點和分支組織想法的心智圖軟體。準備報告時可以調整節點樣式，也能把整理好的內容做成投影片。",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/88552647/170373905-107a46ce-b8e6-4d6c-bf19-e711bfeb6a20.png",
+      "https://user-images.githubusercontent.com/88552647/170373856-7a636373-a783-4fa0-ba27-2ddb39d8ca3c.png",
+      "https://user-images.githubusercontent.com/88552647/170374143-9e65d981-c7ef-456e-8c84-a43abcae3181.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/freeplane/freeplane/HEAD/freeplane_framework/script/freeplane.svg"
+  },
+  {
+    "repo": "Super-Productivity/super-productivity",
+    "name": "Super Productivity",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "web"
+    ],
+    "alternativeTo": [
+      "todoist",
+      "ticktick"
+    ],
+    "tagline": "把今天的待辦清單和每件事的用時放在一起",
+    "summary": "Super Productivity 是結合任務清單和計時功能的離線日程工具。先安排今天的工作，結束後就能對照各項任務實際花了多久。",
+    "icon": "https://raw.githubusercontent.com/super-productivity/super-productivity/HEAD/build/icon.iconset/icon_128x128.png"
+  },
+  {
+    "repo": "ActivityWatch/activitywatch",
+    "name": "ActivityWatch",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "rescuetime"
+    ],
+    "tagline": "自動記錄每天使用電腦的時間分配",
+    "summary": "ActivityWatch 是記錄電腦使用時間的活動追蹤工具。它會區分正在使用的視窗和離開座位的時間，搭配瀏覽器擴充功能還能查看各網站的使用時數。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "espanso/espanso",
+    "name": "Espanso",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "textexpander"
+    ],
+    "tagline": "輸入短代號就能展開常用回覆或固定文字",
+    "summary": "Espanso 是跨平台文字展開工具。把經常重複輸入的句子設成縮寫，打出對應代號時自動替換成全文。",
+    "icon": "https://raw.githubusercontent.com/espanso/espanso/HEAD/espanso/src/res/linux/espanso.png"
+  },
+  {
+    "repo": "hluk/CopyQ",
+    "name": "CopyQ",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "paste"
+    ],
+    "tagline": "將複製過的內容分頁保存並在貼上前編輯",
+    "summary": "CopyQ 是會保留複製紀錄的剪貼簿管理員，能將文字和圖片收進自訂分頁。除了改字後再貼上，也能用指令稿處理重複操作。",
+    "icon": "https://raw.githubusercontent.com/hluk/copyq/HEAD/src/images/icon_128x128.png"
+  },
+  {
+    "repo": "p0deje/Maccy",
+    "name": "Maccy",
+    "category": "productivity",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "paste"
+    ],
+    "tagline": "搜尋 Mac 剪貼簿裡先前複製的文字",
+    "summary": "Maccy 是 Mac 剪貼簿管理工具，可用關鍵字找回先前複製的項目再貼上。需要 macOS Sonoma 14 或更新版本。",
+    "icon": "https://raw.githubusercontent.com/p0deje/maccy/HEAD/Maccy/Assets.xcassets/AppIcon.appiconset/AppIcon%20(Big%20Sur)-128w.png"
+  },
+  {
+    "repo": "LibreOffice/core",
+    "name": "LibreOffice",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "microsoft-office"
+    ],
+    "tagline": "在電腦上編修辦公文件、試算表和簡報",
+    "summary": "LibreOffice 是整合 Writer 文書處理、Calc 試算表和 Impress 簡報等工具的辦公套件。這個儲存庫提供原始碼，想直接安裝可從專案官網取得發行版。",
+    "icon": "https://raw.githubusercontent.com/libreoffice/core/HEAD/android/app/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "ONLYOFFICE/DesktopEditors",
+    "name": "ONLYOFFICE Desktop Editors",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "microsoft-office",
+      "adobe-acrobat"
+    ],
+    "tagline": "用同一套桌面軟體編輯文件、試算表、簡報和 PDF",
+    "summary": "ONLYOFFICE Desktop Editors 是整合文字、試算表和簡報編輯器的桌面辦公套件。還能修改 PDF 或檢視圖表，處理合約時不必另外開啟閱讀器。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/onlyoffice/desktopeditors/HEAD/screenshots/ONLYOFFICE%20Desktop%20Editors.png"
+    ],
+    "useOrgIcon": true
+  },
+  {
+    "repo": "apache/openoffice",
+    "name": "Apache OpenOffice",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "microsoft-office"
+    ],
+    "tagline": "以開放標準格式製作文件、報表和投影片",
+    "summary": "Apache OpenOffice 是延續 OpenOffice.org 專案的辦公套件。可用 Writer 編寫報告、在 Calc 整理數據，再用 Impress 製作投影片，文件可存成開放文件格式。",
+    "icon": "https://raw.githubusercontent.com/apache/openoffice/HEAD/main/odk/docs/images/ooo-main-app_32.png"
+  },
+  {
+    "repo": "KDE/calligra",
+    "name": "Calligra",
+    "category": "productivity",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [
+      "microsoft-office"
+    ],
+    "tagline": "在 Linux 上用同一套辦公工具寫報告和做簡報",
+    "summary": "Calligra 是 KDE 的辦公套件，Words、Sheets 和 Stage 分別處理文件、試算表和簡報。套件依賴 KDE Frameworks，但無須使用 Plasma 桌面。",
+    "icon": "https://raw.githubusercontent.com/kde/calligra/HEAD/logo.png"
+  },
+  {
+    "repo": "CryptPad/cryptpad",
+    "name": "CryptPad",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-docs"
+    ],
+    "tagline": "在端對端加密的線上文件裡共同編輯",
+    "summary": "CryptPad 是支援端對端加密的網頁協作套件。能邀請其他人一起填寫試算表、修改文件或在白板畫圖，也可自行部署協作伺服器。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/cryptpad/cryptpad/HEAD/screenshot.png",
+      "https://raw.githubusercontent.com/cryptpad/cryptpad/HEAD/screenshot-suite.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/cryptpad/cryptpad/HEAD/customize.dist/favicon/favicon_source.svg"
+  },
+  {
+    "repo": "paperless-ngx/paperless-ngx",
+    "name": "Paperless-ngx",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓掃描後的紙本文件變成可搜尋的電子檔案庫",
+    "summary": "Paperless-ngx 是自架文件管理系統，能把紙本資料的掃描檔整理成線上檔案庫。找單據時可以搜尋文件內容，減少逐頁翻查。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/paperless-ngx/paperless-ngx/main/docs/assets/screenshots/documents-smallcards.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/paperless-ngx/paperless-ngx/HEAD/src-ui/src/icon-192.png"
+  },
+  {
+    "repo": "Stirling-Tools/Stirling-PDF",
+    "name": "Stirling PDF",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "adobe-acrobat",
+      "smallpdf",
+      "ilovepdf"
+    ],
+    "tagline": "編輯、簽署 PDF，替掃描頁面辨識文字",
+    "summary": "Stirling PDF 是能合併、分割和壓縮文件的 PDF 工具，也能遮蔽文字和執行 OCR。可裝在桌面或自行架設，這裡介紹開源核心的功能。",
+    "license": "MIT",
+    "icon": "https://raw.githubusercontent.com/stirling-tools/stirling-pdf/HEAD/frontend/src-tauri/icons/linux/app-128.png"
+  },
+  {
+    "repo": "pdfarranger/pdfarranger",
+    "name": "PDF Arranger",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "alternativeTo": [
+      "smallpdf",
+      "ilovepdf"
+    ],
+    "tagline": "用縮圖拖曳重排、旋轉和裁切 PDF 頁面",
+    "summary": "PDF Arranger 是圖形化的頁面整理工具。可以把不同 PDF 合成一份，也能挑出幾頁另存成新的文件。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/pdfarranger/pdfarranger/main/data/screenshot.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/pdfarranger/pdfarranger/HEAD/data/icons/hicolor/256x256/apps/com.github.jeromerobert.pdfarranger.png"
+  },
+  {
+    "repo": "torakiki/pdfsam",
+    "name": "PDFsam Basic",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "smallpdf",
+      "ilovepdf"
+    ],
+    "tagline": "擷取指定頁面或把兩份 PDF 交錯合併",
+    "summary": "PDFsam Basic 是能分割、合併和旋轉頁面的桌面 PDF 工具。分開掃描文件正反面時，可以用交錯合併還原閱讀順序。",
+    "icon": "https://raw.githubusercontent.com/torakiki/pdfsam/HEAD/pdfsam-basic/src/deb/icon.svg"
+  },
+  {
+    "repo": "JakubMelka/PDF4QT",
+    "name": "PDF4QT",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "alternativeTo": [
+      "acrobat-reader"
+    ],
+    "tagline": "用桌面閱讀器檢查 PDF 並調整文件頁面",
+    "summary": "PDF4QT 是包含文件檢視器與獨立頁面整理工具的 PDF 套件。Windows 與 Linux 使用者也能用隨附的命令列程式處理 PDF。",
+    "icon": "https://raw.githubusercontent.com/jakubmelka/pdf4qt/HEAD/Desktop/128x128/io.github.JakubMelka.Pdf4qt.png"
+  },
+  {
+    "repo": "toeverything/AFFiNE",
+    "name": "AFFiNE",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "notion",
+      "miro"
+    ],
+    "tagline": "在同一個工作區切換文字文件和自由繪製的白板",
+    "summary": "AFFiNE 是以本機資料為主的寫作和規劃工具。能在文件和白板之間整理想法，部分後端與原生程式碼另有授權。",
+    "license": "MIT",
+    "icon": "https://raw.githubusercontent.com/toeverything/affine/HEAD/packages/frontend/core/public/favicon-192.png"
+  },
+  {
+    "repo": "adam-p/markdown-here",
+    "name": "Markdown Here",
+    "category": "productivity",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "寫信時先用 Markdown 排版再轉成郵件格式",
+    "summary": "Markdown Here 是可將 Markdown 草稿轉成排版郵件的瀏覽器與 Thunderbird 擴充套件。信中有程式碼時，也能標示不同語法。",
+    "icon": "https://raw.githubusercontent.com/adam-p/markdown-here/HEAD/src/common/images/icon128.png"
+  },
+  {
+    "repo": "AutoHotkey/AutoHotkey",
+    "name": "AutoHotkey",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "keyboard-maestro"
+    ],
+    "tagline": "把重複的 Windows 操作綁到自訂快捷鍵",
+    "summary": "AutoHotkey 是使用指令稿建立巨集的工具。可以替常用操作指定按鍵組合，讓一個快捷鍵接續執行多個步驟。",
+    "icon": "https://raw.githubusercontent.com/autohotkey/autohotkey/HEAD/source/resources/icons.svg"
+  },
+  {
+    "repo": "FossifyOrg/Calendar",
+    "name": "Fossify Calendar",
+    "category": "productivity",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "google-calendar"
+    ],
+    "tagline": "替重複行程設定規則並同步手機行事曆",
+    "summary": "Fossify Calendar 是能設定活動長度、提醒時間和重複規則的 Android 行事曆。可配合 Google 日曆、Outlook 或 Nextcloud 等服務同步行程。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Calendar/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/calendar/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/4_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/calendar/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/calendar/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png"
+    ]
+  },
+  {
+    "repo": "FossifyOrg/Clock",
+    "name": "Fossify Clock",
+    "category": "productivity",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "用手機設定多組鬧鐘並以碼表記錄時間",
+    "summary": "Fossify Clock 是整合鬧鐘、倒數計時器和碼表的 Android 時鐘。早上可以分別設定幾組響鈴時間，運動時則切換到碼表計時。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Clock/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/clock/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/clock/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/clock/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png"
+    ]
+  },
+  {
+    "repo": "ksnip/ksnip",
+    "name": "ksnip",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "snagit"
+    ],
+    "tagline": "擷取畫面後加註解，還能重新安排游標位置",
+    "summary": "ksnip 是跨平台截圖工具，能在擷取的畫面上加上標示。滑鼠游標可作為獨立註記移動或移除，方便製作操作示意圖。",
+    "icon": "https://raw.githubusercontent.com/ksnip/ksnip/HEAD/icons/ksnip.svg"
+  }
+]

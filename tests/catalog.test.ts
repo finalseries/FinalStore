@@ -2,6 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { buildCatalog, type Curated } from "../scripts/catalog";
 import { fetchFacts, type Facts } from "../scripts/github";
+import { topicTags, releaseHistory } from "../scripts/metadata";
 
 const now = "2026-11-30T12:00:00Z";
 function fixture(i: number): Curated {
@@ -27,6 +28,7 @@ function facts(nameWithOwner: string): Facts {
     licenseInfo: { spdxId: "MIT" },
     primaryLanguage: null,
     repositoryTopics: { nodes: [] },
+    releases: { nodes: [] },
     latestRelease: null,
   };
 }
@@ -40,6 +42,96 @@ function input() {
     now,
   };
 }
+
+test("topics become at most six tags, with synonyms collapsed and generic topics ignored", () => {
+  assert.deepEqual(
+    topicTags([
+      "notes",
+      "note-taking",
+      "foss",
+      "free",
+      "awesome",
+      "open-source",
+      "hacktoberfest",
+      "go",
+      "golang",
+      "cpp",
+      "c-plus-plus",
+      "linux",
+      "windows",
+      "markdown",
+    ]),
+    ["note-taking", "markdown"],
+  );
+  assert.deepEqual(
+    topicTags([
+      "pdf",
+      "music",
+      "audio",
+      "ai",
+      "privacy",
+      "cli",
+      "cloud-storage",
+    ]),
+    ["pdf", "music", "audio", "ai", "privacy", "cli"],
+  );
+});
+
+test("original listing day survives refresh, rename and removal followed by relisting", () => {
+  const data = input();
+  const first = buildCatalog({ ...data, now: "2026-11-30T23:30:00Z" });
+  assert.equal(first.firstListed["test/repo0"], "2026-12-01");
+  data.facts.set("test/repo0", facts("new/app"));
+  const next = buildCatalog({
+    ...data,
+    previous: first.catalog,
+    firstListed: first.firstListed,
+    now: "2026-12-05T00:00:00Z",
+  });
+  assert.equal(
+    next.catalog.apps.find((a) => a.id === "new/app")!.addedAt,
+    "2026-12-01",
+  );
+  const later = buildCatalog({
+    ...data,
+    firstListed: next.firstListed,
+    now: "2027-01-05T00:00:00Z",
+  });
+  assert.equal(later.firstListed["new/app"], "2026-12-01");
+});
+
+test("history excludes drafts and foreign links, keeps previews and designated release", () => {
+  const f = facts("a/b");
+  const row = (n: number) => ({
+    tagName: "v" + n,
+    url: "https://github.com/a/b/releases/tag/v" + n,
+    publishedAt: new Date(Date.parse(now) + n * 86400000).toISOString(),
+    isPrerelease: true,
+    isDraft: false,
+  });
+  f.releases.nodes = [
+    ...Array.from({ length: 11 }, (_, i) => row(i + 1)),
+    { ...row(12), isDraft: true },
+    { ...row(13), publishedAt: null },
+    { ...row(14), url: "https://github.com/not/ours/releases/tag/v14" },
+  ];
+  const latest = {
+    tag: "v0",
+    url: row(0).url,
+    publishedAt: now,
+    prerelease: false,
+  };
+  const list = releaseHistory(f, "a/b", latest);
+  assert.equal(list.length, 10);
+  assert.equal(list[0].tag, "v11");
+  assert.equal(list[0].prerelease, true);
+  assert.deepEqual(list.at(-1), latest);
+  f.releases.nodes = [row(1)];
+  assert.equal(
+    releaseHistory(f, "a/b", { ...latest, url: row(1).url }).length,
+    1,
+  );
+});
 
 test("repository artwork takes precedence and avatars require explicit review", () => {
   const data = input();

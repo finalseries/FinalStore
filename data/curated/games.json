@@ -1,0 +1,174 @@
+[
+  {
+    "repo": "godotengine/godot",
+    "name": "Godot Engine",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "web"
+    ],
+    "alternativeTo": [
+      "unity"
+    ],
+    "tagline": "在同一個編輯器開發平面與立體遊戲",
+    "summary": "Godot Engine 是整合 2D 和 3D 編輯器的遊戲引擎。可以把角色和關卡拆成可重複使用的場景，再將同一個遊戲專案匯出到不同平台。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/godotengine/godot-design/master/screenshots/editor_tps_demo_1920x1080.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/godotengine/godot/HEAD/editor/icons/Godot.svg"
+  },
+  {
+    "repo": "luanti-org/luanti",
+    "name": "Luanti",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "用立體方塊搭建遊戲世界並加入自訂模組",
+    "summary": "Luanti 是以立體方塊構成世界的遊戲引擎，原名 Minetest。可以載入不同玩法的遊戲，也能從修改模組開始設計自己的世界。",
+    "license": "LGPL-2.1",
+    "icon": "https://raw.githubusercontent.com/luanti-org/luanti/HEAD/misc/luanti.svg"
+  },
+  {
+    "repo": "lizardbyte/sunshine",
+    "name": "Sunshine",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "parsec"
+    ],
+    "tagline": "把家用電腦的遊戲畫面串流到其他裝置",
+    "summary": "Sunshine 是裝在遊戲電腦上的串流主機，支援多種顯示卡的硬體編碼。接收端需要搭配 Moonlight 才能遊玩。",
+    "icon": "https://raw.githubusercontent.com/sunshinestream/sunshine/HEAD/sunshine.svg"
+  },
+  {
+    "repo": "moonlight-stream/moonlight-qt",
+    "name": "Moonlight",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "parsec"
+    ],
+    "tagline": "從筆電連回遊戲主機，接收畫面並遠端操作",
+    "summary": "Moonlight 是遊戲串流用戶端，能連接 Sunshine 或相容的 GameStream 主機。遊戲實際在遠端電腦執行，這裡提供桌面版本。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "Anuken/Mindustry",
+    "name": "Mindustry",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "一邊規劃資源生產線，一邊布置防守砲塔",
+    "summary": "Mindustry 是結合工廠自動化與塔防的即時策略遊戲。除了決定在哪裡設防，也要安排資源如何從生產端送到前線。",
+    "icon": "https://raw.githubusercontent.com/anuken/mindustry/HEAD/android/res/mipmap-xxxhdpi/ic_launcher.webp"
+  },
+  {
+    "repo": "OpenTTD/OpenTTD",
+    "name": "OpenTTD",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在模擬地圖上規劃交通路線和經營運輸公司",
+    "summary": "OpenTTD 是延續 Transport Tycoon Deluxe 玩法的運輸模擬遊戲。玩家在城鎮和產業之間建立路線，安排客貨運輸。",
+    "license": "GPL-2.0",
+    "icon": "https://raw.githubusercontent.com/openttd/openttd/HEAD/media/openttd.svg"
+  },
+  {
+    "repo": "wesnoth/wesnoth",
+    "name": "The Battle for Wesnoth",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在奇幻戰場上輪流調動部隊完成戰役",
+    "summary": "The Battle for Wesnoth 是奇幻背景的回合制戰術遊戲，玩家能在六角形地圖上調動部隊，利用地形安排攻守。除了單人戰役，也能在線上與其他玩家對戰。",
+    "icon": "https://raw.githubusercontent.com/wesnoth/wesnoth/HEAD/packaging/icons/hicolor/128x128/apps/wesnoth-icon.png"
+  },
+  {
+    "repo": "Warzone2100/warzone2100",
+    "name": "Warzone 2100",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在三維戰場指揮部隊，挑戰劇情或多人對戰",
+    "summary": "Warzone 2100 是即時策略遊戲，可跟著單人戰役推進故事。想直接練習戰術，也有離線遭遇戰和線上多人模式。",
+    "icon": "https://raw.githubusercontent.com/warzone2100/warzone2100/HEAD/icons/warzone2100.png"
+  },
+  {
+    "repo": "supertuxkart/stk-code",
+    "name": "SuperTuxKart",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在風格各異的賽道上駕駛卡丁車競速",
+    "summary": "SuperTuxKart 是卡丁車競速遊戲。可以一路撿道具干擾對手，或開啟分割畫面，讓幾位玩家共用一台電腦比賽。",
+    "license": "GPL-3.0",
+    "icon": "https://raw.githubusercontent.com/supertuxkart/stk-code/HEAD/android/icon.png"
+  },
+  {
+    "repo": "SuperTux/supertux",
+    "name": "SuperTux",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "帶著企鵝一路奔跑跳躍，闖過不同世界",
+    "summary": "SuperTux 是橫向捲軸的平台動作遊戲。玩家需要抓準起跳時機越過障礙，也能從上方跳到敵人身上通過關卡。",
+    "icon": "https://raw.githubusercontent.com/supertux/supertux/HEAD/data/images/engine/icons/supertux.png"
+  },
+  {
+    "repo": "Endless-Sky/endless-sky",
+    "name": "Endless Sky",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在星系之間載客、做買賣和升級太空船",
+    "summary": "Endless Sky 是能自由探索星系的太空遊戲。透過貿易和任務賺取報酬後，可以換船或改裝現有引擎和武器。",
+    "icon": "https://raw.githubusercontent.com/endless-sky/endless-sky/HEAD/icons/icon_128x128.png"
+  }
+]

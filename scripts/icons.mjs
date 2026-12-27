@@ -1,5 +1,5 @@
 // Editorial helper, separate from daily ingest. Run with an owner/repo
-// to find candidates. Inspect the artwork before copying a URL to curated.json.
+// to find candidates. Inspect the artwork before adding it to data/curated/.
 // Use --check to verify every resolved icon in the published catalog.
 import { readFileSync } from "node:fs";
 import sharp from "sharp";

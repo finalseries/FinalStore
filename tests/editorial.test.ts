@@ -1,10 +1,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import curated from "../data/curated.json";
-import { curatedSchema } from "../scripts/catalog";
+import { readCurated } from "../scripts/curated";
+const curated = readCurated();
 
 test("each summary identifies the app in its first sentence", () => {
-  for (const { repo, name, summary } of curatedSchema.parse(curated)) {
+  for (const { repo, name, summary } of curated) {
     assert.ok(summary.split(/[。！？]/, 1)[0].includes(name), repo);
   }
 });
@@ -19,7 +19,7 @@ test("summaries use two to four original sentences without near-duplicates", () 
     { repo: string; text: string; grams: Set<string> }[]
   >();
   const matches: string[] = [];
-  for (const { repo, summary } of curatedSchema.parse(curated)) {
+  for (const { repo, summary } of curated) {
     const sentences = summary.split(/[。！？]/).filter(Boolean);
     assert.ok(sentences.length >= 2 && sentences.length <= 4, repo);
     for (const text of sentences) {

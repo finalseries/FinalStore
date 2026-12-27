@@ -1,0 +1,249 @@
+[
+  {
+    "repo": "alexsjones/llmfit",
+    "name": "llmfit",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "依照電腦的記憶體和顯示卡挑選本機模型",
+    "summary": "llmfit 是評估電腦能執行哪些語言模型的命令列工具。它會讀取處理器、記憶體和顯示卡規格，下載前就能比較不同模型的資源需求。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/alexsjones/llmfit/HEAD/assets/cluster-plan-several.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/alexsjones/llmfit/HEAD/assets/icon.svg"
+  },
+  {
+    "repo": "ollama/ollama",
+    "name": "Ollama",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "lm-studio"
+    ],
+    "tagline": "在自己的電腦下載和執行開放模型",
+    "summary": "Ollama 是桌面模型執行工具，可下載語言模型，在本機對話或供其他程式呼叫。也能選雲端模型，使用前要分清運算位置。",
+    "icon": "https://raw.githubusercontent.com/ollama/ollama/HEAD/docs/logo.svg"
+  },
+  {
+    "repo": "JanHQ/jan",
+    "name": "Jan",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "chatgpt",
+      "lm-studio"
+    ],
+    "tagline": "下載語言模型後直接在電腦上對話",
+    "summary": "Jan 是能在個人電腦執行語言模型的聊天軟體。選擇本機模式時，先下載模型，之後可以離線提問。",
+    "license": "Apache-2.0",
+    "icon": "https://raw.githubusercontent.com/janhq/jan/HEAD/web-app/public/images/jan-logo.png"
+  },
+  {
+    "repo": "nomic-ai/gpt4all",
+    "name": "GPT4All",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "chatgpt",
+      "lm-studio"
+    ],
+    "tagline": "讓筆電離線回答問題，無須申請 API 金鑰",
+    "summary": "GPT4All 是能在個人電腦上執行大型語言模型的桌面聊天工具。支援部分 DeepSeek R1 蒸餾模型，回答問題時無須呼叫遠端 API。",
+    "icon": "https://raw.githubusercontent.com/nomic-ai/gpt4all/HEAD/gpt4all-chat/icons/gpt4all.svg"
+  },
+  {
+    "repo": "ggml-org/llama.cpp",
+    "name": "llama.cpp",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓自己的應用程式在本機執行語言模型",
+    "summary": "llama.cpp 是以 C 和 C++ 開發的推論工具，可在本機載入語言或多模態模型。想先試效果，可以開啟內建聊天介面，再決定如何整合。",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/88726b48-1713-48aa-a525-95a02e78afc4",
+      "https://github.com/user-attachments/assets/b402f972-2e32-4def-8771-8d849f08cf2e"
+    ],
+    "icon": "https://raw.githubusercontent.com/ggml-org/llama.cpp/HEAD/ui/lib/ui/static/favicon.svg"
+  },
+  {
+    "repo": "CherryHQ/cherry-studio",
+    "name": "Cherry Studio",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "chatgpt"
+    ],
+    "tagline": "在同一個工作區切換模型、對話和查閱知識庫",
+    "summary": "Cherry Studio 是能接上多種模型的桌面 AI 工具。可以在對話中使用知識庫，也能替代理程式安排定期工作。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/cherryhq/cherry-studio/HEAD/.github/images/readme/provider-light-en.webp",
+      "https://raw.githubusercontent.com/cherryhq/cherry-studio/HEAD/.github/images/readme/agent-light-en.webp",
+      "https://raw.githubusercontent.com/cherryhq/cherry-studio/HEAD/.github/images/readme/chat-light-en.webp",
+      "https://raw.githubusercontent.com/cherryhq/cherry-studio/HEAD/.github/images/readme/knowledge-light-en.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/cherryhq/cherry-studio/HEAD/build/icons/128x128.png"
+  },
+  {
+    "repo": "chatboxai/chatbox",
+    "name": "Chatbox Community Edition",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用同一個桌面視窗操作不同的 AI 聊天服務",
+    "summary": "Chatbox Community Edition 是支援 ChatGPT、Claude 等模型的桌面聊天用戶端。這裡收錄社群版，仍需另行連接要使用的模型服務。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/chatboxai/chatbox/HEAD/doc/statics/snapshot_light.png",
+      "https://raw.githubusercontent.com/chatboxai/chatbox/HEAD/doc/statics/snapshot_dark.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/chatboxai/chatbox/HEAD/src/renderer/static/icons/icon-chatbox.svg"
+  },
+  {
+    "repo": "Mintplex-Labs/anything-llm",
+    "name": "AnythingLLM",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "chatgpt"
+    ],
+    "tagline": "匯入自己的文件，讓 AI 依照內容回答問題",
+    "summary": "AnythingLLM 是能匯入文件供模型查詢的 AI 工作區，問答時可以按主題指定參考資料。個人可以裝桌面版，多人共用則可自行部署。",
+    "icon": "https://raw.githubusercontent.com/mintplex-labs/anything-llm/HEAD/frontend/public/favicon.png"
+  },
+  {
+    "repo": "openai/whisper",
+    "name": "Whisper",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把多種語言的錄音辨識成逐字稿",
+    "summary": "Whisper 是語音辨識模型，可以辨別語言、轉錄語音或翻成英文。這個專案提供模型和程式工具，使用前需要準備執行環境。",
+    "icon": null
+  },
+  {
+    "repo": "ggml-org/whisper.cpp",
+    "name": "whisper.cpp",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓電腦或行動裝置在本機把語音轉成文字",
+    "summary": "whisper.cpp 是以 C 和 C++ 執行 Whisper 模型的本機語音辨識工具。針對 Apple 晶片另有加速支援，使用時要先取得模型檔。",
+    "icon": null
+  },
+  {
+    "repo": "invoke-ai/InvokeAI",
+    "name": "InvokeAI",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "midjourney"
+    ],
+    "tagline": "在自己的電腦產生圖片並分層修改構圖",
+    "summary": "InvokeAI 是能用開放模型產生圖像或影片的創作軟體。除了圖層畫布，還有節點編輯器可以安排處理步驟，運算由本機負責。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/workflows.webp",
+      "https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/find.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/invoke-ai/invokeai/HEAD/docs/public/favicon.svg"
+  },
+  {
+    "repo": "comfyanonymous/ComfyUI",
+    "name": "ComfyUI",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "midjourney"
+    ],
+    "tagline": "把 AI 繪圖步驟接成可以重複使用的流程",
+    "summary": "ComfyUI 是節點式的 AI 創作工具。把模型和處理步驟連起來後，可以單獨調整某個環節的參數，比較前後差異。",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/59232d56-277e-4144-9a77-9fc972925874"
+    ],
+    "useOrgIcon": true
+  },
+  {
+    "repo": "AUTOMATIC1111/stable-diffusion-webui",
+    "name": "Stable Diffusion Web UI",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "midjourney"
+    ],
+    "tagline": "輸入文字描述或參考圖片來產生新圖",
+    "summary": "Stable Diffusion Web UI 是用瀏覽器操作 Stable Diffusion 的圖片生成工具，可輸入文字或提供參考圖。自行安裝時仍需準備 Python 等執行環境。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/automatic1111/stable-diffusion-webui/HEAD/screenshot.png"
+    ],
+    "icon": null
+  },
+  {
+    "repo": "danny-avila/LibreChat",
+    "name": "LibreChat",
+    "category": "ai",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "chatgpt"
+    ],
+    "tagline": "架設能共用專案指示和參考檔案的 AI 聊天室",
+    "summary": "LibreChat 是可自行部署的 AI 對話介面，需連接模型服務。分享專案後成員能共用檔案與指示，個人對話則要另行分享。",
+    "icon": "https://raw.githubusercontent.com/librechat-ai/librechat/HEAD/client/public/assets/icon-192x192.png"
+  }
+]

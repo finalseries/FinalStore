@@ -1,0 +1,147 @@
+{
+  "adam-p/markdown-here": [
+    "markdown",
+    "email",
+    "browser-extension"
+  ],
+  "agersant/polaris": [
+    "music",
+    "media-server"
+  ],
+  "ankitects/anki": [
+    "education"
+  ],
+  "breezy-weather/breezy-weather": [
+    "weather"
+  ],
+  "clsid2/mpc-hc": [
+    "media-player"
+  ],
+  "damonlynch/rapid-photo-downloader": [
+    "photography"
+  ],
+  "darktable-org/darktable": [
+    "photography",
+    "image-editor"
+  ],
+  "dremin/retrobar": [
+    "desktop-customization"
+  ],
+  "giuspen/cherrytree": [
+    "note-taking",
+    "knowledge-base"
+  ],
+  "gnome/gimp": [
+    "image-editor",
+    "drawing"
+  ],
+  "gnucash/gnucash": [
+    "accounting",
+    "personal-finance"
+  ],
+  "greenshot/greenshot": [
+    "screen-capture"
+  ],
+  "inventree/inventree": [
+    "inventory"
+  ],
+  "jgraph/drawio-desktop": [
+    "whiteboard"
+  ],
+  "jupyterlab/jupyterlab": [
+    "data-visualization"
+  ],
+  "kde/calligra": [
+    "office",
+    "spreadsheet",
+    "presentation"
+  ],
+  "kde/kdenlive": [
+    "video-editing"
+  ],
+  "kde/kdiff3": [
+    "file-manager"
+  ],
+  "kde/krita": [
+    "drawing",
+    "image-editor"
+  ],
+  "koenkk/zigbee2mqtt": [
+    "home-automation"
+  ],
+  "magic-wormhole/magic-wormhole": [
+    "file-sharing"
+  ],
+  "microsoft/powertoys": [
+    "desktop-customization",
+    "launcher"
+  ],
+  "moonlight-stream/moonlight-qt": [
+    "streaming"
+  ],
+  "mukunku/parquetviewer": [
+    "analytics"
+  ],
+  "natrongithub/natron": [
+    "video-editing"
+  ],
+  "nextcloud/desktop": [
+    "file-sync",
+    "cloud-storage"
+  ],
+  "openai/whisper": [
+    "speech-recognition"
+  ],
+  "openttd/openttd": [
+    "game"
+  ],
+  "osmandapp/osmand": [
+    "maps",
+    "offline"
+  ],
+  "pdfcrafttool/pdfcraft": [
+    "pdf"
+  ],
+  "pixelplayerhq/pixelplayer": [
+    "music",
+    "offline"
+  ],
+  "qgis/qgis": [
+    "maps",
+    "data-visualization"
+  ],
+  "sharkdp/numbat": [
+    "cli"
+  ],
+  "signalapp/signal-android": [
+    "chat",
+    "encryption"
+  ],
+  "signalapp/signal-desktop": [
+    "chat",
+    "encryption"
+  ],
+  "simonoppowa/opennutritracker": [
+    "wellness"
+  ],
+  "slackhq/nebula": [
+    "network"
+  ],
+  "subtitleedit/subtitleedit": [
+    "subtitles"
+  ],
+  "supertuxkart/stk-code": [
+    "game"
+  ],
+  "tigervnc/tigervnc": [
+    "remote-desktop"
+  ],
+  "ublockorigin/ubol-home": [
+    "browser-extension",
+    "ad-blocker"
+  ],
+  "zotero/zotero": [
+    "knowledge-base",
+    "text-editor"
+  ]
+}

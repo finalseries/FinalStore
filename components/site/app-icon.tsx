@@ -43,10 +43,7 @@ export function AppIcon({
       decoding="async"
       referrerPolicy="no-referrer"
       onError={() => setFailed(app.icon)}
-      className={cn(
-        "size-12 shrink-0 rounded-[22%] bg-white object-contain ring-1 ring-black/10",
-        className,
-      )}
+      className={cn("size-12 shrink-0 rounded-[22%] bg-white object-contain ring-1 ring-black/10", className)}
     />
   );
 }

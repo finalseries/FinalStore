@@ -1,0 +1,303 @@
+[
+  {
+    "repo": "musescore/MuseScore",
+    "name": "MuseScore Studio",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "sibelius",
+      "dorico"
+    ],
+    "tagline": "在畫面上直接輸入音符並排版列印樂譜",
+    "summary": "MuseScore Studio 是樂譜編輯和排版軟體。能在五線譜上輸入音符、播放剛寫好的段落，並在列印前檢查每一行的排版。",
+    "license": "GPL-3.0",
+    "icon": "https://raw.githubusercontent.com/musescore/musescore/HEAD/share/icons/AppIcon/MS4_AppIcon_128x128.png"
+  },
+  {
+    "repo": "sharkdp/numbat",
+    "name": "Numbat",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "把物理單位直接寫進算式並換算結果",
+    "summary": "Numbat 是能辨識物理單位的命令列計算機。把公里和小時寫進算式，就能把結果換算成每秒幾公尺，也可自行定義新單位。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/sharkdp/numbat/HEAD/assets/numbat-interactive.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/sharkdp/numbat/HEAD/assets/numbat.svg"
+  },
+  {
+    "repo": "jabref/jabref",
+    "name": "JabRef",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "endnote"
+    ],
+    "tagline": "蒐集研究文獻並整理論文的引用資料",
+    "summary": "JabRef 是管理 BibTeX 和 BibLaTeX 書目的文獻工具。可用 DOI 查回論文資料，將 PDF 附到書目記錄，撰稿時再插入引用。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/jabref/jabref/HEAD/docs/images/jabref-mainscreen.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/jabref/jabref/HEAD/jabgui/src/main/resources/icons/jabref.svg"
+  },
+  {
+    "repo": "kovidgoyal/calibre",
+    "name": "calibre",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "整理電子書、轉換格式並傳到閱讀器",
+    "summary": "calibre 是電子書管理工具，能抓取書籍資料和編修內容。遇到閱讀器無法開啟的格式，可以先轉檔再傳到裝置。",
+    "icon": "https://raw.githubusercontent.com/kovidgoyal/calibre/HEAD/imgsrc/calibre.svg"
+  },
+  {
+    "repo": "koreader/koreader",
+    "name": "KOReader",
+    "category": "education",
+    "platforms": [
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電子紙閱讀器讀文件並查看註腳和字典",
+    "summary": "KOReader 是為電子紙裝置設計的文件閱讀器，閱讀時能開啟註腳或查字典。可用於部分 Kindle 和 Kobo 機型，也支援 Android 和 Linux。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/koreader/koreader-artwork/master/koreader-menu-thumbnail.png",
+      "https://raw.githubusercontent.com/koreader/koreader-artwork/master/koreader-footnotes-thumbnail.png",
+      "https://raw.githubusercontent.com/koreader/koreader-artwork/master/koreader-dictionary-thumbnail.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/koreader/koreader/HEAD/platform/linux/icons/256x256/koreader.png"
+  },
+  {
+    "repo": "Readest/Readest",
+    "name": "Readest",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "換裝置看電子書時接續上次的進度和註記",
+    "summary": "Readest 是可讀取 EPUB、PDF 和漫畫檔的跨平台閱讀器。同步書檔時也能一起帶走書籤、閱讀進度和筆記。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/readest/readest/HEAD/data/screenshots/tts_speak_aloud.png",
+      "https://raw.githubusercontent.com/readest/readest/HEAD/data/screenshots/annotations.png",
+      "https://raw.githubusercontent.com/readest/readest/HEAD/data/screenshots/footnote_popover.png",
+      "https://raw.githubusercontent.com/readest/readest/HEAD/data/screenshots/wikipedia_vertical.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/readest/readest/HEAD/apps/readest-app/src-tauri/icons/ios/AppIcon-512%402x.png"
+  },
+  {
+    "repo": "koodo-reader/koodo-reader",
+    "name": "Koodo Reader",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "集中閱讀 EPUB、PDF 和多種電子書檔案",
+    "summary": "Koodo Reader 是能開啟 EPUB、PDF 和部分 Kindle 格式的電子書閱讀器。手邊有 MOBI 或 AZW 檔案時，需要先確認沒有數位版權管理限制。",
+    "icon": "https://raw.githubusercontent.com/koodo-reader/koodo-reader/HEAD/assets/icons/256x256.png"
+  },
+  {
+    "repo": "johnfactotum/foliate",
+    "name": "Foliate",
+    "category": "education",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Linux 閱讀電子書並直接查閱註腳",
+    "summary": "Foliate 是以 GTK 開發的 Linux 電子書閱讀器，能在書頁上加入註解。碰到陌生名詞時能查維基百科，也能用彈出視窗查看註腳。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/johnfactotum/foliate/HEAD/data/screenshots/screenshot.png",
+      "https://raw.githubusercontent.com/johnfactotum/foliate/HEAD/data/screenshots/dark.png",
+      "https://raw.githubusercontent.com/johnfactotum/foliate/HEAD/data/screenshots/lookup.png",
+      "https://raw.githubusercontent.com/johnfactotum/foliate/HEAD/data/screenshots/annotations.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/johnfactotum/foliate/HEAD/data/com.github.johnfactotum.Foliate.svg"
+  },
+  {
+    "repo": "zotero/zotero",
+    "name": "Zotero",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "endnote"
+    ],
+    "tagline": "把研究資料整理成書目並在寫作時引用",
+    "summary": "Zotero 是研究文獻管理工具，可收集來源、分類整理並產生引用。和其他人共同研究時，也能分享整理好的資料。",
+    "license": "AGPL-3.0",
+    "icon": "https://raw.githubusercontent.com/zotero/zotero/HEAD/app/linux/icons/icon128.png"
+  },
+  {
+    "repo": "ankitects/anki",
+    "name": "Anki",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "quizlet"
+    ],
+    "tagline": "依間隔重複的方式安排每天要複習的卡片",
+    "summary": "Anki 是桌面記憶卡程式，將同一份教材分散到多次複習。這個儲存庫提供電腦版，手機版另有專案。",
+    "license": "AGPL-3.0-or-later",
+    "icon": "https://raw.githubusercontent.com/ankitects/anki/HEAD/docs/_static/favicon.svg"
+  },
+  {
+    "repo": "ankidroid/Anki-Android",
+    "name": "AnkiDroid",
+    "category": "education",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "quizlet"
+    ],
+    "tagline": "在 Android 上複習記憶卡並查看學習統計",
+    "summary": "AnkiDroid 是使用間隔重複法安排複習的 Android 記憶卡工具。作答時可以在白板演算，結束後從統計和小工具查看進度。",
+    "icon": "https://raw.githubusercontent.com/ankidroid/anki-android/HEAD/AnkiDroid/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "bigbluebutton/bigbluebutton",
+    "name": "BigBlueButton",
+    "category": "education",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "zoom",
+      "google-meet"
+    ],
+    "tagline": "在遠距課堂分享投影片並直接畫上白板註記",
+    "summary": "BigBlueButton 是能讓師生即時分享聲音、視訊和簡報的線上教室。講解時可以在投影片上標示重點，需要先有可連線的教室伺服器。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "stellarium/stellarium",
+    "name": "Stellarium",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦模擬夜空，預習今晚能看到的星象",
+    "summary": "Stellarium 是桌面天文館，能模擬肉眼觀察到的天空。也可以切換成望遠鏡視角，在出門觀星前熟悉天體的位置。",
+    "license": "GPL-2.0",
+    "icon": "https://raw.githubusercontent.com/stellarium/stellarium/HEAD/data/icons/128x128/stellarium.png"
+  },
+  {
+    "repo": "CelestiaProject/Celestia",
+    "name": "Celestia",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從地球出發，在三維太空裡觀察天體",
+    "summary": "Celestia 是即時太空模擬程式。可以拖曳視角繞著地球觀察，或拉遠距離找出月球和背景星空的相對位置。",
+    "license": "GPL-2.0",
+    "icon": "https://raw.githubusercontent.com/celestiaproject/celestia/HEAD/celestia-logo.png"
+  },
+  {
+    "repo": "qgis/QGIS",
+    "name": "QGIS",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "arcgis"
+    ],
+    "tagline": "把地理資料疊在地圖上分析並製作專題地圖",
+    "summary": "QGIS 是桌面地理資訊系統，能將向量圖層疊在衛星影像上。可以依欄位設定分級顏色，排入圖例、比例尺和標題後再匯出地圖。",
+    "icon": "https://raw.githubusercontent.com/qgis/qgis/HEAD/linux/icons/qgis-icon128x128.png"
+  },
+  {
+    "repo": "JASP-stats/jasp-desktop",
+    "name": "JASP",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "spss"
+    ],
+    "tagline": "用圖形介面對資料做傳統和貝氏統計分析",
+    "summary": "JASP 是不必先寫程式就能操作的統計軟體。支援頻率學派與貝氏方法，適合在同一份資料上對照不同分析方式。",
+    "icon": "https://raw.githubusercontent.com/jasp-stats/jasp-desktop/HEAD/Tools/windows/msix/Assets/Square44x44Logo.targetsize-256.png"
+  },
+  {
+    "repo": "jamovi/jamovi",
+    "name": "jamovi",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "spss"
+    ],
+    "tagline": "在試算表整理研究資料後直接進行統計分析",
+    "summary": "jamovi 是將資料表和分析結果並排顯示的統計軟體。介面參考 SPSS 的使用習慣，也能提供對應的 R 語法。",
+    "license": "AGPL-3.0",
+    "icon": "https://raw.githubusercontent.com/jamovi/jamovi/HEAD/platform/app-icon.svg"
+  },
+  {
+    "repo": "jupyterlab/jupyterlab",
+    "name": "JupyterLab",
+    "category": "education",
+    "platforms": [
+      "web",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在互動式筆記本裡整合程式、計算結果和說明",
+    "summary": "JupyterLab 是以 Jupyter Notebook 為基礎的運算環境。能在瀏覽器裡逐段執行程式並保留結果，需要連線至本機或遠端啟動的服務。",
+    "icon": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/HEAD/jupyterlab.svg"
+  }
+]

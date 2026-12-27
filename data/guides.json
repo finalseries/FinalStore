@@ -1,0 +1,145 @@
+[
+  {
+    "label": "1Password 开源替代：Bitwarden 与 KeePassXC 密码库平替",
+    "url": "https://hiwiki.org/zh/articles/1password-open-source-alternatives/",
+    "repos": [
+      "bitwarden/android",
+      "bitwarden/ios",
+      "keepassxreboot/keepassxc"
+    ]
+  },
+  {
+    "label": "Acrobat 开源替代：PDF Arranger 与 Xournal++ 平替对比",
+    "url": "https://hiwiki.org/zh/articles/acrobat-open-source-alternatives/",
+    "repos": [
+      "pdfarranger/pdfarranger",
+      "xournalpp/xournalpp"
+    ]
+  },
+  {
+    "label": "Dropbox 开源替代：Nextcloud 与 Seafile 私有云盘平替",
+    "url": "https://hiwiki.org/zh/articles/dropbox-open-source-alternatives/",
+    "repos": [
+      "nextcloud/server"
+    ]
+  },
+  {
+    "label": "Evernote 开源替代：3 款免费笔记与知识库平替对比",
+    "url": "https://hiwiki.org/zh/articles/evernote-open-source-alternatives/",
+    "repos": [
+      "laurent22/joplin",
+      "siyuan-note/siyuan",
+      "docmost/docmost"
+    ]
+  },
+  {
+    "label": "Figma 开源替代：商业设计软件的 4 款平替，谁能真正接班？",
+    "url": "https://hiwiki.org/zh/articles/figma-open-source-alternatives/",
+    "repos": [
+      "penpot/penpot",
+      "open-pencil/open-pencil",
+      "excalidraw/excalidraw"
+    ]
+  },
+  {
+    "label": "格式工厂开源替代：Shutter Encoder 与 LosslessCut 平替",
+    "url": "https://hiwiki.org/zh/articles/format-factory-open-source-alternatives/",
+    "repos": [
+      "mifi/lossless-cut"
+    ]
+  },
+  {
+    "label": "Illustrator 开源替代：Penpot 与 OpenPencil 矢量设计平替",
+    "url": "https://hiwiki.org/zh/articles/illustrator-open-source-alternatives/",
+    "repos": [
+      "penpot/penpot",
+      "open-pencil/open-pencil"
+    ]
+  },
+  {
+    "label": "Microsoft Office 开源替代：LibreOffice 与 Collabora 平替",
+    "url": "https://hiwiki.org/zh/articles/microsoft-office-open-source-alternatives/",
+    "repos": [
+      "libreoffice/core"
+    ]
+  },
+  {
+    "label": "Miro 开源替代：Excalidraw 与 tldraw 白板平替怎么选",
+    "url": "https://hiwiki.org/zh/articles/miro-open-source-alternatives/",
+    "repos": [
+      "excalidraw/excalidraw"
+    ]
+  },
+  {
+    "label": "Notion 开源替代：团队知识库的 3 款平替，哪款能无损搬家？",
+    "url": "https://hiwiki.org/zh/articles/notion-open-source-alternatives/",
+    "repos": [
+      "docmost/docmost",
+      "siyuan-note/siyuan"
+    ]
+  },
+  {
+    "label": "Postman 开源替代：Hoppscotch、Bruno 与 Insomnia 平替",
+    "url": "https://hiwiki.org/zh/articles/postman-open-source-alternatives/",
+    "repos": [
+      "hoppscotch/hoppscotch",
+      "usebruno/bruno",
+      "kong/insomnia"
+    ]
+  },
+  {
+    "label": "Premiere Pro 开源替代：3 款免费视频剪辑平替怎么选",
+    "url": "https://hiwiki.org/zh/articles/premiere-pro-open-source-alternatives/",
+    "repos": [
+      "kde/kdenlive",
+      "mltframework/shotcut",
+      "openshot/openshot-qt"
+    ]
+  },
+  {
+    "label": "Slack 开源替代：Zulip 与 Mattermost 团队沟通平替",
+    "url": "https://hiwiki.org/zh/articles/slack-open-source-alternatives/",
+    "repos": [
+      "zulip/zulip",
+      "mattermost/mattermost"
+    ]
+  },
+  {
+    "label": "Snagit 开源替代：ShareX 与 Spectacle 两款截图平替怎么选",
+    "url": "https://hiwiki.org/zh/articles/snagit-open-source-alternatives/",
+    "repos": [
+      "sharex/sharex"
+    ]
+  },
+  {
+    "label": "TeamViewer 开源替代：RustDesk 与 MeshCentral 远程桌面平替",
+    "url": "https://hiwiki.org/zh/articles/teamviewer-open-source-alternatives/",
+    "repos": [
+      "rustdesk/rustdesk",
+      "meshcentral-org/meshcentral"
+    ]
+  },
+  {
+    "label": "WinRAR 开源替代：PeaZip 与 KDE Ark 压缩软件平替",
+    "url": "https://hiwiki.org/zh/articles/winrar-open-source-alternatives/",
+    "repos": [
+      "peazip/peazip"
+    ]
+  },
+  {
+    "label": "XMind 开源替代：Freeplane 与 Excalidraw 思维导图平替",
+    "url": "https://hiwiki.org/zh/articles/xmind-open-source-alternatives/",
+    "repos": [
+      "freeplane/freeplane",
+      "excalidraw/excalidraw"
+    ]
+  },
+  {
+    "label": "Zoom 开源替代：Jitsi Meet 与 BigBlueButton 视频会议平替",
+    "url": "https://hiwiki.org/zh/articles/zoom-open-source-alternatives/",
+    "repos": [
+      "jitsi/jitsi-meet",
+      "bigbluebutton/bigbluebutton"
+    ]
+  }
+]

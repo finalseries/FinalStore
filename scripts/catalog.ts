@@ -8,6 +8,7 @@ import {
 import { classifyAssets, https, releaseLink } from "./assets";
 import { repoPattern, type Facts } from "./github";
 import { mentions, uniqueMentions, type Sources } from "./sources";
+import { tags, topicTags, readingFor, releaseHistory } from "./metadata";
 
 const nonempty = z.string().trim().min(1);
 const slug = z.string().regex(/^[a-z0-9-]+$/);
@@ -67,6 +68,8 @@ function makeApp(
   c: Curated,
   f: Facts,
   sources: Sources,
+  addedAt: string,
+  ids: string[],
   old?: App,
 ): App | null {
   const id = f.nameWithOwner.toLowerCase();
@@ -82,8 +85,18 @@ function makeApp(
     (r && !releaseLink(r.url, id, "tag"))
   )
     return null;
+  const topics = f.repositoryTopics.nodes.map((n) => n.topic.name);
+  const release = r
+    ? {
+        tag: r.tagName,
+        publishedAt: r.publishedAt,
+        url: r.url,
+        prerelease: r.isPrerelease,
+      }
+    : null;
   return {
     id,
+    addedAt,
     owner,
     repo,
     name: c.name,
@@ -102,26 +115,17 @@ function makeApp(
     license,
     version: r?.tagName ?? null,
     updatedAt: r?.publishedAt ?? f.pushedAt,
-    sources: mentions(
-      sources,
-      [id, c.repo.toLowerCase()],
-      c.name,
-      old?.sources ?? [],
-    ),
+    sources: mentions(sources, ids, c.name, old?.sources ?? []),
     description: f.description ?? "",
     homepage: https(c.homepage ?? f.homepageUrl),
     repoUrl: "https://github.com/" + f.nameWithOwner,
     language: f.primaryLanguage?.name ?? null,
-    topics: f.repositoryTopics.nodes.map((n) => n.topic.name),
+    topics,
+    tags: topicTags(topics, ids),
+    reading: readingFor(ids),
+    history: releaseHistory(f, id, release),
     screenshots: c.screenshots ?? [],
-    release: r
-      ? {
-          tag: r.tagName,
-          publishedAt: r.publishedAt,
-          url: r.url,
-          prerelease: r.isPrerelease,
-        }
-      : null,
+    release,
     assets: classifyAssets(r?.releaseAssets.nodes ?? [], id).filter(
       (asset) => asset.format !== "apk" || c.platforms.includes("android"),
     ),
@@ -131,6 +135,7 @@ function makeApp(
 export function mergeApps(a: App, b: App): App {
   return {
     ...a,
+    addedAt: a.addedAt < b.addedAt ? a.addedAt : b.addedAt,
     platforms: unique([...a.platforms, ...b.platforms]),
     alternativeTo: unique([...a.alternativeTo, ...b.alternativeTo]),
     sources: uniqueMentions([...a.sources, ...b.sources]),
@@ -145,6 +150,7 @@ interface Input {
   previous?: Catalog;
   history?: History;
   aliases?: Aliases;
+  firstListed?: Record<string, string>;
   now: string;
 }
 
@@ -156,6 +162,7 @@ export function buildCatalog({
   previous,
   history = {},
   aliases = {},
+  firstListed = {},
   now,
 }: Input) {
   const old = new Map(previous?.apps.map((app) => [app.id, app]));
@@ -163,6 +170,16 @@ export function buildCatalog({
   const fresh = new Set<string>();
   const archived = new Set<string>();
   const redirects: Aliases = {};
+  const firstDates = { ...firstListed };
+  const today = new Date(Date.parse(now) + 8 * 3600_000)
+    .toISOString()
+    .slice(0, 10);
+  const priorNames = new Map<string, string[]>();
+  for (const [key, id] of Object.entries(aliases)) {
+    const names = priorNames.get(id) ?? [];
+    names.push(key);
+    priorNames.set(id, names);
+  }
   const dates: History = Object.fromEntries(
     Object.entries(history)
       .filter(([d]) => d >= day(now, 29) && d <= day(now))
@@ -181,9 +198,20 @@ export function buildCatalog({
       archived.add(id);
       continue;
     }
-    if (id !== key) redirects[key] = id;
     const prior = old.get(id) ?? old.get(priorId);
-    let app = f && makeApp(entry, f, sources, prior);
+    const ids = unique([
+      id,
+      key,
+      priorId,
+      ...(priorNames.get(priorId) ?? []),
+      ...(priorNames.get(id) ?? []),
+    ]);
+    for (const name of ids) if (name !== id) redirects[name] = id;
+    const addedAt =
+      [prior?.addedAt, ...ids.map((name) => firstDates[name])]
+        .filter(Boolean)
+        .sort()[0] ?? today;
+    let app = f && makeApp(entry, f, sources, addedAt, ids, prior);
     if (!app) {
       missing++;
       console.warn(
@@ -192,7 +220,14 @@ export function buildCatalog({
         prior ? "retained" : "omitted",
       );
       if (!prior) continue;
-      app = { ...prior, starsWeek: null };
+      app = {
+        ...prior,
+        starsWeek: null,
+        addedAt,
+        tags: topicTags(prior.topics, ids),
+        reading: readingFor(ids),
+        history: prior.history ?? (prior.release ? [prior.release] : []),
+      };
     } else {
       for (const values of Object.values(dates)) {
         if (priorId !== id && values[priorId] !== undefined)
@@ -223,6 +258,7 @@ export function buildCatalog({
   if (!apps.length || known.size !== products.length)
     throw Error("Empty catalog or duplicate product");
   for (const app of apps) {
+    firstDates[app.id] = app.addedAt;
     if (app.alternativeTo.some((s) => !known.has(s)))
       throw Error("Unknown product for " + app.id);
     const urls = [
@@ -242,6 +278,7 @@ export function buildCatalog({
   }
   const catalog: Catalog = {
     generatedAt: now,
+    tags,
     apps,
     products: products
       .map((product) => ({
@@ -254,5 +291,10 @@ export function buildCatalog({
       .filter((p) => p.appIds.length)
       .sort((a, b) => a.slug.localeCompare(b.slug, "en")),
   };
-  return { catalog, history: dates, aliases: redirects };
+  return {
+    catalog,
+    history: dates,
+    aliases: redirects,
+    firstListed: firstDates,
+  };
 }

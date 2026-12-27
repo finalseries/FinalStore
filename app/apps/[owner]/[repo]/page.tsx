@@ -6,11 +6,13 @@ import { ExternalLinkIcon } from "lucide-react";
 import { AppIcon } from "@/components/site/app-icon";
 import { AppGrid } from "@/components/site/app-row";
 import { Downloads } from "@/components/site/downloads";
+import { FavoriteButton } from "@/components/site/favorite-button";
 import { Section } from "@/components/site/section";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { buttonVariants } from "@/components/ui/button";
-import { getAllApps, getApp, getCatalogDate, getProduct, getRelated } from "@/lib/catalog";
+import { getAllApps, getApp, getCatalogDate, getProduct, getRelated, getTags } from "@/lib/catalog";
 import { categoryLabels, formatDate, formatStars, platformLabels } from "@/lib/labels";
-import { site } from "@/lib/site";
+import { reportUrl, site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 type Props = { params: Promise<{ owner: string; repo: string }> };
@@ -46,13 +48,14 @@ export default async function AppPage({ params }: Props) {
   const twoYears = 2 * 365 * 24 * 60 * 60 * 1000;
   const oldRelease =
     app.release && Date.parse(getCatalogDate()) - Date.parse(app.release.publishedAt) > twoYears ? app.release : null;
+  const tags = getTags().filter((t) => app.tags.includes(t.id));
   const facts: [string, React.ReactNode][] = [
     ["版本", app.version ?? "沒有發布版本"],
     [app.release ? "發布日期" : "最近更新", formatDate(app.updatedAt)],
     ["平台", app.platforms.map((p) => platformLabels[p]).join("、")],
     ["授權", app.license],
     ["GitHub 星數", formatStars(app.stars)],
-    ...(app.language ? [["程式語言", app.language] as [string, React.ReactNode]] : []),
+    ["收錄日期", formatDate(app.addedAt)],
   ];
 
   const jsonLd = {
@@ -95,6 +98,7 @@ export default async function AppPage({ params }: Props) {
             </p>
           )}
         </div>
+        <FavoriteButton id={app.id} name={app.name} />
       </div>
 
       <div className="page-x grid gap-x-14 gap-y-10 py-8 lg:grid-cols-[minmax(0,1fr)_320px]">
@@ -150,7 +154,47 @@ export default async function AppPage({ params }: Props) {
           <section>
             <h2 className="text-2xl font-extrabold">這是什麼</h2>
             <p className="mt-2 max-w-[66ch] text-[17px] leading-[1.8]">{app.summary}</p>
+            {(tags.length > 0 || app.language) && (
+              <ul aria-label="標籤" className="mt-4 flex flex-wrap gap-2">
+                {tags.map((t) => (
+                  <li key={t.id}>
+                    <TagLink href={`/apps/?tag=${t.id}`}>{t.label}</TagLink>
+                  </li>
+                ))}
+                {app.language && (
+                  <li>
+                    <TagLink href={`/apps/?language=${encodeURIComponent(app.language)}`}>{app.language}</TagLink>
+                  </li>
+                )}
+              </ul>
+            )}
           </section>
+
+          {app.history.length > 1 && (
+            <section>
+              <h2 className="sr-only">歷史版本</h2>
+              <Accordion className="border-y">
+                <AccordionItem value="history">
+                  <AccordionTrigger className="min-h-14 items-center text-base font-bold">
+                    歷史版本（最近 {app.history.length} 版）
+                  </AccordionTrigger>
+                  <AccordionContent>
+                    <ul className="divide-y">
+                      {app.history.map((h) => (
+                        <li key={h.tag} className="flex flex-wrap items-center gap-x-4">
+                          <External href={h.url}>{h.tag}</External>
+                          {h.prerelease && <span className="text-[15px] text-muted-foreground">預先發布版</span>}
+                          <span className="ml-auto text-[15px] text-muted-foreground tabular-nums">
+                            {formatDate(h.publishedAt)}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  </AccordionContent>
+                </AccordionItem>
+              </Accordion>
+            </section>
+          )}
         </div>
 
         <aside className="min-w-0 space-y-8">
@@ -192,6 +236,16 @@ export default async function AppPage({ params }: Props) {
                   <External href={app.release.url}>這一版的更新內容</External>
                 </li>
               )}
+              {app.reading.map((r) => (
+                <li key={r.url}>
+                  <External href={r.url}>
+                    <span lang="zh-Hans">{r.label}</span>
+                  </External>
+                </li>
+              ))}
+              <li>
+                <External href={reportUrl}>回報這頁的問題</External>
+              </li>
             </ul>
           </div>
         </aside>
@@ -224,6 +278,18 @@ function NoDownloads({ app }: { app: { platforms: string[]; repoUrl: string; hom
         <ExternalLinkIcon aria-hidden />
       </a>
     </div>
+  );
+}
+
+function TagLink({ href, children }: { href: string; children: React.ReactNode }) {
+  return (
+    <Link
+      href={href}
+      prefetch={false}
+      className="inline-flex min-h-10 items-center rounded-full bg-muted px-4 text-[15px] font-medium outline-none hover:bg-accent focus-visible:ring-3 focus-visible:ring-ring"
+    >
+      {children}
+    </Link>
   );
 }
 

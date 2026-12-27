@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { nav, site } from "@/lib/site";
+import { moreNav, nav, site } from "@/lib/site";
 import { formatDate } from "@/lib/labels";
 
 export function Footer({ updated }: { updated: string }) {
@@ -15,8 +15,12 @@ export function Footer({ updated }: { updated: string }) {
           <p className="mt-1">資料更新於 {formatDate(updated)}</p>
         </div>
         <nav aria-label="頁尾選單" className="flex flex-wrap gap-x-6">
-          {nav.map((item) => (
-            <Link key={item.href} href={item.href} className="flex min-h-11 items-center underline-offset-4 hover:underline">
+          {[...nav, ...moreNav].map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="flex min-h-11 items-center underline-offset-4 hover:underline"
+            >
               {item.label}
             </Link>
           ))}

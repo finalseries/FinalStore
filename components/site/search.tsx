@@ -7,13 +7,8 @@ import { SearchIcon } from "lucide-react";
 import { AppIcon } from "@/components/site/app-icon";
 import { Command, CommandDialog, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
 import { searchApps } from "@/lib/catalog/search";
-import type { AppSummary, Product } from "@/lib/catalog/types";
+import { useIndex } from "@/lib/use-index";
 import { cn } from "@/lib/utils";
-
-interface Index {
-  apps: AppSummary[];
-  products: Product[];
-}
 
 const OpenSearch = createContext<() => void>(() => {});
 
@@ -23,21 +18,14 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
   const router = useRouter();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
-  const [index, setIndex] = useState<Index | null>(null);
-  const [failed, setFailed] = useState(false);
+  const [wanted, setWanted] = useState(false);
+  const { index, failed, retry } = useIndex(wanted);
 
   const show = useCallback(() => {
     setOpen(true);
-    if (index) return;
-    setFailed(false);
-    fetch(`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/search-index.json`)
-      .then((r) => {
-        if (!r.ok) throw new Error(String(r.status));
-        return r.json() as Promise<Index>;
-      })
-      .then(setIndex)
-      .catch(() => setFailed(true));
-  }, [index]);
+    setWanted(true);
+    if (failed) retry();
+  }, [failed, retry]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -56,7 +44,7 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
     if (!q) return { apps: index.apps.slice(0, 5), products: index.products.slice(0, 5) };
     const f = fold(q);
     return {
-      apps: searchApps(index.apps, index.products, q).slice(0, 8),
+      apps: searchApps(index.apps, index.products, q, index.tags).slice(0, 8),
       products: index.products.filter((p) => [p.name, ...p.aliases].some((n) => fold(n).includes(f))).slice(0, 4),
     };
   }, [index, q]);

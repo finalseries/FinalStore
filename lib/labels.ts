@@ -1,4 +1,4 @@
-import type { Arch, CategoryId, PlatformId } from "@/lib/catalog/types";
+import type { Arch, CategoryId, PlatformId, SourceId } from "@/lib/catalog/types";
 
 export const platformLabels: Record<PlatformId, string> = {
   windows: "Windows",
@@ -27,6 +27,13 @@ export const categoryLabels: Record<CategoryId, string> = {
   home: "智慧家庭",
   education: "學習",
   games: "遊戲",
+};
+
+export const sourceLabels: Record<SourceId, string> = {
+  hellogithub: "HelloGitHub",
+  ruanyifeng: "阮一峰週刊",
+  openalternative: "OpenAlternative",
+  "awesome-selfhosted": "Awesome Selfhosted",
 };
 
 export function archLabel(arch: Arch, platform: PlatformId): string {

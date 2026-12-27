@@ -1,0 +1,170 @@
+[
+  {
+    "repo": "keepassxreboot/keepassxc",
+    "name": "KeePassXC",
+    "category": "security",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "1password",
+      "lastpass"
+    ],
+    "tagline": "用本機加密資料庫保管帳號和密碼",
+    "summary": "KeePassXC 是將帳密保存在本機加密資料庫的密碼管理員。搭配瀏覽器擴充功能，就能在登入頁面填入對應的帳號和密碼。",
+    "license": "GPL-2.0 OR GPL-3.0",
+    "icon": "https://raw.githubusercontent.com/keepassxreboot/keepassxc/HEAD/share/icons/application/256x256/apps/keepassxc.png"
+  },
+  {
+    "repo": "cryptomator/cryptomator",
+    "name": "Cryptomator",
+    "category": "security",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "boxcryptor"
+    ],
+    "tagline": "先在電腦加密檔案再交給雲端硬碟同步",
+    "summary": "Cryptomator 是為雲端硬碟設計的檔案加密工具。解鎖保險庫後可以照常開啟和編輯文件，同步到雲端的則是加密後的檔案。",
+    "icon": "https://raw.githubusercontent.com/cryptomator/cryptomator/HEAD/dist/linux/common/org.cryptomator.Cryptomator.svg"
+  },
+  {
+    "repo": "pocket-id/pocket-id",
+    "name": "Pocket ID",
+    "category": "security",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓自架應用程式透過通行密鑰登入",
+    "summary": "Pocket ID 是以通行密鑰驗證身分的 OpenID Connect 服務。把支援這項協定的自架應用程式接上後，使用者能從同一個入口登入。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/pocket-id/pocket-id/HEAD/.github/assets/screenshot-light.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/pocket-id/pocket-id/HEAD/frontend/static/img/static-logo-512.png"
+  },
+  {
+    "repo": "rfjakob/gocryptfs",
+    "name": "gocryptfs",
+    "category": "security",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用掛載目錄的方式讀寫加密資料夾",
+    "summary": "gocryptfs 是透過 FUSE 掛載的加密檔案系統。從掛載點開啟或編輯一般檔案時，底層目錄會保存加密後的檔名與內容。",
+    "icon": null
+  },
+  {
+    "repo": "gopasspw/gopass",
+    "name": "gopass",
+    "category": "security",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機管理加密密碼檔和版本紀錄",
+    "summary": "gopass 是在命令列使用的密碼管理員。每筆密碼各存成加密檔案，團隊能透過 Git 分享指定資料夾並保留變更紀錄。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "authpass/authpass",
+    "name": "AuthPass",
+    "category": "security",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "1password",
+      "lastpass"
+    ],
+    "tagline": "讓手機和電腦共用 KeePass 格式的密碼庫",
+    "summary": "AuthPass 是跨平台密碼管理器，可以開啟 KeePass 2.x 使用的 KDBX 3.x 檔案。已有密碼庫的人可先確認格式版本再匯入。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/authpass/authpass/HEAD/_docs/authpass-platform-composition.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/authpass/authpass/HEAD/_docs/authpass-logo.svg"
+  },
+  {
+    "repo": "Kunzisoft/KeePassDX",
+    "name": "KeePassDX",
+    "category": "security",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "1password",
+      "lastpass"
+    ],
+    "tagline": "在 Android 編輯密碼庫並自動填寫登入表單",
+    "summary": "KeePassDX 是把登入資料放在單一加密檔案的 Android 密碼管理員。支援 KeePass 格式，能直接從密碼庫把資料填進表單。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Kunzisoft/KeePassDX/master/art/screen.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/kunzisoft/keepassdx/HEAD/app/src/free/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "passbolt/passbolt_api",
+    "name": "Passbolt",
+    "category": "security",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "1password",
+      "lastpass"
+    ],
+    "tagline": "為團隊架設能分享和分配密碼的管理工具",
+    "summary": "Passbolt 是團隊共用的密碼管理系統，能把登入資料分享給指定成員。這裡提供社群版伺服器，部署後再搭配用戶端使用。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/passbolt/passbolt-links/main/assets/readme/passbolt-insitu.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/passbolt/passbolt_api/HEAD/webroot/favicon_128.png"
+  },
+  {
+    "repo": "bitwarden/android",
+    "name": "Bitwarden Android",
+    "category": "security",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "1password",
+      "lastpass"
+    ],
+    "tagline": "在 Android 手機和平板取用 Bitwarden 密碼庫",
+    "summary": "Bitwarden Android 是可在 Android 手機與平板共用密碼庫的密碼管理員。系統至少需要 Android 10，介面支援直向和橫向顯示。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "bitwarden/ios",
+    "name": "Bitwarden iOS",
+    "category": "security",
+    "platforms": [
+      "ios"
+    ],
+    "alternativeTo": [
+      "1password",
+      "lastpass"
+    ],
+    "tagline": "在 iPhone 管理密碼並搭配驗證器登入",
+    "summary": "Bitwarden iOS 是在 iPhone 上保存和填入登入資料的密碼管理員。這個專案也提供獨立的 Bitwarden Authenticator，用來產生雙重驗證所需的代碼。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/bitwarden/ios/HEAD/.github/images/ios-light.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/bitwarden/ios/HEAD/Bitwarden/Application/Support/Assets.xcassets/AppIcon.appiconset/Icon-1024.png"
+  }
+]

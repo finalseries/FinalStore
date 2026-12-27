@@ -3,13 +3,13 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { MenuIcon } from "lucide-react";
+import { HeartIcon, MenuIcon } from "lucide-react";
 
 import { SearchButton } from "@/components/site/search";
 import { ThemeToggle } from "@/components/site/theme";
-import { Button } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
-import { nav, site } from "@/lib/site";
+import { moreNav, nav, site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 export function Header() {
@@ -42,8 +42,19 @@ export function Header() {
           ))}
         </nav>
         <div className="ml-auto flex items-center">
-          <SearchButton className="mr-1 hidden min-h-11 w-72 lg:flex xl:w-90" />
+          <SearchButton className="mr-1 hidden min-h-11 w-60 lg:flex xl:w-90" />
           <SearchButton compact className="lg:hidden" />
+          <Link
+            href="/favorites/"
+            aria-label="我的收藏"
+            aria-current={isCurrent("/favorites/") ? "page" : undefined}
+            className={cn(
+              buttonVariants({ variant: "ghost", size: "icon" }),
+              "size-11 aria-[current=page]:text-primary max-sm:hidden",
+            )}
+          >
+            <HeartIcon className="size-5" />
+          </Link>
           <ThemeToggle />
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger
@@ -56,7 +67,7 @@ export function Header() {
                 <SheetTitle>選單</SheetTitle>
               </SheetHeader>
               <nav aria-label="手機選單" className="grid px-2">
-                {nav.map((item) => (
+                {[...nav, ...moreNav].map((item) => (
                   <Link
                     key={item.href}
                     href={item.href}

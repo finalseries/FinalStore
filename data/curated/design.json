@@ -1,0 +1,381 @@
+[
+  {
+    "repo": "jgraph/drawio-desktop",
+    "name": "draw.io Desktop",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "visio",
+      "lucidchart"
+    ],
+    "tagline": "在桌面版圖表編輯器繪製流程和系統架構",
+    "summary": "draw.io Desktop 是可離線使用的圖表編輯器。把流程方塊和連接線拖到畫布上就能畫出系統架構，再將圖表存成本機的 .drawio 檔。",
+    "icon": "https://raw.githubusercontent.com/jgraph/drawio-desktop/HEAD/build/icon.svg"
+  },
+  {
+    "repo": "excalidraw/excalidraw",
+    "name": "Excalidraw",
+    "category": "design",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "miro",
+      "figjam"
+    ],
+    "tagline": "用手繪風格白板一起勾勒流程或介面草圖",
+    "summary": "Excalidraw 是支援多人協作的手繪風格白板。可以用箭頭和圖形勾勒介面流程，匯出為 SVG 或 PNG，也能將編輯器嵌入 React 網頁。",
+    "icon": "https://raw.githubusercontent.com/excalidraw/excalidraw/HEAD/public/favicon.svg"
+  },
+  {
+    "repo": "KDE/krita",
+    "name": "Krita",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [
+      "clip-studio",
+      "procreate",
+      "photoshop"
+    ],
+    "homepage": "https://krita.org/en/download/",
+    "tagline": "在數位畫布上從起稿一路畫到插畫完稿",
+    "summary": "Krita 是數位繪畫軟體，適合用 Photoshop 畫插畫、漫畫或概念圖的人，從打稿到上色都能在同一張畫布完成。原始碼由 KDE Invent 維護，請從 Krita 官網下載正式版。",
+    "icon": "https://raw.githubusercontent.com/kde/krita/HEAD/pics/krita.png"
+  },
+  {
+    "repo": "LibreSprite/LibreSprite",
+    "name": "LibreSprite",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "aseprite"
+    ],
+    "tagline": "用圖層和影格製作像素角色與小動畫",
+    "summary": "LibreSprite 是用圖層和影格製作像素動畫的繪圖軟體。畫下一格時，可開啟洋蔥皮對照前後動作，並即時預覽動畫。",
+    "icon": "https://raw.githubusercontent.com/libresprite/libresprite/HEAD/desktop/icons/hicolor/256x256/apps/libresprite.png"
+  },
+  {
+    "repo": "darktable-org/darktable",
+    "name": "darktable",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "lightroom",
+      "capture-one"
+    ],
+    "tagline": "在燈箱挑選照片，再進暗房調整 RAW 檔色彩",
+    "summary": "darktable 是結合相片管理與 RAW 顯影的攝影工具。在燈箱挑片後，切到暗房調整曝光和色彩，修改設定不會覆蓋原始影像。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/darktable-org/darktable/HEAD/.github/screenshot_lighttable.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/darktable-org/darktable/HEAD/data/pixmaps/256x256/darktable.png"
+  },
+  {
+    "repo": "RawTherapee/RawTherapee",
+    "name": "RawTherapee",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "lightroom",
+      "capture-one"
+    ],
+    "tagline": "在電腦上處理相機拍下的 RAW 照片",
+    "summary": "RawTherapee 是相機 RAW 檔顯影工具，內建經過修改的 dcraw 解碼器。遇到 dcraw 尚未支援的部分相機機型，還能透過專案自己的解碼方式開啟。",
+    "icon": "https://raw.githubusercontent.com/rawtherapee/rawtherapee/HEAD/rtdata/icons/hicolor/128x128/apps/rawtherapee.png"
+  },
+  {
+    "repo": "nomacs/nomacs",
+    "name": "nomacs",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "acdsee"
+    ],
+    "tagline": "直接檢視一般圖片、相機 RAW 檔和 PSD",
+    "summary": "nomacs 是能開啟相機 RAW 檔和 Photoshop PSD 檔的看圖軟體。可同步多個檢視視窗的縮放和移動，逐一比對同一張圖的不同版本。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/nomacs/nomacs/HEAD/ImageLounge/screenshots/nomacs_3_21-raw_metadata.png",
+      "https://raw.githubusercontent.com/nomacs/nomacs/HEAD/ImageLounge/screenshots/nomacs_3_21-thumbnails.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/nomacs/nomacs/HEAD/ImageLounge/nomacs.svg"
+  },
+  {
+    "repo": "blender/blender",
+    "name": "Blender",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "maya",
+      "cinema4d"
+    ],
+    "tagline": "完成 3D 建模、骨架設定、動畫和渲染",
+    "summary": "Blender 是涵蓋建模、骨架設定、動畫與渲染的 3D 創作軟體。需要結合實拍影像時，也有動態追蹤和合成功能。",
+    "license": "GPL-3.0",
+    "icon": "https://raw.githubusercontent.com/blender/blender/HEAD/release/freedesktop/icons/scalable/apps/blender.svg"
+  },
+  {
+    "repo": "freecad/freecad",
+    "name": "FreeCAD",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "solidworks",
+      "fusion"
+    ],
+    "tagline": "用可調整尺寸的參數模型設計立體零件",
+    "summary": "FreeCAD 是參數式 3D 建模工具，可從平面草圖建立立體零件。要改尺寸時，可以回到建模歷程修改參數，讓後續造型跟著改變。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/freecad/freecad/HEAD//.github/images/partdesign.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/freecad/freecad/HEAD/src/Gui/Icons/freecad.svg"
+  },
+  {
+    "repo": "LibreCAD/LibreCAD",
+    "name": "LibreCAD",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "autocad-lt"
+    ],
+    "tagline": "使用跨平台的二維 CAD 工具繪製平面圖",
+    "summary": "LibreCAD 是二維電腦輔助製圖軟體。繪製平面圖時可以用圖層分開管理線條和尺寸標註，再存成 DXF 檔。",
+    "license": "GPL-2.0",
+    "icon": "https://raw.githubusercontent.com/librecad/librecad/HEAD/CI/librecad.svg"
+  },
+  {
+    "repo": "orcaslicer/orcaslicer",
+    "name": "OrcaSlicer",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "simplify3d"
+    ],
+    "tagline": "將立體模型切片並為 3D 列印產生支撐",
+    "summary": "OrcaSlicer 是把 3D 模型轉成列印指令的切片軟體。選擇印表機和耗材後，可以調整層高、產生支撐結構，再逐層預覽列印路徑。",
+    "icon": "https://raw.githubusercontent.com/orcaslicer/orcaslicer/HEAD/resources/images/OrcaSlicer.svg"
+  },
+  {
+    "repo": "JannisX11/blockbench",
+    "name": "Blockbench",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "替低多邊形模型畫上像素風格的材質",
+    "summary": "Blockbench 是用來製作低多邊形模型的編輯器。作品能匯出為標準格式，交給遊戲引擎、渲染工具或 3D 列印軟體處理。",
+    "icon": "https://raw.githubusercontent.com/jannisx11/blockbench/HEAD/build/icon.png"
+  },
+  {
+    "repo": "GNOME/gimp",
+    "name": "GIMP",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "photoshop"
+    ],
+    "tagline": "用圖層處理照片、修整畫面並合成影像",
+    "summary": "GIMP 是桌面影像編輯器，可以分層修圖並合成多張照片。專案由 GNOME GitLab 維護，GitHub 只提供原始碼鏡像，安裝檔請從 GIMP 官網取得。",
+    "homepage": "https://www.gimp.org/downloads/",
+    "license": "GPL-3.0",
+    "icon": "https://raw.githubusercontent.com/gnome/gimp-data/HEAD/icons/Legacy/256/gimp-wilber.png"
+  },
+  {
+    "repo": "PintaProject/Pinta",
+    "name": "Pinta",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "paint-net"
+    ],
+    "tagline": "用簡潔的桌面繪圖工具畫圖和修改圖片",
+    "summary": "Pinta 是參考 Paint.NET 操作方式的桌面圖像編輯器。可以在不同圖層繪製線條和形狀，再用調色與特效工具修改選取的範圍。",
+    "icon": "https://raw.githubusercontent.com/pintaproject/pinta/HEAD/Pinta.Resources/icons/hicolor/scalable/apps/com.github.PintaProject.Pinta.svg"
+  },
+  {
+    "repo": "viliusle/miniPaint",
+    "name": "miniPaint",
+    "category": "design",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "photoshop",
+      "paint-net"
+    ],
+    "tagline": "在瀏覽器分層修圖、去背和編輯 PSD",
+    "summary": "miniPaint 是免安裝的網頁圖片編輯器，提供圖層、遮色片和濾鏡。能開啟 PSD 檔，修改完成後也能保留圖層存回去。",
+    "license": "MIT",
+    "icon": "https://raw.githubusercontent.com/viliusle/minipaint/HEAD/images/favicon.svg"
+  },
+  {
+    "repo": "penpot/penpot",
+    "name": "Penpot",
+    "category": "design",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "figma",
+      "sketch"
+    ],
+    "tagline": "與團隊一起設計介面、建立元件和互動原型",
+    "summary": "Penpot 是網頁版產品設計工具，讓設計與開發人員共用設計系統。團隊能在同一個空間處理介面原型，也能自行部署整套服務。",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/cce75ad6-f783-473f-8803-da9eb8255fef"
+    ],
+    "icon": "https://raw.githubusercontent.com/penpot/penpot/HEAD/frontend/resources/images/assets/penpot-logo-icon.svg"
+  },
+  {
+    "repo": "GraphiteEditor/Graphite",
+    "name": "Graphite",
+    "category": "design",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "illustrator"
+    ],
+    "tagline": "用圖層和節點反覆調整向量插圖與點陣圖",
+    "summary": "Graphite 是結合向量和點陣圖的二維設計工具。能保留原始素材，回頭修改處理步驟，專案目前仍在早期測試階段。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "SVG-Edit/svgedit",
+    "name": "SVG-Edit",
+    "category": "design",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "illustrator"
+    ],
+    "tagline": "直接在網頁上繪製和修改 SVG 向量圖",
+    "summary": "SVG-Edit 是可在瀏覽器使用的 SVG 編輯器，能製作圖示或修改向量線條。專案目前維護量較少，正在尋找新維護者。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/svg-edit/svgedit/HEAD/docs/screenshot.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/svg-edit/svgedit/HEAD/src/editor/images/logo.svg"
+  },
+  {
+    "repo": "synfig/synfig",
+    "name": "Synfig Studio",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用向量圖和點陣素材製作二維動畫",
+    "summary": "Synfig Studio 是製作二維動畫的桌面軟體。把向量圖或點陣素材分層放好後，設定起點和終點的形狀，就能讓軟體算出中間的變化。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "tannerhelland/PhotoDemon",
+    "name": "PhotoDemon",
+    "category": "design",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "photoshop",
+      "paint-net"
+    ],
+    "tagline": "免安裝就能在 Windows 分層修圖和編輯文字",
+    "summary": "PhotoDemon 是可攜式相片編輯器，能保留可修改的文字圖層，也能在不破壞原圖的情況下調整圖層。解壓縮就能使用，原生版本僅支援 Windows。",
+    "license": "BSD-2-Clause",
+    "icon": "https://raw.githubusercontent.com/tannerhelland/photodemon/HEAD/Resources/Assets/pd_icons_new.ico"
+  },
+  {
+    "repo": "open-pencil/open-pencil",
+    "name": "OpenPencil",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [
+      "figma",
+      "sketch"
+    ],
+    "tagline": "直接開啟 Figma 設計稿並編修介面圖層",
+    "summary": "OpenPencil 是能讀寫 .fig 檔的設計編輯器，也能開啟部分 Sketch 文件。可以在瀏覽器或桌面版修改介面，再匯出 SVG、PDF 或網頁程式碼。",
+    "icon": "https://raw.githubusercontent.com/open-pencil/open-pencil/HEAD/tests/e2e/brand/icons.spec.ts-snapshots/brand-app-icon-dark-openpencil-darwin.png"
+  },
+  {
+    "repo": "evolus/pencil",
+    "name": "Pencil Project",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "figma",
+      "sketch"
+    ],
+    "tagline": "用現成介面元件繪製網站與應用程式線框圖",
+    "summary": "Pencil Project 是桌面線框圖和原型設計工具。從元件庫拖出按鈕、輸入欄和卡片，再將元件連到另一頁，就能試走網站的操作流程。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/evolus/pencil/HEAD/screenshot.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/evolus/pencil/HEAD/app/build/icons/128x128.png"
+  }
+]

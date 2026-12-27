@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 
 import { PageTitle } from "@/components/site/section";
-import { site } from "@/lib/site";
+import { reportUrl, site } from "@/lib/site";
+import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = { title: "關於", description: `${site.name} 的資料來源、收錄標準和下載方式。` };
 
@@ -23,7 +24,11 @@ export default function AboutPage() {
           <section>
             <h2>收錄標準</h2>
             <p>
-              只收使用開源授權、而且沒有封存的專案。軟體清單和中文介紹由 AI 協助整理，可能有錯。本站沒有逐一檢查程式碼，被收錄不代表安全保證，安裝前請先看過原專案。
+              只收使用開源授權、而且沒有封存的專案。軟體清單和中文介紹由 AI 協助整理，可能有錯，歡迎{" "}
+              <a className={link} href={reportUrl}>
+                回報
+              </a>
+              。本站沒有逐一檢查程式碼，被收錄不代表安全保證，安裝前請先看過原專案。
             </p>
           </section>
           <section>
@@ -49,6 +54,10 @@ export default function AboutPage() {
                 中文推薦紀錄來自{" "}
                 <a className={link} href="https://hellogithub.com/">
                   HelloGitHub
+                </a>{" "}
+                和
+                <a className={cn(link, "mx-1")} href="https://github.com/ruanyf/weekly">
+                  阮一峰週刊
                 </a>
                 ，本站只記錄期數和連結。
               </li>
@@ -58,6 +67,13 @@ export default function AboutPage() {
                   OpenAlternative
                 </a>{" "}
                 的公開清單。
+              </li>
+              <li>
+                部分軟體頁附上{" "}
+                <a className={link} href="https://hiwiki.org/zh/">
+                  hiwiki
+                </a>{" "}
+                的中文指南連結。
               </li>
             </ul>
             <p className="mt-2">軟體名稱和圖示屬於各自的作者。</p>

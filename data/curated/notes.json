@@ -1,0 +1,341 @@
+[
+  {
+    "repo": "laurent22/joplin",
+    "name": "Joplin",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "evernote"
+    ],
+    "tagline": "用筆記本和標籤整理筆記及待辦事項",
+    "summary": "Joplin 是支援 Markdown 的筆記與待辦事項管理工具。可匯入 Evernote 的 ENEX 檔，以筆記本和標籤分類，也能用其他文字編輯器修改筆記。",
+    "license": "AGPL-3.0-or-later",
+    "screenshots": [
+      "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/WebsiteAssets/images/home-top-img.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/laurent22/joplin/HEAD/packages/app-desktop/build/icons/128x128.png"
+  },
+  {
+    "repo": "logseq/logseq",
+    "name": "Logseq",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "obsidian",
+      "evernote"
+    ],
+    "tagline": "整理研究筆記、標註 PDF 並追蹤待辦事項",
+    "summary": "Logseq 是以大綱組織內容的筆記軟體。讀論文時能直接標註 PDF，再把引文連回研究筆記。檔案版支援 Markdown 和 Org 格式。",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/25513724/220608753-f33db466-af72-4611-b603-411440c15ed0.png?sanatize=true"
+    ],
+    "icon": "https://raw.githubusercontent.com/logseq/logseq/HEAD/resources/icons/logseq.png"
+  },
+  {
+    "repo": "charmbracelet/glow",
+    "name": "Glow",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在命令列直接閱讀排版後的 Markdown",
+    "summary": "Glow 是終端機裡的 Markdown 閱讀器。從專案目錄找出說明文件後，可以直接閱讀排版過的標題、清單和程式碼區塊。",
+    "icon": null
+  },
+  {
+    "repo": "xournalpp/xournalpp",
+    "name": "Xournal++",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "goodnotes",
+      "onenote"
+    ],
+    "tagline": "在講義上手寫筆記，圈選 PDF 文字做重點",
+    "summary": "Xournal++ 是可直接在 PDF 講義上書寫的筆記工具。原稿有文字層時，還能複製段落、畫底線或標上刪除線。",
+    "icon": "https://raw.githubusercontent.com/xournalpp/xournalpp/HEAD/ui/pixmaps/com.github.xournalpp.xournalpp.svg"
+  },
+  {
+    "repo": "saber-notes/saber",
+    "name": "Saber",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "goodnotes",
+      "onenote"
+    ],
+    "tagline": "在平板手寫筆記並跨裝置整理不同科目",
+    "summary": "Saber 是以手寫為主的筆記本，可以在平板記下圖解和算式。也有手機與桌面版本，方便回到電腦前整理筆記。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/saber-notes/saber/main/metadata/en-US/images/phoneScreenshots/1_home.png",
+      "https://raw.githubusercontent.com/saber-notes/saber/main/metadata/en-US/images/phoneScreenshots/2_editor.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/saber-notes/saber/HEAD/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "Zettlr/Zettlr",
+    "name": "Zettlr",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "typora"
+    ],
+    "tagline": "撰寫長篇 Markdown 文章時插入文獻引用",
+    "summary": "Zettlr 是整合 Markdown 編輯與書目引用的桌面寫作工具。寫論文時可以沿用自己的參考文獻資料，不必逐筆重打出處。",
+    "icon": "https://raw.githubusercontent.com/zettlr/zettlr/HEAD/static/tutorial/de/zettlr.png"
+  },
+  {
+    "repo": "marktext/marktext",
+    "name": "MarkText",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "typora"
+    ],
+    "tagline": "編寫 Markdown 時直接查看文章排版",
+    "summary": "MarkText 是桌面 Markdown 編輯器，在編輯區呈現標題和段落的格式。三大桌面系統都有版本，適合拿來編修本機文字檔。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/marktext/marktext/HEAD/docs/assets/marktext.png?raw=true"
+    ],
+    "icon": "https://raw.githubusercontent.com/marktext/marktext/HEAD/packages/desktop/build/icons/128x128/marktext.png"
+  },
+  {
+    "repo": "pbek/QOwnNotes",
+    "name": "QOwnNotes",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "evernote",
+      "obsidian"
+    ],
+    "tagline": "用一般文字檔管理 Markdown 筆記和待辦事項",
+    "summary": "QOwnNotes 是將每篇筆記存成純文字 Markdown 檔案的桌面記事本。除了整理清單，還能搭配 Nextcloud 或 ownCloud 同步。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/pbek/qownnotes/HEAD/screenshots/screenshot.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/pbek/qownnotes/HEAD/src/images/icons/128x128/apps/QOwnNotes.png"
+  },
+  {
+    "repo": "giuspen/cherrytree",
+    "name": "CherryTree",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "onenote"
+    ],
+    "tagline": "用樹狀目錄整理富文字筆記和程式碼片段",
+    "summary": "CherryTree 是以樹狀結構組織富文字筆記的工具，貼入程式碼時可以標示語法。能把整棵樹或選定的分支匯出成 PDF。",
+    "license": "GPL-3.0-or-later",
+    "screenshots": [
+      "https://raw.githubusercontent.com/giuspen/cherrytree/HEAD/docs/cherrytree-main_window_text.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/giuspen/cherrytree/HEAD/icons/cherrytree.svg"
+  },
+  {
+    "repo": "StandardNotes/app",
+    "name": "Standard Notes",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [
+      "evernote"
+    ],
+    "tagline": "用端對端加密的筆記本保存私人文字與檔案",
+    "summary": "Standard Notes 是可跨裝置使用的加密記事工具。文字和附件可以放在一起，適合保存不希望由同步服務直接讀取的紀錄。",
+    "icon": "https://raw.githubusercontent.com/standardnotes/app/HEAD/packages/desktop/build/icon/Icon-512x512.png"
+  },
+  {
+    "repo": "silverbulletmd/silverbullet",
+    "name": "SilverBullet",
+    "category": "notes",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "notion",
+      "obsidian"
+    ],
+    "tagline": "把 Markdown 筆記整理成能共同編輯的團隊維基",
+    "summary": "SilverBullet 是以 Markdown 檔案為基礎的網頁知識庫。個人能用來記筆記，團隊可一起編修維基頁面，再用 Space Lua 自訂工作流程。",
+    "icon": "https://raw.githubusercontent.com/silverbulletmd/silverbullet/HEAD/client/images/favicon.svg"
+  },
+  {
+    "repo": "usememos/memos",
+    "name": "Memos",
+    "category": "notes",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "把每天的零碎想法依時間排成私人筆記牆",
+    "summary": "Memos 是自架的短筆記服務。每次記下幾句話就會加入個人時間軸，回顧時能依發生順序閱讀。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/usememos/.github/refs/heads/main/assets/previews/timeline-light.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/usememos/memos/HEAD/web/public/logo.svg"
+  },
+  {
+    "repo": "siyuan-note/siyuan",
+    "name": "SiYuan",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "notion",
+      "obsidian",
+      "evernote"
+    ],
+    "tagline": "引用其他筆記裡的特定段落來串連想法",
+    "summary": "SiYuan 是以區塊管理內容的筆記軟體，也叫思源筆記。可以直接引用另一篇筆記裡的一個段落，沿著反向連結查回有哪些文件用到了它。",
+    "icon": "https://raw.githubusercontent.com/siyuan-note/siyuan/HEAD/app/src/assets/icon256.png"
+  },
+  {
+    "repo": "TriliumNext/Trilium",
+    "name": "Trilium Notes",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted",
+      "web",
+      "android"
+    ],
+    "alternativeTo": [
+      "evernote",
+      "onenote"
+    ],
+    "tagline": "用多層筆記樹整理長期累積的個人知識",
+    "summary": "Trilium Notes 是將筆記按主題逐層展開的個人知識管理工具。可以安裝桌面版，也能架設伺服器，從瀏覽器查閱同一套筆記。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/triliumnext/trilium/HEAD/docs/app.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/triliumnext/trilium/HEAD/packages/ckeditor5/src/icons/trilium.svg"
+  },
+  {
+    "repo": "mindolph/Mindolph",
+    "name": "Mindolph",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "xmind"
+    ],
+    "tagline": "把心智圖、文章與圖表分工作區保存在本機",
+    "summary": "Mindolph 是桌面知識管理工具，支援心智圖、Markdown 和 PlantUML。不同專案能各自使用一個工作區，資料留在自己的磁碟。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mindolph/mindolph/HEAD/DemoWorkspace/app_30.png",
+      "https://raw.githubusercontent.com/mindolph/mindolph/HEAD/docs/screenshots/mindmap_light_snippet.jpg",
+      "https://raw.githubusercontent.com/mindolph/mindolph/HEAD/docs/screenshots/markdown1.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/mindolph/mindolph/HEAD/code/mindolph-fx/src/main/resources/icons/app_512.png"
+  },
+  {
+    "repo": "docmost/docmost",
+    "name": "Docmost",
+    "category": "notes",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "notion",
+      "confluence"
+    ],
+    "tagline": "讓同事即時共編維基頁面和內部文件",
+    "summary": "Docmost 是能自行架設的團隊知識庫。成員可以一起編輯同一份文件，將討論結果整理成可持續更新的維基頁面。",
+    "icon": "https://raw.githubusercontent.com/docmost/docmost/HEAD/apps/client/public/icons/app-icon-192x192.png"
+  },
+  {
+    "repo": "FossifyOrg/Notes",
+    "name": "Fossify Notes",
+    "category": "notes",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "google-keep"
+    ],
+    "tagline": "把採買清單和隨手筆記放上手機主畫面",
+    "summary": "Fossify Notes 是 Android 上的快速記事工具。寫好購物清單後，可用彩色桌面小工具把內容放在主畫面提醒自己。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Notes/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/notes/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/notes/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/notes/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png"
+    ]
+  },
+  {
+    "repo": "nextcloud/notes-android",
+    "name": "Nextcloud Notes",
+    "category": "notes",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "google-keep"
+    ],
+    "tagline": "用 Android 手機讀寫 Nextcloud 上的筆記",
+    "summary": "Nextcloud Notes 是從 Android 手機讀寫 Nextcloud 筆記的用戶端。需要先有提供筆記功能的 Nextcloud 帳號，再從手機存取伺服器裡的筆記。",
+    "icon": "https://raw.githubusercontent.com/nextcloud/notes-android/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  }
+]

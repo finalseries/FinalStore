@@ -1,0 +1,253 @@
+[
+  {
+    "repo": "microsoft/PowerToys",
+    "name": "PowerToys",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "用一組小工具自訂 Windows 的日常操作",
+    "summary": "PowerToys 是一組 Windows 桌面工具。用 FancyZones 把視窗排進自訂區域，用 PowerRename 批次改檔名，或用色彩選擇器擷取螢幕上的色碼。",
+    "icon": "https://raw.githubusercontent.com/microsoft/powertoys/HEAD/doc/images/icons/PowerToys%20icon/PNG/PowerToysAppList.targetsize-256.png"
+  },
+  {
+    "repo": "thaw-app/thaw",
+    "name": "Thaw",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "bartender"
+    ],
+    "tagline": "把不常用的 Mac 選單列圖示暫時收起來",
+    "summary": "Thaw 是 Mac 選單列管理工具。可以把圖示分組、收起不常用的項目，再用快捷鍵搜尋，也能為工作和休閒切換不同的排列方式。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/thaw-app/thaw/HEAD/docs/images/readme-hero-light.jpeg"
+    ],
+    "icon": "https://raw.githubusercontent.com/thaw-app/thaw/HEAD/Thaw/Resources/Assets.xcassets/ThawGlyph.imageset/ThawGlyph.svg"
+  },
+  {
+    "repo": "bleachbit/bleachbit",
+    "name": "BleachBit",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "alternativeTo": [
+      "ccleaner"
+    ],
+    "tagline": "清除電腦上不再需要的檔案並騰出空間",
+    "summary": "BleachBit 是釋放磁碟空間的系統清理工具。可以先預覽各個瀏覽器的快取、Cookie 和歷史紀錄會占多少空間，再選擇要刪除的項目。",
+    "icon": "https://raw.githubusercontent.com/bleachbit/bleachbit/HEAD/bleachbit.svg"
+  },
+  {
+    "repo": "lostindark/driverstoreexplorer",
+    "name": "Driver Store Explorer",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "列出並管理 Windows 儲存的驅動程式套件",
+    "summary": "Driver Store Explorer 是列出、加入和移除 Windows 驅動程式套件的管理工具，能找出系統保留的舊版本。變更儲存區可能影響裝置運作，移除套件前要先確認用途。",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/2d7df896-494d-4bcd-b064-5f05696cd0d3"
+    ],
+    "icon": null
+  },
+  {
+    "repo": "vicinaehq/vicinae",
+    "name": "Vicinae",
+    "category": "system",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [
+      "raycast",
+      "alfred"
+    ],
+    "tagline": "在 Linux 快速搜尋應用程式和常用指令",
+    "summary": "Vicinae 是 Linux 桌面啟動器。按快捷鍵叫出搜尋面板後，除了能依名稱啟動應用程式，也可以執行指令或查找剪貼簿紀錄。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/vicinaehq/vicinae/HEAD/extra/screenshot.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/vicinaehq/vicinae/HEAD/extra/vicinae.svg"
+  },
+  {
+    "repo": "Genymobile/scrcpy",
+    "name": "scrcpy",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從電腦看見 Android 手機畫面並操作手機",
+    "summary": "scrcpy 是透過 USB 或網路將 Android 畫面投放到電腦的工具，能用鍵盤和滑鼠操作手機。結束連線後，手機不必保留配套應用程式。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/genymobile/scrcpy/HEAD/assets/screenshot-debian-600.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/genymobile/scrcpy/HEAD/app/data/scrcpy.svg"
+  },
+  {
+    "repo": "WinDirStat/windirstat",
+    "name": "WinDirStat",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "treesize"
+    ],
+    "tagline": "找出 Windows 電腦裡最占空間的資料夾",
+    "summary": "WinDirStat 是用矩形樹狀圖呈現檔案大小的 Windows 磁碟空間分析工具。也能掃描網路分享位置與透過 MTP 連接的裝置。",
+    "icon": "https://raw.githubusercontent.com/windirstat/windirstat/HEAD/windirstat/logos/logo_256px.png"
+  },
+  {
+    "repo": "microsoft/winget-cli",
+    "name": "WinGet",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "從 Windows 套件來源搜尋和安裝軟體",
+    "summary": "WinGet 是 Windows 套件管理工具，能查詢可用軟體並從命令列安裝。預設來源包括 Microsoft Store 和社群維護的套件清單。",
+    "icon": null
+  },
+  {
+    "repo": "PowerShell/PowerShell",
+    "name": "PowerShell",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把重複的電腦管理工作寫成自動化指令稿",
+    "summary": "PowerShell 是跨平台命令列環境與指令稿語言。管線能直接傳遞物件，例如列出執行中的程式後，依記憶體用量排序並匯出報表。",
+    "icon": "https://raw.githubusercontent.com/powershell/powershell/HEAD/assets/StoreLogo.png"
+  },
+  {
+    "repo": "Flow-Launcher/Flow.Launcher",
+    "name": "Flow Launcher",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "raycast",
+      "alfred"
+    ],
+    "tagline": "在 Windows 同時搜尋檔案、程式和書籤",
+    "summary": "Flow Launcher 是能用鍵盤叫出的快速搜尋工具。除了啟動桌面程式，還能透過社群外掛擴充搜尋來源。",
+    "icon": "https://raw.githubusercontent.com/flow-launcher/flow.launcher/HEAD/Artworks/Logo/logo128.png"
+  },
+  {
+    "repo": "Wox-launcher/Wox",
+    "name": "Wox",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "raycast",
+      "alfred"
+    ],
+    "tagline": "用快捷鍵搜尋檔案、啟動程式和找回剪貼內容",
+    "summary": "Wox 是跨平台桌面啟動器，可顯示檔案預覽與剪貼簿歷程。想加入其他查詢功能時，可以安裝外掛。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/wox-launcher/wox/HEAD/screenshots/readme-widgets.webp",
+      "https://raw.githubusercontent.com/wox-launcher/wox/HEAD/screenshots/readme-file-preview.webp",
+      "https://raw.githubusercontent.com/wox-launcher/wox/HEAD/screenshots/interactive_shell.webp",
+      "https://raw.githubusercontent.com/wox-launcher/wox/HEAD/screenshots/readme-clipboard.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/wox-launcher/wox/HEAD/www/docs/public/favicon-192x192.png"
+  },
+  {
+    "repo": "dremin/RetroBar",
+    "name": "RetroBar",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "把 Windows 工作列換成早期版本的樣式",
+    "summary": "RetroBar 是替換 Windows 工作列外觀的工具。可選擇 Windows 95、2000、XP 或 Vista 等年代的操作介面。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/dremin/retrobar/master/retrobar-preview.png"
+    ],
+    "icon": null
+  },
+  {
+    "repo": "rocksdanister/lively",
+    "name": "Lively Wallpaper",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "wallpaper-engine"
+    ],
+    "tagline": "把影片和動畫放到 Windows 桌面當動態桌布",
+    "summary": "Lively Wallpaper 是 Windows 動態桌布工具。可以把影片、動畫或網頁設成桌面背景，在全螢幕執行遊戲時暫停播放。",
+    "icon": "https://raw.githubusercontent.com/lively-community/lively/HEAD/assets/icons/icon-lively-300.png"
+  },
+  {
+    "repo": "TranslucentTB/TranslucentTB",
+    "name": "TranslucentTB",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "調整 Windows 工作列的透明程度和顏色",
+    "summary": "TranslucentTB 是 Windows 工作列外觀調整工具，能將背景設為透明或半透明，並用選色器調整色彩。適用於 Windows 10 和 Windows 11。",
+    "icon": "https://raw.githubusercontent.com/translucenttb/translucenttb/HEAD/AppPackage/Assets-Release/Square44x44Logo.targetsize-256.png"
+  },
+  {
+    "repo": "LibreHardwareMonitor/LibreHardwareMonitor",
+    "name": "Libre Hardware Monitor",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "hwmonitor"
+    ],
+    "tagline": "查看電腦溫度、風扇轉速和硬體負載",
+    "summary": "Libre Hardware Monitor 是能讀取主機板和處理器感測器的 Windows 硬體監測工具。可以一起觀察溫度、電壓和時脈，對照高負載時的變化。",
+    "icon": "https://raw.githubusercontent.com/librehardwaremonitor/librehardwaremonitor/HEAD/LibreHardwareMonitorLib/Resources/packageicon.png"
+  },
+  {
+    "repo": "processhacker/processhacker",
+    "name": "System Informer",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "追蹤 Windows 上的程式和系統資源用量",
+    "summary": "System Informer 是系統監測與除錯工具，可查看執行中程式占用的資源。需要 Windows 10 或更新的系統。",
+    "icon": "https://raw.githubusercontent.com/winsiderss/systeminformer/HEAD/SystemInformer/resources/systeminformer.png"
+  },
+  {
+    "repo": "hiyohiyo/CrystalDiskInfo",
+    "name": "CrystalDiskInfo",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "查看電腦內接硬碟和固態硬碟的裝置資訊",
+    "summary": "CrystalDiskInfo 是 Windows 的磁碟資訊工具，可讀取 PATA 和 SATA 裝置。USB、RAID 和 NVMe 的支援程度依硬體而異。",
+    "icon": null
+  }
+]

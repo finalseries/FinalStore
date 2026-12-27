@@ -1,0 +1,344 @@
+[
+  {
+    "repo": "localsend/localsend",
+    "name": "LocalSend",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "airdrop"
+    ],
+    "tagline": "在同一個區域網路裡跨裝置傳送檔案",
+    "summary": "LocalSend 是區域網路檔案傳輸工具。同一個網路上的手機和電腦能直接互傳照片、文件或文字，無須先上傳到雲端。",
+    "icon": "https://raw.githubusercontent.com/localsend/localsend/HEAD/app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "syncthing/syncthing",
+    "name": "Syncthing",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "resilio-sync"
+    ],
+    "tagline": "讓多台電腦持續同步指定資料夾的內容",
+    "summary": "Syncthing 是讓多台裝置直接交換檔案的同步工具。每個資料夾能分別指定要同步的電腦，例如只把工作文件同步到筆電。",
+    "icon": "https://raw.githubusercontent.com/syncthing/syncthing/HEAD/assets/logo-128.png"
+  },
+  {
+    "repo": "files-community/Files",
+    "name": "Files",
+    "category": "files",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "directory-opus"
+    ],
+    "tagline": "替 Windows 檔案加上標籤並分組整理",
+    "summary": "Files 是能用標籤歸類檔案的 Windows 檔案管理員，讓不同資料夾裡的文件也能按專案分組。想先試新功能時，可以同時安裝預覽版與穩定版。",
+    "icon": "https://raw.githubusercontent.com/files-community/files/HEAD/src/Files.App/Assets/AppTiles/Release/Square44x44Logo.targetsize-256.png"
+  },
+  {
+    "repo": "peazip/PeaZip",
+    "name": "PeaZip",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "winrar",
+      "winzip"
+    ],
+    "tagline": "解開多種壓縮檔，也能加密和檢查檔案",
+    "summary": "PeaZip 是圖形化壓縮工具，可建立加密壓縮檔、解開多種格式並計算檔案雜湊值。重複的壓縮工作能匯出成指令稿，日後從命令列執行。",
+    "icon": "https://raw.githubusercontent.com/peazip/peazip/HEAD/PeaZip.ShellEx/PeaZip.Package/Images/peazip.svg"
+  },
+  {
+    "repo": "nextcloud/server",
+    "name": "Nextcloud",
+    "category": "files",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "dropbox",
+      "google-drive"
+    ],
+    "tagline": "在自己的伺服器同步檔案、聯絡人和行事曆",
+    "summary": "Nextcloud 是能自行架設的雲端協作平台。除了讓手機和電腦同步資料夾，也能透過通訊錄和行事曆應用程式管理聯絡人與行程。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/nextcloud/screenshots/master/nextcloud-hub-25-files.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/nextcloud/server/HEAD/core/img/favicon.svg"
+  },
+  {
+    "repo": "ql-win/quicklook",
+    "name": "QuickLook",
+    "category": "files",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "quick-look"
+    ],
+    "tagline": "在 Windows 按空白鍵快速預覽檔案",
+    "summary": "QuickLook 是 Windows 檔案預覽工具。在檔案總管選取文件或圖片後按空白鍵就能預覽，還可透過外掛增加支援的格式。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/QL-Win/QuickLook/refs/heads/master/Build/Assets/Branding/01.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/ql-win/quicklook/HEAD/QuickLook/Resources/app.svg"
+  },
+  {
+    "repo": "canop/broot",
+    "name": "broot",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機以樹狀檢視搜尋和切換目錄",
+    "summary": "broot 是在終端機瀏覽目錄的檔案管理工具。展開專案的檔案樹後，輸入關鍵字就能縮小範圍，並讓 Shell 切換到找到的資料夾。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/canop/broot/HEAD/website/src/img/20230930-overview.png",
+      "https://raw.githubusercontent.com/canop/broot/HEAD/website/src/img/20230930-cd.png",
+      "https://raw.githubusercontent.com/canop/broot/HEAD/website/src/img/20230930-gccran.png",
+      "https://raw.githubusercontent.com/canop/broot/HEAD/website/src/img/20230930-content-memm.png"
+    ],
+    "icon": null
+  },
+  {
+    "repo": "sarensw/macpacker",
+    "name": "MacPacker",
+    "category": "files",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "winzip",
+      "winrar"
+    ],
+    "tagline": "在 Mac 先看壓縮檔內容再拖出需要的檔案",
+    "summary": "MacPacker 是可在 Mac 預覽 ZIP、RAR 和 7z 內容的壓縮檔工具。只想取出其中一份文件時，直接拖出來即可。",
+    "icon": "https://raw.githubusercontent.com/macpacker/macpacker/HEAD/assets/AppIcon-iOS-Default-1024x1024%401x.jpeg"
+  },
+  {
+    "repo": "owncloud/core",
+    "name": "ownCloud",
+    "category": "files",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-drive",
+      "dropbox"
+    ],
+    "tagline": "架設能同步和分享檔案的團隊雲端硬碟",
+    "summary": "ownCloud 是能自行架設的檔案同步與分享服務，這裡收錄 Classic 版伺服器。支援 WebDAV，可搭配相容的用戶端存取。",
+    "icon": "https://raw.githubusercontent.com/owncloud/core/HEAD/core/img/favicon.svg"
+  },
+  {
+    "repo": "damonlynch/rapid-photo-downloader",
+    "name": "Rapid Photo Downloader",
+    "category": "files",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "從相機、手機和記憶卡匯入照片及影片",
+    "summary": "Rapid Photo Downloader 是在 Linux 匯入照片和影片的桌面工具。可同時從多張記憶卡或相機複製檔案，依拍攝日期重新命名並整理到不同資料夾。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/damonlynch/rapid-photo-downloader/HEAD/.github/mainwindow.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/damonlynch/rapid-photo-downloader/HEAD/data/icons/128x128/apps/rapid-photo-downloader.png"
+  },
+  {
+    "repo": "rclone/rclone",
+    "name": "Rclone",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在本機和多家雲端硬碟之間搬移或同步資料夾",
+    "summary": "Rclone 是支援多種雲端儲存服務的命令列工具。設定好遠端位置後，可以用相同方式將不同雲端的檔案同步回電腦。",
+    "icon": "https://raw.githubusercontent.com/rclone/rclone/HEAD/graphics/logo/logo_symbol/logo_symbol_color_128px.png"
+  },
+  {
+    "repo": "restic/restic",
+    "name": "restic",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "替多台電腦的工作資料建立可還原的備份",
+    "summary": "restic 是支援加密與去重複儲存的命令列備份工具。第一次備份後只需保存新增或變動的資料，還原時可以選擇快照中的單一檔案或整個目錄。",
+    "icon": "https://raw.githubusercontent.com/restic/restic/HEAD/doc/logo/logo.png"
+  },
+  {
+    "repo": "kopia/kopia",
+    "name": "Kopia",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "為重要資料夾保留不同時間點的備份快照",
+    "summary": "Kopia 是檔案備份和還原工具。需要找回先前的內容時，可以從不同時間點的快照選擇要還原的版本。",
+    "icon": "https://raw.githubusercontent.com/kopia/kopia/HEAD/app/public/logo192.png"
+  },
+  {
+    "repo": "nextcloud/desktop",
+    "name": "Nextcloud Desktop",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把 Nextcloud 雲端檔案同步到電腦資料夾",
+    "summary": "Nextcloud Desktop 是將 Nextcloud 雲端檔案同步到電腦資料夾的桌面用戶端。使用前需有可連線的 Nextcloud 伺服器和帳號。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/nextcloud/desktop/HEAD/doc/images/main_dialog_christine.png"
+    ],
+    "useOrgIcon": true
+  },
+  {
+    "repo": "winmerge/winmerge",
+    "name": "WinMerge",
+    "category": "files",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "beyond-compare"
+    ],
+    "tagline": "並排比較兩份檔案或資料夾並合併修改",
+    "summary": "WinMerge 是 Windows 的圖形比對工具，會標出檔案內容和資料夾之間的差異。可以逐段檢查要保留的變更，再合併版本。",
+    "icon": "https://raw.githubusercontent.com/winmerge/winmerge/HEAD/Src/res/LogoImages/WinMergeLogo.png"
+  },
+  {
+    "repo": "schollz/croc",
+    "name": "croc",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用一組短碼在兩台電腦之間直接傳送資料夾",
+    "summary": "croc 是跨電腦傳檔的命令列工具，能處理單一檔案或整份資料夾。傳送端提供連線代碼，接收端輸入代碼取回檔案。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/schollz/croc/HEAD/web/src/assets/croc.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/schollz/croc/HEAD/web/public/branding/croc-logo-256.png"
+  },
+  {
+    "repo": "magic-wormhole/magic-wormhole",
+    "name": "Magic Wormhole",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在兩台電腦間用短代碼交接大型檔案",
+    "summary": "Magic Wormhole 是附有程式庫的命令列傳檔工具。兩端用同一組短碼建立連線後，可以傳送檔案或整個目錄。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "doublecmd/doublecmd",
+    "name": "Double Commander",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "directory-opus",
+      "total-commander"
+    ],
+    "tagline": "同時開啟來源和目的資料夾來整理檔案",
+    "summary": "Double Commander 是參考 Total Commander 操作方式的雙窗格檔案管理員。可以左右並排或上下堆疊兩個目錄，方便對照內容。",
+    "icon": "https://raw.githubusercontent.com/doublecmd/doublecmd/HEAD/pixmaps/mainicon/papirus/doublecmd.svg"
+  },
+  {
+    "repo": "FossifyOrg/File-Manager",
+    "name": "Fossify File Manager",
+    "category": "files",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "整理手機資料夾、壓縮檔案並建立常用捷徑",
+    "summary": "Fossify File Manager 是支援搜尋、排序和壓縮檔案的 Android 檔案管理員。可以設定開啟時顯示的資料夾，將常用位置加入最愛。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/File-Manager/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/file-manager/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/file-manager/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/file-manager/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/4_en-US.png"
+    ]
+  },
+  {
+    "repo": "M2Team/NanaZip",
+    "name": "NanaZip",
+    "category": "files",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "winrar",
+      "winzip"
+    ],
+    "tagline": "在 Windows 檔案總管建立和解開壓縮檔",
+    "summary": "NanaZip 是從 7-Zip 衍生的 Windows 壓縮工具，可從檔案總管的快顯選單操作。專案另提供安裝封裝，核心元件沿用上游授權。",
+    "license": "MIT",
+    "screenshots": [
+      "https://raw.githubusercontent.com/m2team/nanazip/HEAD/Documents/ContextMenu.png",
+      "https://raw.githubusercontent.com/m2team/nanazip/HEAD/Documents/MainWindowLightMode.png",
+      "https://raw.githubusercontent.com/m2team/nanazip/HEAD/Documents/MainWindowDarkMode.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/m2team/nanazip/HEAD/Documents/Website/src/assets/images/NanaZip.svg"
+  },
+  {
+    "repo": "owncloud/ocis",
+    "name": "ownCloud Infinite Scale",
+    "category": "files",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "dropbox",
+      "google-drive"
+    ],
+    "tagline": "讓組織成員從不同裝置同步和分享檔案",
+    "summary": "ownCloud Infinite Scale 是讓組織成員同步與分享文件的檔案平台，伺服器程式與 ownCloud Classic 分開維護。可在組織內部署，再讓成員用相容的用戶端存取檔案。",
+    "icon": null
+  }
+]

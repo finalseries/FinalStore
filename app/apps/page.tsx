@@ -4,7 +4,9 @@ import { Suspense } from "react";
 import { AppBrowser } from "@/components/site/app-browser";
 import { AppGrid } from "@/components/site/app-row";
 import { PageTitle } from "@/components/site/section";
-import { getProducts, getSummaries } from "@/lib/catalog";
+import { getSummaries, getTags } from "@/lib/catalog";
+import { CATEGORY_IDS, PLATFORM_IDS, type SourceId } from "@/lib/catalog/types";
+import { sourceLabels } from "@/lib/labels";
 
 export const metadata: Metadata = {
   title: "全部軟體",
@@ -13,6 +15,7 @@ export const metadata: Metadata = {
 
 export default function AppsPage() {
   const apps = getSummaries();
+  const top = [...apps].sort((a, b) => b.stars - a.stars).slice(0, 60);
   return (
     <>
       <PageTitle title="全部軟體" />
@@ -20,11 +23,20 @@ export default function AppsPage() {
       <Suspense
         fallback={
           <div className="page-x py-5">
-            <AppGrid apps={[...apps].sort((a, b) => b.stars - a.stars).slice(0, 60)} />
+            <AppGrid apps={top} />
           </div>
         }
       >
-        <AppBrowser apps={apps} products={getProducts()} />
+        <AppBrowser
+          top={top}
+          total={apps.length}
+          tags={getTags().map(({ id, label }) => ({ id, label }))}
+          platforms={PLATFORM_IDS.filter((id) => apps.some((a) => a.platforms.includes(id)))}
+          categories={CATEGORY_IDS.filter((id) => apps.some((a) => a.category === id))}
+          sources={(Object.keys(sourceLabels) as SourceId[]).filter((id) =>
+            apps.some((a) => a.sources.some((s) => s.source === id)),
+          )}
+        />
       </Suspense>
     </>
   );

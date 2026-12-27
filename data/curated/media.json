@@ -1,0 +1,629 @@
+[
+  {
+    "repo": "obsproject/obs-studio",
+    "name": "OBS Studio",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "xsplit"
+    ],
+    "tagline": "組合多個影音來源來錄製畫面或直播",
+    "summary": "OBS Studio 是錄影與直播軟體，能把桌面、攝影機和麥克風組成一個場景。教學時可以在全螢幕簡報與講者特寫之間切換。",
+    "icon": "https://raw.githubusercontent.com/obsproject/obs-studio/HEAD/frontend/cmake/macos/Assets.xcassets/AppIcon.appiconset/icon_128x128.png"
+  },
+  {
+    "repo": "audacity/audacity",
+    "name": "Audacity",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "audition"
+    ],
+    "tagline": "在多條音軌上錄音、剪輯和整理聲音",
+    "summary": "Audacity 是多軌錄音和音訊編輯軟體。剪輯訪談時可以分軌放置人聲和配樂，剪掉說話間的停頓而保留完整的背景音樂。",
+    "license": "GPL-3.0",
+    "icon": "https://raw.githubusercontent.com/audacity/audacity/HEAD/buildscripts/packaging/Linux%2BBSD/audacity.svg"
+  },
+  {
+    "repo": "mifi/lossless-cut",
+    "name": "LosslessCut",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "bandicut"
+    ],
+    "tagline": "不重新編碼就能快速剪取影片片段",
+    "summary": "LosslessCut 是免重新編碼的影音剪輯工具。能從長片擷取多段畫面，也可以抽出音軌或字幕。無損裁切的位置會受關鍵影格限制。",
+    "icon": "https://raw.githubusercontent.com/mifi/lossless-cut/HEAD/src/renderer/src/icon.svg"
+  },
+  {
+    "repo": "HandBrake/HandBrake",
+    "name": "HandBrake",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "uniconverter"
+    ],
+    "tagline": "把現有影片轉成手機或電視能播放的格式",
+    "summary": "HandBrake 是影片轉檔工具，提供多種裝置和網路播放預設值。選好輸出格式後，還能指定要保留的音軌和字幕。",
+    "license": "GPL-2.0",
+    "icon": "https://raw.githubusercontent.com/handbrake/handbrake/HEAD/gtk/icons/scalable/apps/fr.handbrake.ghb.svg"
+  },
+  {
+    "repo": "mpv-player/mpv",
+    "name": "mpv",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "potplayer"
+    ],
+    "tagline": "播放多種影音格式並搭配不同類型的字幕",
+    "summary": "mpv 是可從命令列開啟影片的播放器，能解讀多種影音編碼與字幕。若想把播放器接進自訂指令稿，可以直接指定要播放的檔案。",
+    "license": "GPL-2.0-or-later",
+    "icon": "https://raw.githubusercontent.com/mpv-player/mpv/HEAD/etc/mpv.svg"
+  },
+  {
+    "repo": "jellyfin/jellyfin",
+    "name": "Jellyfin",
+    "category": "media",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "plex",
+      "emby"
+    ],
+    "tagline": "架設自己的影音庫，讓家中裝置串流播放",
+    "summary": "Jellyfin 是自架影音伺服器，能把收藏的電影、影集和音樂整理成媒體庫。家人可在電視或手機上串流播放，並各自保留觀看進度。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "mltframework/shotcut",
+    "name": "Shotcut",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "premiere",
+      "filmora"
+    ],
+    "tagline": "剪接不同來源的影音素材並套用影片效果",
+    "summary": "Shotcut 是跨平台影片剪輯器，透過 FFmpeg 處理影音格式，並使用 Frei0r 外掛加入效果。一般使用者可以從專案官網取得預先編譯的版本。",
+    "icon": "https://raw.githubusercontent.com/mltframework/shotcut/HEAD/packaging/linux/icons/128x128/org.shotcut.Shotcut.png"
+  },
+  {
+    "repo": "openshot/openshot-qt",
+    "name": "OpenShot",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "premiere",
+      "filmora"
+    ],
+    "tagline": "在多軌時間軸剪接影片並加入動畫",
+    "summary": "OpenShot 是多軌影片剪輯器。可以把影片、圖片和旁白分軌排列，再用關鍵影格讓畫面中的物件移動或淡出。",
+    "license": "GPL-3.0-or-later",
+    "icon": "https://raw.githubusercontent.com/openshot/openshot-qt/HEAD/xdg/icon/128/openshot-qt.png"
+  },
+  {
+    "repo": "NatronGitHub/Natron",
+    "name": "Natron",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "nuke",
+      "after-effects"
+    ],
+    "tagline": "把分開拍攝的影像合成到同一個鏡頭",
+    "summary": "Natron 是節點式影像合成軟體。把前景、背景和特效分別接到合成節點，就能逐層調整同一個鏡頭裡的素材。",
+    "icon": "https://raw.githubusercontent.com/natrongithub/natron/HEAD/Gui/Resources/Images/natronIcon256_linux.png"
+  },
+  {
+    "repo": "LMMS/lmms",
+    "name": "LMMS",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "fl-studio"
+    ],
+    "tagline": "用鋼琴捲軸和節拍編輯器組合電子音樂",
+    "summary": "LMMS 是電子音樂製作軟體。在鋼琴捲軸編寫旋律、用節拍編輯器設計鼓點，再把兩者排進同一首曲子。",
+    "icon": "https://raw.githubusercontent.com/lmms/lmms/HEAD/cmake/linux/icons/128x128/apps/lmms.png"
+  },
+  {
+    "repo": "hydrogen-music/hydrogen",
+    "name": "Hydrogen",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用鼓機編排節奏並細調每個鼓聲",
+    "summary": "Hydrogen 是可編排節奏的軟體鼓機。從鼓組挑選聲音後，能逐個音符調整力度，也能接上 MIDI 設備控制演奏。",
+    "icon": "https://raw.githubusercontent.com/hydrogen-music/hydrogen/HEAD/data/img/gray/icon.svg"
+  },
+  {
+    "repo": "mixxxdj/mixxx",
+    "name": "Mixxx",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "virtualdj",
+      "serato"
+    ],
+    "tagline": "用電腦在現場演出時接歌和混音",
+    "summary": "Mixxx 是現場 DJ 混音軟體，能在播放音樂時銜接不同曲目。專案提供實驗用開發版，正式演出建議使用穩定版。",
+    "license": "GPL-2.0",
+    "icon": "https://raw.githubusercontent.com/mixxxdj/mixxx/HEAD/res/images/icons/128x128/apps/mixxx.png"
+  },
+  {
+    "repo": "strawberrymusicplayer/strawberry",
+    "name": "Strawberry",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "mediamonkey"
+    ],
+    "tagline": "集中整理和播放電腦裡收藏的音樂",
+    "summary": "Strawberry 是本機音樂播放器，能從 MusicBrainz 等來源取得專輯封面。整理收藏時還能把音樂轉成 MP3、FLAC 或其他格式。",
+    "icon": "https://raw.githubusercontent.com/strawberrymusicplayer/strawberry/HEAD/data/icons/128x128/strawberry.png"
+  },
+  {
+    "repo": "clementine-player/Clementine",
+    "name": "Clementine",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "mediamonkey"
+    ],
+    "tagline": "把散落在資料夾的音樂整理成播放曲庫",
+    "summary": "Clementine 是可搜尋本機曲庫的音樂播放器。能依照歌曲資訊建立智慧播放清單，也能批次編輯音樂檔的標籤。",
+    "icon": "https://raw.githubusercontent.com/clementine-player/clementine/HEAD/data/icon.svg"
+  },
+  {
+    "repo": "MusicPlayerDaemon/MPD",
+    "name": "Music Player Daemon",
+    "category": "media",
+    "platforms": [
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "從其他裝置遙控主機上的音樂播放清單",
+    "summary": "Music Player Daemon 是在背景執行的音樂播放服務。音樂從主機連接的音響播出，其他裝置則透過用戶端搜尋曲庫、編排清單和控制播放進度。",
+    "icon": "https://raw.githubusercontent.com/musicplayerdaemon/mpd/HEAD/mpd.svg"
+  },
+  {
+    "repo": "fooyin/fooyin",
+    "name": "fooyin",
+    "category": "media",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [
+      "foobar2000"
+    ],
+    "tagline": "播放本機曲庫的音樂，自由排列播放清單和控制區",
+    "summary": "fooyin 是能自訂版面的本機音樂播放器。可以從預設版面開始，拖動曲庫、播放清單和控制區，或用指令稿調整曲目資訊的顯示方式。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "mpvnet-player/mpv.net",
+    "name": "mpv.net",
+    "category": "media",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "potplayer"
+    ],
+    "tagline": "用 Windows 圖形介面操作 mpv 播放器",
+    "summary": "mpv.net 是以 mpv 為核心的 Windows 影音播放器。可以透過圖形介面調整選項，也能沿用 mpv 的設定檔與快捷鍵。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mpvnet-player/mpv.net/HEAD/docs/img/Main.webp",
+      "https://raw.githubusercontent.com/mpvnet-player/mpv.net/HEAD/docs/img/Menu.webp",
+      "https://raw.githubusercontent.com/mpvnet-player/mpv.net/HEAD/docs/img/ConfEditor.webp"
+    ],
+    "useOrgIcon": true
+  },
+  {
+    "repo": "iina/iina",
+    "name": "IINA",
+    "category": "media",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "infuse"
+    ],
+    "tagline": "在 Mac 播放影片並切換字幕和章節",
+    "summary": "IINA 是為 macOS 設計的影音播放器。開啟影片後可切換字幕和章節，也能用子母畫面模式邊看影片邊做筆記。",
+    "icon": "https://raw.githubusercontent.com/iina/iina/HEAD/browser/Chrome_Open_In_IINA/icon128.png"
+  },
+  {
+    "repo": "xbmc/xbmc",
+    "name": "Kodi",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "把電腦或行動裝置變成家庭影音中心",
+    "summary": "Kodi 是適合在電視上操作的家庭影音中心。把電影、影集和音樂加入媒體庫後，就能用遙控器瀏覽封面並選片播放。",
+    "icon": "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/tools/android/packaging/media/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "videolan/vlc",
+    "name": "VLC",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "potplayer",
+      "infuse"
+    ],
+    "tagline": "播放本機影音、光碟和網路串流內容",
+    "summary": "VLC 是能播放本機檔案、光碟與網路串流的多媒體播放器。除了接收串流，也能把現有影音轉換格式或透過網路播送出去。",
+    "icon": "https://raw.githubusercontent.com/videolan/vlc/HEAD/share/icons/128x128/vlc.png"
+  },
+  {
+    "repo": "clsid2/mpc-hc",
+    "name": "MPC-HC",
+    "category": "media",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "potplayer"
+    ],
+    "tagline": "用輕巧的 Windows 播放器看影片和聽音樂",
+    "summary": "MPC-HC 是支援明暗主題的 Windows 影音播放器。內建解碼功能採用 LAV Filters，也能安裝其他 DirectShow 篩選器擴充播放能力。",
+    "icon": null
+  },
+  {
+    "repo": "SubtitleEdit/subtitleedit",
+    "name": "Subtitle Edit",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "對照影片校對字幕並轉換字幕檔格式",
+    "summary": "Subtitle Edit 是能對照影片校正字幕時間、修改文字和轉換字幕格式的編輯器。編輯、播放及本機自動備份都可離線使用。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/subtitleedit/subtitleedit/HEAD/src/ui/Assets/SE.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/subtitleedit/subtitleedit/HEAD/docs/assets/images/logo.svg"
+  },
+  {
+    "repo": "gyroflow/gyroflow",
+    "name": "Gyroflow",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "利用拍攝時記錄的陀螺儀資料穩定影片",
+    "summary": "Gyroflow 是利用陀螺儀資料修正畫面晃動的影片穩定工具。將相機記錄的動作資料與影片時間軸對齊，再套用鏡頭設定來校正運動攝影畫面。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/gyroflow/gyroflow/HEAD/resources/screenshot.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/gyroflow/gyroflow/HEAD/_deployment/linux/gyroflow.svg"
+  },
+  {
+    "repo": "pixelplayerhq/pixelplayer",
+    "name": "PixelPlayer",
+    "category": "media",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "poweramp"
+    ],
+    "tagline": "在 Android 離線播放本機收藏的音樂",
+    "summary": "PixelPlayer 是以離線播放手機曲庫為主的 Android 音樂播放器。也能接上自架曲庫，並自行決定是否連網查詢歌曲資訊。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/pixelplayerhq/pixelplayer/HEAD/assets/screenshot1.jpeg",
+      "https://raw.githubusercontent.com/pixelplayerhq/pixelplayer/HEAD/assets/screenshot2.jpeg",
+      "https://raw.githubusercontent.com/pixelplayerhq/pixelplayer/HEAD/assets/screenshot4.jpeg",
+      "https://raw.githubusercontent.com/pixelplayerhq/pixelplayer/HEAD/assets/screenshot3.jpeg"
+    ],
+    "icon": "https://raw.githubusercontent.com/pixelplayerhq/pixelplayer/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"
+  },
+  {
+    "repo": "huynhsontung/screenbox",
+    "name": "Screenbox",
+    "category": "media",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "potplayer"
+    ],
+    "tagline": "在 Windows 電腦和 Xbox 上播放影片",
+    "summary": "Screenbox 是使用 VLC 播放元件的影音播放器，介面針對 Windows 和 Xbox 設計。電腦至少需要 Windows 10 1903，也支援 Windows 11。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/huynhsontung/screenbox/HEAD//assets/images/docs/PC-HeroPlayerPageVideo_Dark.png",
+      "https://raw.githubusercontent.com/huynhsontung/screenbox/HEAD//assets/images/docs/PC-HeroHomePage-Dark.png?raw=true"
+    ],
+    "icon": "https://raw.githubusercontent.com/huynhsontung/screenbox/HEAD/Screenbox/Assets/Square44x44Logo.targetsize-256.png"
+  },
+  {
+    "repo": "webadderallorg/recordly",
+    "name": "Recordly",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "screen-studio"
+    ],
+    "tagline": "錄製操作示範後自動替畫面加上效果",
+    "summary": "Recordly 是為操作示範設計的螢幕錄影工具。能錄下整個桌面、單一視窗或指定區域，再依游標的操作自動放大重點畫面。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/webadderallorg/recordly/HEAD/docs/media/recordly-app-fade.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/webadderallorg/recordly/HEAD/services/email/stripe/recordly-icon-512.png"
+  },
+  {
+    "repo": "jsattler/bettercapture",
+    "name": "BetterCapture",
+    "category": "media",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "screen-studio"
+    ],
+    "tagline": "用原生 Mac 介面錄製桌面上的操作過程",
+    "summary": "BetterCapture 是使用原生介面的 macOS 螢幕錄影工具。可把畫面上的操作錄成示範影片，或將問題發生的過程交給支援人員查看。",
+    "icon": "https://raw.githubusercontent.com/jsattler/bettercapture/HEAD/website/public/bettercapture-logo.png"
+  },
+  {
+    "repo": "KDE/kdenlive",
+    "name": "Kdenlive",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "premiere",
+      "filmora"
+    ],
+    "tagline": "將家庭錄影或多段拍攝素材剪成完整影片",
+    "summary": "Kdenlive 是 KDE 的桌面影片剪輯器，可以剪接片段、安排聲音和畫面。專案官網分別提供穩定版和每日實驗版，GitHub 是原始碼鏡像。",
+    "icon": "https://raw.githubusercontent.com/kde/kdenlive/HEAD/data/icons/256-apps-kdenlive.png"
+  },
+  {
+    "repo": "navidrome/navidrome",
+    "name": "Navidrome",
+    "category": "media",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "spotify"
+    ],
+    "tagline": "把自己的音樂收藏架成隨身可聽的串流服務",
+    "summary": "Navidrome 是網頁音樂伺服器，讓你離開家後仍能串流播放家中的曲庫。音樂檔要自行準備，服務本身沒有訂閱曲庫。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/navidrome/navidrome/master/.github/screenshots/ss-mobile-album-view.png",
+      "https://raw.githubusercontent.com/navidrome/navidrome/master/.github/screenshots/ss-mobile-player.png",
+      "https://raw.githubusercontent.com/navidrome/navidrome/master/.github/screenshots/ss-desktop-player.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/navidrome/navidrome/HEAD/resources/logo-192x192.png"
+  },
+  {
+    "repo": "advplyr/audiobookshelf",
+    "name": "Audiobookshelf",
+    "category": "media",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "在自己的伺服器整理有聲書和 Podcast",
+    "summary": "Audiobookshelf 是自架的有聲書與 Podcast 播放服務。可以從網頁打開書庫，接續先前聽到的進度。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/audiobookshelf/audiobookshelf/master/images/DemoLibrary.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/audiobookshelf/audiobookshelf/HEAD/images/Logo.png"
+  },
+  {
+    "repo": "agersant/polaris",
+    "name": "Polaris",
+    "category": "media",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "spotify"
+    ],
+    "tagline": "依歌手、專輯或原有資料夾串流播放自己的音樂",
+    "summary": "Polaris 是自架音樂串流伺服器，能按歌手、專輯、曲風或檔案目錄瀏覽收藏。家人可以各自建立播放清單，音樂檔需自行準備，服務沒有附帶訂閱曲庫。",
+    "icon": "https://raw.githubusercontent.com/agersant/polaris/HEAD/res/branding/logo/logo_outline_thick_64.png"
+  },
+  {
+    "repo": "jellyfin/jellyfin-desktop",
+    "name": "Jellyfin Desktop",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦播放 Jellyfin 影音庫裡的高畫質影片",
+    "summary": "Jellyfin Desktop 是支援硬體解碼和音訊直通的桌面影音播放器，能減少部分影片在伺服器轉檔的需求。使用前要先有可連線的 Jellyfin 伺服器。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/jellyfin/jellyfin-desktop/HEAD/screenshots/video_player.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/jellyfin/jellyfin-desktop/HEAD/resources/images/icon.svg"
+  },
+  {
+    "repo": "DonutWare/Fladder",
+    "name": "Fladder",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "把 Jellyfin 影音同步到裝置上離線播放",
+    "summary": "Fladder 是 Jellyfin 的跨平台用戶端，能直接串流或先同步影片。出門前可以先備好要看的內容，來源需是自己的 Jellyfin 影音庫。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/DonutWare/Fladder/develop/assets/marketing/screenshots/Mobile/Details.png?raw=true",
+      "https://raw.githubusercontent.com/DonutWare/Fladder/develop/assets/marketing/screenshots/Mobile/Dashboard.png?raw=true",
+      "https://raw.githubusercontent.com/DonutWare/Fladder/develop/assets/marketing/screenshots/Mobile/Details_2.png?raw=true"
+    ],
+    "icon": "https://raw.githubusercontent.com/donutware/fladder/HEAD/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "FossifyOrg/Voice-Recorder",
+    "name": "Fossify Voice Recorder",
+    "category": "media",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "隨手錄下語音備忘或突然想到的旋律",
+    "summary": "Fossify Voice Recorder 是 Android 語音錄音工具。能在螢幕關閉時繼續錄音，錄完再從清單播放、重新命名或分享音檔。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Voice-Recorder/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/voice-recorder/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/voice-recorder/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/voice-recorder/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png"
+    ]
+  },
+  {
+    "repo": "FossifyOrg/Music-Player",
+    "name": "Fossify Music Player",
+    "category": "media",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "poweramp"
+    ],
+    "tagline": "播放手機裡的音樂並用等化器調整音色",
+    "summary": "Fossify Music Player 是能離線播放手機曲庫的 Android 音樂播放器。內建等化器，可依耳機和音樂類型調整不同頻段的音量。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Music-Player/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/music-player/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/music-player/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/music-player/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png"
+    ]
+  },
+  {
+    "repo": "AntennaPod/AntennaPod",
+    "name": "AntennaPod",
+    "category": "media",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "pocket-casts"
+    ],
+    "tagline": "在 Android 集中管理和收聽 Podcast 節目",
+    "summary": "AntennaPod 是 Android Podcast 播放器。可以訂閱 RSS 節目、把不同節目的單集排進播放佇列，並在出門前下載供離線收聽。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/AntennaPod/StoreMetadata/main/listings/en-US/graphics/phone-screenshots/00.png",
+      "https://raw.githubusercontent.com/AntennaPod/StoreMetadata/main/listings/en-US/graphics/phone-screenshots/01.png",
+      "https://raw.githubusercontent.com/AntennaPod/StoreMetadata/main/listings/en-US/graphics/phone-screenshots/02.png",
+      "https://raw.githubusercontent.com/AntennaPod/StoreMetadata/main/listings/en-US/graphics/phone-screenshots/03.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/antennapod/antennapod/HEAD/ui/common/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "koel/koel",
+    "name": "Koel",
+    "category": "media",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "spotify"
+    ],
+    "tagline": "把自己的音樂庫搬上網，依條件建立播放清單",
+    "summary": "Koel 是自架音樂串流服務，會掃描你提供的音樂檔，依收藏建立一般或智慧播放清單。可以從瀏覽器收聽，也能搭配手機版 Koel Player，曲庫需自行準備。",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/8056274/115028055-bc02a280-9ec4-11eb-991c-69cd2a45b69c.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/koel/koel/HEAD/docs/public/logo.svg"
+  }
+]

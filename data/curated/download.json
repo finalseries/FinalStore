@@ -1,0 +1,77 @@
+[
+  {
+    "repo": "aria2/aria2",
+    "name": "aria2",
+    "category": "download",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "internet-download-manager"
+    ],
+    "tagline": "從多個來源分段下載同一個大型檔案",
+    "summary": "aria2 是命令列下載工具，可同時從多個來源取得檔案。除了 HTTP 和 FTP，也能處理 BitTorrent 與 Metalink。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "GopeedLab/gopeed",
+    "name": "Gopeed",
+    "category": "download",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [
+      "internet-download-manager"
+    ],
+    "tagline": "集中管理一般下載、磁力連結和 FTP 資料夾",
+    "summary": "Gopeed 是跨平台下載管理器，可處理 HTTP、FTP 和 BitTorrent 等協定。除了電腦和手機，也有網頁介面可用。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/gopeedlab/gopeed/HEAD/_docs/img/ui-concept-en.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/gopeedlab/gopeed/HEAD/ui/flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "subhra74/xdm",
+    "name": "Xtreme Download Manager",
+    "category": "download",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "internet-download-manager"
+    ],
+    "tagline": "從瀏覽器接手大型檔案並在中斷後續傳",
+    "summary": "Xtreme Download Manager 是能與瀏覽器整合的桌面下載管理器，簡稱 XDM。遇到網路中斷時，可以接續支援續傳的下載任務，也能管理種子檔。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/subhra74/xdm/HEAD/screenshots/main-window.webp",
+      "https://raw.githubusercontent.com/subhra74/xdm/HEAD/screenshots/new-download.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/subhra74/xdm/HEAD/browser-extension/chrome-extension/icon128.png"
+  },
+  {
+    "repo": "qBittorrent/qBittorrent",
+    "name": "qBittorrent",
+    "category": "download",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "utorrent"
+    ],
+    "tagline": "用桌面下載管理器處理多個 BitTorrent 任務",
+    "summary": "qBittorrent 是採用 Qt 介面的 BitTorrent 用戶端，能管理不同檔案的傳輸。專案會替發布的執行檔與原始碼封裝簽章。",
+    "license": "GPL-2.0-or-later",
+    "icon": "https://raw.githubusercontent.com/qbittorrent/qbittorrent/HEAD/dist/unix/menuicons/128x128/apps/qbittorrent.png"
+  }
+]

@@ -6,11 +6,33 @@ import {
   getProducts,
   getSummaries,
   getRelated,
+  getTags,
+  getLanguages,
   getRising,
 } from "../lib/catalog";
 import { searchApps } from "../lib/catalog/search";
 
 const apps = getSummaries();
+test("browse counts are positive and tag labels are searchable across fields", () => {
+  const tags = getTags();
+  const langs = getLanguages();
+  for (const list of [tags, langs]) {
+    assert.ok(list.length);
+    assert.ok(
+      list.every(
+        (item, i) => item.count > 0 && (!i || item.count <= list[i - 1].count),
+      ),
+    );
+  }
+  for (const { id, count } of tags)
+    assert.equal(count, apps.filter((a) => a.tags.includes(id)).length);
+  for (const { name, count } of langs)
+    assert.equal(count, apps.filter((a) => a.language === name).length);
+  assert.deepEqual(
+    searchApps(apps, getProducts(), "ShareX 螢幕截圖", tags).map((a) => a.id),
+    ["sharex/sharex"],
+  );
+});
 const search = (query: string) =>
   searchApps(apps, getProducts(), query).map((app) => app.id);
 

@@ -1,0 +1,301 @@
+[
+  {
+    "repo": "rustdesk/rustdesk",
+    "name": "RustDesk",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "teamviewer",
+      "anydesk"
+    ],
+    "tagline": "從另一台裝置連回電腦操作遠端桌面",
+    "summary": "RustDesk 是遠端桌面工具，能從另一台裝置操作電腦，協助家人處理設定問題。除了現成的連線服務，也能自行架設伺服器。",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/71636191/171661982-430285f0-2e12-4b1d-9957-4a58e375304d.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/rustdesk/rustdesk/HEAD/flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "Eugeny/tabby",
+    "name": "Tabby",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [
+      "securecrt",
+      "termius"
+    ],
+    "tagline": "在分割窗格裡管理多組 SSH 和序列埠連線",
+    "summary": "Tabby 是支援 SSH 和序列埠連線的終端機。管理多台主機時可分割窗格並排比對輸出，重新啟動後還能還原先前的分頁。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/eugeny/tabby/HEAD/docs/readme.png",
+      "https://raw.githubusercontent.com/eugeny/tabby/HEAD/docs/readme-ssh.png",
+      "https://raw.githubusercontent.com/eugeny/tabby/HEAD/docs/readme-terminal.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/eugeny/tabby/HEAD/build/icons/128x128.png"
+  },
+  {
+    "repo": "twin/gatus",
+    "name": "Gatus",
+    "category": "network",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "uptimerobot"
+    ],
+    "tagline": "定期檢查服務回應並在儀表板顯示狀態",
+    "summary": "Gatus 是帶有狀態頁的服務監測工具。可定時檢查網站、TCP 連線或 DNS 查詢，依回應時間和內容判斷服務是否正常。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/twin/gatus/HEAD/.github/assets/dashboard-conditions.jpg",
+      "https://raw.githubusercontent.com/twin/gatus/HEAD/.github/assets/dashboard-dark.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/twin/gatus/HEAD/web/static/logo-192x192.png"
+  },
+  {
+    "repo": "svenstaro/miniserve",
+    "name": "miniserve",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用一行命令暫時分享檔案或整個資料夾",
+    "summary": "miniserve 是從命令列啟動的小型 HTTP 伺服器，指定路徑就能分享單一檔案或整個資料夾。其他裝置能透過瀏覽器取用，適合在可信任的區域網路短暫傳檔。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/svenstaro/miniserve/HEAD/screenshot.png"
+    ],
+    "icon": null
+  },
+  {
+    "repo": "bk138/droidvnc-ng",
+    "name": "droidVNC-NG",
+    "category": "network",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓 Android 手機成為可連線的 VNC 主機",
+    "summary": "droidVNC-NG 是讓其他裝置連線並操作手機畫面的 Android VNC 伺服器。使用 Android 系統提供的介面，無須取得 root 權限。",
+    "icon": "https://raw.githubusercontent.com/bk138/droidvnc-ng/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "henrypp/simplewall",
+    "name": "simplewall",
+    "category": "network",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "調整 Windows 上各程式的網路連線規則",
+    "summary": "simplewall 是使用 Windows 篩選平台的網路連線管理工具。可按應用程式設定允許或封鎖的連線，並從紀錄查看哪些要求遭到攔截。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/henrypp/simplewall/HEAD//images/simplewall.png?cache",
+      "https://raw.githubusercontent.com/henrypp/simplewall/HEAD//images/simplewall_rules.png?cache2"
+    ],
+    "icon": null
+  },
+  {
+    "repo": "seriousm4x/upsnap",
+    "name": "UpSnap",
+    "category": "network",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "從網頁遠端喚醒區域網路裡的電腦",
+    "summary": "UpSnap 是可從網頁送出 Wake-on-LAN 訊號的裝置管理工具，能喚醒區域網路內支援這項功能的電腦。也能設定排程，在固定時間自動執行。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/seriousm4x/upsnap/HEAD//assets/home-light.webp",
+      "https://raw.githubusercontent.com/seriousm4x/upsnap/HEAD//assets/account-light.webp",
+      "https://raw.githubusercontent.com/seriousm4x/upsnap/HEAD//assets/new-manual-light.webp",
+      "https://raw.githubusercontent.com/seriousm4x/upsnap/HEAD//assets/new-scan-light.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/seriousm4x/upsnap/HEAD/frontend/static/icon_192.png"
+  },
+  {
+    "repo": "TigerVNC/tigervnc",
+    "name": "TigerVNC",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "teamviewer",
+      "anydesk"
+    ],
+    "tagline": "連線到另一台電腦並直接操作遠端桌面",
+    "summary": "TigerVNC 是包含伺服器和檢視器的遠端桌面軟體，讓程式在遠端主機執行並將畫面送回本機。需要在遠端準備好 VNC 服務，再從檢視器連線。",
+    "icon": "https://raw.githubusercontent.com/tigervnc/tigervnc/HEAD/media/tigervnc.svg"
+  },
+  {
+    "repo": "FreeRDP/FreeRDP",
+    "name": "FreeRDP",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [
+      "microsoft-remote-desktop"
+    ],
+    "tagline": "透過 RDP 連回辦公室或家裡的電腦",
+    "summary": "FreeRDP 是遠端桌面通訊協定的開源實作。目標電腦需提供 RDP 服務，連線後就能使用安裝在那台電腦上的軟體。",
+    "icon": "https://raw.githubusercontent.com/freerdp/freerdp/HEAD/resources/FreeRDP_Icon_256px.png"
+  },
+  {
+    "repo": "Ylianst/MeshCentral",
+    "name": "MeshCentral",
+    "category": "network",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "teamviewer",
+      "anydesk"
+    ],
+    "tagline": "從網頁集中管理和遠端操作多台電腦",
+    "summary": "MeshCentral 是可自行架設的遠端裝置管理平台。替電腦安裝代理程式後，管理者可以從瀏覽器操作遠端桌面、開啟終端機或傳送檔案。",
+    "icon": "https://raw.githubusercontent.com/meshcentral-org/meshcentral/HEAD/public/favicon-303x303.png"
+  },
+  {
+    "repo": "slackhq/nebula",
+    "name": "Nebula",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓不同地點的電腦連進同一個私人網路",
+    "summary": "Nebula 是跨平台虛擬網路工具，可以把分散各地的主機連接起來。需要替參與的電腦安裝並設定網路節點。",
+    "icon": null
+  },
+  {
+    "repo": "mozilla-mobile/firefox-ios",
+    "name": "Firefox for iOS",
+    "category": "network",
+    "platforms": [
+      "ios"
+    ],
+    "alternativeTo": [
+      "chrome"
+    ],
+    "tagline": "在 iPhone 或 iPad 使用 Firefox 瀏覽網頁",
+    "summary": "Firefox for iOS 是為 iPhone 和 iPad 設計的 Firefox 瀏覽器，可同步書籤和開啟中的分頁。這個專案也維護 Firefox Focus，兩款程式都能從 App Store 安裝。",
+    "icon": "https://raw.githubusercontent.com/mozilla-mobile/firefox-ios/HEAD/firefox-ios/Client/Assets/AppIcons.xcassets/AppIcon.appiconset/appstore.png"
+  },
+  {
+    "repo": "brave/brave-browser",
+    "name": "Brave Browser",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "chrome"
+    ],
+    "tagline": "瀏覽網頁時按網站調整廣告和追蹤阻擋設定",
+    "summary": "Brave Browser 是內建廣告和追蹤阻擋功能的跨平台網頁瀏覽器。這個儲存庫集中提供瀏覽器發行版、問題追蹤與使用文件，實際開發在另一個程式碼庫進行。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "zen-browser/desktop",
+    "name": "Zen Browser",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "chrome"
+    ],
+    "tagline": "在側邊欄依工作區分類分頁，並排閱讀多個網頁",
+    "summary": "Zen Browser 是以 Firefox 為基礎的桌面瀏覽器。可以把分頁按工作區分組，從側邊欄切換專案，或用分割檢視並排閱讀網頁。",
+    "icon": "https://raw.githubusercontent.com/zen-browser/desktop/HEAD/configs/branding/release/logo128.png"
+  },
+  {
+    "repo": "uBlockOrigin/uBOL-home",
+    "name": "uBlock Origin Lite",
+    "category": "network",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "adguard"
+    ],
+    "tagline": "用瀏覽器內建的過濾機制阻擋網頁廣告",
+    "summary": "uBlock Origin Lite 是將過濾規則交給瀏覽器執行的輕量廣告阻擋擴充套件。過濾時無須常駐背景程序，支援 Chrome、Firefox、Edge 和 Safari。",
+    "icon": "https://raw.githubusercontent.com/ublockorigin/ubol-home/HEAD/firefox/img/icon_128.png"
+  },
+  {
+    "repo": "gorhill/uBlock",
+    "name": "uBlock Origin",
+    "category": "network",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "adguard"
+    ],
+    "tagline": "自行選擇過濾清單來阻擋廣告和追蹤內容",
+    "summary": "uBlock Origin 是能調整規則的網頁內容過濾擴充套件。若預設規則擋到需要的內容，可以取消部分清單或替網站調整設定。",
+    "icon": "https://raw.githubusercontent.com/gorhill/ublock/HEAD/src/img/ublock.svg"
+  },
+  {
+    "repo": "osmandapp/OsmAnd",
+    "name": "OsmAnd",
+    "category": "network",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "google-maps"
+    ],
+    "tagline": "事先下載地圖，離線查路線和使用導航",
+    "summary": "OsmAnd 是以 OpenStreetMap 為基礎的手機地圖工具。出發前先準備所在地區的圖資，在連線不穩時仍可查閱地圖和規劃路線。",
+    "license": "GPL-3.0",
+    "icon": "https://raw.githubusercontent.com/osmandapp/osmand/HEAD/OsmAnd/res/mipmap-xxxhdpi/icon.png"
+  },
+  {
+    "repo": "organicmaps/organicmaps",
+    "name": "Organic Maps",
+    "category": "network",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "google-maps"
+    ],
+    "tagline": "離線查看健行步道、單車路線和行車導航",
+    "summary": "Organic Maps 是能在沒有網路時使用已下載圖資的 GPS 導航工具，地圖資料來自 OpenStreetMap。步行、騎車或開車都能使用，介面沒有廣告。",
+    "license": "Apache-2.0",
+    "icon": "https://raw.githubusercontent.com/organicmaps/organicmaps/HEAD/android/libs/branding/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  }
+]

@@ -29,6 +29,17 @@ const facts = z.object({
   repositoryTopics: z.object({
     nodes: z.array(z.object({ topic: z.object({ name: z.string() }) })),
   }),
+  releases: z.object({
+    nodes: z.array(
+      z.object({
+        tagName: z.string(),
+        publishedAt: z.iso.datetime().nullable(),
+        url: z.string(),
+        isDraft: z.boolean(),
+        isPrerelease: z.boolean(),
+      }),
+    ),
+  }),
   latestRelease: z
     .object({
       id: z.string(),
@@ -49,6 +60,9 @@ const fragment = `fragment Facts on Repository {
   nameWithOwner isArchived description homepageUrl pushedAt stargazerCount
   licenseInfo { spdxId } owner { __typename avatarUrl } primaryLanguage { name }
   repositoryTopics(first:15) { nodes { topic { name } } }
+  releases(first:10, orderBy:{field:CREATED_AT,direction:DESC}) {
+    nodes { tagName publishedAt url isDraft isPrerelease }
+  }
   latestRelease {
     id tagName publishedAt url isPrerelease
     releaseAssets(first:100) { ${pageFields} }

@@ -1,0 +1,238 @@
+[
+  {
+    "repo": "jitsi/jitsi-meet",
+    "name": "Jitsi Meet",
+    "category": "communication",
+    "platforms": [
+      "selfhosted",
+      "web",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "zoom",
+      "google-meet"
+    ],
+    "tagline": "從瀏覽器加入視訊會議並在會中私下傳訊",
+    "summary": "Jitsi Meet 是支援主流瀏覽器的視訊會議平台。與會者能用聊天室討論或私訊，組織也能架設自己的會議服務。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/jitsi/jitsi-meet/master/readme-img1.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/jitsi/jitsi-meet/HEAD/twa/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "miroslavpejic85/mirotalk",
+    "name": "MiroTalk P2P",
+    "category": "communication",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "zoom",
+      "google-meet"
+    ],
+    "tagline": "在瀏覽器裡和小組成員直接視訊通話",
+    "summary": "MiroTalk P2P 是自架的視訊會議服務，利用 WebRTC 讓瀏覽器直接傳送影音。參與者之間採點對點連線，適合小型會議。",
+    "license": "AGPL-3.0",
+    "icon": "https://raw.githubusercontent.com/miroslavpejic85/mirotalk/HEAD/public/images/mirotalk.png"
+  },
+  {
+    "repo": "zulip/zulip",
+    "name": "Zulip",
+    "category": "communication",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "slack",
+      "teams"
+    ],
+    "tagline": "讓群組裡同時進行的討論依主題分開閱讀",
+    "summary": "Zulip 是能按主題追蹤對話的團隊聊天室。每個頻道還能分成不同討論串，隔天回來時可以只讀自己關心的話題。",
+    "icon": "https://raw.githubusercontent.com/zulip/zulip/HEAD/web/images/zulip-logo.svg"
+  },
+  {
+    "repo": "mattermost/mattermost",
+    "name": "Mattermost",
+    "category": "communication",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "slack",
+      "teams"
+    ],
+    "tagline": "在自己的伺服器整合團隊對話和語音會議",
+    "summary": "Mattermost 是自架協作平台，除了文字討論也支援通話和螢幕分享。這裡收錄開源核心，企業版功能另有授權。",
+    "license": "AGPL-3.0",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/7205829/136107976-7a894c9e-290a-490d-8501-e5fdbfc3785a.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/mattermost/mattermost/HEAD/e2e-tests/playwright/asset/mattermost-icon_128x128.png"
+  },
+  {
+    "repo": "RocketChat/Rocket.Chat",
+    "name": "Rocket.Chat",
+    "category": "communication",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "slack",
+      "teams"
+    ],
+    "tagline": "在自家伺服器建立可調整的團隊通訊平台",
+    "summary": "Rocket.Chat 是可自行架設的團隊通訊平台，能把專案對話分到不同頻道，或用私訊個別聯絡。社群版可以自架，企業版目錄採用不同授權。",
+    "license": "MIT",
+    "icon": "https://raw.githubusercontent.com/rocketchat/rocket.chat/HEAD/apps/meteor/_public/images/logo/icon.svg"
+  },
+  {
+    "repo": "element-hq/element-web",
+    "name": "Element",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [
+      "slack"
+    ],
+    "tagline": "從電腦或瀏覽器參與 Matrix 的群組對話",
+    "summary": "Element 是 Matrix 的網頁和桌面聊天用戶端。要先有 Matrix 帳號和可用的伺服器，才能加入聊天室收發訊息。",
+    "icon": "https://raw.githubusercontent.com/element-hq/element-web/HEAD/apps/desktop/build/icon.png"
+  },
+  {
+    "repo": "signalapp/Signal-Desktop",
+    "name": "Signal Desktop",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "whatsapp"
+    ],
+    "tagline": "在電腦接續手機上的 Signal 訊息",
+    "summary": "Signal Desktop 是電腦版即時通訊工具。需要先連結 Android 或 iOS 上的 Signal，之後就能用鍵盤回覆訊息。",
+    "icon": "https://raw.githubusercontent.com/signalapp/signal-desktop/HEAD/build/icons/png/256x256.png"
+  },
+  {
+    "repo": "signalapp/Signal-Android",
+    "name": "Signal Android",
+    "category": "communication",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "whatsapp"
+    ],
+    "tagline": "在 Android 手機用網路收發私人訊息",
+    "summary": "Signal Android 是專為 Android 手機設計的即時通訊軟體。可透過 Wi-Fi 或行動網路傳送端對端加密訊息、建立群組和進行視訊通話，對方也需要使用 Signal。",
+    "icon": "https://raw.githubusercontent.com/signalapp/signal-android/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "thunderbird/thunderbird-android",
+    "name": "Thunderbird for Android",
+    "category": "communication",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "outlook"
+    ],
+    "tagline": "把多個信箱的郵件集中在手機收件匣",
+    "summary": "Thunderbird for Android 是能在 Android 手機管理多個郵件帳號的收信軟體。可切換到統一收件匣，依序處理不同信箱收到的來信。",
+    "icon": "https://raw.githubusercontent.com/thunderbird/thunderbird-android/HEAD/app-thunderbird/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "M66B/FairEmail",
+    "name": "FairEmail",
+    "category": "communication",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "outlook"
+    ],
+    "tagline": "在 Android 收發不同郵件服務的信件",
+    "summary": "FairEmail 是支援 IMAP、POP3 和 SMTP 的 Android 郵件程式。郵件伺服器支援 IMAP IDLE 時，也能即時收到新信通知。",
+    "icon": "https://raw.githubusercontent.com/m66b/fairemail/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "tutao/tutanota",
+    "name": "Tuta Mail",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [
+      "gmail"
+    ],
+    "tagline": "用內建端對端加密的信箱跨裝置收發郵件",
+    "summary": "Tuta Mail 是提供加密通訊的電子郵件服務。可從手機、桌面和網頁登入 Tuta 信箱，在不同裝置接續處理信件。",
+    "icon": "https://raw.githubusercontent.com/tutao/tutanota/HEAD/resources/desktop-icons/icon/512.png"
+  },
+  {
+    "repo": "FossifyOrg/Contacts",
+    "name": "Fossify Contacts",
+    "category": "communication",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "搜尋通訊錄並按群組管理手機聯絡人",
+    "summary": "Fossify Contacts 是 Android 通訊錄工具，可以選擇聯絡人頁面顯示哪些欄位。將家人或同事分組後，能依群組聯絡成員。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Contacts/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/contacts/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/contacts/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/contacts/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png"
+    ]
+  },
+  {
+    "repo": "FossifyOrg/Phone",
+    "name": "Fossify Phone",
+    "category": "communication",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "換用能自訂介面主題的 Android 撥號程式",
+    "summary": "Fossify Phone 是 Android 撥號程式，提供無廣告的通話介面。能從通話紀錄回撥、將常用聯絡人加入最愛，並調整撥號介面的主題。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Phone/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/phone/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/phone/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/phone/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png"
+    ]
+  },
+  {
+    "repo": "FossifyOrg/Messages",
+    "name": "Fossify Messages",
+    "category": "communication",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Android 備份簡訊並封鎖不想收到的訊息",
+    "summary": "Fossify Messages 是手機簡訊管理工具。能封鎖不需要的來訊，換機前也可以先把簡訊備份起來。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Messages/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/messages/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/messages/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/messages/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png"
+    ]
+  }
+]

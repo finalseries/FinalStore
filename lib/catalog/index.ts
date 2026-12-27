@@ -19,8 +19,34 @@ const summaries: AppSummary[] = catalog.apps.map((app) => ({
   version: app.version,
   updatedAt: app.updatedAt,
   sources: app.sources,
+  addedAt: app.addedAt,
+  language: app.language,
+  tags: app.tags,
 }));
 const cards = new Map(summaries.map((app) => [app.id, app]));
+
+function frequencies(values: string[]) {
+  const counts = new Map<string, number>();
+  for (const value of values) counts.set(value, (counts.get(value) ?? 0) + 1);
+  return counts;
+}
+
+export function getTags() {
+  const counts = frequencies(summaries.flatMap((app) => app.tags));
+  return catalog.tags
+    .map((tag) => ({ ...tag, count: counts.get(tag.id) ?? 0 }))
+    .filter((tag) => tag.count > 0)
+    .sort((a, b) => b.count - a.count || a.id.localeCompare(b.id, "en"));
+}
+
+export function getLanguages() {
+  return Array.from(
+    frequencies(
+      summaries.flatMap(({ language }) => (language ? [language] : [])),
+    ),
+    ([name, count]) => ({ name, count }),
+  ).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "en"));
+}
 
 export const getCatalogDate = () => catalog.generatedAt;
 export const getAllApps = () => [...catalog.apps];

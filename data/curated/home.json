@@ -1,0 +1,273 @@
+[
+  {
+    "repo": "immich-app/immich",
+    "name": "Immich",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-photos"
+    ],
+    "tagline": "把手機照片和影片自動備份到自己的伺服器",
+    "summary": "Immich 是自架相簿，能把手機新拍的照片和影片備份到自己的伺服器。家人能從瀏覽器翻閱共享相簿，重要原檔仍應另存一份。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/immich-app/immich/HEAD/design/immich-screenshots.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/immich-app/immich/HEAD/design/immich-logo.svg"
+  },
+  {
+    "repo": "simonoppowa/opennutritracker",
+    "name": "OpenNutriTracker",
+    "category": "home",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "myfitnesspal"
+    ],
+    "tagline": "用手機記下每天的飲食和營養素攝取量",
+    "summary": "OpenNutriTracker 是飲食與營養追蹤工具。可以掃描食品條碼，按餐次記下吃喝的份量，再查看當天的熱量、蛋白質、脂肪和碳水化合物攝取量。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/simonoppowa/opennutritracker/HEAD/docs/screenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/simonoppowa/opennutritracker/HEAD/docs/screenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/simonoppowa/opennutritracker/HEAD/docs/screenshots/3_en-US.png",
+      "https://raw.githubusercontent.com/simonoppowa/opennutritracker/HEAD/docs/screenshots/4_en-US.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/simonoppowa/opennutritracker/HEAD/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "kr0oked/compass",
+    "name": "Compass",
+    "category": "home",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "用手機查看磁北方向或切換成真北",
+    "summary": "Compass 是可在磁北和真北之間切換的 Android 指南針。需要對準遠方物件時，可切換到瞄準模式。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kr0oked/compass/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/kr0oked/compass/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/kr0oked/compass/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/kr0oked/compass/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"
+  },
+  {
+    "repo": "monicahq/monica",
+    "name": "Monica",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "用私人通訊錄記下親友近況和生活事件",
+    "summary": "Monica 是管理私人聯絡人的通訊錄。除了姓名和電話，還能記錄親友之間的關係、最近一次談話的內容，並設定下次聯絡的提醒。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/monicahq/monica/HEAD/docs/github/app_light_mode.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/monicahq/monica/HEAD/public/images/favicon/favicon-96x96.png"
+  },
+  {
+    "repo": "LibrePhotos/librephotos",
+    "name": "LibrePhotos",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web",
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "google-photos"
+    ],
+    "tagline": "在自己的相簿裡依人物、物件和照片內容搜尋",
+    "summary": "LibrePhotos 是能辨識人臉和畫面中物件的自架相簿。想找一張忘記拍攝日期的照片時，也能用描述內容的方式搜尋。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/librephotos/librephotos/HEAD/apps/docs/static/img/shots/timeline-light.webp"
+    ],
+    "icon": "https://raw.githubusercontent.com/librephotos/librephotos/HEAD/apps/desktop/src-tauri/icons/128x128.png"
+  },
+  {
+    "repo": "photoview/photoview",
+    "name": "Photoview",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-photos"
+    ],
+    "tagline": "保留原有照片資料夾，從網頁瀏覽攝影作品",
+    "summary": "Photoview 是給攝影收藏使用的自架相簿。依照原本的目錄結構瀏覽大量高解析度相片，也能改從時間軸回顧。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/photoview/photoview/HEAD/screenshots/timeline.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/photoview/photoview/HEAD/ui/public/photoview-logo.svg"
+  },
+  {
+    "repo": "piwigo/piwigo",
+    "name": "Piwigo",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-photos"
+    ],
+    "tagline": "在網站上管理個人或團隊共用的照片圖庫",
+    "summary": "Piwigo 是可自行架設的網路相簿。照片可以分到多個相簿，管理者也能依使用者或群組設定哪些人看得到私人相簿。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "ente-io/ente",
+    "name": "Ente Photos",
+    "category": "home",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-photos"
+    ],
+    "tagline": "將相片和影片加密備份並跨裝置瀏覽",
+    "summary": "Ente Photos 是採用端對端加密的雲端相簿。使用手機備份拍攝內容，再用電腦或瀏覽器開啟同一批照片。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ente-io/ente/HEAD/.github/assets/photos.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/ente/ente/HEAD/mobile/apps/photos/android/app/src/main/play/listings/en-US/graphics/icon/icon.png"
+  },
+  {
+    "repo": "LycheeOrg/Lychee",
+    "name": "Lychee",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-photos"
+    ],
+    "tagline": "把照片上傳到自己的網站整理並分享相簿",
+    "summary": "Lychee 是能裝在自有伺服器或網站空間的相片管理工具。可上傳、整理和分享照片，部分進階功能另有贊助版本。",
+    "icon": "https://raw.githubusercontent.com/lycheeorg/lychee/HEAD/public/img/logo4.svg"
+  },
+  {
+    "repo": "home-assistant/core",
+    "name": "Home Assistant",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "用家中的主機集中控制智慧家庭裝置",
+    "summary": "Home Assistant 是以本機控制為主的家庭自動化系統。先在家中主機接入感測器與燈具，再設定觸發條件，例如日落後有人進門才開燈。",
+    "icon": "https://raw.githubusercontent.com/home-assistant/core/HEAD/tests/components/image_upload/logo.png"
+  },
+  {
+    "repo": "domoticz/domoticz",
+    "name": "Domoticz",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "從家用主機控制燈具和查看溫度感測器",
+    "summary": "Domoticz 是家庭自動化系統，可監看感測器讀數及控制燈具與開關。除了桌上型電腦，也能使用 Raspberry Pi 當作控制主機。",
+    "icon": "https://raw.githubusercontent.com/domoticz/domoticz/HEAD/www/images/logo192.png"
+  },
+  {
+    "repo": "Koenkk/zigbee2mqtt",
+    "name": "Zigbee2MQTT",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "將不同品牌的 Zigbee 裝置接到家中自動化系統",
+    "summary": "Zigbee2MQTT 是讓 Zigbee 裝置透過 MQTT 收發訊息的橋接服務，能回報感測器讀數或接收開關指令。需要準備相容的 Zigbee 介面和 MQTT 服務。",
+    "icon": "https://raw.githubusercontent.com/koenkk/zigbee2mqtt/HEAD/images/logo.png"
+  },
+  {
+    "repo": "Mealie-recipes/mealie",
+    "name": "Mealie",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "paprika"
+    ],
+    "tagline": "從網址匯入食譜，安排一週菜單和採買清單",
+    "summary": "Mealie 是自架的家庭食譜管理工具，能從料理網頁抓取食材和做法。也能手動加入家傳食譜，接著安排餐點與採買清單。",
+    "icon": "https://raw.githubusercontent.com/mealie-recipes/mealie/HEAD/dev/favicon.png"
+  },
+  {
+    "repo": "Grocy/grocy",
+    "name": "Grocy",
+    "category": "home",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "管理家中食材庫存、購物清單和家事分工",
+    "summary": "Grocy 是用瀏覽器操作的家庭管理系統，需自行架設。可以先查食材庫存再規劃菜單，也能把家事列成待辦清單。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/grocy/grocy/master/.github/publication_assets/shoppinglist.png",
+      "https://raw.githubusercontent.com/grocy/grocy/master/.github/publication_assets/mealplan.png",
+      "https://raw.githubusercontent.com/grocy/grocy/master/.github/publication_assets/stock.png",
+      "https://raw.githubusercontent.com/grocy/grocy/master/.github/publication_assets/chores.png"
+    ],
+    "useOrgIcon": true
+  },
+  {
+    "repo": "FossifyOrg/Gallery",
+    "name": "Fossify Gallery",
+    "category": "home",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機分類照片、裁切圖片和找回誤刪相片",
+    "summary": "Fossify Gallery 是能瀏覽手機照片與影片的 Android 相簿。內建編輯器能裁切、旋轉、縮放和套用濾鏡，也有復原誤刪項目的功能。",
+    "icon": "https://raw.githubusercontent.com/FossifyOrg/Gallery/HEAD/graphics/icon.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fossifyorg/gallery/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/gallery/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/fossifyorg/gallery/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png"
+    ]
+  },
+  {
+    "repo": "breezy-weather/breezy-weather",
+    "name": "Breezy Weather",
+    "category": "home",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機同時查看降雨預報、空氣品質和花粉資訊",
+    "summary": "Breezy Weather 是將目前觀測、短時預報和天氣警報整理成圖表的 Android 天氣工具。除了氣溫和降水，也能選擇顯示空氣品質與花粉資料。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/breezy-weather/breezy-weather/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/01-main-header-light.png",
+      "https://raw.githubusercontent.com/breezy-weather/breezy-weather/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/03-main-blocks-1.png",
+      "https://raw.githubusercontent.com/breezy-weather/breezy-weather/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/04-main-blocks-2.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/breezy-weather/breezy-weather/HEAD/app/src/main/ic_launcher-playstore.png"
+  }
+]

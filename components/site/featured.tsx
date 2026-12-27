@@ -86,7 +86,10 @@ export function MoreFeatures({ features }: { features: Feature[] }) {
       {features.map((f) => (
         <li key={f.app.id} className="min-w-0 sm:max-lg:last:odd:hidden">
           <Link href={`/apps/${f.app.id}/`} className={cn(card, "flex-col rounded-2xl")}>
-            <span className="block aspect-[16/10] overflow-hidden rounded-2xl ring-1 ring-border" style={{ backgroundColor: f.color }}>
+            <span
+              className="block aspect-[16/10] overflow-hidden rounded-2xl ring-1 ring-border"
+              style={{ backgroundColor: f.color }}
+            >
               <Shot src={f.shot} className={cn("size-full object-cover object-top", zoom)} />
             </span>
             <span className="flex items-center gap-4 pt-4 pb-1">

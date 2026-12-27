@@ -51,7 +51,7 @@ export interface Release {
   prerelease: boolean;
 }
 
-export type SourceId = "awesome-selfhosted" | "hellogithub" | "openalternative";
+export type SourceId = "awesome-selfhosted" | "hellogithub" | "openalternative" | "ruanyifeng";
 
 /** Who recommended the app. We store the fact and a link, never the source's own text. */
 export interface SourceMention {
@@ -84,6 +84,12 @@ export interface AppSummary {
   /** Date of the latest release, or of the last push when there is none. */
   updatedAt: string;
   sources: SourceMention[];
+  /** Day the app was first listed here, as YYYY-MM-DD. Never changes afterwards. */
+  addedAt: string;
+  /** Main programming language on GitHub. */
+  language: string | null;
+  /** Ids into Catalog.tags, at most six. */
+  tags: string[];
 }
 
 export interface App extends AppSummary {
@@ -93,10 +99,13 @@ export interface App extends AppSummary {
   description: string;
   homepage: string | null;
   repoUrl: string;
-  language: string | null;
   topics: string[];
   screenshots: string[];
   release: Release | null;
+  /** Up to ten published releases, newest first, including the latest one. */
+  history: Release[];
+  /** Longer articles about the app elsewhere, such as a hiwiki guide. Usually empty. */
+  reading: { label: string; url: string }[];
   assets: Asset[];
 }
 
@@ -112,8 +121,17 @@ export interface Product {
   appIds: string[];
 }
 
+/** A tag people can browse by. GitHub topics that mean the same thing share one tag. */
+export interface Tag {
+  /** Lower-case, safe in a URL, e.g. "markdown". */
+  id: string;
+  /** Shown as is: Traditional Chinese where a common word exists, otherwise the usual name, e.g. "終端機" or "Markdown". */
+  label: string;
+}
+
 export interface Catalog {
   generatedAt: string;
+  tags: Tag[];
   apps: App[];
   products: Product[];
 }

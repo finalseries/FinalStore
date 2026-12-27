@@ -1,0 +1,369 @@
+[
+  {
+    "repo": "dbeaver/dbeaver",
+    "name": "DBeaver",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "navicat",
+      "datagrip"
+    ],
+    "tagline": "在同一個介面查詢和管理多種資料庫",
+    "summary": "DBeaver 是支援多種資料庫的圖形管理工具。可以用 SQL 查詢資料，切到關聯圖查看資料表怎麼連接，也能在不同資料庫間搬移資料。",
+    "icon": "https://raw.githubusercontent.com/dbeaver/dbeaver/HEAD/product/community/icons/dbeaver.png"
+  },
+  {
+    "repo": "VSCodium/vscodium",
+    "name": "VSCodium",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "vscode"
+    ],
+    "tagline": "使用社群編譯的 VS Code 程式碼編輯器",
+    "summary": "VSCodium 是社群依據 VS Code 原始碼編譯的程式碼編輯器。預設停用遙測並使用 Open VSX，能安裝的擴充功能與微軟市集有所不同。",
+    "icon": "https://raw.githubusercontent.com/vscodium/vscodium/HEAD/src/stable/src/vs/workbench/browser/media/code-icon.svg"
+  },
+  {
+    "repo": "gitextensions/gitextensions",
+    "name": "Git Extensions",
+    "category": "developer",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "gitkraken"
+    ],
+    "tagline": "從 Windows 檔案總管開啟 Git 圖形介面",
+    "summary": "Git Extensions 是 Windows 上的 Git 圖形工具，可在獨立視窗管理程式碼版本。也能整合進檔案總管或 Visual Studio，直接從專案開啟。",
+    "license": "GPL-3.0",
+    "icon": "https://raw.githubusercontent.com/gitextensions/gitextensions/HEAD/setup/assets/Logo/git-extensions-logo-128px.png"
+  },
+  {
+    "repo": "starship/starship",
+    "name": "Starship",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "替不同命令列環境設定一致的提示字元",
+    "summary": "Starship 是跨 Shell 的命令列提示字元工具。可以讓提示列顯示目前的 Git 分支、使用中的程式語言版本和上一道指令花費的時間。",
+    "icon": "https://raw.githubusercontent.com/starship/starship/HEAD/media/icon.svg"
+  },
+  {
+    "repo": "alacritty/alacritty",
+    "name": "Alacritty",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在不同電腦用熟悉的終端機操作文字指令",
+    "summary": "Alacritty 是以 OpenGL 繪製文字的終端機，能自訂顯示方式並搭配其他命令列工具使用。專案仍標示為測試版，有些功能尚未完成。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/alacritty/alacritty/master/extra/promo/alacritty-readme.png"
+    ],
+    "useOrgIcon": true
+  },
+  {
+    "repo": "microsoft/terminal",
+    "name": "Windows Terminal",
+    "category": "developer",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "用分頁集中管理 Windows 命令列視窗",
+    "summary": "Windows Terminal 是微軟開發的分頁式終端機。可以在同一個視窗並排開啟 PowerShell、命令提示字元和 WSL，分別設定字型與配色。",
+    "icon": "https://raw.githubusercontent.com/microsoft/terminal/HEAD/res/terminal/Terminal.svg"
+  },
+  {
+    "repo": "helix-editor/helix",
+    "name": "Helix",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "sublime-text"
+    ],
+    "tagline": "用鍵盤選取多處文字再一次套用編輯動作",
+    "summary": "Helix 是以鍵盤操作的模式化文字編輯器。先選取文字再執行指令，同一個編輯動作可以一次套用到多個選取範圍。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/helix-editor/helix/HEAD/screenshot.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/helix-editor/helix/HEAD/contrib/helix.png"
+  },
+  {
+    "repo": "lapce/lapce",
+    "name": "Lapce",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "vscode",
+      "sublime-text"
+    ],
+    "tagline": "在桌面編輯器裡直接使用語言伺服器",
+    "summary": "Lapce 是以 Rust 開發的程式碼編輯器。內建語言伺服器協定支援，編寫程式時可取得補全建議，也能直接跳到定義。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lapce/lapce/master/extra/images/screenshot.png?raw=true"
+    ],
+    "icon": "https://raw.githubusercontent.com/lapce/lapce/HEAD/icons/lapce/lapce_logo.svg"
+  },
+  {
+    "repo": "geany/geany",
+    "name": "Geany",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "sublime-text"
+    ],
+    "tagline": "用輕量的整合開發環境編寫小型程式",
+    "summary": "Geany 是依賴套件較少的整合開發環境，能在同一個程式裡撰寫和編修程式碼。設計上不綁定特定的桌面環境。",
+    "icon": "https://raw.githubusercontent.com/geany/geany/HEAD/icons/scalable/geany.svg"
+  },
+  {
+    "repo": "xed-editor/xed-editor",
+    "name": "Xed-Editor",
+    "category": "developer",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "quickedit"
+    ],
+    "tagline": "在 Android 編寫程式並使用內建終端機",
+    "summary": "Xed-Editor 是支援語法醒目提示和語言伺服器的 Android 程式碼編輯器。要執行命令時，可以直接切到內建的終端機。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/xed-editor/xed-editor/HEAD//fastlane/metadata/android/en-US/images/phoneScreenshots/01.jpg",
+      "https://raw.githubusercontent.com/xed-editor/xed-editor/HEAD//fastlane/metadata/android/en-US/images/phoneScreenshots/03.jpg",
+      "https://raw.githubusercontent.com/xed-editor/xed-editor/HEAD//fastlane/metadata/android/en-US/images/phoneScreenshots/02.jpg"
+    ],
+    "icon": "https://raw.githubusercontent.com/xed-editor/xed-editor/HEAD/core/main/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "saulpw/visidata",
+    "name": "VisiData",
+    "category": "developer",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機整理試算表、資料庫和 JSON 資料",
+    "summary": "VisiData 是用鍵盤瀏覽表格的工具，可直接讀取 CSV、JSON、Excel 和 SQLite。Windows 使用者需要先準備 WSL。",
+    "icon": "https://raw.githubusercontent.com/saulpw/visidata/HEAD/visidata/desktop/icons/48x48/visidata.png"
+  },
+  {
+    "repo": "mukunku/parquetviewer",
+    "name": "ParquetViewer",
+    "category": "developer",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Windows 桌面直接查看和查詢 Parquet",
+    "summary": "ParquetViewer 是 Windows 上的 Apache Parquet 檔案檢視器。可以直接瀏覽欄位和資料列，也能用 SQL 查詢篩出要看的紀錄。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mukunku/ParquetViewer/main/wiki_images/main_screenshot5.png"
+    ],
+    "icon": null
+  },
+  {
+    "repo": "lusingander/serie",
+    "name": "Serie",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機用圖形查看 Git 提交歷程",
+    "summary": "Serie 是利用終端機圖片顯示功能繪製分支圖的 Git 歷程檢視器。查看多條分支時，可以沿著線條追溯合併關係。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lusingander/serie/HEAD/img/list.png",
+      "https://raw.githubusercontent.com/lusingander/serie/HEAD/img/refs.png",
+      "https://raw.githubusercontent.com/lusingander/serie/HEAD/img/searching.png",
+      "https://raw.githubusercontent.com/lusingander/serie/HEAD/img/detail.png"
+    ],
+    "icon": null
+  },
+  {
+    "repo": "pdfcpu/pdfcpu",
+    "name": "pdfcpu",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "批次檢查、最佳化與簽署 PDF 文件",
+    "summary": "pdfcpu 是 Go 程式庫和命令列工具，能驗證 PDF 結構、組合文件及加密。適合把固定的文件處理步驟寫進自動化流程。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "hoppscotch/hoppscotch",
+    "name": "Hoppscotch",
+    "category": "developer",
+    "platforms": [
+      "web",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "postman"
+    ],
+    "tagline": "在瀏覽器組合 API 請求並檢查伺服器回應",
+    "summary": "Hoppscotch 是網頁版 API 測試工具，可選擇 HTTP 方法、填寫參數並檢視回應。團隊也能自行部署服務。",
+    "icon": "https://raw.githubusercontent.com/hoppscotch/hoppscotch/HEAD/packages/hoppscotch-common/public/icon.png"
+  },
+  {
+    "repo": "usebruno/bruno",
+    "name": "Bruno",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "postman"
+    ],
+    "tagline": "把 API 測試集合存成團隊能一起管理的本機檔案",
+    "summary": "Bruno 是桌面 API 用戶端，將請求集合寫進專案資料夾。能以 YAML 保存設定，讓同事透過版本控制一起檢查修改。",
+    "license": "MIT",
+    "screenshots": [
+      "https://raw.githubusercontent.com/usebruno/bruno/HEAD/assets/images/landing-2-light.png#gh-dark-mode-only"
+    ],
+    "useOrgIcon": true
+  },
+  {
+    "repo": "Kong/insomnia",
+    "name": "Insomnia",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "postman"
+    ],
+    "tagline": "整理 REST、GraphQL 和 gRPC 的 API 測試",
+    "summary": "Insomnia 是能管理 REST、GraphQL 和 gRPC 請求的跨平台 API 用戶端，也能測試 WebSocket。後端尚未完成時，可搭配模擬伺服器準備測試回應。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/kong/insomnia/HEAD/packages/insomnia/src/ui/images/insomnia-logo.svg"
+  },
+  {
+    "repo": "YaakApp/app",
+    "name": "Yaak",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "postman"
+    ],
+    "tagline": "用同一個桌面工具測試一般和串流 API",
+    "summary": "Yaak 是支援 REST、GraphQL 和 gRPC 的 API 用戶端。要測試持續送出的訊息時，也可以開啟 SSE 或 WebSocket 連線。",
+    "icon": "https://raw.githubusercontent.com/mountain-loop/yaak/HEAD/crates-tauri/yaak-app-client/icons/release/128x128.png"
+  },
+  {
+    "repo": "KDE/kdiff3",
+    "name": "KDiff3",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "beyond-compare"
+    ],
+    "tagline": "比對多個文字檔，整理三方合併的差異",
+    "summary": "KDiff3 是檔案比對及合併工具，適合處理有共同基礎版本的修改。能從 KDE Dolphin 或 Windows 檔案總管的選單開啟。",
+    "icon": "https://raw.githubusercontent.com/kde/kdiff3/HEAD/logo.png"
+  },
+  {
+    "repo": "wez/wezterm",
+    "name": "WezTerm",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在一個終端機裡同時處理多個命令列工作",
+    "summary": "WezTerm 是以 Rust 開發的跨平台終端機。它以顯示卡加速畫面繪製，並內建多工功能，能在同一個環境管理多個工作階段。",
+    "license": "MIT",
+    "icon": "https://raw.githubusercontent.com/wezterm/wezterm/HEAD/assets/icon/wezterm-icon.svg"
+  },
+  {
+    "repo": "zed-industries/zed",
+    "name": "Zed",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "vscode",
+      "sublime-text"
+    ],
+    "tagline": "和其他開發者即時共同編輯程式碼",
+    "summary": "Zed 是支援多人協作的桌面程式碼編輯器。可以邀請同伴在同一份程式碼上工作，三大桌面系統都有安裝版本。",
+    "license": "GPL-3.0-or-later",
+    "screenshots": [
+      "https://raw.githubusercontent.com/zed-industries/zed/HEAD/assets/readme/screenshot.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/zed-industries/zed/HEAD/crates/zed/resources/app-icon.png"
+  },
+  {
+    "repo": "CodeEditApp/CodeEdit",
+    "name": "CodeEdit",
+    "category": "developer",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "vscode",
+      "sublime-text"
+    ],
+    "tagline": "在 Mac 編寫程式並搜尋整個專案的文字",
+    "summary": "CodeEdit 是專為 macOS 開發的程式碼編輯器。編寫時支援語法標示和自動完成，改名時能跨整個專案搜尋與取代。",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/806104/162766170-60f3b95a-ca30-4015-a3e3-a605df78b98a.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/codeeditapp/codeedit/HEAD/.github/CodeEdit-Icon-128%402x.png"
+  }
+]

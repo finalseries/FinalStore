@@ -1,0 +1,246 @@
+[
+  {
+    "repo": "inventree/inventree",
+    "name": "InvenTree",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "為工作室建立零件資料和庫存追蹤系統",
+    "summary": "InvenTree 是零件庫存管理系統。可以從網頁後台查詢每種零件的存量和流向，也能透過 REST API 將庫存資料接到其他應用程式。",
+    "icon": "https://raw.githubusercontent.com/inventree/inventree/HEAD/assets/images/logo/inventree.svg"
+  },
+  {
+    "repo": "ONLYOFFICE/DocumentServer",
+    "name": "ONLYOFFICE Docs",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "google-docs",
+      "microsoft-office",
+      "adobe-acrobat"
+    ],
+    "tagline": "在自架網站共同編輯文件、試算表和簡報",
+    "summary": "ONLYOFFICE Docs 是支援多人共編文件、試算表和簡報的線上辦公套件，也能處理表單與 PDF。需要部署文件伺服器，適合整合進現有的協作平台。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "kanboard/kanboard",
+    "name": "Kanboard",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "trello"
+    ],
+    "tagline": "用精簡的專案看板追蹤每件工作的狀態",
+    "summary": "Kanboard 是自架的看板式專案管理軟體，能把工作按階段排在不同欄位。專案目前以維護既有功能為主。",
+    "icon": "https://raw.githubusercontent.com/kanboard/kanboard/HEAD/assets/img/favicon.png"
+  },
+  {
+    "repo": "wekan/wekan",
+    "name": "WeKan",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "trello"
+    ],
+    "tagline": "和同事在共用看板上移動任務卡片",
+    "summary": "WeKan 是多人協作的網頁看板，能把待辦事項拆成卡片。個人可以規劃旅程，團隊則能在自架的看板追蹤進度。",
+    "icon": "https://raw.githubusercontent.com/wekan/wekan/HEAD/public/svg-etc/wekan-logo-256.svg"
+  },
+  {
+    "repo": "makeplane/plane",
+    "name": "Plane",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "trello",
+      "jira"
+    ],
+    "tagline": "把問題追蹤、開發週期和產品路線圖放在一起",
+    "summary": "Plane 是可自行部署的專案管理工具。先整理問題清單，再分配到不同開發週期，從路線圖查看接下來的安排。",
+    "icon": "https://raw.githubusercontent.com/makeplane/plane/HEAD/apps/web/public/icons/icon-192x192.png"
+  },
+  {
+    "repo": "bram2w/baserow",
+    "name": "Baserow",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "airtable"
+    ],
+    "tagline": "不用寫程式就能建立多人共用的線上資料庫",
+    "summary": "Baserow 是可用表格介面建置應用程式的線上資料庫，團隊成員能一起編輯欄位和記錄。可選擇託管服務或自行部署，這裡介紹開源核心。",
+    "license": "MIT",
+    "screenshots": [
+      "https://raw.githubusercontent.com/bram2w/baserow/HEAD/docs/assets/screenshot.png",
+      "https://raw.githubusercontent.com/bram2w/baserow/HEAD/docs/assets/screenshot_kuma.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/baserow/baserow/HEAD/web-frontend/modules/core/static/img/baserow-icon.svg"
+  },
+  {
+    "repo": "gristlabs/grist-core",
+    "name": "Grist",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "airtable"
+    ],
+    "tagline": "用試算表介面連結不同資料表的紀錄",
+    "summary": "Grist 是結合關聯式資料庫和試算表的工具。可以將客戶和訂單分開建表，再透過欄位把同一位客戶的訂單連起來。",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/11277225/228914729-ae581352-b37a-4ca8-b220-b1463dd1ade0.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/gristlabs/grist-core/HEAD/static/icons/favicon.png"
+  },
+  {
+    "repo": "teableio/teable",
+    "name": "Teable",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "airtable"
+    ],
+    "tagline": "用熟悉的表格介面管理 PostgreSQL 資料",
+    "summary": "Teable 是能自架的資料管理平台，以 PostgreSQL 保存表格內容。可用同一份資料建立工作流程，部分企業功能需要另行授權。",
+    "license": "AGPL-3.0",
+    "icon": "https://raw.githubusercontent.com/teableio/teable/HEAD/apps/nextjs-app/public/images/favicon/favicon.svg"
+  },
+  {
+    "repo": "actualbudget/actual",
+    "name": "Actual Budget",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "ynab"
+    ],
+    "tagline": "在本機記錄個人預算並跨裝置同步變更",
+    "summary": "Actual Budget 是採用信封預算法的個人記帳工具。先把可用資金分配給餐費、房租等類別，每筆支出都會扣減該類別的餘額。帳目可存於本機，也能透過伺服器同步。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/actualbudget/actual/HEAD//demo.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/actualbudget/actual/HEAD/packages/mobile-client/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "firefly-iii/firefly-iii",
+    "name": "Firefly III",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "quicken"
+    ],
+    "tagline": "在自己的伺服器記錄收入、支出和消費去向",
+    "summary": "Firefly III 是自架的個人記帳系統，可追蹤每筆收入和花費。想整合其他工具時，也有 REST API 可用。",
+    "screenshots": [
+      "https://raw.githubusercontent.com/firefly-iii/firefly-iii/develop/.github/assets/img/imac-complete.png",
+      "https://raw.githubusercontent.com/firefly-iii/firefly-iii/develop/.github/assets/img/ipad-complete.png",
+      "https://raw.githubusercontent.com/firefly-iii/firefly-iii/develop/.github/assets/img/iphone-complete.png"
+    ],
+    "icon": "https://raw.githubusercontent.com/firefly-iii/firefly-iii/HEAD/public/images/logo.png"
+  },
+  {
+    "repo": "gnucash/gnucash",
+    "name": "GnuCash",
+    "category": "business",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "quicken"
+    ],
+    "tagline": "用複式簿記整理個人或小型公司的帳目",
+    "summary": "GnuCash 是桌面會計軟體，以複式簿記記錄交易的借貸雙方。若需要線上查詢股價與匯率，還要安裝 Perl 等套件。",
+    "license": "GPL-2.0",
+    "icon": "https://raw.githubusercontent.com/gnucash/gnucash/HEAD/data/pixmaps/hicolor/128x128/apps/gnucash-icon.png"
+  },
+  {
+    "repo": "moneymanagerex/moneymanagerex",
+    "name": "Money Manager Ex",
+    "category": "business",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "quicken",
+      "ynab"
+    ],
+    "tagline": "整理個人收支、編列預算並預估現金流",
+    "summary": "Money Manager Ex 是能記錄收支並對照預算和實際花費的桌面記帳工具。也可以用現金流預測檢視接下來的收支安排。",
+    "icon": "https://raw.githubusercontent.com/moneymanagerex/moneymanagerex/HEAD/resources/mmexlogo.png"
+  },
+  {
+    "repo": "frappe/erpnext",
+    "name": "ERPNext",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓採購、庫存和會計共用同一套企業資料",
+    "summary": "ERPNext 是可自行部署的企業資源規劃系統。公司能在同一個平台處理會計、採購和庫存，減少部門間重複登錄資料。",
+    "icon": "https://raw.githubusercontent.com/frappe/erpnext/HEAD/erpnext/public/images/erpnext-logo.svg"
+  },
+  {
+    "repo": "Dolibarr/dolibarr",
+    "name": "Dolibarr",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "把客戶聯絡資料、報價、訂單和庫存串在一起",
+    "summary": "Dolibarr 是整合客戶關係與企業資源管理的網頁系統。可以從建立聯絡資料開始，接續處理報價、訂單和庫存，也能管理行程。",
+    "icon": "https://raw.githubusercontent.com/dolibarr/dolibarr/HEAD/htdocs/theme/dolibarr.png"
+  },
+  {
+    "repo": "apache/superset",
+    "name": "Apache Superset",
+    "category": "business",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "tableau",
+      "power-bi"
+    ],
+    "tagline": "把資料庫查詢結果做成團隊共用的互動圖表",
+    "summary": "Apache Superset 是能探索資料並將多張圖表組成互動儀表板的網頁版商業分析工具。部署服務後還需連接要分析的資料來源。",
+    "icon": "https://raw.githubusercontent.com/apache/superset/HEAD/superset-frontend/src/assets/images/favicon.png"
+  }
+]

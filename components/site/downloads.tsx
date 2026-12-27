@@ -49,7 +49,15 @@ const never = () => () => {};
 const describe = (a: Asset) =>
   [archLabel(a.arch, a.platform), `.${a.format}`, formatSize(a.size)].filter(Boolean).join("，");
 
-export function Downloads({ assets, supported, helpUrl }: { assets: Asset[]; supported: PlatformId[]; helpUrl: string }) {
+export function Downloads({
+  assets,
+  supported,
+  helpUrl,
+}: {
+  assets: Asset[];
+  supported: PlatformId[];
+  helpUrl: string;
+}) {
   const own = useSyncExternalStore(never, detect, () => null);
   const [picked, setPicked] = useState<Platform | null>(null);
 
