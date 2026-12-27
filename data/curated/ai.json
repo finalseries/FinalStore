@@ -431,5 +431,153 @@
     "tagline": "在電腦用 AI 製作配音和音樂",
     "summary": "yovoice 是在本機合成語音和製作音樂的桌面工具。要試聽廣播劇腳本，可以匯入文字或字幕，逐句指定角色和說話情緒，再產生各段配音。",
     "icon": "https://raw.githubusercontent.com/leemysw/yovoice/HEAD/desktop/linux/resources/yovoice.png"
+  },
+  {
+    "repo": "eigent-ai/eigent",
+    "name": "Eigent",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓多個 AI 助理分工整理報告",
+    "summary": "Eigent 是能把研究工作分派給多個 AI 助理的桌面軟體。撰寫報告時，可以讓一個助理查資料、另一個分析數據，最後再彙整結果。自行部署時也能接上電腦裡的模型。",
+    "icon": "https://raw.githubusercontent.com/eigent-ai/eigent/HEAD/build/icon.png"
+  },
+  {
+    "repo": "MODSetter/SurfSense",
+    "name": "SurfSense",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "notebooklm"
+    ],
+    "tagline": "用自選的 AI 模型查閱本機文件",
+    "summary": "SurfSense 是用來查找、整理和編修私人文件的 AI 工具。文件索引留在自己的硬碟上，可以選用本機模型離線工作，也能把問題交給遠端模型處理。",
+    "icon": "https://raw.githubusercontent.com/MODSetter/SurfSense/HEAD/surfsense_local/electron/build/icons/packaged/icon.png"
+  },
+  {
+    "repo": "altic-dev/FluidVoice",
+    "name": "FluidVoice",
+    "category": "ai",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "otter-ai"
+    ],
+    "tagline": "在 Mac 離線聽寫並標記會議發言者",
+    "summary": "FluidVoice 是在 Mac 上把口述內容和會議錄音轉成文字的工具。平常可以對著麥克風輸入文字，開會時則能分辨不同發言者，無須另外邀請錄音機器人加入。",
+    "icon": "https://raw.githubusercontent.com/altic-dev/FluidVoice/HEAD/Sources/Fluid/Assets.xcassets/BrandIcon.imageset/brand-icon%402x.png"
+  },
+  {
+    "repo": "amicalhq/amical",
+    "name": "Amical",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "按住快捷鍵說話，在游標處輸入文字",
+    "summary": "Amical 是在 Windows 和 Mac 上用語音打字的工具。下載模型後就能離線聽寫，若聽寫內容有誤，可以從歷史紀錄重播錄音或重新辨識。",
+    "icon": "https://raw.githubusercontent.com/amicalhq/amical/HEAD/apps/desktop/assets/icon-256x256.png"
+  },
+  {
+    "repo": "soupslurpr/Transcribro",
+    "name": "Transcribro",
+    "category": "ai",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "把 Android 鍵盤換成離線英文聽寫",
+    "summary": "Transcribro 是在 Android 裝置上辨識英文的語音鍵盤。除了切換鍵盤直接說話，也能將它設為系統的語音辨識服務，供支援這項設定的應用程式使用。",
+    "icon": "https://raw.githubusercontent.com/soupslurpr/Transcribro/HEAD/app/src/main/ic_launcher-accrescent.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/soupslurpr/Transcribro/HEAD/Screenshot_20250214-223133.png"
+    ]
+  },
+  {
+    "repo": "VocaHQ/vocalinux",
+    "name": "Vocalinux",
+    "category": "ai",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Linux 桌面以語音輸入文字",
+    "summary": "Vocalinux 是能將口述內容送進使用中視窗的 Linux 聽寫工具。它支援 X11 和 Wayland 桌面，下載模型後可依照電腦效能選用不同的離線辨識引擎。",
+    "icon": "https://raw.githubusercontent.com/VocaHQ/vocalinux/HEAD/snap/gui/vocalinux.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/VocaHQ/vocalinux/HEAD/web/public/screenshots/settings-speech-engine.png"
+    ]
+  },
+  {
+    "repo": "HaujetZhao/CapsWriter-Offline",
+    "name": "CapsWriter-Offline",
+    "category": "ai",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "按住大寫鎖定鍵說話，放開就輸入",
+    "summary": "CapsWriter-Offline 是在 Windows 上離線辨識語音的輸入工具。另行下載辨識模型後，按住 Caps Lock 說話，放開就會輸入文字。把影片拖到程式上也能產生字幕檔。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/HaujetZhao/CapsWriter-Offline/HEAD/assets/demo.png"
+    ]
+  },
+  {
+    "repo": "mainframecomputer/fullmoon-ios",
+    "name": "fullmoon",
+    "category": "ai",
+    "platforms": [
+      "macos",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 iPhone 上離線與語言模型對話",
+    "summary": "fullmoon 是直接在 Apple 裝置上執行語言模型的聊天軟體。下載模型後，即使手機沒有網路也能提問，聊天紀錄也留在裝置裡。",
+    "icon": null
+  },
+  {
+    "repo": "lfnovo/open-notebook",
+    "name": "Open Notebook",
+    "category": "ai",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "notebooklm"
+    ],
+    "tagline": "架設能引述資料來源的 AI 筆記本",
+    "summary": "Open Notebook 是需要自行架設的 AI 研究筆記本。提問後可以循著回答裡的引文回頭核對資料，也能把研究內容製成多人對談的 Podcast。可透過 Ollama 在自己的電腦上處理提問，或選用雲端模型。",
+    "icon": "https://raw.githubusercontent.com/lfnovo/open-notebook/HEAD/frontend/public/logo.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lfnovo/open-notebook/HEAD/docs/assets/asset_list.png"
+    ]
+  },
+  {
+    "repo": "Anionex/banana-slides",
+    "name": "Banana Slides",
+    "category": "ai",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "從大綱生成簡報並用文字修改投影片",
+    "summary": "Banana Slides 是用 AI 產生簡報的工具。從題目或大綱開始，先產生各頁內容，再用文字描述想改的地方，最後匯出成 PPTX 或 PDF。自行部署時須設定文字和圖片生成服務。",
+    "icon": "https://raw.githubusercontent.com/Anionex/banana-slides/HEAD/desktop/resources/icon.png"
   }
 ]

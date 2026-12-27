@@ -1278,5 +1278,71 @@
     "aliases": [
       "Duet"
     ]
+  },
+  {
+    "slug": "overleaf",
+    "name": "Overleaf",
+    "kind": "LaTeX 協作寫作",
+    "aliases": []
+  },
+  {
+    "slug": "gigapixel",
+    "name": "Topaz Gigapixel",
+    "kind": "AI 圖片放大",
+    "aliases": [
+      "Gigapixel AI"
+    ]
+  },
+  {
+    "slug": "powerpoint",
+    "name": "Microsoft PowerPoint",
+    "kind": "簡報製作",
+    "aliases": [
+      "PowerPoint"
+    ]
+  },
+  {
+    "slug": "splitwise",
+    "name": "Splitwise",
+    "kind": "團體分帳",
+    "aliases": []
+  },
+  {
+    "slug": "paragon-ntfs",
+    "name": "Microsoft NTFS for Mac by Paragon Software",
+    "kind": "Mac 硬碟讀寫",
+    "aliases": [
+      "Paragon NTFS"
+    ]
+  },
+  {
+    "slug": "parallels-desktop",
+    "name": "Parallels Desktop",
+    "kind": "Mac 虛擬機器",
+    "aliases": [
+      "Parallels"
+    ]
+  },
+  {
+    "slug": "notebooklm",
+    "name": "NotebookLM",
+    "kind": "AI 研究筆記",
+    "aliases": [
+      "Google NotebookLM"
+    ]
+  },
+  {
+    "slug": "little-snitch",
+    "name": "Little Snitch",
+    "kind": "Mac 應用程式防火牆",
+    "aliases": []
+  },
+  {
+    "slug": "crossover",
+    "name": "CrossOver",
+    "kind": "Windows 軟體相容工具",
+    "aliases": [
+      "CodeWeavers CrossOver"
+    ]
   }
 ]

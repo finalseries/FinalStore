@@ -316,5 +316,96 @@
     "screenshots": [
       "https://user-images.githubusercontent.com/858858/100485897-18c21400-3102-11eb-9c72-ea0b1b46ef2e.png"
     ]
+  },
+  {
+    "repo": "PhilippC/keepass2android",
+    "name": "Keepass2Android",
+    "category": "security",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "1password",
+      "lastpass"
+    ],
+    "tagline": "在手機開啟 KeePass 密碼庫",
+    "summary": "Keepass2Android 是能讀寫 KeePass 密碼庫的 Android 密碼管理器。電腦上用 KeePassXC 儲存的帳號可以沿用，透過雲端硬碟同步同一份檔案，也有不連網的版本可選。",
+    "icon": "https://raw.githubusercontent.com/PhilippC/keepass2android/HEAD/src/keepass2android-app/Resources/mipmap-xxxhdpi/ic_launcher_online.png"
+  },
+  {
+    "repo": "objective-see/LuLu",
+    "name": "LuLu",
+    "category": "security",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "little-snitch"
+    ],
+    "tagline": "決定哪些 Mac 程式可以對外連線",
+    "summary": "LuLu 是管理 Mac 程式對外連線的防火牆。遇到尚未設定規則的連線時，會列出發起連線的程式和目的地，讓你決定放行或封鎖。",
+    "icon": "https://raw.githubusercontent.com/objective-see/LuLu/HEAD/LuLu/App/Assets.xcassets/AppIcon.appiconset/icon_256x256.png"
+  },
+  {
+    "repo": "freedomofpress/dangerzone",
+    "name": "Dangerzone",
+    "category": "security",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把陌生附件逐頁重製成 PDF",
+    "summary": "Dangerzone 是將來路不明的文件轉成 PDF 副本的工具。它在隔離環境裡把每一頁拆成像素，再用這些像素重建文件，讓你閱讀內容時不必直接開啟原始附件。",
+    "icon": "https://raw.githubusercontent.com/freedomofpress/dangerzone/HEAD/assets/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/freedomofpress/dangerzone/HEAD/assets/screenshot1.png",
+      "https://raw.githubusercontent.com/freedomofpress/dangerzone/HEAD/assets/screenshot2.png"
+    ]
+  },
+  {
+    "repo": "evilsocket/opensnitch",
+    "name": "OpenSnitch",
+    "category": "security",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "逐一管理 Linux 程式的網路連線",
+    "summary": "OpenSnitch 是能按程式管理對外連線的 Linux 防火牆。看到陌生的連線要求時，可以當場決定如何處理，也能在圖形介面設定哪些服務可接受外部連線。",
+    "icon": "https://raw.githubusercontent.com/evilsocket/opensnitch/HEAD/ui/opensnitch/res/icon.png",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/2742953/85205382-6ba9cb00-b31b-11ea-8e9a-bd4b8b05a236.png"
+    ]
+  },
+  {
+    "repo": "seemoo-lab/AirGuard",
+    "name": "AirGuard",
+    "category": "security",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "留意一路跟著你的藍牙追蹤器",
+    "summary": "AirGuard 是用 Android 手機偵測附近藍牙追蹤器的工具。若在不同地點反覆遇見同一個追蹤器，程式會發出提醒。遇到支援的 AirTag，還能讓它發聲以便尋找。",
+    "homepage": "https://f-droid.org/packages/de.seemoo.at_tracking_detection/",
+    "icon": "https://raw.githubusercontent.com/seemoo-lab/AirGuard/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+  },
+  {
+    "repo": "maxgoedjen/secretive",
+    "name": "Secretive",
+    "category": "security",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "用指紋核准 SSH 金鑰的使用",
+    "summary": "Secretive 是把 SSH 金鑰存放在 Mac 安全隔離區的管理工具。可以為個別金鑰設定使用條件，讓連上伺服器前多一道 Touch ID 或 Apple Watch 確認。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/maxgoedjen/secretive/HEAD/.github/readme/app-dark.png",
+      "https://raw.githubusercontent.com/maxgoedjen/secretive/HEAD/.github/readme/touchid.png"
+    ]
   }
 ]

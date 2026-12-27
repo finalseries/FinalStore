@@ -710,5 +710,59 @@
       "https://raw.githubusercontent.com/Mereithhh/vanblog/HEAD/docs/public/assets/v2/agent-split-editor-light.webp",
       "https://raw.githubusercontent.com/Mereithhh/vanblog/HEAD/docs/public/assets/v2/article-reader-light.webp"
     ]
+  },
+  {
+    "repo": "deta/surf",
+    "name": "Deta Surf",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用 AI 整理本機檔案和網頁資料",
+    "summary": "Deta Surf 是把網頁瀏覽和資料蒐集放在一起的 AI 筆記軟體。研究一個題目時，可以把檔案、文章和影片連結收進同一個資料庫，再用 @ 指定要交給 AI 參考的內容。",
+    "icon": "https://raw.githubusercontent.com/deta/surf/HEAD/app/resources/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/deta/surf/HEAD/docs/assets/split-note.webp",
+      "https://raw.githubusercontent.com/deta/surf/HEAD/docs/assets/another-split.webp"
+    ]
+  },
+  {
+    "repo": "purocean/yn",
+    "name": "Yank Note",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "typora"
+    ],
+    "tagline": "用 Markdown 寫能執行程式碼的筆記",
+    "summary": "Yank Note 是適合撰寫技術文件的 Markdown 編輯器。可以直接在筆記裡執行程式碼區塊，插入流程圖或表格，也能翻查舊版本找回先前的寫法。",
+    "icon": "https://raw.githubusercontent.com/purocean/yn/HEAD/build/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/purocean/yn/HEAD/help/1.png",
+      "https://raw.githubusercontent.com/purocean/yn/HEAD/help/6.png",
+      "https://raw.githubusercontent.com/purocean/yn/HEAD/help/3.png"
+    ]
+  },
+  {
+    "repo": "KDE/ghostwriter",
+    "name": "ghostwriter",
+    "category": "notes",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "alternativeTo": [
+      "typora"
+    ],
+    "tagline": "專心撰寫 Markdown 並預覽網頁排版",
+    "summary": "ghostwriter 是為長文寫作設計的 Markdown 編輯器。可以用閱讀模式查看轉成網頁後的樣子，電腦若已安裝 Pandoc，也能改用它處理文件。",
+    "icon": "https://raw.githubusercontent.com/KDE/ghostwriter/HEAD/resources/icons/256-apps-ghostwriter.png"
   }
 ]

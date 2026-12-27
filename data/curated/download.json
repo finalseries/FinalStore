@@ -87,5 +87,108 @@
     "tagline": "把 iCloud 照片批次下載到本機",
     "summary": "iCloud Photos Downloader 是從命令列下載 iCloud 相片圖庫的工具。可以在筆電或 NAS 上執行，將雲端照片整批存到自己的硬碟。",
     "icon": null
+  },
+  {
+    "repo": "komi-store/komi-store",
+    "name": "Komi Store",
+    "category": "download",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "搜尋並安裝開源軟體的發行版",
+    "summary": "Komi Store 是一款從 GitHub、Codeberg 等網站找軟體的應用程式商店。它會從開發者上傳的檔案裡挑出適合你裝置的安裝檔，省去辨認處理器架構和檔案格式的工夫。",
+    "icon": "https://raw.githubusercontent.com/komi-store/komi-store/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+  },
+  {
+    "repo": "amir1376/ab-download-manager",
+    "name": "AB Download Manager",
+    "category": "download",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [
+      "internet-download-manager"
+    ],
+    "tagline": "分批排程下載網頁上的檔案",
+    "summary": "AB Download Manager 是能安排檔案下載順序和時段的工具。把大型檔案排進同一個佇列，就能留到離峰時段再下載。電腦上還能裝瀏覽器擴充套件，直接接手網頁上的下載。",
+    "icon": "https://raw.githubusercontent.com/amir1376/ab-download-manager/HEAD/desktop/app/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/amir1376/ab-download-manager/HEAD/assets/screenshots/app-home_dark.png",
+      "https://raw.githubusercontent.com/amir1376/ab-download-manager/HEAD/assets/screenshots/app-download_dark.png"
+    ]
+  },
+  {
+    "repo": "zerx-lab/FluxDown",
+    "name": "FluxDown",
+    "category": "download",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "internet-download-manager",
+      "utorrent"
+    ],
+    "tagline": "管理一般檔案和 BT 下載任務",
+    "summary": "FluxDown 是能同時處理網頁連結、FTP 檔案和 BT 種子的下載工具。下載大檔時會依各段的進度重新分配工作。也能讓家裡的 NAS 負責下載，從瀏覽器管理任務。",
+    "icon": "https://raw.githubusercontent.com/zerx-lab/FluxDown/HEAD/assets/logo/macos/app_icon_512.png"
+  },
+  {
+    "repo": "milanvarady/Applite",
+    "name": "Applite",
+    "category": "download",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "用圖形介面安裝和更新 Mac 軟體",
+    "summary": "Applite 是替 Homebrew Cask 加上圖形介面的 Mac 軟體管理器。搜尋、安裝和移除應用程式都能用滑鼠完成，電腦上還沒裝 Homebrew 也能從這裡開始。",
+    "icon": "https://raw.githubusercontent.com/milanvarady/Applite/HEAD/Applite/AppIcon.icon/Assets/apple-touch-icon-solid-180.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/milanvarady/Applite/HEAD/docs/screenshots/discover-light.png"
+    ]
+  },
+  {
+    "repo": "ninxsoft/Mist",
+    "name": "Mist",
+    "category": "download",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "下載 macOS 安裝程式和韌體",
+    "summary": "Mist 是在 Mac 上尋找和下載系統安裝檔的工具。準備重灌前可以依系統版本挑選完整安裝程式，替 Apple 晶片機型復原系統時也能查找對應的韌體檔。",
+    "icon": "https://raw.githubusercontent.com/ninxsoft/Mist/HEAD/Mist/Assets.xcassets/App%20Icon%20-%20macOS%20Tahoe.appiconset/icon_256x256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ninxsoft/Mist/HEAD/README%20Resources/Example.png"
+    ]
+  },
+  {
+    "repo": "Botspot/pi-apps",
+    "name": "Pi-Apps",
+    "category": "download",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "替 Raspberry Pi 安裝桌面軟體",
+    "summary": "Pi-Apps 是為 Raspberry Pi 電腦整理的圖形化軟體商店。從分類清單找到想用的程式後，按下安裝就會自動執行所需步驟，也能回到清單移除軟體。",
+    "icon": "https://raw.githubusercontent.com/Botspot/pi-apps/HEAD/icons/logo-128.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Botspot/pi-apps/HEAD/icons/screenshots/main%20window.png",
+      "https://raw.githubusercontent.com/Botspot/pi-apps/HEAD/icons/screenshots/app%20list.png",
+      "https://raw.githubusercontent.com/Botspot/pi-apps/HEAD/icons/screenshots/details%20window.png"
+    ]
   }
 ]

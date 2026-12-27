@@ -1034,5 +1034,568 @@
     "tagline": "在 Android 尋找和更新開源應用程式",
     "summary": "F-Droid 是讓 Android 使用者瀏覽自由及開源軟體的應用程式商店。可以直接從軟體庫下載和安裝程式，之後再回到同一個地方查看有哪些更新。",
     "icon": "https://raw.githubusercontent.com/f-droid/fdroidclient/HEAD/src/full/fastlane/metadata/android/en-US/images/icon.png"
+  },
+  {
+    "repo": "librepods-org/librepods",
+    "name": "LibrePods",
+    "category": "system",
+    "platforms": [
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "切換 AirPods 降噪模式和查看電量",
+    "summary": "LibrePods 是讓 Android 手機和 Linux 電腦管理 AirPods 的工具。連線後能查看電量、切換降噪模式，也能偵測耳機是否戴在耳朵上。",
+    "icon": "https://raw.githubusercontent.com/librepods-org/librepods/HEAD/linux/assets/librepods.svg"
+  },
+  {
+    "repo": "pavlobu/deskreen",
+    "name": "Deskreen CE",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把電腦畫面傳到平板或另一台電腦",
+    "summary": "Deskreen CE 是透過網路分享電腦螢幕的桌面程式。想把手邊的舊平板當作第二個螢幕看資料，只要在平板上開啟瀏覽器接收畫面即可。",
+    "icon": "https://raw.githubusercontent.com/pavlobu/deskreen/HEAD/build/icon.png"
+  },
+  {
+    "repo": "InputShare/InputShare",
+    "name": "InputShare",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "用電腦鍵盤和滑鼠操作 Android 手機",
+    "summary": "InputShare 是讓 Windows 電腦和 Android 裝置共用鍵盤滑鼠的工具。手機開啟開發人員選項並設定偵錯連線後，可用快捷鍵或把滑鼠移到螢幕邊緣切換操作對象。",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/InputShare/InputShare/HEAD/screenshots/Settings_en.png"
+    ]
+  },
+  {
+    "repo": "ghost-him/ZeroLaunch-rs",
+    "name": "ZeroLaunch-rs",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "用鍵盤搜尋並啟動 Windows 程式",
+    "summary": "ZeroLaunch-rs 是能容忍拼字錯誤的 Windows 啟動器。叫出搜尋框打程式名稱時，就算漏字或把兩個字母打反，也會列出名稱相近的項目。",
+    "icon": "https://raw.githubusercontent.com/ghost-him/ZeroLaunch-rs/HEAD/src-tauri/icons/icon.png"
+  },
+  {
+    "repo": "fanchenio/DawnLauncher",
+    "name": "Dawn Launcher",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "分類整理 Windows 的程式和資料夾捷徑",
+    "summary": "Dawn Launcher 是集中管理桌面捷徑的 Windows 啟動器。可以把常用程式和網站分組，或直接連結某個資料夾，讓面板隨著裡面的檔案增減而更新。",
+    "icon": "https://raw.githubusercontent.com/fanchenio/DawnLauncher/HEAD/public/logo.ico",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fanchenio/DawnLauncher/HEAD/images/soft1.png",
+      "https://raw.githubusercontent.com/fanchenio/DawnLauncher/HEAD/images/soft4.png"
+    ]
+  },
+  {
+    "repo": "Stengo/DeskPad",
+    "name": "DeskPad",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Mac 建立專供螢幕分享的虛擬顯示器",
+    "summary": "DeskPad 是讓 Mac 使用者把一個視窗當成另一台顯示器的工具。視訊會議時只分享這個虛擬螢幕，就能在裡頭切換多個程式，讓觀眾在較小的螢幕上也能看清內容。",
+    "icon": "https://raw.githubusercontent.com/Stengo/DeskPad/HEAD/DeskPad/Assets.xcassets/AppIcon.appiconset/Icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Stengo/DeskPad/HEAD/screenshot.jpg"
+    ]
+  },
+  {
+    "repo": "utmapp/UTM",
+    "name": "UTM",
+    "category": "system",
+    "platforms": [
+      "macos",
+      "ios"
+    ],
+    "alternativeTo": [
+      "parallels-desktop"
+    ],
+    "tagline": "在 Mac 和 iPad 上開虛擬機器",
+    "summary": "UTM 是在 Mac、iPhone 和 iPad 上執行其他作業系統的虛擬機器軟體。除了安裝 Windows 或 Linux，還能模擬不同架構的處理器，讓舊系統有合適的執行環境。",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/utmapp/UTM/HEAD/screen.png"
+    ]
+  },
+  {
+    "repo": "balena-io/etcher",
+    "name": "balenaEtcher",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把系統映像檔寫進記憶卡或隨身碟",
+    "summary": "balenaEtcher 是製作開機隨身碟和系統記憶卡的工具。選好映像檔和目標裝置後，程式會在寫入完成時核對資料。原有內容會被覆寫，動手前要先確認選對磁碟。",
+    "icon": "https://raw.githubusercontent.com/balena-io/etcher/HEAD/assets/icon.png"
+  },
+  {
+    "repo": "ayangweb/BongoCat",
+    "name": "BongoCat",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓桌面上的貓咪跟著你敲鍵盤",
+    "summary": "BongoCat 是會跟著鍵盤、滑鼠和遊戲控制器動作的桌面寵物。移動游標時，貓咪的眼睛和爪子會跟著移動，還能換成自己準備的 Live2D 模型。",
+    "homepage": "https://github.com/ayangweb/BongoCat/releases",
+    "icon": "https://raw.githubusercontent.com/ayangweb/BongoCat/HEAD/resources/icons/logo-windows.ico"
+  },
+  {
+    "repo": "winboat-org/winboat",
+    "name": "WinBoat",
+    "category": "system",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Linux 執行 Windows 程式",
+    "summary": "WinBoat 是在 Linux 桌面執行 Windows 程式的工具。它把 Windows 裝進虛擬機器，再將個別程式的視窗送到桌面上。電腦要支援 KVM，還得先裝好 Docker 或 Podman。",
+    "icon": "https://raw.githubusercontent.com/winboat-org/winboat/HEAD/src/renderer/public/img/winboat_logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/winboat-org/winboat/HEAD/gh_assets/features/feat_dash.png",
+      "https://raw.githubusercontent.com/winboat-org/winboat/HEAD/gh_assets/features/feat_apps.png",
+      "https://raw.githubusercontent.com/winboat-org/winboat/HEAD/gh_assets/features/feat_native.png"
+    ]
+  },
+  {
+    "repo": "Tianyu199509/DeskBox",
+    "name": "DeskBox",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "fences"
+    ],
+    "tagline": "把資料夾分區放上 Windows 桌面",
+    "summary": "DeskBox 是用小工具整理 Windows 桌面的軟體。可以把現有資料夾直接顯示在桌面區塊裡，檔案仍放在原處，旁邊則能擺上待辦事項、便條和剪貼簿紀錄。",
+    "icon": "https://raw.githubusercontent.com/Tianyu199509/DeskBox/HEAD/docs/images/brand/logo-200.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Tianyu199509/DeskBox/HEAD/docs/images/screenshots/en-us/studio-gallery.png",
+      "https://raw.githubusercontent.com/Tianyu199509/DeskBox/HEAD/docs/images/screenshots/en-us/settings-general.png",
+      "https://raw.githubusercontent.com/Tianyu199509/DeskBox/HEAD/docs/images/screenshots/en-us/settings-files-organization.png"
+    ]
+  },
+  {
+    "repo": "AutoDarkMode/Windows-Auto-Night-Mode",
+    "name": "Auto Dark Mode",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "配合日出日落切換 Windows 深淺色",
+    "summary": "Auto Dark Mode 是替 Windows 排定深色和淺色主題切換時間的工具。可以依當地日出、日落時間連同桌布一起更換，玩遊戲時則能暫緩切換。若想固定配色，可停用排程後從系統設定改回。",
+    "homepage": "https://autodarkmode.app/",
+    "icon": "https://raw.githubusercontent.com/AutoDarkMode/Windows-Auto-Night-Mode/HEAD/AutoDarkModeApp/Assets/AutoDarkModeIcon.ico"
+  },
+  {
+    "repo": "TheBoredTeam/boring.notch",
+    "name": "Boring Notch",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Mac 螢幕瀏海暫放檔案和控制音樂",
+    "summary": "Boring Notch 是把 MacBook 螢幕瀏海變成操作面板的工具。除了切歌和查看行事曆，還能把檔案拖到螢幕頂端暫放，再用 AirDrop 傳給附近的人。",
+    "icon": "https://raw.githubusercontent.com/TheBoredTeam/boring.notch/HEAD/boringNotch/Assets.xcassets/logo2.imageset/BoringNotch%20icon.png"
+  },
+  {
+    "repo": "ventoy/Ventoy",
+    "name": "Ventoy",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用一支隨身碟啟動多個作業系統",
+    "summary": "Ventoy 是能放進多份系統映像檔的開機隨身碟製作工具。首次安裝通常會清除隨身碟裡的資料，請先備份。之後只要複製新的 ISO 檔進去，開機時就能從選單挑選要用的系統。",
+    "icon": "https://raw.githubusercontent.com/ventoy/Ventoy/HEAD/ICON/logo_512.png"
+  },
+  {
+    "repo": "glzr-io/glazewm",
+    "name": "GlazeWM",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "用快捷鍵平鋪視窗和切換工作區",
+    "summary": "GlazeWM 是會自動將 Windows 視窗並排的視窗管理器。你可以將瀏覽器和編輯器放在同一個工作區，再用自訂快捷鍵把通訊軟體移到另一區。",
+    "icon": "https://raw.githubusercontent.com/glzr-io/glazewm/HEAD/resources/assets/icon.png"
+  },
+  {
+    "repo": "t1m0thyj/WinDynamicDesktop",
+    "name": "WinDynamicDesktop",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓桌布景色隨一天的時間變化",
+    "summary": "WinDynamicDesktop 是讓 Windows 桌布跟著時段變化的工具。選一組同一地點從清晨拍到夜晚的照片，排好輪替時間，就能在桌面上看見天色逐漸轉暗。",
+    "icon": "https://raw.githubusercontent.com/t1m0thyj/WinDynamicDesktop/HEAD/images/choco_icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/t1m0thyj/WinDynamicDesktop/HEAD/images/select_theme.png",
+      "https://raw.githubusercontent.com/t1m0thyj/WinDynamicDesktop/HEAD/images/configure_schedule.png"
+    ]
+  },
+  {
+    "repo": "Toxblh/MTMR",
+    "name": "MTMR",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "自訂 MacBook Pro 觸控列按鈕",
+    "summary": "MTMR 是替配有 Touch Bar 的 MacBook Pro 設計的觸控列編排工具。可以把常用快捷鍵、時間和音量控制排在一起，也能讓按鈕執行自己寫的指令稿。",
+    "icon": "https://raw.githubusercontent.com/Toxblh/MTMR/HEAD/website/assets/logo-256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Toxblh/MTMR/HEAD/Resources/aaaaa-acc6-17fee7572ed0.png"
+    ]
+  },
+  {
+    "repo": "tldev/dorso",
+    "name": "Dorso",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "坐姿改變時讓 Mac 畫面逐漸模糊",
+    "summary": "Dorso 是用螢幕模糊效果提醒坐姿的 Mac 工具。它會透過相機或相容的 AirPods 動作感測器判斷姿勢，坐直後畫面就會恢復清晰。",
+    "icon": "https://raw.githubusercontent.com/tldev/dorso/HEAD/Dorso.iconset/icon_512x512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/tldev/dorso/HEAD/assets/dorso_onboarding.png",
+      "https://raw.githubusercontent.com/tldev/dorso/HEAD/assets/dorso_settings.png"
+    ]
+  },
+  {
+    "repo": "actuallymentor/battery",
+    "name": "Battery",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "替長時間插電的 MacBook 限制充電",
+    "summary": "Battery 是讓 Apple 晶片 MacBook 將電量維持在八成左右的工具。關閉選單列程式或重新開機後，充電限制仍會生效。想改用其他百分比，需要透過命令列設定。",
+    "icon": "https://raw.githubusercontent.com/actuallymentor/battery/HEAD/app/build/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/actuallymentor/battery/HEAD/screenshots/tray.png"
+    ]
+  },
+  {
+    "repo": "mactools-app/MacTools",
+    "name": "MacTools",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "把常用的 Mac 工具排成選單列面板",
+    "summary": "MacTools 是讓你自行組合選單列面板的 Mac 工具箱。從外掛清單選好需要的功能後，就能把螢幕截圖、文字辨識和剪貼簿紀錄放在一起，拖曳調整位置。",
+    "icon": "https://raw.githubusercontent.com/mactools-app/MacTools/HEAD/docs/assets/logo-mactools-rounded.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mactools-app/MacTools/HEAD/docs/assets/screenshots/readme/dashboard-en-dark.png",
+      "https://raw.githubusercontent.com/mactools-app/MacTools/HEAD/docs/assets/screenshots/readme/controls-en-dark.png",
+      "https://raw.githubusercontent.com/mactools-app/MacTools/HEAD/docs/assets/screenshots/readme/components-en-dark.png"
+    ]
+  },
+  {
+    "repo": "lwouis/alt-tab-macos",
+    "name": "AltTab",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Mac 上直接切換到指定視窗",
+    "summary": "AltTab 是逐一預覽與切換視窗的 Mac 工具。同一個程式開了好幾份文件時，每個視窗都能分開預覽，按住快捷鍵便能直接選中要看的那一份。",
+    "icon": "https://raw.githubusercontent.com/lwouis/alt-tab-macos/HEAD/resources/icons/app/app.png"
+  },
+  {
+    "repo": "lihaoyun6/AirBattery",
+    "name": "AirBattery",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Mac 上查看附近裝置的剩餘電量",
+    "summary": "AirBattery 是把多部裝置的電量集中顯示在 Mac 上的工具。想在小工具或選單列看見 iPhone 電量，先用傳輸線配對一次，之後讓兩台裝置連上同一個區域網路即可。",
+    "icon": "https://raw.githubusercontent.com/lihaoyun6/AirBattery/HEAD/AirBattery/Assets.xcassets/AppIcon.appiconset/icon_128x128%402x.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lihaoyun6/AirBattery/HEAD/img/preview_dark.png"
+    ]
+  },
+  {
+    "repo": "XueshiQiao/AnyDrag",
+    "name": "AnyDrag",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "從 Mac 視窗的任意位置拖動視窗",
+    "summary": "AnyDrag 是讓 Mac 使用者按住輔助鍵就能移動視窗的工具。視窗標題列跑到螢幕外時，從內容區也能拖回來，使用觸控板還可以改用三指拖移。",
+    "icon": "https://raw.githubusercontent.com/XueshiQiao/AnyDrag/HEAD/docs/assets/icon.png"
+  },
+  {
+    "repo": "nikitabobko/AeroSpace",
+    "name": "AeroSpace",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "用鍵盤在多個 Mac 工作區排列視窗",
+    "summary": "AeroSpace 是採用平鋪方式排列 Mac 視窗的管理器。它有獨立於 macOS 桌面的虛擬工作區，切換時不必等動畫播完。按鍵和配置都能寫在純文字設定檔裡。",
+    "icon": "https://raw.githubusercontent.com/nikitabobko/AeroSpace/HEAD/resources/Assets.xcassets/AppIcon.appiconset/icon.png"
+  },
+  {
+    "repo": "TomBadash/Mouser",
+    "name": "Mouser",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "重新指定羅技滑鼠按鍵和手勢",
+    "summary": "Mouser 是替相容的羅技滑鼠自訂按鍵功能的桌面工具。以 MX Master 的手勢鍵為例，單按可以執行一個動作，按住往四個方向移動又能各自指定不同功能。",
+    "icon": "https://raw.githubusercontent.com/TomBadash/Mouser/HEAD/images/logo_icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/TomBadash/Mouser/HEAD/images/Screenshot_mouse.png",
+      "https://raw.githubusercontent.com/TomBadash/Mouser/HEAD/images/Screenshot_settings.png"
+    ]
+  },
+  {
+    "repo": "mrkai77/Loop",
+    "name": "Loop",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "用圓形選單把 Mac 視窗移到指定區域",
+    "summary": "Loop 是用圓形選單調整 Mac 視窗位置和大小的工具。按住指定按鍵叫出選單，朝想放置視窗的方向選取，就能讓它占滿半邊螢幕或移到另一台顯示器。",
+    "icon": "https://raw.githubusercontent.com/mrkai77/Loop/HEAD/Loop/Assets.xcassets/App%20Icons/AppIcon-Holo-Rendered.imageset/appicon_512.png"
+  },
+  {
+    "repo": "emoacht/Monitorian",
+    "name": "Monitorian",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "從 Windows 一起調整多台螢幕亮度",
+    "summary": "Monitorian 是集中控制多台顯示器亮度的 Windows 工具。每台螢幕可以設定不同的調整範圍，再一起調亮或調暗。外接顯示器須支援並啟用 DDC/CI。",
+    "icon": "https://raw.githubusercontent.com/emoacht/Monitorian/HEAD/Source/Monitorian/Resources/Icons/AppIcon.ico",
+    "screenshots": [
+      "https://raw.githubusercontent.com/emoacht/Monitorian/HEAD/Images/Screenshot_main.png",
+      "https://raw.githubusercontent.com/emoacht/Monitorian/HEAD/Images/Screenshot_range.png"
+    ]
+  },
+  {
+    "repo": "mausimus/ShaderGlass",
+    "name": "ShaderGlass",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "替桌面視窗套上老式螢幕的顯示效果",
+    "summary": "ShaderGlass 是能在 Windows 視窗上方疊加顯示濾鏡的工具。畫像素圖時可以預覽作品在映像管螢幕上的樣子，播放影片時也能模擬老電視或錄影帶的畫質。",
+    "icon": "https://raw.githubusercontent.com/mausimus/ShaderGlass/HEAD/images/shaderglass.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mausimus/ShaderGlass/HEAD/images/screen1.png",
+      "https://raw.githubusercontent.com/mausimus/ShaderGlass/HEAD/images/screen4.png"
+    ]
+  },
+  {
+    "repo": "swiftbar/SwiftBar",
+    "name": "SwiftBar",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "把指令稿的執行結果放進 Mac 選單列",
+    "summary": "SwiftBar 是讓 Mac 選單列顯示指令稿輸出的工具。可以安裝現有外掛，也能自己寫一小段程式，把想定期查看的資訊做成會更新的選單項目。",
+    "icon": "https://raw.githubusercontent.com/swiftbar/SwiftBar/HEAD/Resources/logo.png"
+  },
+  {
+    "repo": "RoversX/LaunchNext",
+    "name": "LaunchNext",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "沿用舊版 Mac 啟動台的排列方式",
+    "summary": "LaunchNext 是以圖示格狀排列 Mac 應用程式的啟動器。如果電腦裡還留著舊版啟動台的資料庫，就能匯入原來的資料夾和圖示位置，延續熟悉的配置。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/RoversX/LaunchNext/HEAD/public/setting1.webp",
+      "https://raw.githubusercontent.com/RoversX/LaunchNext/HEAD/public/setting2.webp"
+    ]
+  },
+  {
+    "repo": "wojciech-kulik/FlashSpace",
+    "name": "FlashSpace",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "用快捷鍵切換整組 Mac 應用程式",
+    "summary": "FlashSpace 是按工作情境將 Mac 應用程式分組的虛擬工作區管理器。先把程式和顯示器指派給工作區，之後從寫作切換到開會，只要按下對應的快捷鍵。",
+    "icon": null,
+    "screenshots": [
+      "https://github.com/user-attachments/assets/630c1095-d2df-4288-a21a-893f41e687f2",
+      "https://github.com/user-attachments/assets/93404797-990d-44d8-947b-ae21871dacb2"
+    ]
+  },
+  {
+    "repo": "Nigh/I-wanna-clean-keyboard",
+    "name": "iwck",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "清潔鍵盤或滑鼠時暫停接收輸入",
+    "summary": "iwck 是擦拭 Windows 電腦周邊時防止誤觸的小工具。鎖住鍵盤後可用滑鼠點按鈕解除，鎖住滑鼠時則按 Esc 恢復。兩種鎖定模式不能同時啟用。",
+    "icon": "https://raw.githubusercontent.com/Nigh/I-wanna-clean-keyboard/HEAD/logo/logo.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/025c8a1d-c072-4975-aab5-56ff6f8f025f"
+    ]
+  },
+  {
+    "repo": "shanselman/PeekDesktop",
+    "name": "PeekDesktop",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "點一下桌布或工作列空白處顯示桌面",
+    "summary": "PeekDesktop 是讓 Windows 使用者點擊空白處就能顯示桌面的工具。可以分別設定桌布和工作列是否接受這個操作，怕誤觸也能改成連按兩下才生效。",
+    "icon": "https://raw.githubusercontent.com/shanselman/PeekDesktop/HEAD/src/PeekDesktop/Assets/PeekDesktop.ico"
+  },
+  {
+    "repo": "hyprwm/Hyprland",
+    "name": "Hyprland",
+    "category": "system",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓 Linux 視窗依工作區自動排列",
+    "summary": "Hyprland 是在 Linux 上管理 Wayland 桌面的視窗合成器。不同工作區可以採用不同的排列方式，像是讓編輯器和終端機平鋪，另留一區擺放自由移動的視窗。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "diegobruegger-prog/cablepeek",
+    "name": "CablePeek",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "插上 USB-C 裝置時查看連線速率",
+    "summary": "CablePeek 是在 Apple 晶片 Mac 上顯示連接埠資訊的工具。插入裝置後，靠近接頭的螢幕邊緣會短暫顯示連線速率或充電功率。速率指的是連線規格，實際複製檔案可能更慢。",
+    "icon": "https://raw.githubusercontent.com/diegobruegger-prog/cablepeek/HEAD/docs/icon.png"
+  },
+  {
+    "repo": "jordanbaird/Ice",
+    "name": "Ice",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "bartender"
+    ],
+    "tagline": "收起 Mac 選單列圖示，需要時再搜尋",
+    "summary": "Ice 是整理 Mac 選單列圖示的工具。平常可以收起不常用的項目，游標移到選單列時再展開。如果一時找不到某個圖示，也能直接搜尋。",
+    "icon": "https://raw.githubusercontent.com/jordanbaird/Ice/HEAD/Resources/Icon.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/4423085c-4e4b-4f3d-ad0f-90a217c03470"
+    ]
+  },
+  {
+    "repo": "runcat-dev/RunCat365",
+    "name": "RunCat 365",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Windows 工作列養一隻跑步的貓",
+    "summary": "RunCat 365 是在 Windows 工作列播放小貓奔跑動畫的工具。除了內建角色，也能匯入自己的圖像，換成喜歡的跑者。",
+    "icon": "https://raw.githubusercontent.com/runcat-dev/RunCat365/HEAD/docs/images/app_icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/runcat-dev/RunCat365/HEAD/docs/images/overview.png",
+      "https://raw.githubusercontent.com/runcat-dev/RunCat365/HEAD/docs/images/custom_runner.png"
+    ]
+  },
+  {
+    "repo": "bottlesdevs/Bottles",
+    "name": "Bottles",
+    "category": "system",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [
+      "crossover"
+    ],
+    "tagline": "分開管理各個程式的 Wine 環境",
+    "summary": "Bottles 是在 Linux 上管理 Windows 軟體執行環境的圖形工具。可以替遊戲和工作軟體各建一個獨立環境，分別安裝相依元件，避免調整一個程式時影響另一個。",
+    "icon": "https://raw.githubusercontent.com/bottlesdevs/Bottles/HEAD/data/icons/hicolor/scalable/apps/com.usebottles.bottles.svg"
+  },
+  {
+    "repo": "unchihugo/FluentFlyout",
+    "name": "FluentFlyout",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "用浮動面板切歌和查看鎖定鍵",
+    "summary": "FluentFlyout 是在 Windows 桌面顯示媒體控制和按鍵狀態的工具。切歌時能看見封面、曲名和演出者，按下大寫鎖定鍵時也會浮出提示，顯示位置可自行調整。",
+    "icon": "https://raw.githubusercontent.com/unchihugo/FluentFlyout/HEAD/FluentFlyoutMSIX/Images/FluentFlyout.scale-400.png"
   }
 ]

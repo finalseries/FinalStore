@@ -887,5 +887,82 @@
     "tagline": "在手機瀏覽 V2EX 社群文章和回覆",
     "summary": "V2Fun 是為 V2EX 討論社群製作的第三方手機用戶端。可以直接在手機上閱讀主題和回覆，晚上使用時能切換到深色介面。",
     "icon": "https://raw.githubusercontent.com/liaoliao666/v2ex/HEAD/assets/icon.png"
+  },
+  {
+    "repo": "Valour-Software/Valour",
+    "name": "Valour",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "web"
+    ],
+    "alternativeTo": [
+      "discord"
+    ],
+    "tagline": "建立社群聊天室與語音頻道",
+    "summary": "Valour 是結合文字頻道、討論串和語音通話的社群平台。每個社群都能設置共筆百科，讓新成員查找規則。聊天視窗也能分割畫面，同時跟進多場討論。",
+    "icon": "https://raw.githubusercontent.com/Valour-Software/Valour/HEAD/Valour/Client/wwwroot/icon-512.png"
+  },
+  {
+    "repo": "permissionlesstech/bitchat",
+    "name": "bitchat",
+    "category": "communication",
+    "platforms": [
+      "macos",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "用藍牙和附近的人離線聊天",
+    "summary": "bitchat 是不必註冊帳號的近距離通訊軟體。沒有網路時，附近裝置能透過藍牙接力傳遞訊息。連上網路後也能透過 Nostr 和遠方的人交談。",
+    "icon": null
+  },
+  {
+    "repo": "Dimillian/IceCubesApp",
+    "name": "Ice Cubes",
+    "category": "communication",
+    "platforms": [
+      "macos",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "瀏覽 Mastodon 動態與發文",
+    "summary": "Ice Cubes 是讓 iPhone、iPad 和 Mac 使用者瀏覽 Mastodon 的社群軟體。可以在首頁、本站和跨站動態之間切換，在大螢幕上也能從側邊欄選擇發文帳號。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/Dimillian/IceCubesApp/HEAD/Images/timeline.png",
+      "https://raw.githubusercontent.com/Dimillian/IceCubesApp/HEAD/Images/editor.png",
+      "https://raw.githubusercontent.com/Dimillian/IceCubesApp/HEAD/Images/notifications.png"
+    ]
+  },
+  {
+    "repo": "thelounge/thelounge",
+    "name": "The Lounge",
+    "category": "communication",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用瀏覽器收發 IRC 聊天訊息",
+    "summary": "The Lounge 是架在自己伺服器上的網頁版 IRC 聊天軟體。關掉瀏覽器後，伺服器仍會保持連線。回家換台電腦登入，就能從上次讀到的地方接著看。",
+    "icon": "https://raw.githubusercontent.com/thelounge/thelounge/HEAD/client/public/img/logo-grey-bg-512x512px.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/thelounge/thelounge.github.io/HEAD/img/thelounge-screenshot.png"
+    ]
+  },
+  {
+    "repo": "99percentpeople/weblink",
+    "name": "Weblink",
+    "category": "communication",
+    "platforms": [
+      "windows",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "進入同一個網頁房間通話和傳檔",
+    "summary": "Weblink 是讓多台裝置在瀏覽器裡會合的通訊工具。進入同一個房間就能聊天、通話或交換檔案。若在 Windows 電腦安裝桌面程式並授權，還能用手機瀏覽器遠端操作。",
+    "icon": "https://raw.githubusercontent.com/99percentpeople/weblink/HEAD/apps/desktop/src-tauri/icons/icon.png"
   }
 ]

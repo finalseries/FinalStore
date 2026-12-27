@@ -1261,5 +1261,222 @@
     "tagline": "在本機模擬尚未完成的 API 回應",
     "summary": "Mockoon 是在桌面設計和啟動模擬 API 的工具。後端還沒做好時，前端開發者可以自己設定要傳回的資料和狀態碼，先測試成功或出錯時的畫面，無須另外部署伺服器。",
     "icon": "https://raw.githubusercontent.com/mockoon/mockoon/HEAD/packages/app/build-res/icon_512x512x32.png"
+  },
+  {
+    "repo": "dail8859/NotepadNext",
+    "name": "Notepad Next",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用熟悉的分頁介面編輯文字和程式碼",
+    "summary": "Notepad Next 是依照 Notepad++ 操作方式設計的跨平台文字編輯器。可以並排查看兩份檔案，對照不同段落的程式碼。部分功能尚未完成，作者建議避免直接用它處理關鍵文件。",
+    "icon": "https://raw.githubusercontent.com/dail8859/NotepadNext/HEAD/icon/NotepadNext.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/dail8859/NotepadNext/HEAD/doc/screenshot.png"
+    ]
+  },
+  {
+    "repo": "XcodesOrg/XcodesApp",
+    "name": "Xcodes.app",
+    "category": "developer",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Mac 安裝和切換 Xcode 版本",
+    "summary": "Xcodes.app 是管理 Apple 開發工具 Xcode 的 Mac 應用程式。維護舊專案時可以保留原本的開發環境，另裝新版測試，再從清單切換要使用的版本。",
+    "icon": "https://raw.githubusercontent.com/XcodesOrg/XcodesApp/HEAD/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/XcodesOrg/XcodesApp/HEAD/screenshot_light.png",
+      "https://raw.githubusercontent.com/XcodesOrg/XcodesApp/HEAD/experiment_light.png"
+    ]
+  },
+  {
+    "repo": "wavetermdev/waveterm",
+    "name": "Wave Terminal",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在終端機裡預覽和編輯遠端檔案",
+    "summary": "Wave Terminal 是把命令列、檔案預覽和編輯器放在同一個視窗的終端機。連上遠端主機後，可以一邊執行指令，一邊查看輸出的圖片、PDF 或 CSV 表格。",
+    "icon": "https://raw.githubusercontent.com/wavetermdev/waveterm/HEAD/public/logos/wave-logo-256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/wavetermdev/waveterm/HEAD/assets/wave-screenshot.webp"
+    ]
+  },
+  {
+    "repo": "productdevbook/port-killer",
+    "name": "PortKiller",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "找出占用連接埠的程式並結束執行",
+    "summary": "PortKiller 是查看電腦上 TCP 連接埠使用情況的工具。測試網站啟動失敗時，輸入連接埠號碼就能找到占用它的程式，再決定是否結束該程序。",
+    "icon": "https://raw.githubusercontent.com/productdevbook/port-killer/HEAD/platforms/macos/Resources/AppIcon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/productdevbook/port-killer/HEAD/.github/assets/windows.jpeg"
+    ]
+  },
+  {
+    "repo": "DevToys-app/DevToys",
+    "name": "DevToys",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在本機格式化資料、比對文字和轉碼",
+    "summary": "DevToys 是把多種程式開發小工具放在一起的桌面軟體。複製一段資料後，它會依剪貼簿內容建議合適的工具，例如排版 JSON、解開網址編碼或預覽 Markdown。",
+    "icon": "https://raw.githubusercontent.com/DevToys-app/DevToys/HEAD/assets/logo/Windows-Linux/Stable/Icon-Windows-Linux.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/DevToys-app/DevToys/HEAD/assets/hero-screenshot.png"
+    ]
+  },
+  {
+    "repo": "sunny-chung/giant-log-viewer",
+    "name": "Giant Log Viewer",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "拖入大型紀錄檔直接瀏覽內容",
+    "summary": "Giant Log Viewer 是用來閱讀大型純文字紀錄檔的桌面工具。把好幾 GB 的檔案拖進視窗，就能用鍵盤或滑鼠翻閱，不必先把整份檔案載入記憶體。",
+    "icon": "https://raw.githubusercontent.com/sunny-chung/giant-log-viewer/HEAD/appicon/appicon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/sunny-chung/giant-log-viewer/HEAD/doc/media/screenshot-viewer.png"
+    ]
+  },
+  {
+    "repo": "steipete/CodexBar",
+    "name": "CodexBar",
+    "category": "developer",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "查看 AI 程式設計工具的額度重設時間",
+    "summary": "CodexBar 是追蹤多個 AI 程式設計服務用量的桌面工具。在 Mac 上可以替每個服務各放一個選單列圖示，也能合併顯示，查看剩餘額度和下次重設時間。",
+    "icon": "https://raw.githubusercontent.com/steipete/CodexBar/HEAD/docs/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/steipete/CodexBar/HEAD/docs/codexbar.png"
+    ]
+  },
+  {
+    "repo": "slopus/happy",
+    "name": "Happy Engineering",
+    "category": "developer",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "用手機接續電腦上的 AI 程式設計工作",
+    "summary": "Happy Engineering 是從手機接手程式設計助理工作階段的工具。離開電腦後，仍能在手機上接續與 Claude Code 或 Codex 的對話，也可以邀請同事進入同一個工作階段。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "vashpan/xcode-dev-cleaner",
+    "name": "DevCleaner",
+    "category": "developer",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "找出 Xcode 留下的快取和編譯檔案",
+    "summary": "DevCleaner 是清理 Xcode 自動產生檔案的 Mac 工具。你可以先檢視累積的快取和除錯符號，再挑選用不到的項目刪除，並設定下次掃描的提醒。",
+    "homepage": "https://apps.apple.com/app/id1388020431",
+    "icon": "https://raw.githubusercontent.com/vashpan/xcode-dev-cleaner/HEAD/DevCleaner/Resources/Manual/Icon-128pt%402x.png"
+  },
+  {
+    "repo": "responsively-org/responsively-app",
+    "name": "Responsively App",
+    "category": "developer",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "同時預覽網站在不同螢幕上的排版",
+    "summary": "Responsively App 是測試網頁在各種螢幕尺寸下如何顯示的開發工具。在其中一個預覽畫面點選按鈕，其他尺寸的畫面會跟著操作，還能一次擷取所有預覽圖。",
+    "icon": "https://raw.githubusercontent.com/responsively-org/responsively-app/HEAD/desktop-app/src/renderer/assets/img/logo.png"
+  },
+  {
+    "repo": "epasveer/seer",
+    "name": "Seer",
+    "category": "developer",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用圖形介面追蹤 Linux 程式執行過程",
+    "summary": "Seer 是替 Linux 除錯器 GDB 加上圖形介面的工具。程式停在中斷點時，可以查看變數和呼叫堆疊，還能把陣列畫成圖，找出數值從哪裡開始異常。",
+    "icon": "https://raw.githubusercontent.com/epasveer/seer/HEAD/images/seergdb-logo.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/epasveer/seer/HEAD/images/mainview.png",
+      "https://raw.githubusercontent.com/epasveer/seer/HEAD/images/arrayvisualizer.png"
+    ]
+  },
+  {
+    "repo": "AykutSarac/jsoncrack.com",
+    "name": "JSON Crack",
+    "category": "developer",
+    "platforms": [
+      "web",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "把多層 JSON 資料展開成互動圖",
+    "summary": "JSON Crack 是將結構化資料畫成互動圖的網頁工具。遇到層層包覆的 JSON，可以沿著節點查看欄位之間的關係，也能將整理好的圖匯出成圖片。",
+    "icon": "https://raw.githubusercontent.com/AykutSarac/jsoncrack.com/HEAD/apps/www/public/assets/192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/AykutSarac/jsoncrack.com/HEAD/apps/www/public/assets/editor.webp"
+    ]
+  },
+  {
+    "repo": "Bowen7/regex-vis",
+    "name": "Regex Vis",
+    "category": "developer",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "用圖解編輯和測試正規表示式",
+    "summary": "Regex Vis 是把正規表示式拆成圖形的線上編輯器。遇到看不懂的比對條件，可以在圖上修改其中一段，再輸入範例文字測試結果。",
+    "icon": "https://raw.githubusercontent.com/Bowen7/regex-vis/HEAD/public/favicon.png"
+  },
+  {
+    "repo": "chartdb/chartdb",
+    "name": "ChartDB",
+    "category": "developer",
+    "platforms": [
+      "web",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "從資料庫結構畫出資料表關聯圖",
+    "summary": "ChartDB 是把資料庫結構整理成關聯圖的網頁工具。在自己的資料庫執行查詢後，把回傳的 JSON 匯入，就能拖動資料表調整版面，無須把資料庫密碼交給網站。",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/chartdb/chartdb/HEAD/public/chartdb.png"
+    ]
   }
 ]

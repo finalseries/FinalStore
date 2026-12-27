@@ -936,5 +936,212 @@
       "https://user-images.githubusercontent.com/20560781/168048241-cfcb71ce-c296-4f1b-bbb8-ecfea1e31048.png",
       "https://user-images.githubusercontent.com/20560781/168048246-53e991d1-77e9-4397-80c4-f1aa82504068.png"
     ]
+  },
+  {
+    "repo": "fregie/pho",
+    "name": "Pho",
+    "category": "home",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "用手機瀏覽網路硬碟相簿和上傳照片",
+    "summary": "Pho 是讓 Android 手機直接連到網路儲存空間的相簿。家裡的硬碟若開放 SMB、WebDAV 或 NFS 存取，就能用它看照片或上傳新相片，無須再架設相簿服務。",
+    "icon": "https://raw.githubusercontent.com/fregie/pho/HEAD/assets/icon/pho_icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fregie/pho/HEAD/assets/screenshot/screenshot_local.png",
+      "https://raw.githubusercontent.com/fregie/pho/HEAD/assets/screenshot/screenshot_cloud.png"
+    ]
+  },
+  {
+    "repo": "DuarteSantos8/openGym",
+    "name": "openGym",
+    "category": "home",
+    "platforms": [
+      "android",
+      "ios",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "安排健身課表並記錄每組訓練",
+    "summary": "openGym 是一款能離線使用的重訓日誌。排課表時可以看動作示範，練習時再逐組記下重量和次數。手機版可單獨使用，想在電腦上接著整理紀錄也能自架伺服器同步。",
+    "icon": "https://raw.githubusercontent.com/DuarteSantos8/openGym/HEAD/frontend/public/icon-512.png"
+  },
+  {
+    "repo": "markusfisch/BinaryEye",
+    "name": "Binary Eye",
+    "category": "home",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "掃描和製作條碼與 QR Code",
+    "summary": "Binary Eye 是用手機相機讀取條碼的 Android 應用程式。碰到深色底、淺色線條的反白條碼也能辨識，還能把自己輸入的文字編成 QR Code。",
+    "icon": "https://raw.githubusercontent.com/markusfisch/BinaryEye/HEAD/app/src/main/res/drawable-xxxhdpi/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/markusfisch/BinaryEye/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/screencap-scanning.png",
+      "https://raw.githubusercontent.com/markusfisch/BinaryEye/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/screencap-decoded.png",
+      "https://raw.githubusercontent.com/markusfisch/BinaryEye/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/screencap-compose-barcode.png"
+    ]
+  },
+  {
+    "repo": "hacan359/tonkatsu_box",
+    "name": "Tonkatsu Box",
+    "category": "home",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "整理遊戲、影音和書籍收藏",
+    "summary": "Tonkatsu Box 是將遊戲、電影、動漫和書籍收在一起的個人收藏管理器。同一套收藏還能納入音樂與 Podcast。更新時資料格式可能改變，開發者建議先用內建功能備份。",
+    "icon": "https://raw.githubusercontent.com/hacan359/tonkatsu_box/HEAD/web/icons/Icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hacan359/tonkatsu_box/HEAD/docs/screenshots/mockup_main_themes.jpg"
+    ]
+  },
+  {
+    "repo": "cyb3rko/flashdim",
+    "name": "FlashDim",
+    "category": "home",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "調整手機手電筒的照明亮度",
+    "summary": "FlashDim 是能分段調整亮度的 Android 手電筒。夜裡只想照亮手邊的物品時，可以把閃光燈調暗。調光需要 Android 13 以上，手機硬體也得支援。",
+    "icon": "https://raw.githubusercontent.com/cyb3rko/flashdim/HEAD/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/cyb3rko/flashdim/HEAD/metadata/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/cyb3rko/flashdim/HEAD/metadata/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/cyb3rko/flashdim/HEAD/metadata/en-US/images/phoneScreenshots/3.png"
+    ]
+  },
+  {
+    "repo": "trakt/showly",
+    "name": "Showly",
+    "category": "home",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "追蹤影集觀看進度與待看電影",
+    "summary": "Showly 是用來記錄電影和影集觀看進度的 Android 應用程式。逐集勾選看過的內容，下次打開就知道要接著看哪一集，也能和 Trakt 帳號同步。",
+    "homepage": "https://www.showlyapp.com/",
+    "icon": "https://raw.githubusercontent.com/trakt/showly/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher_gray.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/84f00049-6593-4cb6-bbe3-9cff7ffd313f",
+      "https://github.com/user-attachments/assets/81dcb5a1-0db0-40bd-bba4-0bb82fbc7a4e",
+      "https://github.com/user-attachments/assets/a6959690-57d0-40c9-a2e3-f02216aacc71"
+    ]
+  },
+  {
+    "repo": "jenius-apps/ambie",
+    "name": "Ambie",
+    "category": "home",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "混合雨聲與海浪聲當專注背景音",
+    "summary": "Ambie 是 Windows 上的環境音播放器。可以把雨聲、浪聲等聲音混在一起，分別調整音量，搭配專注計時器安排一段不受打擾的工作時間。",
+    "icon": "https://raw.githubusercontent.com/jenius-apps/ambie/HEAD/src/AmbientSounds.Uwp/Assets/Square44x44Logo.altform-unplated_targetsize-256.png"
+  },
+  {
+    "repo": "lifedever/health-tick-release",
+    "name": "HealthTick",
+    "category": "home",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "提醒久坐的 Mac 使用者起身休息",
+    "summary": "HealthTick 是放在 Mac 選單列的休息計時器。休息時如果又開始打字或移動滑鼠，倒數就會暫停。每天休息幾次可以自己訂，提早休息也能補記。",
+    "icon": "https://raw.githubusercontent.com/lifedever/health-tick-release/HEAD/logo.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lifedever/health-tick-release/HEAD/screenshot.png",
+      "https://raw.githubusercontent.com/lifedever/health-tick-release/HEAD/screenshot-settings.png"
+    ]
+  },
+  {
+    "repo": "CompassMB/MBCompass",
+    "name": "MBCompass",
+    "category": "home",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "用手機辨認方位和記錄行走軌跡",
+    "summary": "MBCompass 是結合指南針和 GPS 軌跡記錄的 Android 應用程式。對照地圖時可切換真北與磁北，走過的路線也能留在地圖上查看。",
+    "icon": "https://raw.githubusercontent.com/CompassMB/MBCompass/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/CompassMB/MBCompass/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/CompassMB/MBCompass/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/CompassMB/MBCompass/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
+    ]
+  },
+  {
+    "repo": "SeanWong17/building-sunlight-simulator",
+    "name": "Building Sunlight Simulator",
+    "category": "home",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "模擬住宅在不同季節的日照與遮蔭",
+    "summary": "Building Sunlight Simulator 是用來估算住宅採光的日照模擬工具。在建案平面圖上描出各棟建築，輸入位置和高度，就能拖動時間看鄰棟的影子會落在哪裡。線上示範只提供範例，分析自己的圖面要下載使用。",
+    "icon": "https://raw.githubusercontent.com/SeanWong17/building-sunlight-simulator/HEAD/src-tauri/icons/Square310x310Logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/SeanWong17/building-sunlight-simulator/HEAD/examples/vis.png",
+      "https://raw.githubusercontent.com/SeanWong17/building-sunlight-simulator/HEAD/examples/editor.png"
+    ]
+  },
+  {
+    "repo": "hargata/lubelog",
+    "name": "LubeLogger",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "替愛車記錄保養項目和油耗",
+    "summary": "LubeLogger 是架在自己伺服器上的車輛保養日誌。把每次加油的里程和油量記下來，就能追蹤油耗變化，查保養紀錄時也不用再翻找紙本收據。",
+    "icon": "https://raw.githubusercontent.com/hargata/lubelog/HEAD/wwwroot/defaults/lubelogger_icon_192.png"
+  },
+  {
+    "repo": "seanmorley15/AdventureLog",
+    "name": "AdventureLog",
+    "category": "home",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在地圖標記足跡並和旅伴排行程",
+    "summary": "AdventureLog 是把旅行紀錄和行程規劃放在同一張地圖上的自架服務。可以標出走訪過的國家和城市，再邀請旅伴一起整理景點清單，把下一趟旅行排成逐日行程。",
+    "icon": "https://raw.githubusercontent.com/seanmorley15/AdventureLog/HEAD/documentation/public/icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/seanmorley15/AdventureLog/HEAD/brand/screenshots/map-light.webp",
+      "https://raw.githubusercontent.com/seanmorley15/AdventureLog/HEAD/brand/screenshots/locations-light.webp",
+      "https://raw.githubusercontent.com/seanmorley15/AdventureLog/HEAD/brand/screenshots/trip-light.webp"
+    ]
+  },
+  {
+    "repo": "spliit-app/spliit",
+    "name": "Spliit",
+    "category": "home",
+    "platforms": [
+      "web",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "splitwise"
+    ],
+    "tagline": "和朋友分攤開銷並算出誰該付給誰",
+    "summary": "Spliit 是適合團體旅行和室友共用的分帳工具。每筆費用都能指定參加的人，也能依不同金額分攤。結算時會列出每人應收或應付的差額，還款後再登記就好。",
+    "icon": "https://raw.githubusercontent.com/spliit-app/spliit/HEAD/public/logo/256x256.png"
   }
 ]

@@ -969,5 +969,268 @@
     "screenshots": [
       "https://raw.githubusercontent.com/indiff/qttabbar/HEAD/docs/images/win11-enable-on-every-window.png"
     ]
+  },
+  {
+    "repo": "spieglt/FlyingCarpet",
+    "name": "Flying Carpet",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [
+      "airdrop"
+    ],
+    "tagline": "用無線網路在手機和電腦間傳檔",
+    "summary": "Flying Carpet 是跨裝置的近距離傳檔工具。兩台裝置可以沿用家裡的網路，外出時也能透過 Wi-Fi 熱點直接傳送。若兩端版本不相容，要先更新才能互傳。",
+    "icon": "https://raw.githubusercontent.com/spieglt/FlyingCarpet/HEAD/Flying%20Carpet/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/spieglt/FlyingCarpet/HEAD/screenshots/android.png",
+      "https://raw.githubusercontent.com/spieglt/FlyingCarpet/HEAD/screenshots/linux.png",
+      "https://raw.githubusercontent.com/spieglt/FlyingCarpet/HEAD/screenshots/mac.png"
+    ]
+  },
+  {
+    "repo": "zhanghai/MaterialFiles",
+    "name": "Material Files",
+    "category": "files",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機管理本機與網路共享檔案",
+    "summary": "Material Files 是 Android 用的檔案管理器。除了整理手機裡的資料夾，也能連上家中 NAS 的 SMB 共享目錄，或直接瀏覽壓縮檔裡的內容。",
+    "icon": "https://raw.githubusercontent.com/zhanghai/MaterialFiles/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/zhanghai/MaterialFiles/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/zhanghai/MaterialFiles/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/zhanghai/MaterialFiles/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png"
+    ]
+  },
+  {
+    "repo": "Tichau/FileConverter",
+    "name": "File Converter",
+    "category": "files",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [
+      "uniconverter"
+    ],
+    "tagline": "在檔案總管按右鍵批次轉檔",
+    "summary": "File Converter 是整合到 Windows 檔案總管的轉檔工具。選取多張照片或多段影片後，按右鍵就能指定輸出格式，常用的縮圖和壓縮設定也可以存成預設組合。",
+    "icon": "https://raw.githubusercontent.com/Tichau/FileConverter/HEAD/Resources/Icons/ApplicationIcon-256x256.ico"
+  },
+  {
+    "repo": "ganeshrvel/openmtp",
+    "name": "OpenMTP",
+    "category": "files",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "用 USB 在 Mac 和手機間傳檔",
+    "summary": "OpenMTP 是讓 Mac 透過 USB 讀寫 Android 裝置檔案的工具。視窗兩側分別列出電腦和手機的資料夾，拖曳檔案就能把照片搬到電腦，或把音樂放回手機。",
+    "icon": "https://raw.githubusercontent.com/ganeshrvel/openmtp/HEAD/build/icon.png"
+  },
+  {
+    "repo": "honmaple/maple-file",
+    "name": "紅楓雲盤",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "用同一個介面管理多個雲端硬碟",
+    "summary": "紅楓雲盤是能連接多種儲存空間的檔案管理器。除了 Google 雲端硬碟和 OneDrive，家裡的共享資料夾與 WebDAV 空間也能加入，無須另架中轉伺服器。",
+    "icon": "https://raw.githubusercontent.com/honmaple/maple-file/HEAD/app/web/icons/Icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/honmaple/maple-file/HEAD/example/screenshot/02.png",
+      "https://raw.githubusercontent.com/honmaple/maple-file/HEAD/example/screenshot/04.png",
+      "https://raw.githubusercontent.com/honmaple/maple-file/HEAD/example/screenshot/05.png"
+    ]
+  },
+  {
+    "repo": "liriliri/rem",
+    "name": "REM",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "管理雲端檔案並掛載成電腦磁碟",
+    "summary": "REM 是替雲端檔案工具 rclone 設計的桌面介面。連好遠端儲存空間後，可以把雲端空間掛載成電腦上的磁碟，直接瀏覽資料夾、預覽影片或傳送檔案。",
+    "icon": "https://raw.githubusercontent.com/liriliri/rem/HEAD/build/icon.png"
+  },
+  {
+    "repo": "Kuingsmile/PicHoro",
+    "name": "PicHoro",
+    "category": "files",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "從手機上傳圖片並取得分享連結",
+    "summary": "PicHoro 是 Android 上的圖片上傳與管理工具。已在電腦使用 PicGo 或 PicList 的人，可以掃描 QR Code 匯入設定，再把手機照片上傳到同一個儲存空間。",
+    "icon": null
+  },
+  {
+    "repo": "ixiehao/ezNTFS",
+    "name": "ezNTFS",
+    "category": "files",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "paragon-ntfs"
+    ],
+    "tagline": "讓 Mac 讀寫 NTFS 外接硬碟",
+    "summary": "ezNTFS 是讓 Mac 能在 Finder 裡寫入 Windows 格式硬碟的工具。裝好 macFUSE 和 NTFS-3G 後，就能替常用的 NTFS 硬碟開啟自動掛載，免去重新格式化的麻煩。",
+    "icon": "https://raw.githubusercontent.com/ixiehao/ezNTFS/HEAD/Resources/Brand/AppIcon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ixiehao/ezNTFS/HEAD/website/assets/ezntfs-en.webp",
+      "https://raw.githubusercontent.com/ixiehao/ezNTFS/HEAD/website/assets/guide/auto-mount-en.webp",
+      "https://raw.githubusercontent.com/ixiehao/ezNTFS/HEAD/website/assets/guide/copy-en.webp"
+    ]
+  },
+  {
+    "repo": "cyhuajuan/FreeReNamer",
+    "name": "FreeReNamer",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "套用多個規則批次更改檔名",
+    "summary": "FreeReNamer 是一次替多個檔案改名的工具。可以把常用的改名規則存成不同組合，再拖入檔案或整個資料夾套用。網頁版需要瀏覽器授權操作檔案，開發者建議用 Chrome。",
+    "homepage": "https://renamer.cyhuajuan.online/",
+    "icon": "https://raw.githubusercontent.com/cyhuajuan/FreeReNamer/HEAD/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/cyhuajuan/FreeReNamer/HEAD/static/preview.png",
+      "https://raw.githubusercontent.com/cyhuajuan/FreeReNamer/HEAD/static/web-preview.png"
+    ]
+  },
+  {
+    "repo": "bcpierce00/unison",
+    "name": "Unison",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "resilio-sync"
+    ],
+    "tagline": "雙向同步兩台電腦上的資料夾",
+    "summary": "Unison 是比對兩份資料夾並同步變更的工具。筆電和桌機各自離線修改過檔案後，重新連線就能交換更新。兩邊都改到同一份檔案時，它會標出衝突，讓你決定保留哪一份。",
+    "icon": "https://raw.githubusercontent.com/bcpierce00/unison/HEAD/src/win32rc/U.ico"
+  },
+  {
+    "repo": "gee1k/uPic",
+    "name": "uPic",
+    "category": "files",
+    "platforms": [
+      "macos",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "將圖片上傳到自己的雲端並複製連結",
+    "summary": "uPic 是為 Mac、iPhone 和 iPad 設計的圖片與檔案上傳工具。寫文章時可以把截圖送到自己的雲端空間，再取得能直接貼進 Markdown 文件的圖片連結。",
+    "icon": "https://raw.githubusercontent.com/gee1k/uPic/HEAD/Brand/AppIcon-Master.png"
+  },
+  {
+    "repo": "Jacalz/rymdport",
+    "name": "Rymdport",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "wetransfer"
+    ],
+    "tagline": "用一組短碼傳送檔案和資料夾",
+    "summary": "Rymdport 是讓兩台裝置用短碼配對傳檔的桌面工具。傳送端選好資料夾後，只要把畫面上的代碼告訴對方，就能用相容的 Magic Wormhole 工具接收。純文字也可以用同一種方式傳送。",
+    "icon": "https://raw.githubusercontent.com/Jacalz/rymdport/HEAD/internal/assets/icons/icon-256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Jacalz/rymdport/HEAD/internal/assets/screenshot2.png"
+    ]
+  },
+  {
+    "repo": "cboxdoerfer/fsearch",
+    "name": "FSearch",
+    "category": "files",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Linux 隨打隨找檔案與資料夾",
+    "summary": "FSearch 是能依名稱搜尋電腦檔案的 Linux 桌面工具。先替指定的資料夾建立索引，之後只要輸入幾個字就會列出符合的項目，還能用萬用字元縮小範圍。",
+    "icon": "https://raw.githubusercontent.com/cboxdoerfer/fsearch/HEAD/data/io.github.cboxdoerfer.FSearch.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/cboxdoerfer/fsearch/HEAD/data/screenshots/02-main_window_menubar.png",
+      "https://raw.githubusercontent.com/cboxdoerfer/fsearch/HEAD/data/screenshots/01-main_window_headerbar.png"
+    ]
+  },
+  {
+    "repo": "janeczku/calibre-web",
+    "name": "Calibre-Web",
+    "category": "files",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "把 Calibre 書庫架成線上圖書館",
+    "summary": "Calibre-Web 是讓你用瀏覽器閱讀和管理 Calibre 電子書的自架服務。接上現有書庫後，可以替家人建立帳號，分別設定誰能下載書籍、誰能編輯書目。",
+    "icon": null
+  },
+  {
+    "repo": "gildas-lormeau/SingleFile",
+    "name": "SingleFile",
+    "category": "files",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [
+      "instapaper"
+    ],
+    "tagline": "把整個網頁存成一份離線檔案",
+    "summary": "SingleFile 是用來保存網頁的瀏覽器擴充套件。它會把圖片、字型和排版樣式一起放進同一份 HTML 檔，日後離線打開時就能讀到當時的頁面。",
+    "icon": "https://raw.githubusercontent.com/gildas-lormeau/SingleFile/HEAD/src/ui/resources/icon_128.png"
+  },
+  {
+    "repo": "vastsa/FileCodeBox",
+    "name": "FileCodeBox",
+    "category": "files",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "wetransfer"
+    ],
+    "tagline": "用取件碼分享檔案或開連結收作業",
+    "summary": "FileCodeBox 是能雙向收發檔案的自架服務。分享一批檔案時，收件人輸入同一組取件碼就能挑選要下載的項目。要收全班的作業，則可以發一個讓大家各自上傳的連結。",
+    "icon": "https://raw.githubusercontent.com/vastsa/FileCodeBox/HEAD/docs/public/logo_small.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/vastsa/FileCodeBox/HEAD/.github/images/readme/send.webp",
+      "https://raw.githubusercontent.com/vastsa/FileCodeBox/HEAD/.github/images/readme/dashboard.webp",
+      "https://raw.githubusercontent.com/vastsa/FileCodeBox/HEAD/.github/images/readme/files.webp"
+    ]
   }
 ]

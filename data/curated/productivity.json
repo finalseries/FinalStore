@@ -1397,5 +1397,502 @@
       "https://raw.githubusercontent.com/LunarBar-app/LunarBar/HEAD/Screenshots/01.png",
       "https://raw.githubusercontent.com/LunarBar-app/LunarBar/HEAD/Screenshots/02.png"
     ]
+  },
+  {
+    "repo": "iSoron/uhabits",
+    "name": "Loop Habit Tracker",
+    "category": "productivity",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [
+      "streaks"
+    ],
+    "tagline": "在手機記錄習慣並查看長期變化",
+    "summary": "Loop Habit Tracker 是 Android 上的習慣養成工具。每天勾選做過的事後，可以從日曆查看哪些日子有完成，也能用圖表比較各項習慣的養成狀況。",
+    "icon": "https://raw.githubusercontent.com/iSoron/uhabits/HEAD/uhabits-android/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/iSoron/uhabits/HEAD/screenshots/1.png",
+      "https://raw.githubusercontent.com/iSoron/uhabits/HEAD/screenshots/3.png",
+      "https://raw.githubusercontent.com/iSoron/uhabits/HEAD/screenshots/4.png"
+    ]
+  },
+  {
+    "repo": "hiroi-sora/Umi-OCR",
+    "name": "Umi-OCR",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "離線辨識截圖和掃描文件裡的文字",
+    "summary": "Umi-OCR 是能批次辨識圖片和 PDF 的文字擷取工具。處理一整批截圖時，可以框出固定出現浮水印的位置，讓辨識時略過那一區。掃描文件也能轉成可搜尋的 PDF。",
+    "icon": "https://raw.githubusercontent.com/hiroi-sora/Umi-OCR/HEAD/UmiOCR-data/qt_res/images/icons/umiocr.ico",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hiroi-sora/Umi-OCR/HEAD/docs/images/Umi-OCR-%E6%88%AA%E5%9B%BE%E9%A1%B51.png",
+      "https://raw.githubusercontent.com/hiroi-sora/Umi-OCR/HEAD/docs/images/Umi-OCR-%E6%89%B9%E9%87%8F%E9%A1%B51.png"
+    ]
+  },
+  {
+    "repo": "Splode/pomotroid",
+    "name": "Pomotroid",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用番茄鐘安排工作與休息並統計次數",
+    "summary": "Pomotroid 是可自訂每輪長度的桌面番茄鐘。除了決定工作多久、每隔幾輪安排一次長休息，也能在熱度圖上回顧過去一年哪些日子完成的專注時段最多。",
+    "icon": "https://raw.githubusercontent.com/Splode/pomotroid/HEAD/src-tauri/icons/icon.png"
+  },
+  {
+    "repo": "RICHQAQ/PasteMD",
+    "name": "PasteMD",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "把公式和表格貼進 Word 和 Excel",
+    "summary": "PasteMD 是替 Word、WPS 和 Excel 轉換剪貼簿格式的工具。複製 AI 回答或 Markdown 文件後，用快捷鍵就能把公式貼進報告，或讓表格內容分別落在試算表的儲存格裡。",
+    "icon": null
+  },
+  {
+    "repo": "Macro-Deck-App/Macro-Deck",
+    "name": "Macro Deck",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把手機或平板變成電腦的快捷鍵面板",
+    "summary": "Macro Deck 是在電腦上設計遙控面板的工具。可以替直播、簡報等場合各做一套按鈕和滑桿，再從手機切換操作，控制電腦上的程式或媒體播放。",
+    "icon": "https://raw.githubusercontent.com/Macro-Deck-App/Macro-Deck/HEAD/docs/src/assets/ui/icon.png"
+  },
+  {
+    "repo": "sabrogden/Ditto",
+    "name": "Ditto",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "保存並重複貼上 Windows 剪貼簿內容",
+    "summary": "Ditto 是替 Windows 留下複製紀錄的剪貼簿管理員。先後複製幾段文字、圖片和網頁內容後，可以再叫出清單，挑選較早複製的項目貼到游標所在處。",
+    "icon": "https://raw.githubusercontent.com/sabrogden/Ditto/HEAD/res/Ditto2.ico"
+  },
+  {
+    "repo": "curbox-app/curbox-android",
+    "name": "Curbox",
+    "category": "productivity",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Android 限制網站和應用程式使用",
+    "summary": "Curbox 是幫助減少手機使用時間的 Android 工具。想保留社群軟體的其他功能時，可以只擋下短影音。使用時間統計留在手機裡，也不需要註冊帳號。",
+    "icon": "https://raw.githubusercontent.com/curbox-app/curbox-android/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+  },
+  {
+    "repo": "TheJoeFin/Text-Grab",
+    "name": "Text Grab",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "擷取 Windows 畫面上無法選取的字",
+    "summary": "Text Grab 是直接從螢幕畫面辨識文字的 Windows 工具。遇到影片裡的網址或圖片裡的說明文字，可以框選需要的部分，整理辨識結果後再複製到文件。",
+    "icon": "https://raw.githubusercontent.com/TheJoeFin/Text-Grab/HEAD/Text-Grab/Images/Text-Grab-Icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/TheJoeFin/Text-Grab/HEAD/images/All-Modes-Themed.png"
+    ]
+  },
+  {
+    "repo": "Oleafly/Oleafly",
+    "name": "Oleafly",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "overleaf"
+    ],
+    "tagline": "協作撰寫 LaTeX 或 Typst 論文",
+    "summary": "Oleafly 是支援 LaTeX、Typst 和 Markdown 的學術寫作工具。可以在桌面編寫論文並預覽排版，研究團隊要同時修改同一份文件則可自行架設協作伺服器。",
+    "icon": "https://raw.githubusercontent.com/Oleafly/Oleafly/HEAD/src-tauri/icons/icon.png"
+  },
+  {
+    "repo": "DamascenoRafael/reminders-menubar",
+    "name": "Reminders MenuBar",
+    "category": "productivity",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "從 Mac 選單列管理 Apple 提醒事項",
+    "summary": "Reminders MenuBar 是把 Apple 提醒事項整合到 Mac 選單列的小工具。新增待辦時能直接用文字指定日期、清單和標籤，也能在選單裡勾選完成或更改優先順序。",
+    "icon": "https://raw.githubusercontent.com/DamascenoRafael/reminders-menubar/HEAD/docs/images/reminders-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/DamascenoRafael/reminders-menubar/HEAD/docs/images/reminder-menubar-light.png"
+    ]
+  },
+  {
+    "repo": "0x7c13/Notepads",
+    "name": "Notepads",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "用分頁編輯純文字並預覽修改差異",
+    "summary": "Notepads 是支援分頁的 Windows 純文字編輯器。修改設定檔時可以先查看哪些行有變動，寫 Markdown 時則能在旁邊開啟排版預覽。較大的檔案不適合用它開啟。",
+    "icon": "https://raw.githubusercontent.com/0x7c13/Notepads/HEAD/src/Notepads/Assets/Square44x44Logo.scale-400.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/0x7c13/Notepads/HEAD/ScreenShots/1.png",
+      "https://raw.githubusercontent.com/0x7c13/Notepads/HEAD/ScreenShots/3.png"
+    ]
+  },
+  {
+    "repo": "dongyuwei/hallelujahIM",
+    "name": "哈利路亞英文輸入法",
+    "category": "productivity",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "用近似拼法或中文拼音輸入英文",
+    "summary": "哈利路亞英文輸入法是在 Mac 上協助拼寫英文的輸入工具。只記得單字的大致拼法時，可以從更正建議裡挑選，也能輸入中文拼音找對應的英文單字。",
+    "icon": null,
+    "screenshots": [
+      "https://github.com/user-attachments/assets/f68fbe99-f62b-496d-9233-3de6f1ad2f87",
+      "https://github.com/user-attachments/assets/0f5bb3d1-82f5-4759-a8e7-b91e5f3865d7"
+    ]
+  },
+  {
+    "repo": "clementwzk/OpenCalc",
+    "name": "OpenCalc",
+    "category": "productivity",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Android 做科學運算和查閱計算紀錄",
+    "summary": "OpenCalc 是可切換科學模式的 Android 計算機。橫拿或直拿手機都能操作，想核對先前算過的數字時也能翻查歷史紀錄。",
+    "icon": "https://raw.githubusercontent.com/clementwzk/OpenCalc/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+  },
+  {
+    "repo": "FreeterApp/Freeter",
+    "name": "Freeter",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "按專案把常用網頁和工具放在同一視窗",
+    "summary": "Freeter 是依工作流程整理桌面資源的工具。可以把同一個專案用到的網頁放進面板，為不同客戶分別登入同一服務的不同帳號，再用快捷鍵叫出工作區。",
+    "icon": "https://raw.githubusercontent.com/FreeterApp/Freeter/HEAD/resources/linux/freeter-icons/512x512.png"
+  },
+  {
+    "repo": "LOG1997/log-lottery",
+    "name": "log-lottery",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "在活動現場用立體轉球抽獎",
+    "summary": "log-lottery 是尾牙或聚會用的抽獎程式。先從 Excel 匯入名單，設定獎項與背景音樂，投影時就能讓名字在球面上轉動，再逐輪揭曉得獎者。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/LOG1997/log-lottery/HEAD/static/images/home.png",
+      "https://raw.githubusercontent.com/LOG1997/log-lottery/HEAD/static/images/lottery-enter.png",
+      "https://raw.githubusercontent.com/LOG1997/log-lottery/HEAD/static/images/config_personall.png"
+    ]
+  },
+  {
+    "repo": "vicolo-dev/chrono",
+    "name": "Chrono",
+    "category": "productivity",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "設定要完成小任務才能關掉的手機鬧鐘",
+    "summary": "Chrono 是整合鬧鐘、碼錶和計時器的 Android 時鐘。怕自己半睡半醒就按掉鬧鐘，可以要求先算一道數學題或照著畫面重打一段字。",
+    "icon": "https://raw.githubusercontent.com/vicolo-dev/chrono/HEAD/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/vicolo-dev/chrono/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/vicolo-dev/chrono/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/vicolo-dev/chrono/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
+    ]
+  },
+  {
+    "repo": "Ranchero-Software/NetNewsWire",
+    "name": "NetNewsWire",
+    "category": "productivity",
+    "platforms": [
+      "macos",
+      "ios"
+    ],
+    "alternativeTo": [
+      "feedly"
+    ],
+    "tagline": "在 Mac 和手機用 RSS 訂閱網站更新",
+    "summary": "NetNewsWire 是供 Mac、iPhone 和 iPad 使用的 RSS 閱讀器。把新聞網站和部落格的訂閱網址加進去，就能集中閱讀新文章，也支援 Atom 和 JSON Feed。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "GetPublii/Publii",
+    "name": "Publii",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦離線編寫並發布靜態網站",
+    "summary": "Publii 是安裝在桌面的網站內容管理工具。寫文章、修改版面時可以全程離線，完成後再把產生的靜態網頁上傳到主機。",
+    "icon": "https://raw.githubusercontent.com/GetPublii/Publii/HEAD/build/icon.png"
+  },
+  {
+    "repo": "wordpress-mobile/WordPress-iOS",
+    "name": "WordPress for iOS",
+    "category": "productivity",
+    "platforms": [
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 iPhone 上撰寫和發布網站文章",
+    "summary": "WordPress for iOS 是管理 WordPress 網站的官方行動應用程式。連上已有的網站後，外出時也能用手機編寫文章、插入照片並發布。",
+    "homepage": "https://wordpress.org/mobile/",
+    "icon": "https://raw.githubusercontent.com/wordpress-mobile/WordPress-iOS/HEAD/WordPress/Resources/AppImages.xcassets/Prologue/SplashPrologue/splashLogo.imageset/splashLogoLight@3x.png"
+  },
+  {
+    "repo": "Brkgng/ScrollSnap",
+    "name": "ScrollSnap",
+    "category": "productivity",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Mac 捲動畫面並拼成一張長截圖",
+    "summary": "ScrollSnap 是能擷取超出視窗範圍內容的 Mac 截圖工具。框好要保留的區域後，捲動過程中的畫面會接成一張長圖，可直接複製或交給「預覽程式」開啟。",
+    "icon": null
+  },
+  {
+    "repo": "adrcotfas/goodtime",
+    "name": "Goodtime",
+    "category": "productivity",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "用專注計時器累積可休息的時間",
+    "summary": "Goodtime 是讓 Android 使用者自行掌握工作節奏的計時器。除了常見的番茄鐘，也能從零開始往上計時，依照持續專注的長度累積休息時間，等手上的事告一段落再休息。",
+    "icon": "https://raw.githubusercontent.com/adrcotfas/goodtime/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+  },
+  {
+    "repo": "microsoft/calculator",
+    "name": "Windows 小算盤",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "做日常計算、科學運算和單位換算",
+    "summary": "Windows 小算盤是微軟隨 Windows 提供的計算機。除了算術和單位換算，還能切換科學或程式設計師模式，處理三角函數或不同進位的數字。",
+    "icon": "https://raw.githubusercontent.com/microsoft/calculator/HEAD/src/Calculator/Assets/CalculatorAppList.targetsize-256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/microsoft/calculator/HEAD/docs/Images/CalculatorScreenshot.png"
+    ]
+  },
+  {
+    "repo": "zizicici/Off-Day",
+    "name": "Off Day",
+    "category": "productivity",
+    "platforms": [
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "依照假日和補班日控制 iPhone 鬧鐘",
+    "summary": "Off Day 是能分辨工作日與休假的 iPhone 行事曆工具。可以套用假日範本，再手動標出補班或排休日，讓「捷徑」依照當天狀態決定是否開啟鬧鐘。",
+    "icon": "https://raw.githubusercontent.com/zizicici/Off-Day/HEAD/zzz.png"
+  },
+  {
+    "repo": "crazydan-studio/kuaizi-ime",
+    "name": "筷字輸入法",
+    "category": "productivity",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在六角形鍵盤上滑動輸入中文拼音",
+    "summary": "筷字輸入法是為 Android 觸控螢幕設計的拼音鍵盤。它按拼音字母能接續的組合排列按鍵，讓手指一路滑過要輸入的字母，還能用畫圈的方式連續輸入。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/crazydan-studio/kuaizi-ime/HEAD/docs/image/kuaizi_ime_pinyin_slipping_input.png",
+      "https://raw.githubusercontent.com/crazydan-studio/kuaizi-ime/HEAD/docs/image/kuaizi_ime_has_many_emojis.png"
+    ]
+  },
+  {
+    "repo": "sfsam/Itsycal",
+    "name": "Itsycal",
+    "category": "productivity",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Mac 選單列查看月曆和行程",
+    "summary": "Itsycal 是常駐 Mac 選單列的小月曆。點開就能查看系統行事曆裡的活動，也能新增或刪除行程，修改既有活動則要回到行事曆。",
+    "homepage": "https://www.mowglii.com/itsycal/",
+    "icon": "https://raw.githubusercontent.com/sfsam/Itsycal/HEAD/Itsycal/AppIcon.icon/Assets/AppIcon512@2x.png"
+  },
+  {
+    "repo": "ether/etherpad",
+    "name": "Etherpad",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [
+      "google-docs"
+    ],
+    "tagline": "多人即時共寫文件並回看編輯過程",
+    "summary": "Etherpad 是能架在自己伺服器上的協作文字編輯器。每位作者打的字會以不同顏色標示，拖動時間軸還能回看一段文字歷經哪些修改。",
+    "icon": "https://raw.githubusercontent.com/ether/etherpad/HEAD/doc/public/favicon.ico"
+  },
+  {
+    "repo": "pipipi-pikachu/PPTist",
+    "name": "PPTist",
+    "category": "productivity",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "powerpoint"
+    ],
+    "tagline": "在瀏覽器製作簡報並匯出 PPTX",
+    "summary": "PPTist 是可以直接開啟 PowerPoint 簡報的網頁編輯器。能套用範本、修改文字和圖片，再存回 PPTX，或把投影片逐張匯出成圖片。複雜動畫匯入後可能有落差。",
+    "icon": "https://raw.githubusercontent.com/pipipi-pikachu/PPTist/HEAD/public/logo.png"
+  },
+  {
+    "repo": "reactive-resume/reactive-resume",
+    "name": "Reactive Resume",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "線上製作履歷和求職信並追蹤應徵進度",
+    "summary": "Reactive Resume 是邊寫邊預覽排版的履歷製作工具。可以匯入舊履歷繼續修改，投遞時下載 PDF 或 Word 檔，也能分享公開連結。想自行保管求職資料的人可以自架服務。",
+    "icon": "https://raw.githubusercontent.com/reactive-resume/reactive-resume/HEAD/apps/mobile/assets/icon.png"
+  },
+  {
+    "repo": "newsnext/newsnow",
+    "name": "NewsNow",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "集中瀏覽不同網站的熱門新聞與話題",
+    "summary": "NewsNow 是把多個來源的熱門消息排在一起的新聞彙整工具。可以在同一頁比較各站正在討論的話題，自行架設時還能加入想追蹤的消息來源。",
+    "icon": "https://raw.githubusercontent.com/newsnext/newsnow/HEAD/public/apple-touch-icon.png"
+  },
+  {
+    "repo": "alam00000/bentopdf",
+    "name": "BentoPDF",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "smallpdf",
+      "ilovepdf"
+    ],
+    "tagline": "在瀏覽器合併、拆分和編輯 PDF",
+    "summary": "BentoPDF 是直接在瀏覽器裡處理文件的 PDF 工具箱。可以合併多份文件、依書籤拆開長篇報告，處理時檔案留在自己的裝置上，也能把整套工具架在內部網路。",
+    "icon": "https://raw.githubusercontent.com/alam00000/bentopdf/HEAD/public/images/favicon.png"
+  },
+  {
+    "repo": "scribeocr/scribeocr",
+    "name": "Scribe OCR",
+    "category": "productivity",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "辨識掃描文件的文字並逐字校對",
+    "summary": "Scribe OCR 是在網頁上處理掃描文件的文字辨識工具。除了替掃描檔加上可搜尋的文字層，也能載入其他軟體辨識過的結果，對照原圖訂正錯字。",
+    "icon": null
+  },
+  {
+    "repo": "24eme/signaturepdf",
+    "name": "Signature PDF",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "在網頁上簽署 PDF 或邀請多人一起簽",
+    "summary": "Signature PDF 是能讓多人在同一份 PDF 上簽名的網頁工具。送出文件前還可以重新排列、旋轉或抽出頁面，處理內部文件時也可自行架設服務。",
+    "icon": "https://raw.githubusercontent.com/24eme/signaturepdf/HEAD/public/favicon.png"
+  },
+  {
+    "repo": "lowercasename/gathio",
+    "name": "Gathio",
+    "category": "productivity",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "免註冊建立聚會邀請網頁並分享連結",
+    "summary": "Gathio 是用連結邀請親友參加活動的工具。填好時間和地點後，把活動頁傳給來賓，自己留著另一條連結修改內容。官方站會在活動結束一段時間後自動刪除頁面。",
+    "homepage": "https://gath.io/",
+    "icon": "https://raw.githubusercontent.com/lowercasename/gathio/HEAD/public/apple-touch-icon.png"
+  },
+  {
+    "repo": "keycastr/keycastr",
+    "name": "KeyCastr",
+    "category": "productivity",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在簡報或錄影時顯示按下的快捷鍵",
+    "summary": "KeyCastr 是能把 Mac 鍵盤操作顯示在螢幕上的工具。教學時可選擇只顯示組合鍵，也能加上滑鼠點擊提示。若開啟全部按鍵顯示，輸入私密資料前記得先暫停。",
+    "icon": "https://raw.githubusercontent.com/keycastr/keycastr/HEAD/keycastr/KeyCastr-512.png"
+  },
+  {
+    "repo": "leon-kfd/Dashboard",
+    "name": "Howdz Dashboard",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "把瀏覽器起始頁排成個人儀表板",
+    "summary": "Howdz Dashboard 是能自由安排時鐘、日期和其他小工具的瀏覽器起始頁。可以拖曳調整每個元件的位置和大小，也能把工作和休閒用的版面分成不同頁面。",
+    "icon": "https://raw.githubusercontent.com/leon-kfd/Dashboard/HEAD/public/favicon.png"
   }
 ]

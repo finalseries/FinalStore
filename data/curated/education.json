@@ -618,5 +618,309 @@
     "summary": "Omeka Classic 是用來建立數位典藏網站的自架出版系統。可以替老照片、書信和影音逐件填寫作者、日期和來源，再把選出的藏品配上解說，編成一場線上展覽。",
     "homepage": "https://omeka.org/classic/",
     "useOrgIcon": true
+  },
+  {
+    "repo": "mortbopet/Ripes",
+    "name": "Ripes",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "逐步觀察處理器如何執行指令",
+    "summary": "Ripes 是用來學習 RISC-V 處理器架構的模擬器。寫好組合語言後，逐步執行就能看見資料在電路裡怎麼走，還能改變快取設定來比較效能。網頁版仍屬實驗性質。",
+    "homepage": "https://ripes.dk/",
+    "icon": "https://raw.githubusercontent.com/mortbopet/Ripes/HEAD/appdir/usr/share/icons/hicolor/256x256/apps/Ripes.png"
+  },
+  {
+    "repo": "ShiGuangSchedule/shiguangschedule",
+    "name": "拾光課程表",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "匯入學校課表並查看每日課程",
+    "summary": "拾光課程表是給學生安排上課時間的電子課表。支援的學校可直接從教務系統匯入課程，再按日或按週查看。遇到臨時調課，長按課程就能調整。",
+    "icon": "https://raw.githubusercontent.com/ShiGuangSchedule/shiguangschedule/HEAD/desktopApp/icons/ic_launcher.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ShiGuangSchedule/shiguangschedule/HEAD/picture/Screenshot_1.png",
+      "https://raw.githubusercontent.com/ShiGuangSchedule/shiguangschedule/HEAD/picture/Screenshot_2.png",
+      "https://raw.githubusercontent.com/ShiGuangSchedule/shiguangschedule/HEAD/picture/Screenshot_3.png"
+    ]
+  },
+  {
+    "repo": "ClassIsland/ClassIsland",
+    "name": "ClassIsland",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在教室螢幕顯示課表和上下課提醒",
+    "summary": "ClassIsland 是為教室大螢幕設計的課表看板。師生看一眼就知道下一堂要上什麼課、離打鐘還有多久，老師也可以設定上課前要出現的提醒。",
+    "icon": "https://raw.githubusercontent.com/ClassIsland/ClassIsland/HEAD/ClassIsland.Packaging/Images/Square44x44Logo.targetsize-256.png"
+  },
+  {
+    "repo": "CopyTranslator/CopyTranslator",
+    "name": "CopyTranslator",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "deepl"
+    ],
+    "tagline": "複製外文段落就能對照翻譯",
+    "summary": "CopyTranslator 是讀外文文件時用的剪貼簿翻譯工具。從 PDF 複製一整段論文後，它會整理因排版多出的換行，再把原文和譯文排在一起。",
+    "icon": "https://raw.githubusercontent.com/CopyTranslator/CopyTranslator/HEAD/docs/.vuepress/public/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/CopyTranslator/CopyTranslator/HEAD/assets/entoch.png",
+      "https://raw.githubusercontent.com/CopyTranslator/CopyTranslator/HEAD/assets/1537871607106.png"
+    ]
+  },
+  {
+    "repo": "ciddwd/overlay-translator",
+    "name": "屏譯",
+    "category": "education",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機畫面上直接翻譯漫畫和影片",
+    "summary": "屏譯是能在其他 Android 應用程式上顯示譯文的翻譯工具。看漫畫時可把翻譯疊在對白旁邊，播放影片時則能從聲音產生雙語字幕。後者需要 Android 10 以上，而且播放器得允許擷取聲音。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/ciddwd/overlay-translator/HEAD/docs/screenshots/home-capture-service.png",
+      "https://raw.githubusercontent.com/ciddwd/overlay-translator/HEAD/docs/screenshots/word-select.png"
+    ]
+  },
+  {
+    "repo": "ripose-jp/Memento",
+    "name": "Memento",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "看影片查日文字幕並製作單字卡",
+    "summary": "Memento 是為日文學習者設計的影片播放器。它能辨認字幕裡的詞形變化，搭配匯入的 Yomichan 辭典查字。連上 AnkiConnect 後，查到的詞還能直接做成 Anki 卡片。",
+    "icon": "https://raw.githubusercontent.com/ripose-jp/Memento/HEAD/res/memento.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ripose-jp/Memento/HEAD/example.png"
+    ]
+  },
+  {
+    "repo": "ZaneH/piano-trainer",
+    "name": "Piano Trainer",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用鋼琴或電腦鍵盤練和弦與音階",
+    "summary": "Piano Trainer 是用來練習鋼琴和弦與音階的桌面軟體。接上 MIDI 鍵盤就能照題目彈奏，手邊沒有琴時也能用電腦鍵盤作答。",
+    "icon": "https://raw.githubusercontent.com/ZaneH/piano-trainer/HEAD/src-tauri/icons/icon.png"
+  },
+  {
+    "repo": "tangshimin/MuJing",
+    "name": "幕境",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "從影片字幕挑出英文生字練聽寫",
+    "summary": "幕境是讓你用自己喜歡的影片和文章學英文的工具。從字幕整理出想學的單字後，複習時能重播它出現的片段，聽原句練習拼字。",
+    "icon": "https://raw.githubusercontent.com/tangshimin/MuJing/HEAD/src/main/resources/logo/logo.png"
+  },
+  {
+    "repo": "xiaochong/hi-kid",
+    "name": "HiKid",
+    "category": "education",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓孩子離線和 AI 練習英語對話",
+    "summary": "HiKid 是給兒童練英語口說的 Mac 應用程式。孩子對著麥克風說話，就能和 AI 聊天、聽故事或玩單字遊戲。語音辨識和對話都在電腦上處理，準備好模型後可以離線使用。",
+    "icon": "https://raw.githubusercontent.com/xiaochong/hi-kid/HEAD/resources/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/xiaochong/hi-kid/HEAD/resources/preview1.png",
+      "https://raw.githubusercontent.com/xiaochong/hi-kid/HEAD/resources/preview2.png"
+    ]
+  },
+  {
+    "repo": "PDFMathTranslate/PDFMathTranslate",
+    "name": "PDFMathTranslate",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "翻譯學術 PDF 並保留公式與排版",
+    "summary": "PDFMathTranslate 是為科學論文設計的 PDF 翻譯工具。它會辨認內文和數學公式，翻譯文字時盡量保留圖表與段落位置，還能輸出方便核對的雙語文件。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "umlx5h/LLPlayer",
+    "name": "LLPlayer",
+    "category": "education",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "看影片配雙語字幕練外語聽力",
+    "summary": "LLPlayer 是著重外語學習的 Windows 影片播放器。沒有字幕時可以用語音辨識產生字幕，再把譯文和原文一起顯示。碰到陌生單字，直接在字幕上就能查詢。",
+    "icon": "https://raw.githubusercontent.com/umlx5h/LLPlayer/HEAD/LLPlayer.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/umlx5h/LLPlayer/HEAD/LLPlayer-screenshot.jpg"
+    ]
+  },
+  {
+    "repo": "ahrm/sioyek",
+    "name": "Sioyek",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "閱讀課本和論文並查閱文獻引用",
+    "summary": "Sioyek 是針對教科書和研究論文設計的 PDF 閱讀器。讀到引用編號時，可以在原頁旁邊預覽參考文獻，查完就能接著讀，省去來回翻頁的工夫。",
+    "icon": "https://raw.githubusercontent.com/ahrm/sioyek/HEAD/android/res/drawable-xxxhdpi/icon.png"
+  },
+  {
+    "repo": "FluentRead/FluentRead",
+    "name": "FluentRead",
+    "category": "education",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "deepl"
+    ],
+    "tagline": "瀏覽外文網頁時逐段對照翻譯",
+    "summary": "FluentRead 是在瀏覽器裡閱讀外文的雙語翻譯擴充套件。可以讓整頁的譯文跟著原文排列，也能只翻譯滑鼠指到的一段，替常看的網站分別設定顯示方式。",
+    "icon": "https://raw.githubusercontent.com/FluentRead/FluentRead/HEAD/assets/brand/icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/FluentRead/FluentRead/HEAD/docs/public/screenshots/en/readme-hero-en.png"
+    ]
+  },
+  {
+    "repo": "RealKai42/qwerty-learner",
+    "name": "Qwerty Learner",
+    "category": "education",
+    "platforms": [
+      "web",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "邊練英文打字邊記單字拼法",
+    "summary": "Qwerty Learner 是把英文單字練習做成打字測驗的網站。選好詞庫後，跟著發音把單字逐個敲出來，打錯的字會收進錯題本，方便集中複習。",
+    "icon": "https://raw.githubusercontent.com/RealKai42/qwerty-learner/HEAD/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/RealKai42/qwerty-learner/HEAD/docs/Screenshot.png",
+      "https://raw.githubusercontent.com/RealKai42/qwerty-learner/HEAD/docs/articles.png",
+      "https://raw.githubusercontent.com/RealKai42/qwerty-learner/HEAD/docs/analysis.png"
+    ]
+  },
+  {
+    "repo": "zyronon/TypeWords",
+    "name": "TypeWords",
+    "category": "education",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "練習英文聽寫和整篇文章默寫",
+    "summary": "TypeWords 是能練單字也能練文章的英文學習網站。同一份材料可以先照著打，再換成聽寫或憑記憶拼出來。選用智慧模式時，系統會依記憶曲線安排複習。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/zyronon/TypeWords/HEAD/public/imgs/words.png",
+      "https://raw.githubusercontent.com/zyronon/TypeWords/HEAD/public/imgs/articles.png"
+    ]
+  },
+  {
+    "repo": "THU-MAIC/OpenMAIC",
+    "name": "OpenMAIC",
+    "category": "education",
+    "platforms": [
+      "web",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "用 AI 把學習主題做成互動課程",
+    "summary": "OpenMAIC 是能依照主題或教材產生互動課堂的 AI 學習平台。上課時可以向虛擬老師提問，和模擬同學一起討論，還能透過隨堂測驗檢查自己學會了多少。",
+    "homepage": "https://open.maic.chat/",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/HEAD/assets/interactive_mode/phone_interactive.png"
+    ]
+  },
+  {
+    "repo": "designfuchen/word-atlas",
+    "name": "Word Atlas",
+    "category": "education",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "用插畫和英美發音記雅思單字",
+    "summary": "Word Atlas 是以插畫呈現雅思詞彙的學習網站。每張字卡都能切換英式和美式發音，複習時間會依熟悉程度調整。打開星圖，還能從星星的亮度看出哪些主題需要多練習。",
+    "icon": "https://raw.githubusercontent.com/designfuchen/word-atlas/HEAD/public/icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/designfuchen/word-atlas/HEAD/docs/assets/atlas-desktop.jpg",
+      "https://raw.githubusercontent.com/designfuchen/word-atlas/HEAD/docs/assets/today-mobile.jpg",
+      "https://raw.githubusercontent.com/designfuchen/word-atlas/HEAD/docs/assets/word-mobile.jpg"
+    ]
+  },
+  {
+    "repo": "SeanWong17/Future-Style-Periodic-Table",
+    "name": "Future Style Periodic Table",
+    "category": "education",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "查化學元素性質並旋轉原子模型",
+    "summary": "Future Style Periodic Table 是一張可互動的化學元素週期表。點選元素就能查電子組態、同位素和化合價，也能拖曳旋轉立體原子模型。切到熱圖則可比較不同元素的性質。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/SeanWong17/Future-Style-Periodic-Table/HEAD/images/overview.png",
+      "https://raw.githubusercontent.com/SeanWong17/Future-Style-Periodic-Table/HEAD/images/detail.png",
+      "https://raw.githubusercontent.com/SeanWong17/Future-Style-Periodic-Table/HEAD/images/atom3d.png"
+    ]
+  },
+  {
+    "repo": "learnhouse/learnhouse",
+    "name": "LearnHouse",
+    "category": "education",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "架設線上教室並編寫教材和測驗",
+    "summary": "LearnHouse 是讓老師自行架設課程網站的教學平台。編輯講義時能在段落間插入影片、數學公式和記憶卡，再加上小考讓學生邊讀邊練習。",
+    "icon": "https://raw.githubusercontent.com/learnhouse/learnhouse/HEAD/docs/public/favicons/android-chrome-512x512.png"
   }
 ]

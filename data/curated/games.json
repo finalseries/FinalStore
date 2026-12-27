@@ -473,5 +473,242 @@
     "screenshots": [
       "https://raw.githubusercontent.com/Ralex91/Razzia/HEAD/.github/previews/1.png"
     ]
+  },
+  {
+    "repo": "Vita3K/Vita3K",
+    "name": "Vita3K",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦或手機玩 PS Vita 遊戲",
+    "summary": "Vita3K 是實驗性的 PlayStation Vita 掌機模擬器。使用前要先安裝主機韌體並自備遊戲，各款遊戲的相容程度不同，可以先到官網查能否正常遊玩。",
+    "icon": "https://raw.githubusercontent.com/Vita3K/Vita3K/HEAD/vita3k/org.vita3k.vita3k.svg"
+  },
+  {
+    "repo": "nesbox/TIC-80",
+    "name": "TIC-80",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "自己畫圖、配樂和製作像素遊戲",
+    "summary": "TIC-80 是模擬早期家用電腦的遊戲製作工具。它把程式編輯器、像素畫布、地圖和音樂編輯器放在一起，讓你在 16 色的限制下做出自己的小遊戲。",
+    "icon": "https://raw.githubusercontent.com/nesbox/TIC-80/HEAD/build/android-sokol/res/mipmap-xxhdpi/ic_launcher.png"
+  },
+  {
+    "repo": "JosefNemec/Playnite",
+    "name": "Playnite",
+    "category": "games",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "集中管理並啟動不同商店的遊戲",
+    "summary": "Playnite 是 Windows 上的遊戲庫管理器。把 Steam、GOG 和 Epic 等帳號的遊戲匯入後，連同模擬器遊戲都可以從同一個畫面啟動。",
+    "icon": "https://raw.githubusercontent.com/JosefNemec/Playnite/HEAD/source/Playnite.BrowserProcess/app.ico"
+  },
+  {
+    "repo": "Swordfish90/Lemuroid",
+    "name": "Lemuroid",
+    "category": "games",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Android 玩經典主機遊戲",
+    "summary": "Lemuroid 是集合多種家用主機和掌機的 Android 模擬器。選好存放遊戲的資料夾就能掃描建庫，既可用螢幕按鍵遊玩，也能接上實體手把。",
+    "icon": "https://raw.githubusercontent.com/Swordfish90/Lemuroid/HEAD/lemuroid-app/src/main/lemuroid_launcher-web.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Swordfish90/Lemuroid/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg",
+      "https://raw.githubusercontent.com/Swordfish90/Lemuroid/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg",
+      "https://raw.githubusercontent.com/Swordfish90/Lemuroid/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg"
+    ]
+  },
+  {
+    "repo": "nikita36078/J2ME-Loader",
+    "name": "J2ME Loader",
+    "category": "games",
+    "platforms": [
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機重玩早期 Java 遊戲",
+    "summary": "J2ME Loader 是讓 Android 手機執行早期 Java 手機遊戲的模擬器。螢幕上的虛擬鍵盤能模擬數字鍵操作，還可以替不同遊戲分別設定按鍵和畫面大小。",
+    "icon": "https://raw.githubusercontent.com/nikita36078/J2ME-Loader/HEAD/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/nikita36078/J2ME-Loader/HEAD/screenshots/screen.jpg",
+      "https://raw.githubusercontent.com/nikita36078/J2ME-Loader/HEAD/screenshots/screen2.jpg"
+    ]
+  },
+  {
+    "repo": "Scighost/Starward",
+    "name": "Starward",
+    "category": "games",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "啟動米哈遊遊戲並整理遊戲截圖",
+    "summary": "Starward 是給 Windows 玩家使用的第三方米哈遊遊戲啟動器。玩《原神》和《崩壞：星穹鐵道》可以共用一個入口，還能分別查看遊玩時數和遊戲截圖。",
+    "icon": "https://raw.githubusercontent.com/Scighost/Starward/HEAD/src/logo.ico",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/d1704d44-fadd-4672-aade-c09584b7f16c"
+    ]
+  },
+  {
+    "repo": "rileytestut/Delta",
+    "name": "Delta",
+    "category": "games",
+    "platforms": [
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 iPhone 玩經典主機遊戲",
+    "summary": "Delta 是支援多種任天堂主機的 iPhone 和 iPad 模擬器。從 Game Boy 到任天堂 DS 的遊戲都能用觸控按鍵操作，安裝時無須替裝置越獄。",
+    "icon": null
+  },
+  {
+    "repo": "XMuli/ChineseChess",
+    "name": "ChineseChess",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "和電腦或遠端朋友下中國象棋",
+    "summary": "ChineseChess 是能單機遊玩和連線對弈的中國象棋遊戲。你可以自己輪流走紅黑雙方來研究棋局，也能挑戰電腦，或和使用不同作業系統的朋友邊下邊聊。",
+    "icon": "https://raw.githubusercontent.com/XMuli/ChineseChess/HEAD/resources/logo/logo.png"
+  },
+  {
+    "repo": "touchHLE/touchHLE",
+    "name": "touchHLE",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "android"
+    ],
+    "alternativeTo": [],
+    "tagline": "在電腦或手機執行早期 iOS 遊戲",
+    "summary": "touchHLE 是為早期 iPhone 和 iPod touch 應用程式設計的模擬器。它在電腦和 Android 上重現舊遊戲需要的系統功能，只能執行部分作品，使用前可先查相容清單。",
+    "icon": "https://raw.githubusercontent.com/touchHLE/touchHLE/HEAD/res/icon.png"
+  },
+  {
+    "repo": "libretro/RetroArch",
+    "name": "RetroArch",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "用同一套介面玩各種懷舊主機遊戲",
+    "summary": "RetroArch 是把多種遊戲模擬器整合在一起的前端軟體。依照主機選好對應的模擬核心後，就能沿用熟悉的選單、手把設定和畫面濾鏡來玩不同世代的遊戲。",
+    "homepage": "https://www.retroarch.com/",
+    "icon": "https://raw.githubusercontent.com/libretro/RetroArch/HEAD/media/ico_src/icon256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/libretro/RetroArch/HEAD/docs/XMB-main-menu.jpg",
+      "https://raw.githubusercontent.com/libretro/RetroArch/HEAD/docs/rgui-main-menu.jpg",
+      "https://raw.githubusercontent.com/libretro/RetroArch/HEAD/docs/ozone-main-menu.jpg"
+    ]
+  },
+  {
+    "repo": "RPCS3/rpcs3",
+    "name": "RPCS3",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用電腦玩 PS3 主機遊戲",
+    "summary": "RPCS3 是讓 Windows、Mac 和 Linux 玩家執行 PS3 遊戲的主機模擬器。玩之前需要準備主機韌體和自己的遊戲備份，官網的相容清單會區分哪些遊戲能完整遊玩、哪些只能進入選單。",
+    "icon": "https://raw.githubusercontent.com/RPCS3/rpcs3/HEAD/rpcs3/rpcs3.svg"
+  },
+  {
+    "repo": "TeamHypersomnia/Hypersomnia",
+    "name": "Hypersomnia",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "和朋友單挑或組隊玩俯視射擊遊戲",
+    "summary": "Hypersomnia 是從上方俯看戰場的多人射擊遊戲。想和朋友比身手可以開一對一決鬥，也能自架伺服器讓兩隊交戰。瀏覽器就能開局，另有桌面版可下載。",
+    "icon": "https://raw.githubusercontent.com/TeamHypersomnia/Hypersomnia/HEAD/hypersomnia/content/gfx/necessary/app.ico"
+  },
+  {
+    "repo": "andrewmd5/Borderless-Gaming",
+    "name": "Borderless Gaming",
+    "category": "games",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "將視窗模式的遊戲放大成無邊框全螢幕",
+    "summary": "Borderless Gaming 是讓 Windows 遊戲以無邊框視窗填滿螢幕的工具。遇到只提供一般視窗模式的遊戲，也能隱藏標題列和邊框。開發者在 Steam 販售成品，免費使用可自行編譯原始碼。",
+    "icon": null
+  },
+  {
+    "repo": "hexianWeb/CubeCity",
+    "name": "CubeCity",
+    "category": "games",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "鋪路蓋房並經營自己的卡通城市",
+    "summary": "CubeCity 是在瀏覽器裡玩的城市經營遊戲。建築會持續產生金幣，讓你擴張土地、鋪設道路，調整住宅、商業和工業區的比例。城市進度會自動保存在本機。",
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/hexianWeb/CubeCity/HEAD/README/%E7%95%8C%E9%9D%A2%E6%80%BB%E8%A7%88.png",
+      "https://raw.githubusercontent.com/hexianWeb/CubeCity/HEAD/README/%E9%9A%8F%E6%84%8F%E6%8A%8A%E7%8E%A9%E5%9F%8E%E5%B8%82.png",
+      "https://raw.githubusercontent.com/hexianWeb/CubeCity/HEAD/README/%E7%A6%BB%E7%BA%BF%E5%AD%98%E5%82%A8.png"
+    ]
+  },
+  {
+    "repo": "HasangerGames/suroi",
+    "name": "Suroi",
+    "category": "games",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "在瀏覽器玩多人射擊大逃殺",
+    "summary": "Suroi 是一款採用俯視視角的 2D 大逃殺遊戲。進入地圖後要搶先找到武器和補給，在逐漸縮小的安全區內設法存活到最後。",
+    "icon": "https://raw.githubusercontent.com/HasangerGames/suroi/HEAD/client/public/img/logos/suroi_favicon_512x512.png"
+  },
+  {
+    "repo": "LorisYounger/VPet",
+    "name": "VPet",
+    "category": "games",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Windows 桌面照顧虛擬寵物",
+    "summary": "VPet 是讓角色住在 Windows 桌面上的寵物養成遊戲。工作空檔可以餵食或和角色互動，也能從 Steam 工作坊下載其他玩家製作的內容。",
+    "homepage": "https://store.steampowered.com/app/1920960/VPet/",
+    "icon": "https://raw.githubusercontent.com/LorisYounger/VPet/HEAD/vpeticon.png"
   }
 ]

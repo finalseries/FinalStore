@@ -987,5 +987,259 @@
       "https://raw.githubusercontent.com/Harrison-Yuan/Voxril/HEAD/docs/screenshots/one-click-cover.jpg",
       "https://raw.githubusercontent.com/Harrison-Yuan/Voxril/HEAD/docs/screenshots/vocal-separation.jpg"
     ]
+  },
+  {
+    "repo": "czy0729/Bangumi",
+    "name": "Bangumi",
+    "category": "media",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "在手機追蹤動畫、日劇和遊戲進度",
+    "summary": "Bangumi 是讓人查作品資料、記錄追番進度的第三方手機應用程式。除了標記看到哪一集，也能在作品頁參與討論。iPhone 版需透過 AltStore 等方式安裝。",
+    "icon": "https://raw.githubusercontent.com/czy0729/Bangumi/HEAD/src/assets/images/icon.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/442c4cdc-1772-49d7-85e3-6f126fbef438",
+      "https://github.com/user-attachments/assets/fa74ea9c-ced4-4979-8d30-0e9cfc45956e"
+    ]
+  },
+  {
+    "repo": "f/textream",
+    "name": "Textream",
+    "category": "media",
+    "platforms": [
+      "macos",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "錄影或演講時讓講稿跟著語速捲動",
+    "summary": "Textream 是能聽著你念稿的提詞器。它可以逐字標出念到哪裡，或在你停下來時暫停捲動。習慣自己配合畫面節奏的人也能選固定速度。",
+    "icon": "https://raw.githubusercontent.com/f/textream/HEAD/Textream/Textream/icon.svg"
+  },
+  {
+    "repo": "kyleneideck/BackgroundMusic",
+    "name": "Background Music",
+    "category": "media",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "分別調整 Mac 各個程式的音量",
+    "summary": "Background Music 是控制 Mac 各個應用程式音量的工具。看影片時，它能先讓音樂播放器暫停，等其他聲音結束再恢復播放，也能協助錄下電腦發出的聲音。",
+    "icon": "https://raw.githubusercontent.com/kyleneideck/BackgroundMusic/HEAD/BGMApp/BGMApp/Images.xcassets/AppIcon.appiconset/appicon_128.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kyleneideck/BackgroundMusic/HEAD/Images/README/Screenshot.png"
+    ]
+  },
+  {
+    "repo": "ronitsingh10/FineTune",
+    "name": "FineTune",
+    "category": "media",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "替 Mac 的各個程式指定音量和喇叭",
+    "summary": "FineTune 是放在 Mac 選單列的混音工具。開會時可以讓通話聲走耳機，其他程式仍用喇叭播放，再單獨調高聲音太小的程式音量。",
+    "icon": "https://raw.githubusercontent.com/ronitsingh10/FineTune/HEAD/assets/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ronitsingh10/FineTune/HEAD/assets/screenshot-main.png",
+      "https://raw.githubusercontent.com/ronitsingh10/FineTune/HEAD/assets/screenshot-eq.png"
+    ]
+  },
+  {
+    "repo": "lihaoyun6/QuickRecorder",
+    "name": "QuickRecorder",
+    "category": "media",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "錄下 Mac 的指定視窗、畫面和聲音",
+    "summary": "QuickRecorder 是能指定錄製範圍的 Mac 螢幕錄影工具。做操作教學時，可以只錄某個程式，醒目標出滑鼠位置或放大細節，還能直接錄進電腦播放的聲音。",
+    "icon": "https://raw.githubusercontent.com/lihaoyun6/QuickRecorder/HEAD/QuickRecorder/Assets.xcassets/AppIcon.appiconset/icon_128x128.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lihaoyun6/QuickRecorder/HEAD/img/preview_en_dark.png"
+    ]
+  },
+  {
+    "repo": "jamesondh/chimera-vocal-synth",
+    "name": "CHIMERA",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "在瀏覽器模擬聲帶與聲道合成人聲",
+    "summary": "CHIMERA 是用物理模型模擬發聲過程的人聲合成器。它從肺部氣流、聲帶振動到嘴形逐步算出聲音，讓人能在瀏覽器裡試驗不同的發聲方式。也提供可在音樂製作軟體中使用的外掛。",
+    "icon": "https://raw.githubusercontent.com/jamesondh/chimera-vocal-synth/HEAD/public/apple-touch-icon.png"
+  },
+  {
+    "repo": "WEIFENG2333/VideoCaptioner",
+    "name": "VideoCaptioner",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "替影片產生字幕、調整斷句和翻譯",
+    "summary": "VideoCaptioner 是從影片語音製作字幕的桌面工具。可以讓語言模型按句意重新分行和校正文字，確認譯文後再把字幕合成到影片裡。",
+    "icon": "https://raw.githubusercontent.com/WEIFENG2333/VideoCaptioner/HEAD/docs/images/logo.png"
+  },
+  {
+    "repo": "jianchang512/pyvideotrans",
+    "name": "pyVideoTrans",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把影片翻譯成其他語言並分角色配音",
+    "summary": "pyVideoTrans 是把原聲影片製作成外語配音版的工具。它能辨識對白、翻譯字幕，再為不同角色安排聲音並對齊畫面。Windows 有安裝包，Mac 和 Linux 則要自行設定 Python 環境。",
+    "icon": null
+  },
+  {
+    "repo": "sindresorhus/Gifski",
+    "name": "Gifski",
+    "category": "media",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "把 Mac 上的影片轉成 GIF 動圖",
+    "summary": "Gifski 是將影片轉成 GIF 動畫的 Mac 應用程式。它會利用相鄰畫面的色彩資訊和抖色技術，讓漸層過渡更自然，適合把一小段操作示範做成動圖。",
+    "icon": "https://raw.githubusercontent.com/sindresorhus/Gifski/HEAD/Stuff/AppIcon-readme.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/sindresorhus/Gifski/HEAD/Stuff/screenshot2.jpg"
+    ]
+  },
+  {
+    "repo": "SeaDve/Mousai",
+    "name": "Mousai",
+    "category": "media",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Linux 聽音辨識正在播放的歌",
+    "summary": "Mousai 是幫 Linux 使用者找歌名的聽歌辨識工具。它會將聽到的片段交給 AudD 辨識，沒網路時可以先存下來，等連線再查。",
+    "icon": "https://raw.githubusercontent.com/SeaDve/Mousai/HEAD/data/icons/io.github.seadve.Mousai.svg"
+  },
+  {
+    "repo": "snapcast/snapcast",
+    "name": "Snapcast",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓不同房間的喇叭同步播放音樂",
+    "summary": "Snapcast 是把同一段聲音同步送往多個房間的播放系統。要先架設伺服器接收原有播放器的音訊，再讓接上各處喇叭的裝置連線，校準彼此的播放時間。",
+    "icon": "https://raw.githubusercontent.com/snapcast/snapcast/HEAD/doc/Snapcast.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/snapcast/snapweb/master/snapweb_dark.png"
+    ]
+  },
+  {
+    "repo": "remvze/moodist",
+    "name": "Moodist",
+    "category": "media",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "混合環境音陪伴閱讀、工作或入睡",
+    "summary": "Moodist 是能疊加多種環境聲音的網頁播放器。調出喜歡的組合後，可以用網址分享給別人，睡前還能設定計時器，讓聲音逐漸淡出。",
+    "icon": "https://raw.githubusercontent.com/remvze/moodist/HEAD/public/assets/pwa/512.png"
+  },
+  {
+    "repo": "Yooooomi/your_spotify",
+    "name": "Your Spotify",
+    "category": "media",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "統計自己在 Spotify 聽過的音樂",
+    "summary": "Your Spotify 是自行架設的 Spotify 聆聽紀錄分析工具。連結帳號後，伺服器會定期向 Spotify 取得播放資料，也能匯入過去的紀錄，回顧不同時期常聽的歌。",
+    "icon": "https://raw.githubusercontent.com/Yooooomi/your_spotify/HEAD/apps/client/public/logo512.png",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/17204739/154752226-c2215a51-e20e-4ade-ac63-42c5abb25240.png"
+    ]
+  },
+  {
+    "repo": "bhj/KaraokeEternal",
+    "name": "Karaoke Eternal",
+    "category": "media",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "架設讓朋友用手機點歌的卡拉 OK 系統",
+    "summary": "Karaoke Eternal 是聚會用的自架卡拉 OK 系統。把自己的伴唱影片或附歌詞的 MP3+G 檔放進歌庫後，來賓可以各自用手機瀏覽器搜尋和排歌，大螢幕則負責播放。",
+    "icon": "https://raw.githubusercontent.com/bhj/KaraokeEternal/HEAD/docs/assets/images/logo_mic.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/bhj/KaraokeEternal/HEAD/docs/assets/images/README.jpg"
+    ]
+  },
+  {
+    "repo": "RblSb/SyncTube",
+    "name": "SyncTube",
+    "category": "media",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "和朋友同步看影片並在旁邊聊天",
+    "summary": "SyncTube 是讓不同地點的人一起看影片的自架服務。指定一人控制播放後，其他人的畫面也會跟著暫停或跳到同一段落，方便邊看邊討論。",
+    "icon": "https://raw.githubusercontent.com/RblSb/SyncTube/HEAD/res/img/favicon.svg"
+  },
+  {
+    "repo": "TheNickOfTime/handbrake-web",
+    "name": "HandBrake Web",
+    "category": "media",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "從網頁把影片轉檔工作分派給多台電腦",
+    "summary": "HandBrake Web 是透過瀏覽器管理 HandBrake 轉檔工作的非官方工具。先從桌面版匯出轉檔設定，再由自架伺服器管理佇列，分配給一台或多台電腦處理。專案仍在開發中，建議保留原始影片。",
+    "icon": "https://raw.githubusercontent.com/TheNickOfTime/handbrake-web/HEAD/client/public/handbrake-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/TheNickOfTime/handbrake-web/HEAD/docs/images/screenshots/screenshot-queue.png",
+      "https://raw.githubusercontent.com/TheNickOfTime/handbrake-web/HEAD/docs/images/screenshots/screenshot-dashboard.png",
+      "https://raw.githubusercontent.com/TheNickOfTime/handbrake-web/HEAD/docs/images/screenshots/screenshot-presets.png"
+    ]
+  },
+  {
+    "repo": "denizsafak/abogen",
+    "name": "Abogen",
+    "category": "media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把電子書轉成有章節的有聲書",
+    "summary": "Abogen 是把 EPUB、PDF 或純文字念成音訊的工具。可以將整本書輸出成保留章節的 M4B 檔，也能在製作影片旁白時，一併產生與語音對齊的字幕。",
+    "icon": "https://raw.githubusercontent.com/denizsafak/abogen/HEAD/abogen/assets/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/denizsafak/abogen/HEAD/demo/abogen.png",
+      "https://raw.githubusercontent.com/denizsafak/abogen/HEAD/demo/abogen-webui.png"
+    ]
   }
 ]

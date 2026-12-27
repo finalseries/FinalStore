@@ -976,5 +976,60 @@
     "tagline": "規劃農場工作並記錄田間作業",
     "summary": "farmOS 是透過網頁管理農場的工具。農民可以把田區和作物分別建檔，安排接下來的農務，再用工作紀錄回顧每個田區何時播種、施肥或採收。",
     "useOrgIcon": true
+  },
+  {
+    "repo": "Fincept-Corporation/FinceptTerminal",
+    "name": "Fincept Terminal",
+    "category": "business",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "查金融行情與分析投資組合",
+    "summary": "Fincept Terminal 是整合市場行情、公司財報和投資組合的桌面分析工具。研究個股時能一邊對照財務數據，一邊查看相關新聞。部分資料來源需要另外申請存取金鑰。",
+    "icon": "https://raw.githubusercontent.com/Fincept-Corporation/FinceptTerminal/HEAD/fincept-qt/resources/in.fincept.FinceptTerminal.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Fincept-Corporation/FinceptTerminal/HEAD/images/Dashboard.png",
+      "https://raw.githubusercontent.com/Fincept-Corporation/FinceptTerminal/HEAD/images/EquityResearch.png",
+      "https://raw.githubusercontent.com/Fincept-Corporation/FinceptTerminal/HEAD/images/Portfolio.png"
+    ]
+  },
+  {
+    "repo": "Qloapps/QloApps",
+    "name": "QloApps",
+    "category": "business",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "替旅館架設訂房網站並管理客房",
+    "summary": "QloApps 是供旅館自架官網和接收訂房的系統。旅客可以查看房型和空房日期，再直接下訂。櫃檯人員則能在後台管理房價、客房分配與訂單。",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "lana-k/sqliteviz",
+    "name": "sqliteviz",
+    "category": "business",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "查詢 CSV 和資料庫內容並繪圖",
+    "summary": "sqliteviz 是在瀏覽器裡分析 SQLite 資料庫和 CSV 檔案的工具。用 SQL 篩選資料後，可以把結果畫成圖表或整理成樞紐分析表。資料在本機處理，離線也能使用。",
+    "icon": "https://raw.githubusercontent.com/lana-k/sqliteviz/HEAD/public/Logo512x512.png"
+  },
+  {
+    "repo": "Part-DB/Part-DB-server",
+    "name": "Part-DB",
+    "category": "business",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "管理電子零件庫存和存放位置",
+    "summary": "Part-DB 是給電子工作室和玩家自架的零件庫存系統。同一種電阻分散在幾個抽屜時，可以分別記下位置與數量，並把規格書、照片和採購價格附在零件資料裡。",
+    "icon": "https://raw.githubusercontent.com/Part-DB/Part-DB-server/HEAD/public/icon/apple-touch-icon.png"
   }
 ]

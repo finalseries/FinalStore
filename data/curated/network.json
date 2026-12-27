@@ -688,5 +688,78 @@
     "screenshots": [
       "https://raw.githubusercontent.com/oldj/SwitchHosts/HEAD/screenshots/switchhosts-light.png"
     ]
+  },
+  {
+    "repo": "kunkundi/crossdesk",
+    "name": "CrossDesk",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "web"
+    ],
+    "alternativeTo": [
+      "teamviewer",
+      "anydesk"
+    ],
+    "tagline": "從手機或瀏覽器遠端操作多台電腦",
+    "summary": "CrossDesk 是能把多台電腦的畫面排在一起的遠端桌面工具。從手機或瀏覽器就能連回電腦，在同一個區域網路內也可以直接輸入主機位址連線。",
+    "icon": "https://raw.githubusercontent.com/kunkundi/crossdesk/HEAD/apps/desktop/resources/linux/crossdesk_512x512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/kunkundi/crossdesk/HEAD/docs/images/desktop-main-en.png",
+      "https://raw.githubusercontent.com/kunkundi/crossdesk/HEAD/docs/images/desktop-deskhub-en.png",
+      "https://raw.githubusercontent.com/kunkundi/crossdesk/HEAD/docs/images/desktop-files-en.png"
+    ]
+  },
+  {
+    "repo": "minbrowser/min",
+    "name": "Min",
+    "category": "network",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "chrome"
+    ],
+    "tagline": "從瀏覽過的網頁內文找回分頁",
+    "summary": "Min 是能搜尋瀏覽過的網頁全文的瀏覽器。只記得文章裡的一句話，也有機會把原來的頁面找回來。不同工作的分頁可以分組，閱讀時還能自動切換成閱讀模式。",
+    "icon": "https://raw.githubusercontent.com/minbrowser/min/HEAD/icons/icon256.png",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/10314059/53312382-67ca7d80-387a-11e9-9ccc-88ac592c9b1c.png"
+    ]
+  },
+  {
+    "repo": "lakinduakash/linux-wifi-hotspot",
+    "name": "Linux WiFi Hotspot",
+    "category": "network",
+    "platforms": [
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "讓 Linux 電腦開熱點分享網路",
+    "summary": "Linux WiFi Hotspot 是用圖形介面開設無線網路熱點的工具。無線網卡支援時，可以一邊連上 Wi-Fi，一邊把網路分享給其他裝置，訪客掃描 QR Code 就能加入。",
+    "icon": "https://raw.githubusercontent.com/lakinduakash/linux-wifi-hotspot/HEAD/src/desktop/icons/hotspot%40512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lakinduakash/linux-wifi-hotspot/HEAD/docs/sc4.png"
+    ]
+  },
+  {
+    "repo": "kkebo/DNSecure",
+    "name": "DNSecure",
+    "category": "network",
+    "platforms": [
+      "macos",
+      "ios"
+    ],
+    "alternativeTo": [],
+    "tagline": "在蘋果裝置設定加密 DNS",
+    "summary": "DNSecure 是幫 iPhone、iPad 和 Mac 設定網域名稱查詢服務的工具。可以選用透過 HTTPS 或 TLS 傳送查詢的伺服器，再到系統設定啟用。",
+    "homepage": "https://apps.apple.com/us/app/dnsecure/id1533413232",
+    "icon": null
   }
 ]

@@ -713,5 +713,287 @@
     "tagline": "用 AI 放大照片和影片並減少雜訊",
     "summary": "QualityScaler 是用顯示卡提高圖片與影片解析度的 Windows 工具。除了放大畫面，也能減少雜訊。使用前要確認顯示卡支援 DirectX 12，且至少有 4 GB 顯示卡記憶體。",
     "icon": "https://raw.githubusercontent.com/Djdefrag/QualityScaler/HEAD/Assets/logo.png"
+  },
+  {
+    "repo": "storytold/photocraft",
+    "name": "PhotoCraft",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "photoshop"
+    ],
+    "tagline": "離線修圖、合成照片和編輯 PSD 檔",
+    "summary": "PhotoCraft 是能編輯 Photoshop 文件的桌面修圖軟體。合成照片時，可以用遮色片控制每張圖露出的範圍，再加上調整圖層修正色調，保留底下的原圖。",
+    "icon": "https://raw.githubusercontent.com/storytold/photocraft/HEAD/assets/app-icon/hicolor/512x512/apps/ai.storyteller.photocraft.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/storytold/photocraft/HEAD/docs/images/photocraft-demo.jpg",
+      "https://raw.githubusercontent.com/storytold/photocraft/HEAD/docs/images/photocraft-adjustments.jpg",
+      "https://raw.githubusercontent.com/storytold/photocraft/HEAD/docs/images/photocraft-masks.jpg"
+    ]
+  },
+  {
+    "repo": "freemocap/freemocap",
+    "name": "FreeMoCap",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "用多台攝影機捕捉人體的立體動作",
+    "summary": "FreeMoCap 是從影片還原人體姿勢的動作捕捉軟體。把兩台以上的攝影機架在不同角度，用印出的圖卡校準位置，就能記錄人在空間中的動作，無須在身上貼標記。",
+    "homepage": "https://freemocap.org/",
+    "useOrgIcon": true
+  },
+  {
+    "repo": "robbietilton/Compositor",
+    "name": "Compositor",
+    "category": "design",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [
+      "photoshop"
+    ],
+    "tagline": "在 Mac 用圖層和遮色片合成照片",
+    "summary": "Compositor 是為 Mac 設計的影像合成與後製軟體。調整一組素材的透明度時，可以直接改整個圖層資料夾，還能解除遮色片和圖層的連結，單獨移動遮色片。",
+    "icon": "https://raw.githubusercontent.com/robbietilton/Compositor/HEAD/docs/images/readme-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/robbietilton/Compositor/HEAD/docs/images/compositor.webp"
+    ]
+  },
+  {
+    "repo": "pch/rawmakase",
+    "name": "RAWmakase",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "lightroom",
+      "capture-one"
+    ],
+    "tagline": "調整相機 RAW 照片並輸出 HDR 影像",
+    "summary": "RAWmakase 是保留原始檔的數位相片後製軟體。除了相機拍下的 RAW 檔，也能處理手機常見的 HEIC 照片，並把調整後的高動態範圍影像存成 TIFF 或 JPEG XL。",
+    "icon": "https://raw.githubusercontent.com/pch/rawmakase/HEAD/website/static/rawmakase.svg"
+  },
+  {
+    "repo": "upscayl/upscayl",
+    "name": "Upscayl",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [
+      "gigapixel"
+    ],
+    "tagline": "用 AI 放大低解析度圖片並補出細節",
+    "summary": "Upscayl 是在電腦上用 AI 放大圖片的工具。放大運算交由顯示卡執行，需要相容 Vulkan 的硬體，只有內建顯示晶片的電腦可能無法使用。",
+    "icon": "https://raw.githubusercontent.com/upscayl/upscayl/HEAD/build/icon.png"
+  },
+  {
+    "repo": "superhighfives/pika",
+    "name": "Pika",
+    "category": "design",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "擷取螢幕色碼並檢查文字與背景對比",
+    "summary": "Pika 是 Mac 上的螢幕取色工具。可以接連點選文字和底色，檢查兩者的對比是否足夠，再把色碼轉成設計稿或網頁要用的格式。",
+    "icon": "https://raw.githubusercontent.com/superhighfives/pika/HEAD/Pika/Assets/Assets.xcassets/AboutIcon.imageset/64x64@2x.png"
+  },
+  {
+    "repo": "ad-si/Perspec",
+    "name": "Perspec",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "校正從斜角拍攝的文件和白板照片",
+    "summary": "Perspec 是修正照片透視變形的桌面工具。從座位側邊拍下的白板或講義都能修正成正面視角，再把整理好的多張照片合併成一份 PDF。",
+    "icon": "https://raw.githubusercontent.com/ad-si/Perspec/HEAD/images/icon.svg"
+  },
+  {
+    "repo": "pangxiaobin/MarkCardStudio",
+    "name": "MarkCard Studio",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "把 Markdown 文章排成多張社群圖卡",
+    "summary": "MarkCard Studio 是在電腦上製作社群圖卡的排版工具。寫好文章後，選定版型和畫布尺寸就能讓內容自動分頁，再整批匯出圖片或存成 PDF。",
+    "icon": "https://raw.githubusercontent.com/pangxiaobin/MarkCardStudio/HEAD/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/pangxiaobin/MarkCardStudio/HEAD/imgs/EN/%E9%A6%96%E9%A1%B5_EN.webp"
+    ]
+  },
+  {
+    "repo": "mbrlabs/Lorien",
+    "name": "Lorien",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "在無限畫布上畫草圖和寫手繪筆記",
+    "summary": "Lorien 是可以向四周不斷延伸的手繪白板。它把每一筆存成一串座標，畫大型概念圖時能在不同區域之間移動、縮放，繼續補上細節。",
+    "icon": "https://raw.githubusercontent.com/mbrlabs/Lorien/HEAD/lorien/Assets/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mbrlabs/Lorien/HEAD/images/lorien_demo.png"
+    ]
+  },
+  {
+    "repo": "ubisoft/Chroma",
+    "name": "Chroma",
+    "category": "design",
+    "platforms": [
+      "windows"
+    ],
+    "alternativeTo": [],
+    "tagline": "模擬色盲玩家看到的遊戲畫面",
+    "summary": "Chroma 是 Ubisoft 製作的色覺模擬工具。遊戲進行時就能切換三種色盲視角，檢查角色、地圖和提示色是否容易混淆，並把有問題的畫面存下來。",
+    "icon": null,
+    "screenshots": [
+      "https://github.com/user-attachments/assets/eb654cd7-7cbb-44f9-8816-6c863f321a82",
+      "https://github.com/user-attachments/assets/7a1af4ac-5a1f-45ca-a4ff-0c551861bac1"
+    ]
+  },
+  {
+    "repo": "netdcy/FlowVision",
+    "name": "FlowVision",
+    "category": "design",
+    "platforms": [
+      "macos"
+    ],
+    "alternativeTo": [],
+    "tagline": "在 Mac 用瀑布流瀏覽資料夾裡的圖片",
+    "summary": "FlowVision 是把不同長寬比的相片交錯排列的 Mac 看圖軟體。挑照片時可以用滑鼠手勢跳到下一個有圖的資料夾，長按左鍵則能按原始大小檢查細節。",
+    "icon": "https://raw.githubusercontent.com/netdcy/FlowVision/HEAD/FlowVision/Resources/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/netdcy/FlowVision/HEAD/docs/preview_2.png",
+      "https://raw.githubusercontent.com/netdcy/FlowVision/HEAD/docs/preview_1.png"
+    ]
+  },
+  {
+    "repo": "krupkat/xpano",
+    "name": "Xpano",
+    "category": "design",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "alternativeTo": [],
+    "tagline": "自動找出能接合的照片並拼成全景圖",
+    "summary": "Xpano 是把多張照片接成全景圖的桌面軟體。匯入整批旅遊照片後，它能找出哪些照片拍的是同一片景色，再讓你放大檢查接縫、調整投影方式和裁切邊界。",
+    "icon": "https://raw.githubusercontent.com/krupkat/xpano/HEAD/misc/assets/icon.png"
+  },
+  {
+    "repo": "plait-board/drawnix",
+    "name": "Drawnix",
+    "category": "design",
+    "platforms": [
+      "selfhosted",
+      "web"
+    ],
+    "alternativeTo": [
+      "xmind"
+    ],
+    "tagline": "在網頁白板畫心智圖、流程圖和草圖",
+    "summary": "Drawnix 是能在同一張無限畫布上整理想法的線上白板。可以先用筆刷隨手畫，再插入圖片或把 Mermaid 文字轉成流程圖，最後將成果匯出成 PNG。",
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/plait-board/drawnix/HEAD/apps/web/public/product_showcase/case-2.png"
+    ]
+  },
+  {
+    "repo": "LHRUN/paint-board",
+    "name": "Paint Board",
+    "category": "design",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "用瀏覽器畫圖、套用筆刷和加入圖形",
+    "summary": "Paint Board 是開啟網頁就能作畫的線上畫板。除了手繪線條，也能用文字、像素或彩虹筆刷畫出不同效果，再插入現成的幾何圖形與圖示。",
+    "icon": null
+  },
+  {
+    "repo": "xiangechen/chili3d",
+    "name": "Chili3D",
+    "category": "design",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [
+      "fusion"
+    ],
+    "tagline": "在瀏覽器繪製和修改立體零件模型",
+    "summary": "Chili3D 是透過網頁操作的 3D 電腦輔助設計工具。建好零件後可以調整尺寸、加圓角或開孔，再直接量出模型的長度、面積和體積。",
+    "icon": "https://raw.githubusercontent.com/xiangechen/chili3d/HEAD/public/icons/icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/xiangechen/chili3d/HEAD/screenshots/screenshot.png"
+    ]
+  },
+  {
+    "repo": "tone-row/flowchart-fun",
+    "name": "Flowchart Fun",
+    "category": "design",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "把縮排文字自動排成流程圖",
+    "summary": "Flowchart Fun 是用文字描述步驟就能產生流程圖的網頁工具。用縮排列出一個步驟接下來的不同選擇，遇到要回頭重做的流程，還能指向前面已經寫過的節點。",
+    "icon": "https://raw.githubusercontent.com/tone-row/flowchart-fun/HEAD/app/public/android-chrome-512x512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/tone-row/flowchart-fun/HEAD/app.png"
+    ]
+  },
+  {
+    "repo": "ianho7/maptoposter-online",
+    "name": "MapPoster Online",
+    "category": "design",
+    "platforms": [
+      "web"
+    ],
+    "alternativeTo": [],
+    "tagline": "把喜歡的城市地圖設計成海報",
+    "summary": "MapPoster Online 是在瀏覽器製作城市地圖海報的工具。選好地區後，能分別替街道、水域和綠地調色，再把去過的景點標在地圖上，預覽完成後匯出。",
+    "icon": null
+  },
+  {
+    "repo": "frappe/builder",
+    "name": "Frappe Builder",
+    "category": "design",
+    "platforms": [
+      "selfhosted"
+    ],
+    "alternativeTo": [],
+    "tagline": "在視覺化畫布設計和發布網站",
+    "summary": "Frappe Builder 是架在 Frappe 平台上的網頁設計工具。可以先排好頁面，再接上資料庫裡的內容，讓同一份版型顯示不同商品或文章。",
+    "icon": "https://raw.githubusercontent.com/frappe/builder/HEAD/frontend/public/builder_logo.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/7b013cc1-fe40-4b3c-a765-d8c3697bf81e",
+      "https://github.com/user-attachments/assets/d20cec8a-9e30-4ad5-9fc0-9c136fffa916"
+    ]
   }
 ]
