@@ -14,5 +14,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...getAllApps().map((app) => "/apps/" + app.id + "/"),
     ...getProducts().map((product) => "/alternatives/" + product.slug + "/"),
   ];
-  return paths.map((path) => ({ url: new URL(path, site.url).href }));
+  return paths.map((path) => ({ url: site.url + path }));
 }

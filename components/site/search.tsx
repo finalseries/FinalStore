@@ -30,7 +30,7 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
     setOpen(true);
     if (index) return;
     setFailed(false);
-    fetch("/search-index.json")
+    fetch(`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/search-index.json`)
       .then((r) => {
         if (!r.ok) throw new Error(String(r.status));
         return r.json() as Promise<Index>;
