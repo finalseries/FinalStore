@@ -14,6 +14,7 @@
 !public/
 !public/**
 !data/catalog.json
+!data/products.json
 
 # Also exclude local files nested inside an included directory.
 **/node_modules
