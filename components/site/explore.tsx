@@ -3,19 +3,13 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeftIcon, ArrowLeftRightIcon, ArrowRightIcon, ChevronDownIcon, StarIcon, XIcon } from "lucide-react";
+import { ArrowLeftIcon, ArrowRightIcon, XIcon } from "lucide-react";
 
 import type { ExploreDetails } from "@/app/explore.json/route";
 import { AppIcon } from "@/components/site/app-icon";
+import { Choice } from "@/components/site/choice";
 import { FavoriteButton } from "@/components/site/favorite-button";
 import { Button, buttonVariants } from "@/components/ui/button";
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuRadioGroup,
-  DropdownMenuRadioItem,
-  DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu";
 import { Skeleton } from "@/components/ui/skeleton";
 import {
   CATEGORY_IDS,
@@ -25,6 +19,7 @@ import {
   type PlatformId,
   type Product,
 } from "@/lib/catalog/types";
+import { useDevice } from "@/lib/device";
 import { matching, startWalk, walkReducer, type Pool, type Saved, type Step } from "@/lib/explore";
 import { toggleFavoriteWithToast } from "@/lib/favorites";
 import { categoryLabels, platformLabels, sourceLabels, starsText } from "@/lib/labels";
@@ -39,8 +34,7 @@ const WALK = "finalstore:explore";
 /** Fills the screen at every size, so the buttons stay in the same place from one app to the next. */
 const stage =
   "grid gap-x-8 max-lg:min-h-[calc(100svh-9.5rem)] max-lg:grid-rows-[auto_1fr_auto] lg:h-[calc(100dvh-12.5rem)] lg:max-h-[780px] lg:min-h-[500px] lg:grid-cols-[minmax(0,1fr)_380px] lg:grid-rows-[minmax(0,1fr)_auto]";
-const frame =
-  "relative aspect-[4/3] overflow-hidden rounded-3xl border border-border/60 bg-muted/70 lg:row-span-2 lg:aspect-auto";
+const frame = "relative aspect-[4/3] overflow-hidden rounded-3xl bg-muted lg:row-span-2 lg:aspect-auto";
 
 function stored<T>(storage: "localStorage" | "sessionStorage", key: string): T | null {
   try {
@@ -65,10 +59,10 @@ export function Explore(props: { categories: CategoryId[]; platforms: PlatformId
   if (index && details) return <Explorer index={index} details={details} {...props} />;
   return (
     <div className="page-x pt-4 pb-8 sm:pt-6">
-      <div className="flex items-center gap-3">
+      <div className="flex items-center gap-2.5">
         <h1 className="flex min-h-11 items-center text-[28px] leading-tight font-extrabold">探索</h1>
-        <Skeleton className="h-10 w-28 rounded-full" />
-        <Skeleton className="h-10 w-28 rounded-full" />
+        <Skeleton className="h-11 w-28 rounded-xl" />
+        <Skeleton className="h-11 w-28 rounded-xl" />
       </div>
       <div className={cn(stage, "mt-4")}>
         <div className={cn(frame, "grid place-items-center")} role="status">
@@ -76,7 +70,7 @@ export function Explore(props: { categories: CategoryId[]; platforms: PlatformId
             <div className="text-center">
               <p>軟體資料載入失敗，請檢查網路。</p>
               <Button
-                className="mt-4 h-11 rounded-full px-5 text-[15px]"
+                className="mt-4 h-11 rounded-xl px-5 text-[15px]"
                 onClick={() => {
                   retryIndex();
                   retryDetails();
@@ -88,7 +82,7 @@ export function Explore(props: { categories: CategoryId[]; platforms: PlatformId
           ) : (
             <div className="flex flex-col items-center gap-3">
               <Skeleton className="size-28 rounded-[22%] sm:size-36" />
-              <span className="text-sm text-muted-foreground">正在挑選軟體…</span>
+              <span className="text-[14px] text-muted-foreground">正在挑選軟體…</span>
             </div>
           )}
         </div>
@@ -116,6 +110,7 @@ function Explorer({
   platforms: PlatformId[];
 }) {
   const router = useRouter();
+  const device = useDevice();
   const pool = useMemo<Pool>(
     () => ({ apps: index.apps, hasPicture: (id) => (details[id]?.screenshots.length ?? 0) > 0 }),
     [index, details],
@@ -141,13 +136,16 @@ function Explorer({
   const upcoming = byId.get(trail[at + 1] ?? "");
   const total = matching(index.apps, filters);
   const left = total.filter((a) => !seen.has(a.id)).length;
-  const explored = total.length - left;
   const hasFilters = Boolean(filters.category || filters.platform);
+
+  const orderedPlatforms = useMemo(() => {
+    if (!device || !platforms.includes(device)) return platforms;
+    return [device, ...platforms.filter((p) => p !== device)];
+  }, [platforms, device]);
 
   useEffect(() => store("localStorage", SEEN, [...seen]), [seen]);
   useEffect(() => store("sessionStorage", WALK, { trail, at, filters }), [trail, at, filters]);
 
-  // The address names the current app, so it can be shared and survives a visit to the app's own page.
   const id = app?.id;
   useEffect(() => {
     const query = [
@@ -158,7 +156,6 @@ function Explorer({
     window.history.replaceState(null, "", query.length > 0 ? `?${query.join("&")}` : window.location.pathname);
   }, [id, filters]);
 
-  // Fetch the next pictures early, so the next step feels immediate.
   useEffect(() => {
     if (!upcoming) return;
     for (const src of [upcoming.icon, details[upcoming.id]?.screenshots[0]]) {
@@ -222,41 +219,35 @@ function Explorer({
       <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5">
         <h1 className="mr-2 text-[28px] leading-tight font-extrabold">探索</h1>
         <Choice
-          label="用途"
-          all="所有用途"
-          value={filters.category}
-          options={categories.map((c) => [c, categoryLabels[c]])}
-          onChange={(category) => step({ type: "filter", filters: { ...filters, category } })}
-        />
-        <Choice
           label="平台"
           all="所有平台"
           value={filters.platform}
-          options={platforms.map((p) => [p, platformLabels[p]])}
+          options={orderedPlatforms.map((p) => ({
+            value: p,
+            label: platformLabels[p],
+            hint: p === device ? "這台裝置" : undefined,
+          }))}
           onChange={(platform) => step({ type: "filter", filters: { ...filters, platform } })}
+        />
+        <Choice
+          label="用途"
+          all="所有用途"
+          value={filters.category}
+          options={categories.map((c) => ({ value: c, label: categoryLabels[c] }))}
+          onChange={(category) => step({ type: "filter", filters: { ...filters, category } })}
         />
         {hasFilters && (
           <Button
             variant="ghost"
-            className="h-10 rounded-full px-3 text-sm font-semibold"
+            className="h-10 rounded-xl px-3 text-[14px] text-muted-foreground"
             onClick={() => step({ type: "filter", filters: { category: null, platform: null } })}
           >
             <XIcon className="size-3.5" />
             重設
           </Button>
         )}
-        {total.length > 0 && (
-          <div className="ml-auto flex items-center gap-2.5">
-            <span className="text-[13.5px] font-semibold text-muted-foreground tabular-nums">
-              已看 {explored} / {total.length}
-            </span>
-            <span className="hidden h-1.5 w-20 overflow-hidden rounded-full bg-muted sm:block">
-              <span
-                className="block h-full rounded-full bg-primary transition-[width] duration-300"
-                style={{ width: `${Math.min(100, (explored / total.length) * 100)}%` }}
-              />
-            </span>
-          </div>
+        {left > 0 && (
+          <p className="ml-auto text-[14px] text-muted-foreground tabular-nums">還有 {left} 個沒看過</p>
         )}
       </div>
 
@@ -294,7 +285,7 @@ function Explorer({
                 {total.length > 0 && (
                   <Button
                     variant="outline"
-                    className="h-12 rounded-full px-6 text-base font-bold"
+                    className="h-12 rounded-xl px-6 text-base font-bold"
                     onClick={() => step({ type: "restart" })}
                   >
                     再看一次
@@ -303,7 +294,7 @@ function Explorer({
                 {hasFilters && (
                   <Button
                     variant="secondary"
-                    className="h-12 rounded-full px-6 text-base font-bold"
+                    className="h-12 rounded-xl px-6 text-base font-bold"
                     onClick={() => step({ type: "filter", filters: { category: null, platform: null } })}
                   >
                     重設篩選條件
@@ -359,7 +350,7 @@ function Explorer({
             下一個
             <ArrowRightIcon aria-hidden className="size-5" />
           </Button>
-          <p className="col-span-2 text-center text-[12.5px] text-muted-foreground max-lg:hidden">
+          <p className="col-span-2 text-center text-[13px] text-muted-foreground max-lg:hidden">
             快捷鍵：← → 切換 · F 收藏 · Enter 看詳情
           </p>
         </div>
@@ -378,7 +369,6 @@ function Picture({ app, shots, className }: { app: AppSummary; shots: string[]; 
 
   return (
     <div className={cn("absolute inset-0 flex flex-col p-3 sm:p-6", className)}>
-      {/* Ambient icon glow stays subtly alive behind screenshots so the stage feels like a lit showcase. */}
       {app.icon && (
         // eslint-disable-next-line @next/next/no-img-element
         <img
@@ -448,7 +438,6 @@ function About({
   app: AppSummary;
   summary: string;
   products: Product[];
-  /** Without a screenshot the icon already fills the picture. */
   showIcon: boolean;
   className: string;
 }) {
@@ -459,85 +448,41 @@ function About({
       <div className="flex items-center gap-4 lg:block">
         {showIcon && <AppIcon app={app} eager className="size-16 lg:mb-4 lg:size-20" />}
         <div>
-          <span className="inline-block rounded-full bg-muted px-2.5 py-0.5 text-xs font-bold text-muted-foreground">
-            {categoryLabels[app.category]}
-          </span>
-          <h2 className="mt-1 min-w-0 text-[26px] leading-tight font-extrabold break-words lg:text-[32px]">
+          <span className="text-[13px] font-medium text-muted-foreground">{categoryLabels[app.category]}</span>
+          <h2 className="mt-0.5 min-w-0 text-[26px] leading-tight font-extrabold break-words lg:text-[32px]">
             {app.name}
           </h2>
         </div>
       </div>
-      <p className="mt-3 text-lg leading-snug font-semibold">{app.tagline}</p>
-      {replaces.length > 0 && (
-        <div className="mt-3 flex flex-wrap gap-1.5">
-          {replaces.map((p) => (
-            <Link
-              key={p.slug}
-              href={`/alternatives/${p.slug}/`}
-              className="inline-flex items-center gap-1 rounded-full bg-primary-soft px-3 py-0.5 text-[13px] font-bold text-primary hover:bg-primary-soft/75"
-            >
-              <ArrowLeftRightIcon aria-hidden className="size-3" />
-              可取代 {p.name}
-            </Link>
-          ))}
-        </div>
-      )}
+      <p className="mt-3 text-lg leading-normal font-bold">{app.tagline}</p>
       <p className="mt-3 text-base leading-[1.75]">{summary}</p>
-      <dl className="mt-5 grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-2 rounded-2xl border border-border/60 bg-muted/35 p-3.5 text-[14.5px]">
+      <dl className="mt-5 grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-2 border-t pt-4 text-[15px]">
         <dt className="text-muted-foreground">平台</dt>
-        <dd className="font-medium">{app.platforms.map((p) => platformLabels[p]).join("、")}</dd>
+        <dd>{app.platforms.map((p) => platformLabels[p]).join("、")}</dd>
+        {replaces.length > 0 && (
+          <>
+            <dt className="text-muted-foreground">可取代</dt>
+            <dd>
+              {replaces.map((p, i) => (
+                <span key={p.slug}>
+                  <Link href={`/alternatives/${p.slug}/`} className="font-bold text-primary hover:underline">
+                    {p.name}
+                  </Link>
+                  {i < replaces.length - 1 && "、"}
+                </span>
+              ))}
+            </dd>
+          </>
+        )}
         {sources.length > 0 && (
           <>
             <dt className="text-muted-foreground">推薦來源</dt>
-            <dd className="font-medium">{sources.join("、")}</dd>
+            <dd>{sources.join("、")}</dd>
           </>
         )}
         <dt className="text-muted-foreground">GitHub</dt>
-        <dd className="inline-flex items-center gap-1 font-semibold tabular-nums">
-          <StarIcon aria-hidden className="size-3.5 fill-amber-400 text-amber-500" />
-          {starsText(app.stars)}
-        </dd>
+        <dd className="tabular-nums">{starsText(app.stars)}</dd>
       </dl>
     </div>
-  );
-}
-
-function Choice<T extends string>({
-  label,
-  all,
-  value,
-  options,
-  onChange,
-}: {
-  label: string;
-  all: string;
-  value: T | null;
-  options: (readonly [T, string])[];
-  onChange: (value: T | null) => void;
-}) {
-  return (
-    <DropdownMenu>
-      <DropdownMenuTrigger
-        render={
-          <Button
-            variant="secondary"
-            aria-label={`${label}：${options.find(([id]) => id === value)?.[1] ?? all}`}
-            className={cn("h-10 rounded-full pr-3 pl-4 text-[14.5px] font-bold", value && "bg-primary-soft text-primary")}
-          />
-        }
-      >
-        {options.find(([id]) => id === value)?.[1] ?? all}
-        <ChevronDownIcon aria-hidden />
-      </DropdownMenuTrigger>
-      <DropdownMenuContent align="start" className="w-auto min-w-44">
-        <DropdownMenuRadioGroup value={value ?? ""} onValueChange={(v) => onChange((v as T) || null)}>
-          {([["", all], ...options] as const).map(([id, text]) => (
-            <DropdownMenuRadioItem key={id} value={id} closeOnClick className="min-h-10 pl-3 text-[15px]">
-              {text}
-            </DropdownMenuRadioItem>
-          ))}
-        </DropdownMenuRadioGroup>
-      </DropdownMenuContent>
-    </DropdownMenu>
   );
 }

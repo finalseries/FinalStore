@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
-import { PageTitle } from "@/components/site/section";
+import { Elsewhere } from "@/components/site/elsewhere";
+import { PageTitle, Section } from "@/components/site/section";
 import { reportUrl, site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
@@ -80,6 +81,10 @@ export default function AboutPage() {
           </section>
         </div>
       </div>
+
+      <Section title="其他常介紹開源軟體的地方" description="如果在這裡沒找到適合的，也可以逛逛這些網站。">
+        <Elsewhere />
+      </Section>
     </>
   );
 }

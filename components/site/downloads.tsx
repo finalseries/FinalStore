@@ -1,68 +1,204 @@
 "use client";
 
-import { useState, useSyncExternalStore } from "react";
-import { DownloadIcon } from "lucide-react";
+import { useEffect, useState } from "react";
+import { CheckIcon, DownloadIcon, ExternalLinkIcon, Link2Icon } from "lucide-react";
+import { toast } from "sonner";
 
 import { CopyButton } from "@/components/site/copy-button";
 import { Explain } from "@/components/site/explain";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { buttonVariants } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import type { Asset, PlatformId } from "@/lib/catalog/types";
-import { archLabel, formatSize, platformLabels } from "@/lib/labels";
+import { useDevice, type DevicePlatform } from "@/lib/device";
+import { describeAsset, resolveGetAction } from "@/lib/get-action";
+import { platformLabels } from "@/lib/labels";
 import { cn } from "@/lib/utils";
 
-type Platform = Asset["platform"];
-const order: Platform[] = ["windows", "macos", "linux", "android", "ios"];
-
-function detect(): Platform | null {
-  const ua = navigator.userAgent;
-  if (/android/i.test(ua)) return "android";
-  if (/iphone|ipad|ipod/i.test(ua)) return "ios";
-  if (/windows/i.test(ua)) return "windows";
-  if (/mac os/i.test(ua)) return "macos";
-  if (/linux|x11/i.test(ua)) return "linux";
-  return null;
-}
-
-/** Which build most people on a platform need, best first. */
-const archOrder: Record<Platform, Asset["arch"][]> = {
-  windows: ["x64", "universal", "unknown", "x86", "arm64"],
-  macos: ["universal", "arm64", "x64", "unknown", "x86"],
-  linux: ["x64", "universal", "unknown", "arm64", "x86"],
-  android: ["universal", "arm64", "unknown", "x64", "x86"],
-  ios: ["universal", "arm64", "unknown", "x64", "x86"],
-};
-const archives = new Set(["zip", "7z", "gz", "xz", "zst", "bz2", "tgz", "tar.gz", "tar.xz", "tar.zst", "tar.bz2"]);
-
-function packageKind(format: string): string {
-  const f = format.toLowerCase();
-  if (archives.has(f)) return "免安裝壓縮包";
-  if (f === "appimage") return "單一執行檔";
-  if (["exe", "msi", "dmg", "pkg", "deb", "rpm", "apk", "ipa"].includes(f)) return "安裝檔";
-  return "";
-}
-
-/** One main file, plus a second one only where the visitor has to choose, such as Apple silicon or Intel. */
-function choose(files: Asset[], platform: Platform): Asset[] {
-  const rank = (a: Asset) => (archives.has(a.format) ? 10 : 0) + archOrder[platform].indexOf(a.arch);
-  const best = files.filter((a) => a.recommended).sort((a, b) => rank(a) - rank(b));
-  const [first, second] = best.length > 0 ? best : files;
-  if (!first) return [];
-  const needsChoice = platform === "macos" && first.arch === "arm64" && second?.arch === "x64";
-  return needsChoice ? [first, second] : [first];
-}
-
-const never = () => () => {};
-
-const describe = (a: Asset) =>
-  [packageKind(a.format), archLabel(a.arch, a.platform), `.${a.format}`, formatSize(a.size)]
-    .filter(Boolean)
-    .join(" · ");
-
+const ORDER: readonly DevicePlatform[] = ["windows", "macos", "linux", "android", "ios"];
+const OPEN_FILES_EVENT = "finalstore:open-files";
 const shortHash = (sha: string) => `${sha.slice(0, 6)}…${sha.slice(-6)}`;
 
-export function Downloads({
+function jumpToAllFiles(e: React.MouseEvent<HTMLAnchorElement>) {
+  e.preventDefault();
+  window.dispatchEvent(new Event(OPEN_FILES_EVENT));
+  const target = document.getElementById("all-files");
+  target?.scrollIntoView({ behavior: "smooth", block: "start" });
+  window.history.replaceState(null, "", "#all-files");
+}
+
+/**
+ * The single primary action at the top of an app page.
+ * Renders a neutral action on the server, then adapts to the visitor's OS without contradictions.
+ */
+export function PrimaryGet({
+  platforms,
+  assets,
+  homepage,
+  repoUrl,
+  version,
+  appName,
+  oldReleaseDate,
+}: {
+  platforms: PlatformId[];
+  assets: Asset[];
+  homepage: string | null;
+  repoUrl: string;
+  version: string | null;
+  appName: string;
+  oldReleaseDate?: string | null;
+}) {
+  const device = useDevice();
+  const [copied, setCopied] = useState(false);
+  const action = resolveGetAction({ platforms, assets, homepage, repoUrl, version }, device);
+  const hasMultiplePlatforms = new Set(assets.map((a) => a.platform)).size > 1;
+
+  const copyPageLink = async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1800);
+      toast.success(`已複製 ${appName} 網址，可傳到支援的裝置開啟`);
+    } catch {
+      toast.error("無法自動複製網址，請手動複製瀏覽器網址列。");
+    }
+  };
+
+  return (
+    <div className="flex flex-col gap-2">
+      {oldReleaseDate && (action.kind === "download" || action.kind === "choose-platform") && (
+        <p className="rounded-xl border border-destructive/60 bg-destructive/8 px-3.5 py-2.5 text-[13px] leading-normal">
+          <strong>GitHub 上的安裝檔發布於 {oldReleaseDate}。</strong> 新版可能改在
+          <a
+            href={homepage ?? repoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mx-1 font-bold text-primary underline underline-offset-4"
+          >
+            {homepage ? "官方網站" : "原專案"}
+          </a>
+          提供。
+        </p>
+      )}
+
+      {action.kind === "download" && (
+        <>
+          <div className="flex flex-wrap gap-2">
+            {action.files.map((file, i) => (
+              <a
+                key={file.url}
+                href={file.url}
+                className={cn(
+                  buttonVariants({ variant: i === 0 ? "default" : "outline" }),
+                  "h-auto min-h-13 flex-1 gap-2.5 rounded-xl px-5 py-2.5 text-left whitespace-normal",
+                )}
+              >
+                <DownloadIcon aria-hidden className="size-5 shrink-0" />
+                <span className="min-w-0">
+                  <span className="block text-base font-bold">
+                    {action.files.length > 1
+                      ? `${action.label}（${file.arch === "arm64" ? "Apple 晶片" : file.arch === "x64" ? "Intel" : "通用／其他"}）`
+                      : action.label}
+                  </span>
+                </span>
+              </a>
+            ))}
+          </div>
+          <p className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[13px] text-muted-foreground">
+            <span>{action.note}</span>
+            {hasMultiplePlatforms && (
+              <a
+                href="#all-files"
+                onClick={jumpToAllFiles}
+                className="font-medium text-primary underline-offset-4 hover:underline"
+              >
+                其他系統與 SHA256
+              </a>
+            )}
+          </p>
+        </>
+      )}
+
+      {action.kind === "choose-platform" && (
+        <>
+          <a
+            href="#all-files"
+            onClick={jumpToAllFiles}
+            className={cn(buttonVariants(), "h-auto min-h-13 w-full gap-2.5 rounded-xl px-5 py-2.5 text-base font-bold")}
+          >
+            <DownloadIcon aria-hidden className="size-5 shrink-0" />
+            <span>{action.label}</span>
+          </a>
+          <p className="text-[13px] text-muted-foreground">{action.note}</p>
+        </>
+      )}
+
+      {action.kind === "external" && (
+        <>
+          <a
+            href={action.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={cn(buttonVariants(), "h-auto min-h-13 w-full gap-2 rounded-xl px-5 py-2.5 text-base font-bold")}
+          >
+            <span>{action.label}</span>
+            <ExternalLinkIcon aria-hidden className="size-4.5 shrink-0" />
+          </a>
+          <p className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[13px] text-muted-foreground">
+            <span>{action.note}</span>
+            {assets.length > 0 && (
+              <a
+                href="#all-files"
+                onClick={jumpToAllFiles}
+                className="font-medium text-primary underline-offset-4 hover:underline"
+              >
+                查看 GitHub 檔案（{assets.length}）
+              </a>
+            )}
+          </p>
+        </>
+      )}
+
+      {action.kind === "unsupported" && (
+        <div className="rounded-xl bg-muted p-3.5">
+          <p className="text-[15px] font-bold text-foreground">{action.supportedText}</p>
+          <div className="mt-2.5 flex flex-wrap items-center gap-2">
+            <Button
+              variant="secondary"
+              className="h-10 rounded-lg bg-background px-3.5 text-[14px] font-bold"
+              onClick={copyPageLink}
+            >
+              {copied ? <CheckIcon aria-hidden className="size-4" /> : <Link2Icon aria-hidden className="size-4" />}
+              {copied ? "已複製網址" : "複製連結傳到其他裝置"}
+            </Button>
+            {assets.length > 0 ? (
+              <a
+                href="#all-files"
+                onClick={jumpToAllFiles}
+                className="px-2 text-[14px] font-medium text-primary underline-offset-4 hover:underline"
+              >
+                看支援系統的安裝檔
+              </a>
+            ) : (
+              <a
+                href={action.fallbackUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 px-2 text-[14px] font-medium text-primary underline-offset-4 hover:underline"
+              >
+                {action.hasHomepage ? "前往官網" : "前往 GitHub 專案頁"}
+                <ExternalLinkIcon aria-hidden className="size-3.5" />
+              </a>
+            )}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+/** Collapsible drawer containing all release files across every platform plus SHA256 digests. */
+export function AllFiles({
   assets,
   supported,
   helpUrl,
@@ -71,87 +207,63 @@ export function Downloads({
   supported: PlatformId[];
   helpUrl: string;
 }) {
-  const own = useSyncExternalStore(never, detect, () => null);
-  const [picked, setPicked] = useState<Platform | null>(null);
+  const device = useDevice();
+  const [picked, setPicked] = useState<DevicePlatform | null>(null);
+  const [openValues, setOpenValues] = useState<unknown[]>([]);
 
-  const platforms = order.filter((p) => assets.some((a) => a.platform === p));
-  const elsewhere = order.filter((p) => supported.includes(p) && !platforms.includes(p));
-  const active = picked ?? (own && platforms.includes(own) ? own : platforms[0]);
+  useEffect(() => {
+    const expand = () => setOpenValues(["files"]);
+    if (window.location.hash === "#all-files") expand();
+    window.addEventListener(OPEN_FILES_EVENT, expand);
+    return () => window.removeEventListener(OPEN_FILES_EVENT, expand);
+  }, []);
+
+  if (assets.length === 0) return null;
+
+  const platforms = ORDER.filter((p) => assets.some((a) => a.platform === p));
+  const elsewhere = ORDER.filter((p) => supported.includes(p) && !platforms.includes(p));
+  const active = picked ?? (device && platforms.includes(device) ? device : platforms[0]);
 
   return (
-    <Tabs value={active} onValueChange={(v) => setPicked(v as Platform)} className="gap-4">
-      <div className="overflow-x-auto">
-        <TabsList className="h-12!">
-          {platforms.map((p) => {
-            const isOwn = own === p;
-            return (
-              <TabsTrigger key={p} value={p} className="min-w-20 gap-1.5 px-4 text-[15px]">
-                {isOwn && (
-                  <span
-                    aria-hidden
-                    title="已偵測為你目前使用的系統"
-                    className="size-2 shrink-0 rounded-full bg-emerald-500"
-                  />
-                )}
-                <span>{platformLabels[p]}</span>
-                {isOwn && <span className="text-xs font-semibold text-muted-foreground max-sm:hidden">你的系統</span>}
-              </TabsTrigger>
-            );
-          })}
-        </TabsList>
-      </div>
-      {own && !supported.includes(own) && (
-        <p className="text-[15px] text-muted-foreground">這個軟體沒有 {platformLabels[own]} 版。</p>
-      )}
-      {platforms.map((p) => {
-        const files = assets.filter((a) => a.platform === p);
-        const main = choose(files, p);
-        return (
-          <TabsContent key={p} value={p} className="text-base">
-            <ul className="flex flex-wrap gap-3">
-              {main.map((a, i) => (
-                <li key={a.url} className="min-w-0">
-                  <a
-                    href={a.url}
-                    className={cn(
-                      buttonVariants({ variant: i === 0 ? "default" : "outline" }),
-                      "h-auto min-h-14 max-w-full gap-3 rounded-xl px-5 py-2.5 text-left whitespace-normal shadow-2xs",
-                    )}
-                  >
-                    <DownloadIcon aria-hidden className="size-5 shrink-0" />
-                    <span className="min-w-0">
-                      <span className="block text-base font-bold">下載 {platformLabels[p]} 版</span>
-                      <span className="block text-[13px] opacity-85">{describe(a)}</span>
-                    </span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-            <Accordion className="mt-4">
-              <AccordionItem value="files">
-                <AccordionTrigger className="min-h-11 items-center text-[15px]">
-                  <span>
-                    其他版本與{" "}
-                    <span className="font-semibold">SHA256 驗證碼</span>（{files.length} 個檔案）
-                  </span>
-                </AccordionTrigger>
-                <AccordionContent>
-                  <p className="mb-2 text-xs text-muted-foreground">
-                    <Explain tip="SHA256 是檔案的數位指紋。下載後可用系統指令比對，確認安裝檔完整且未被竄改。">
-                      什麼是 SHA256？
-                    </Explain>
-                  </p>
-                  <ul className="divide-y rounded-xl border border-border/70 bg-muted/25 px-3.5">
+    <Accordion value={openValues} onValueChange={setOpenValues} className="border-t">
+      <AccordionItem value="files" id="all-files" className="scroll-mt-24 border-b">
+        <AccordionTrigger className="min-h-14 items-center text-base font-bold">
+          所有系統安裝檔與 SHA256（{assets.length} 個檔案）
+        </AccordionTrigger>
+        <AccordionContent className="pt-1 pb-4">
+          <Tabs value={active} onValueChange={(v) => setPicked(v as DevicePlatform)} className="gap-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="overflow-x-auto">
+                <TabsList className="h-11!">
+                  {platforms.map((p) => (
+                    <TabsTrigger key={p} value={p} className="min-w-20 px-3.5 text-[15px]">
+                      {platformLabels[p]}
+                    </TabsTrigger>
+                  ))}
+                </TabsList>
+              </div>
+              <span className="text-[13px] text-muted-foreground">
+                <Explain tip="SHA256 是檔案的數位指紋。下載後可用系統指令比對，確認安裝檔完整且未被竄改。">
+                  什麼是 SHA256？
+                </Explain>
+              </span>
+            </div>
+
+            {platforms.map((p) => {
+              const files = assets.filter((a) => a.platform === p);
+              return (
+                <TabsContent key={p} value={p}>
+                  <ul className="divide-y rounded-xl bg-muted px-4">
                     {files.map((a) => (
                       <li key={a.url} className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 py-3">
                         <div className="min-w-0 flex-1 basis-56">
                           <a
                             href={a.url}
-                            className="font-semibold break-all text-primary no-underline! underline-offset-4 hover:underline!"
+                            className="text-[15px] font-bold break-all text-primary no-underline! underline-offset-4 hover:underline!"
                           >
                             {a.name}
                           </a>
-                          <p className="mt-0.5 mb-0! text-[13px] text-muted-foreground">{describe(a)}</p>
+                          <p className="mt-0.5 mb-0! text-[13px] text-muted-foreground">{describeAsset(a)}</p>
                         </div>
                         {a.sha256 ? (
                           <CopyButton
@@ -159,34 +271,35 @@ export function Downloads({
                             text={`SHA256: ${shortHash(a.sha256)}`}
                             label={`複製 ${a.name} 的完整 SHA256`}
                             toastMessage={`已複製 ${a.name} 的 SHA256`}
-                            className="border border-border/80 bg-background hover:bg-accent"
+                            className="bg-background text-[13px] hover:bg-accent"
                           />
                         ) : (
-                          <span className="text-xs text-muted-foreground">無 SHA256</span>
+                          <span className="text-[13px] text-muted-foreground">無 SHA256</span>
                         )}
                       </li>
                     ))}
                   </ul>
-                </AccordionContent>
-              </AccordionItem>
-            </Accordion>
-          </TabsContent>
-        );
-      })}
-      {elsewhere.length > 0 && (
-        <p className="text-[15px] text-muted-foreground">
-          {elsewhere.map((p) => platformLabels[p]).join("、")} 版不在 GitHub 的檔案裡，
-          <a
-            href={helpUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-medium text-primary underline underline-offset-4"
-          >
-            請看官方的安裝方式
-          </a>
-          。
-        </p>
-      )}
-    </Tabs>
+                </TabsContent>
+              );
+            })}
+          </Tabs>
+
+          {elsewhere.length > 0 && (
+            <p className="mt-3 text-[14px] text-muted-foreground">
+              {elsewhere.map((p) => platformLabels[p]).join("、")} 版不在 GitHub 發布檔裡，
+              <a
+                href={helpUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="ml-1 font-medium text-primary underline underline-offset-4"
+              >
+                請看官方安裝說明
+              </a>
+              。
+            </p>
+          )}
+        </AccordionContent>
+      </AccordionItem>
+    </Accordion>
   );
 }

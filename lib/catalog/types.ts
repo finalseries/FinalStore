@@ -90,6 +90,8 @@ export interface AppSummary {
   language: string | null;
   /** Ids into Catalog.tags, at most six. */
   tags: string[];
+  /** Platforms that have direct GitHub Release files. */
+  files?: Asset["platform"][];
 }
 
 export interface App extends AppSummary {

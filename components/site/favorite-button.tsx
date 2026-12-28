@@ -29,10 +29,10 @@ export function FavoriteButton({
       aria-label={compact ? (saved ? `取消收藏 ${name}` : `收藏 ${name}`) : undefined}
       onClick={() => toggleFavoriteWithToast(id, name)}
       className={cn(
-        "h-11 rounded-full text-[15px] font-bold transition-colors",
-        compact ? "size-11" : "px-5",
+        "h-11 rounded-xl text-[15px] font-bold transition-colors",
+        compact ? "size-11 rounded-full" : "px-4",
         saved && !subtle && "bg-rose-500/12 text-rose-600 hover:bg-rose-500/20 dark:text-rose-400",
-        subtle && (saved ? "text-rose-500 hover:bg-rose-500/12 hover:text-rose-500" : "text-muted-foreground/65 hover:text-foreground"),
+        subtle && (saved ? "text-rose-500 hover:bg-rose-500/12 hover:text-rose-500" : "text-muted-foreground hover:text-foreground"),
         className,
       )}
     >

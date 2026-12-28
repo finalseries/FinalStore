@@ -2,13 +2,14 @@
 
 import { useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, useSyncExternalStore } from "react";
-import { ArrowLeftRightIcon, ClockIcon, SearchIcon, StarIcon } from "lucide-react";
+import { ArrowLeftRightIcon, ClockIcon, SearchIcon } from "lucide-react";
 
 import { AppIcon } from "@/components/site/app-icon";
 import { Command, CommandDialog, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
 import { Skeleton } from "@/components/ui/skeleton";
-import { searchApps } from "@/lib/catalog/search";
+import { searchApps, searchProducts } from "@/lib/catalog/search";
 import type { PlatformId } from "@/lib/catalog/types";
+import { isReadyToUse } from "@/lib/get-action";
 import { formatStars, platformLabels } from "@/lib/labels";
 import { clearRecentApps, useRecentApps } from "@/lib/recent";
 import { useIndex } from "@/lib/use-index";
@@ -16,7 +17,6 @@ import { cn } from "@/lib/utils";
 
 const OpenSearch = createContext<(initialQuery?: string) => void>(() => {});
 
-const fold = (s: string) => s.toLowerCase().replace(/\s+/g, "");
 const noop = () => () => {};
 const detectApple = () => /mac|iphone|ipad|ipod/i.test(navigator.platform || navigator.userAgent);
 
@@ -53,6 +53,13 @@ function Highlight({ text, query }: { text: string; query: string }) {
 }
 
 const popularSlugs = ["notion", "photoshop", "1password", "microsoft-office", "adobe-acrobat", "teamviewer"];
+const popularAppIds = [
+  "localsend/localsend",
+  "obsproject/obs-studio",
+  "keepassxreboot/keepassxc",
+  "rustdesk/rustdesk",
+  "laurent22/joplin",
+];
 
 export function SearchProvider({ children }: { children: React.ReactNode }) {
   const router = useRouter();
@@ -93,18 +100,23 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
   const { apps, products } = useMemo(() => {
     if (!index) return { apps: [], products: [] };
     if (!q) {
+      const byId = new Map(index.apps.map((a) => [a.id, a]));
+      const starterApps = popularAppIds.flatMap((id) => byId.get(id) ?? []);
+      const fallbackApps = [...index.apps]
+        .filter(isReadyToUse)
+        .sort((a, b) => b.stars - a.stars)
+        .slice(0, 5);
       const topProducts = popularSlugs
         .flatMap((slug) => index.products.find((p) => p.slug === slug) ?? [])
         .slice(0, 5);
       return {
-        apps: index.apps.slice(0, 5),
+        apps: starterApps.length > 0 ? starterApps : fallbackApps,
         products: topProducts.length > 0 ? topProducts : index.products.slice(0, 5),
       };
     }
-    const f = fold(q);
     return {
       apps: searchApps(index.apps, index.products, q, index.tags).slice(0, 8),
-      products: index.products.filter((p) => [p.name, ...p.aliases].some((n) => fold(n).includes(f))).slice(0, 4),
+      products: searchProducts(index.products, q).slice(0, 4),
     };
   }, [index, q]);
 
@@ -128,7 +140,7 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
           <CommandInput
             value={query}
             onValueChange={setQuery}
-            placeholder="例如 Notion、相簿、螢幕錄影、PDF…"
+            placeholder="例如 Notion、相簿、剪片、修圖、PDF…"
             className="text-base"
           />
           <CommandList className="max-h-[min(64dvh,500px)]">
@@ -173,14 +185,14 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
                 <CommandItem
                   value="recent:clear"
                   onSelect={() => clearRecentApps()}
-                  className="min-h-9 justify-center text-xs text-muted-foreground"
+                  className="min-h-9 justify-center text-[13px] text-muted-foreground"
                 >
                   清除最近瀏覽紀錄
                 </CommandItem>
               </CommandGroup>
             )}
             {products.length > 0 && (
-              <CommandGroup heading={q ? "換掉這個軟體" : "熱門付費軟體替代方案"}>
+              <CommandGroup heading={q ? "換掉這個軟體" : "常見付費軟體替代方案"}>
                 {products.map((p) => (
                   <CommandItem
                     key={p.slug}
@@ -193,14 +205,14 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
                       <Highlight text={p.name} query={q} />
                     </span>
                     <span className="truncate text-muted-foreground">
-                      {p.kind} · {p.appIds.length} 個開源替代品
+                      <Highlight text={p.kind} query={q} /> · {p.appIds.length} 個替代品
                     </span>
                   </CommandItem>
                 ))}
               </CommandGroup>
             )}
             {apps.length > 0 && (
-              <CommandGroup heading={q ? "開源軟體" : "熱門開源軟體"}>
+              <CommandGroup heading={q ? "開源軟體" : "常用開源軟體"}>
                 {apps.map((app) => (
                   <CommandItem
                     key={app.id}
@@ -214,15 +226,11 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
                         <span className="truncate font-bold">
                           <Highlight text={app.name} query={q} />
                         </span>
-                        <span className="inline-flex shrink-0 items-center gap-1.5 text-xs text-muted-foreground tabular-nums">
-                          <span className="inline-flex items-center gap-0.5 font-semibold text-foreground/75">
-                            <StarIcon aria-hidden className="size-3 fill-amber-400 text-amber-500" />
-                            {formatStars(app.stars)}
-                          </span>
-                          <span className="max-sm:hidden">· {summarizePlatforms(app.platforms)}</span>
+                        <span className="shrink-0 text-[13px] text-muted-foreground tabular-nums">
+                          {summarizePlatforms(app.platforms)} · {formatStars(app.stars)} 星
                         </span>
                       </div>
-                      <p className="truncate text-xs text-muted-foreground">
+                      <p className="truncate text-[13px] text-muted-foreground">
                         <Highlight text={app.tagline} query={q} />
                       </p>
                     </div>
@@ -280,7 +288,7 @@ export function SearchButton({
       {!compact && (
         <>
           <span className="flex-1 truncate">{placeholder}</span>
-          <kbd className="hidden rounded-md border border-border/80 bg-background px-1.5 py-0.5 font-sans text-xs font-semibold text-foreground/80 sm:block">
+          <kbd className="hidden rounded-md border border-border bg-background px-1.5 py-0.5 font-sans text-[13px] font-medium text-foreground/80 sm:block">
             {shortcut}
           </kbd>
         </>

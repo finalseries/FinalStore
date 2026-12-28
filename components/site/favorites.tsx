@@ -41,20 +41,20 @@ export function Favorites() {
 
   if (activeIds.length === 0) {
     return (
-      <div className="rounded-2xl border border-border/70 bg-muted/45 px-6 py-12 text-center">
-        <p className="text-xl font-extrabold">還沒有收藏</p>
+      <div className="rounded-2xl bg-muted px-6 py-12 text-center">
+        <p className="text-xl font-bold">還沒有收藏</p>
         <p className="mt-1.5 text-muted-foreground">
           在軟體列或軟體頁按愛心，就能建立你的個人開源軟體裝機清單。
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
-          <Link href="/apps/" className={cn(buttonVariants(), "h-12 rounded-full px-6 text-base font-bold")}>
+          <Link href="/apps/" className={cn(buttonVariants(), "h-12 rounded-xl px-6 text-base font-bold")}>
             逛逛全部軟體
           </Link>
           <Link
             href="/explore/"
             className={cn(
               buttonVariants({ variant: "secondary" }),
-              "h-12 rounded-full bg-primary-soft px-6 text-base font-bold text-primary hover:bg-primary-soft/75",
+              "h-12 rounded-xl bg-background px-6 text-base font-bold hover:bg-accent",
             )}
           >
             <ShuffleIcon aria-hidden className="size-4.5" />
@@ -69,7 +69,7 @@ export function Favorites() {
     return failed ? (
       <div role="status" className="py-10 text-center text-muted-foreground">
         軟體資料載入失敗，請檢查網路。
-        <Button variant="secondary" className="ml-3 h-11 rounded-full px-5" onClick={retry}>
+        <Button variant="secondary" className="ml-3 h-11 rounded-xl px-5" onClick={retry}>
           再試一次
         </Button>
       </div>
@@ -137,10 +137,10 @@ export function Favorites() {
   return (
     <div className="space-y-5">
       {viewingShared && (
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-primary/30 bg-primary-soft/60 p-4">
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-primary-soft p-4">
           <div>
-            <p className="font-extrabold text-foreground">正在檢視分享的開源軟體清單（共 {apps.length} 套）</p>
-            <p className="text-sm text-muted-foreground">
+            <p className="font-bold text-foreground">正在檢視分享的開源軟體清單（共 {apps.length} 套）</p>
+            <p className="text-[14px] text-muted-foreground">
               {missingFromLocal.length > 0
                 ? `其中有 ${missingFromLocal.length} 套還不在你的瀏覽器收藏裡。`
                 : "這份清單的所有軟體都已經在你的收藏裡了。"}
@@ -149,7 +149,7 @@ export function Favorites() {
           <div className="flex flex-wrap items-center gap-2">
             {missingFromLocal.length > 0 && (
               <Button
-                className="h-10 rounded-full px-4 font-bold"
+                className="h-10 rounded-xl px-4 font-bold"
                 onClick={() => {
                   const added = mergeFavorites(apps.map((a) => a.id));
                   toast.success(`已匯入 ${added} 套軟體到我的收藏`);
@@ -160,19 +160,19 @@ export function Favorites() {
                 全部收入我的收藏
               </Button>
             )}
-            <Button variant="secondary" className="h-10 rounded-full px-4 font-bold" onClick={exitSharedView}>
+            <Button variant="secondary" className="h-10 rounded-xl bg-background px-4 font-bold" onClick={exitSharedView}>
               回到我的收藏
             </Button>
           </div>
         </div>
       )}
 
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-border/70 bg-muted/35 p-3.5 sm:px-5">
-        <p className="text-base font-extrabold tabular-nums">
-          {viewingShared ? `分享清單：${apps.length} 套軟體` : `已收藏 ${apps.length} 套軟體`}
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <p className="text-lg font-bold tabular-nums">
+          {viewingShared ? `分享清單：${apps.length} 套軟體` : `${apps.length} 套收藏軟體`}
         </p>
-        <div className="flex flex-wrap items-center gap-2">
-          <Button variant="secondary" className="h-10 rounded-full px-4 text-sm font-bold" onClick={copyShareUrl}>
+        <div className="flex flex-wrap items-center gap-1.5">
+          <Button variant="secondary" className="h-10 rounded-xl px-4 text-[14px] font-bold" onClick={copyShareUrl}>
             {copiedLink ? (
               <CheckIcon aria-hidden className="size-4 text-emerald-600 dark:text-emerald-400" />
             ) : (
@@ -180,21 +180,25 @@ export function Favorites() {
             )}
             {copiedLink ? "已複製分享網址" : "複製分享網址"}
           </Button>
-          <Button variant="outline" className="h-10 rounded-full px-4 text-sm font-bold" onClick={exportMarkdown}>
+          <Button
+            variant="ghost"
+            className="h-10 rounded-xl px-3 text-[14px] text-muted-foreground"
+            onClick={exportMarkdown}
+          >
             <DownloadIcon aria-hidden className="size-4" />
-            匯出裝機清單 (.md)
+            匯出 .md
           </Button>
         </div>
       </div>
 
-      {categories.length > 1 && apps.length >= 4 && (
+      {categories.length > 1 && apps.length > 12 && (
         <div className="-mx-4 flex items-center gap-1.5 overflow-x-auto px-4 py-0.5 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0">
           <button
             type="button"
             onClick={() => setCategoryFilter(null)}
             aria-pressed={categoryFilter === null}
             className={cn(
-              "h-9 shrink-0 rounded-full px-3.5 text-sm font-semibold transition-colors",
+              "h-9 shrink-0 rounded-xl px-3.5 text-[14px] font-bold transition-colors",
               categoryFilter === null ? "bg-primary text-primary-foreground" : "bg-muted hover:bg-accent",
             )}
           >
@@ -209,12 +213,12 @@ export function Favorites() {
                 onClick={() => setCategoryFilter(active ? null : c.id)}
                 aria-pressed={active}
                 className={cn(
-                  "inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-sm font-semibold transition-colors",
+                  "inline-flex h-9 shrink-0 items-center gap-1.5 rounded-xl px-3.5 text-[14px] font-medium transition-colors",
                   active ? "bg-primary text-primary-foreground" : "bg-muted hover:bg-accent",
                 )}
               >
                 <span>{categoryLabels[c.id]}</span>
-                <span className={cn("text-xs tabular-nums", active ? "text-primary-foreground/85" : "text-muted-foreground")}>
+                <span className={cn("text-[13px] tabular-nums", active ? "text-primary-foreground/85" : "text-muted-foreground")}>
                   {c.count}
                 </span>
               </button>
@@ -231,7 +235,7 @@ export function Favorites() {
         ))}
       </ul>
 
-      {gone > 0 && <p className="mt-4 text-sm text-muted-foreground">另有 {gone} 個收藏的軟體已經下架或改名。</p>}
+      {gone > 0 && <p className="mt-4 text-[14px] text-muted-foreground">另有 {gone} 個收藏的軟體已經下架或改名。</p>}
     </div>
   );
 }

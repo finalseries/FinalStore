@@ -35,7 +35,7 @@ function ReplaceTag({ slugs, dark }: { slugs: string[]; dark?: boolean }) {
   return (
     <span
       className={cn(
-        "inline-flex w-fit items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-bold backdrop-blur-xs",
+        "inline-flex w-fit items-center gap-1 rounded-full px-2.5 py-0.5 text-[13px] font-bold backdrop-blur-xs",
         dark ? "bg-white/15 text-white" : "bg-black/8 text-[#16181d]",
       )}
     >
@@ -93,7 +93,6 @@ export function LeadFeatures({ features }: { features: Feature[] }) {
                 zoom,
               )}
             />
-            {/* Soft gradient veil protects multi-line headlines from colliding with bright screenshot edges */}
             <span
               aria-hidden
               className="pointer-events-none absolute inset-y-0 left-0 w-[62%]"
@@ -110,40 +109,6 @@ export function LeadFeatures({ features }: { features: Feature[] }) {
             <span className="relative flex items-center gap-3 font-bold">
               <AppIcon app={f.app} className="size-11" />
               {f.app.name}
-            </span>
-          </Link>
-        </li>
-      ))}
-    </ul>
-  );
-}
-
-/** Three equal cards: the screenshot on top, the app below it. */
-export function MoreFeatures({ features }: { features: Feature[] }) {
-  return (
-    <ul className="grid gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
-      {features.map((f) => (
-        <li key={f.app.id} className="min-w-0 sm:max-lg:last:odd:hidden">
-          <Link href={`/apps/${f.app.id}/`} className={cn(card, "flex-col rounded-2xl")}>
-            <span
-              className="relative block aspect-[16/10] overflow-hidden rounded-2xl ring-1 ring-border"
-              style={{ backgroundColor: f.color }}
-            >
-              <Shot src={f.shot} className={cn("size-full object-cover object-top", zoom)} />
-              {f.app.alternativeTo.length > 0 && (
-                <span className="absolute top-3 left-3">
-                  <ReplaceTag slugs={f.app.alternativeTo} dark={f.dark} />
-                </span>
-              )}
-            </span>
-            <span className="flex items-center gap-4 pt-4 pb-1">
-              <AppIcon app={f.app} className="size-13" />
-              <span className="min-w-0">
-                <span className="block truncate text-lg font-extrabold transition-colors group-hover:text-primary">
-                  {f.headline}
-                </span>
-                <span className="block truncate text-[15px] text-muted-foreground">{f.app.name}</span>
-              </span>
             </span>
           </Link>
         </li>

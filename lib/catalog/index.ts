@@ -22,6 +22,7 @@ const summaries: AppSummary[] = catalog.apps.map((app) => ({
   addedAt: app.addedAt,
   language: app.language,
   tags: app.tags,
+  files: [...new Set(app.assets.map((a) => a.platform))],
 }));
 const cards = new Map(summaries.map((app) => [app.id, app]));
 
