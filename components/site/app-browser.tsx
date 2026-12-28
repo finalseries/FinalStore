@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { ArrowUpIcon, SearchIcon, XIcon } from "lucide-react";
+import { ArrowUpIcon, ChevronDownIcon, ChevronUpIcon, SearchIcon, XIcon } from "lucide-react";
 
 import { AppGrid } from "@/components/site/app-row";
 import { Choice } from "@/components/site/choice";
@@ -11,6 +11,7 @@ import { Button } from "@/components/ui/button";
 import { Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyTitle } from "@/components/ui/empty";
 import { InputGroup, InputGroupAddon, InputGroupInput } from "@/components/ui/input-group";
 import { Skeleton } from "@/components/ui/skeleton";
+import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { searchApps } from "@/lib/catalog/search";
 import {
   CATEGORY_IDS,
@@ -25,8 +26,10 @@ import { useDevice } from "@/lib/device";
 import { categoryLabels, formatDate, platformLabels, sourceLabels } from "@/lib/labels";
 import { byRecommended } from "@/lib/recommended";
 import { useIndex } from "@/lib/use-index";
+import { cn } from "@/lib/utils";
 
 const PAGE = 60;
+const COLLAPSED_CATEGORIES = 8;
 const DEPTH_KEY = "finalstore:apps-depth";
 
 const sorts = {
@@ -84,6 +87,7 @@ export function AppBrowser({
   const tag = tags.find((t) => t.id === params.get("tag")) ?? null;
   const language = params.get("language");
   const sort = pick<Sort>(params.get("sort"), Object.keys(sorts) as Sort[]);
+  const [showAllCategories, setShowAllCategories] = useState(false);
 
   const set = (changes: Record<string, string | null>) => {
     const next = new URLSearchParams(window.location.search);
@@ -166,76 +170,62 @@ export function AppBrowser({
     }
   }, [key, count]);
 
-  // Put the visitor's detected OS first in the platform dropdown without silently hiding apps.
   const orderedPlatforms = useMemo(() => {
     if (!device || !platforms.includes(device)) return platforms;
     return [device, ...platforms.filter((p) => p !== device)];
   }, [platforms, device]);
 
-  // Concrete single-click ways out of an empty filter combination.
   const suggestions = useMemo(() => {
     if (!found || found.length > 0 || !counts) return [];
     const out: { label: string; apply: () => void }[] = [];
     if (platform) {
-      const without = counts.platform.size > 0 ? (baseMatches?.filter((a) => (!category || a.category === category) && (!source || a.sources.some((s) => s.source === source))).length ?? 0) : 0;
+      const without =
+        baseMatches?.filter(
+          (a) => (!category || a.category === category) && (!source || a.sources.some((s) => s.source === source)),
+        ).length ?? 0;
       if (without > 0) out.push({ label: `不限平台（${without} 個）`, apply: () => set({ platform: null }) });
     }
     if (category) {
-      const without = baseMatches?.filter((a) => (!platform || a.platforms.includes(platform)) && (!source || a.sources.some((s) => s.source === source))).length ?? 0;
+      const without =
+        baseMatches?.filter(
+          (a) => (!platform || a.platforms.includes(platform)) && (!source || a.sources.some((s) => s.source === source)),
+        ).length ?? 0;
       if (without > 0) out.push({ label: `不限用途（${without} 個）`, apply: () => set({ category: null }) });
     }
     if (source) {
-      const without = baseMatches?.filter((a) => (!platform || a.platforms.includes(platform)) && (!category || a.category === category)).length ?? 0;
+      const without =
+        baseMatches?.filter((a) => (!platform || a.platforms.includes(platform)) && (!category || a.category === category))
+          .length ?? 0;
       if (without > 0) out.push({ label: `不限推薦來源（${without} 個）`, apply: () => set({ source: null }) });
     }
     return out;
   }, [found, counts, platform, category, source, baseMatches]);
 
+  const hiddenCategorySelected = category !== null && categories.indexOf(category) >= COLLAPSED_CATEGORIES;
+  const categoriesExpanded = showAllCategories || hiddenCategorySelected;
+
   return (
     <div className="page-x py-4">
-      <div className="flex flex-wrap items-center gap-2.5">
-        <InputGroup className="h-11 min-w-60 flex-1 rounded-xl border-input bg-background pl-1.5 sm:max-w-md">
-          <InputGroupAddon>
-            <SearchIcon />
-          </InputGroupAddon>
-          <InputGroupInput
-            id="app-query"
-            type="search"
-            aria-label="搜尋軟體"
-            placeholder="搜尋名稱、用途，或想換掉的付費軟體…"
-            className="text-[15px]!"
-            value={query}
-            onChange={(e) => set({ q: e.target.value })}
-          />
-        </InputGroup>
+      <div className="grid gap-3.5 rounded-2xl border border-border/70 bg-muted/35 p-4 sm:p-5">
+        <div className="flex flex-wrap items-center gap-2.5">
+          <InputGroup className="h-11 min-w-60 flex-1 rounded-xl border-input bg-background pl-1.5 shadow-2xs sm:max-w-lg">
+            <InputGroupAddon>
+              <SearchIcon />
+            </InputGroupAddon>
+            <InputGroupInput
+              id="app-query"
+              type="search"
+              aria-label="搜尋軟體"
+              placeholder="搜尋名稱、用途，或想換掉的付費軟體（如 Notion、剪片、修圖）…"
+              className="text-[15px]!"
+              value={query}
+              onChange={(e) => set({ q: e.target.value })}
+            />
+          </InputGroup>
 
-        <div className="flex flex-wrap items-center gap-2">
-          <Choice
-            label="平台"
-            all="所有平台"
-            value={platform}
-            onChange={(v) => set({ platform: v })}
-            options={orderedPlatforms.map((p) => ({
-              value: p,
-              label: platformLabels[p],
-              hint: p === device ? "這台裝置" : undefined,
-              count: counts?.platform.get(p),
-            }))}
-          />
-          <Choice
-            label="用途"
-            all="所有用途"
-            value={category}
-            onChange={(v) => set({ category: v })}
-            options={categories.map((c) => ({
-              value: c,
-              label: categoryLabels[c],
-              count: counts?.category.get(c),
-            }))}
-          />
           <Choice
             label="推薦來源"
-            all="所有來源"
+            all="所有推薦來源"
             value={source}
             onChange={(v) => set({ source: v })}
             options={sources.map((id) => ({
@@ -243,23 +233,56 @@ export function AppBrowser({
               label: sourceLabels[id],
               count: counts?.source.get(id),
             }))}
+            className="bg-background ring-1 ring-border/75"
           />
         </div>
+
+        <FilterRow
+          label="平台"
+          value={platform}
+          onChange={(v) => set({ platform: v })}
+          options={orderedPlatforms.map((p) => ({
+            id: p,
+            text: platformLabels[p],
+            count: counts?.platform.get(p),
+            dot: p === device,
+          }))}
+        />
+
+        <FilterRow
+          label="用途"
+          value={category}
+          onChange={(v) => set({ category: v })}
+          options={categories.map((c) => ({
+            id: c,
+            text: categoryLabels[c],
+            count: counts?.category.get(c),
+          }))}
+          desktopLimit={categoriesExpanded ? undefined : COLLAPSED_CATEGORIES}
+          toggleMore={
+            categories.length > COLLAPSED_CATEGORIES && !hiddenCategorySelected
+              ? {
+                  expanded: showAllCategories,
+                  total: categories.length,
+                  onToggle: () => setShowAllCategories((v) => !v),
+                }
+              : undefined
+          }
+        />
       </div>
 
-      <div className="mt-5 mb-2 flex min-h-11 flex-wrap items-center justify-between gap-x-4 gap-y-2">
+      <div className="mt-6 mb-2 flex min-h-11 flex-wrap items-center justify-between gap-x-4 gap-y-2">
         <div className="flex flex-wrap items-center gap-2">
-          <p aria-live="polite" className="mr-1 text-lg font-bold tabular-nums">
+          <p aria-live="polite" className="mr-1 text-xl font-extrabold tabular-nums">
             {found ? `${found.length} 個軟體` : list ? `${total} 個軟體` : "正在篩選…"}
           </p>
-          {platform && <Chosen label={platformLabels[platform]} onRemove={() => set({ platform: null })} />}
-          {category && <Chosen label={categoryLabels[category]} onRemove={() => set({ category: null })} />}
+          {tag && <Chosen label={`標籤：${tag.label}`} onRemove={() => set({ tag: null })} />}
+          {language && <Chosen label={`語言：${language}`} onRemove={() => set({ language: null })} />}
           {source && <Chosen label={sourceLabels[source]} onRemove={() => set({ source: null })} />}
-          {tag && <Chosen label={tag.label} onRemove={() => set({ tag: null })} />}
-          {language && <Chosen label={language} onRemove={() => set({ language: null })} />}
           {filtered && (
-            <Button variant="ghost" className="h-9 rounded-lg px-2.5 text-[14px] text-muted-foreground" onClick={clear}>
-              清除全部
+            <Button variant="ghost" className="h-9 rounded-full px-3 text-[14px]" onClick={clear}>
+              <XIcon className="size-3.5" />
+              清除條件
             </Button>
           )}
         </div>
@@ -268,9 +291,9 @@ export function AppBrowser({
           {!filtered && (
             <Link
               href="/tags/"
-              className="text-[15px] font-medium text-muted-foreground underline-offset-4 hover:text-foreground hover:underline max-sm:hidden"
+              className="text-[15px] font-semibold text-primary underline-offset-4 hover:underline max-sm:hidden"
             >
-              標籤與語言
+              依標籤或語言找
             </Link>
           )}
           <Choice
@@ -284,7 +307,7 @@ export function AppBrowser({
               value: id,
               label: text,
             }))}
-            className="h-10 bg-transparent px-2.5 font-medium hover:bg-muted"
+            className="h-10 bg-muted px-3 font-semibold hover:bg-accent"
           />
         </div>
       </div>
@@ -293,7 +316,7 @@ export function AppBrowser({
         failed ? (
           <div role="status" className="py-10 text-center text-muted-foreground">
             軟體資料載入失敗，請檢查網路。
-            <Button variant="secondary" className="ml-3 h-11 rounded-xl px-5" onClick={retry}>
+            <Button variant="secondary" className="ml-3 h-11 rounded-full px-5" onClick={retry}>
               再試一次
             </Button>
           </div>
@@ -328,11 +351,11 @@ export function AppBrowser({
           <EmptyContent>
             <div className="flex flex-wrap justify-center gap-2">
               {suggestions.map((s) => (
-                <Button key={s.label} variant="secondary" className="h-11 rounded-xl px-4 font-bold" onClick={s.apply}>
+                <Button key={s.label} variant="secondary" className="h-11 rounded-full px-4 font-bold" onClick={s.apply}>
                   {s.label}
                 </Button>
               ))}
-              <Button className="h-11 rounded-xl px-5 font-bold" onClick={clear}>
+              <Button className="h-11 rounded-full px-5 font-bold" onClick={clear}>
                 看全部軟體
               </Button>
             </div>
@@ -353,27 +376,40 @@ export function AppBrowser({
         />
       )}
 
-      {found && (found.length > count || count > PAGE) && (
-        <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-          {found.length > count && (
-            <Button
-              variant="secondary"
-              className="h-11 rounded-xl px-6 text-[15px] font-bold"
-              onClick={() => setMore({ key, count: count + PAGE })}
-            >
-              再顯示 {Math.min(PAGE, found.length - count)} 個（剩餘 {found.length - count} 個）
-            </Button>
-          )}
-          {count > PAGE && (
-            <Button
-              variant="ghost"
-              className="h-11 rounded-xl px-4 text-[15px]"
-              onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-            >
-              <ArrowUpIcon aria-hidden className="size-4" />
-              回到頂部
-            </Button>
-          )}
+      {found && found.length > PAGE && (
+        <div className="mt-8 flex flex-col items-center gap-3">
+          <div className="flex w-full max-w-xs flex-col items-center gap-1.5">
+            <p className="text-[13px] font-semibold text-muted-foreground tabular-nums">
+              已顯示 {Math.min(count, found.length)} / {found.length} 套軟體
+            </p>
+            <div className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
+              <div
+                className="h-full rounded-full bg-primary transition-[width] duration-300"
+                style={{ width: `${Math.min(100, (count / found.length) * 100)}%` }}
+              />
+            </div>
+          </div>
+          <div className="flex flex-wrap items-center justify-center gap-2.5">
+            {found.length > count && (
+              <Button
+                variant="secondary"
+                className="h-11 rounded-full px-6 text-[15px] font-bold"
+                onClick={() => setMore({ key, count: count + PAGE })}
+              >
+                再顯示 {Math.min(PAGE, found.length - count)} 個
+              </Button>
+            )}
+            {count > PAGE && (
+              <Button
+                variant="ghost"
+                className="h-11 rounded-full px-4 text-[15px]"
+                onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+              >
+                <ArrowUpIcon aria-hidden className="size-4" />
+                回到頂部
+              </Button>
+            )}
+          </div>
         </div>
       )}
     </div>
@@ -384,12 +420,96 @@ function Chosen({ label, onRemove }: { label: string; onRemove: () => void }) {
   return (
     <Button
       variant="secondary"
-      className="h-9 rounded-lg bg-muted px-3 text-[14px] font-medium text-foreground hover:bg-accent"
+      className="h-9 rounded-full bg-primary-soft px-3.5 text-[14px] font-bold text-primary hover:bg-primary-soft/75"
       onClick={onRemove}
       aria-label={`取消「${label}」`}
     >
       {label}
-      <XIcon className="size-3.5 text-muted-foreground" />
+      <XIcon className="size-3.5" />
     </Button>
+  );
+}
+
+function FilterRow({
+  label,
+  value,
+  onChange,
+  options,
+  desktopLimit,
+  toggleMore,
+}: {
+  label: string;
+  value: string | null;
+  onChange: (value: string | null) => void;
+  options: { id: string; text: string; count?: number; dot?: boolean }[];
+  desktopLimit?: number;
+  toggleMore?: { expanded: boolean; total: number; onToggle: () => void };
+}) {
+  return (
+    <div className="grid gap-x-3 gap-y-1 sm:grid-cols-[2.75rem_minmax(0,1fr)]">
+      <span className="pt-0 text-[14px] font-bold text-muted-foreground sm:pt-1.5">{label}</span>
+      <div className="flex min-w-0 flex-wrap items-center gap-1.5">
+        <ToggleGroup
+          aria-label={label}
+          value={value ? [value] : []}
+          onValueChange={(v) => onChange((v[0] as string | undefined) ?? null)}
+          className="-mx-4 w-[calc(100%+2rem)] flex-nowrap overflow-x-auto rounded-none px-4 py-0.5 [mask-image:linear-gradient(to_right,black_90%,transparent)] sm:mx-0 sm:w-auto sm:flex-wrap sm:overflow-visible sm:px-0 sm:py-0 sm:[mask-image:none]"
+          spacing={1.5}
+        >
+          {options.map((opt, idx) => {
+            const active = value === opt.id;
+            const empty = opt.count === 0 && !active;
+            const hideOnDesktop = desktopLimit !== undefined && idx >= desktopLimit;
+            return (
+              <ToggleGroupItem
+                key={opt.id}
+                value={opt.id}
+                className={cn(
+                  "h-9 shrink-0 gap-1.5 rounded-full bg-background px-3.5 text-[14px] font-semibold ring-1 ring-border/75 transition-colors hover:bg-accent hover:text-foreground aria-pressed:bg-primary aria-pressed:text-primary-foreground aria-pressed:ring-primary",
+                  empty && "opacity-45",
+                  hideOnDesktop && "sm:hidden",
+                )}
+              >
+                {opt.dot && (
+                  <span
+                    aria-hidden
+                    title="你目前使用的系統"
+                    className={cn("size-2 rounded-full", active ? "bg-primary-foreground" : "bg-emerald-500")}
+                  />
+                )}
+                <span>{opt.text}</span>
+                {opt.count !== undefined && (
+                  <span
+                    className={cn(
+                      "text-[13px] font-medium tabular-nums",
+                      active ? "text-primary-foreground/85" : "text-muted-foreground",
+                    )}
+                  >
+                    {opt.count}
+                  </span>
+                )}
+              </ToggleGroupItem>
+            );
+          })}
+        </ToggleGroup>
+        {toggleMore && (
+          <button
+            type="button"
+            onClick={toggleMore.onToggle}
+            className="hidden h-9 items-center gap-1 rounded-full px-3 text-[13.5px] font-bold text-primary transition-colors hover:bg-primary-soft sm:inline-flex"
+          >
+            {toggleMore.expanded ? (
+              <>
+                收合 <ChevronUpIcon aria-hidden className="size-4" />
+              </>
+            ) : (
+              <>
+                展開全部 {toggleMore.total} 類 <ChevronDownIcon aria-hidden className="size-4" />
+              </>
+            )}
+          </button>
+        )}
+      </div>
+    </div>
   );
 }

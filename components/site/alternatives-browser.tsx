@@ -3,12 +3,12 @@
 import { useMemo, useState } from "react";
 import { SearchIcon, XIcon } from "lucide-react";
 
-import { Choice } from "@/components/site/choice";
 import { ProductCardView, type ProductCardData } from "@/components/site/product-card-view";
 import { Button } from "@/components/ui/button";
 import { InputGroup, InputGroupAddon, InputGroupInput } from "@/components/ui/input-group";
 import { searchProducts } from "@/lib/catalog/search";
 import type { Product } from "@/lib/catalog/types";
+import { cn } from "@/lib/utils";
 
 export function AlternativesBrowser({ items }: { items: ProductCardData[] }) {
   const [query, setQuery] = useState("");
@@ -37,7 +37,6 @@ export function AlternativesBrowser({ items }: { items: ProductCardData[] }) {
     const group = groups.find((g) => g.label === activeGroup);
     const base = group ? items.filter((p) => group.rx.test(p.kind) || group.rx.test(p.name)) : items;
     if (!query.trim()) return base;
-    // Reuse searchProducts relevance + spoken synonyms (e.g. "剪片", "修圖", "網盤").
     const asProducts: Product[] = base.map((item) => ({
       slug: item.slug,
       name: item.name,
@@ -51,55 +50,85 @@ export function AlternativesBrowser({ items }: { items: ProductCardData[] }) {
 
   return (
     <div className="page-x py-5">
-      <div className="flex flex-wrap items-center gap-2.5">
-        <InputGroup className="h-11 min-w-60 flex-1 rounded-xl border-input bg-background pl-1.5 sm:max-w-md">
-          <InputGroupAddon>
-            <SearchIcon />
-          </InputGroupAddon>
-          <InputGroupInput
-            type="search"
-            aria-label="搜尋付費或封閉軟體"
-            placeholder="搜尋付費軟體或用途（例如 Adobe、Notion、剪片、雲端相簿）…"
-            className="text-[15px]!"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-          />
-        </InputGroup>
+      <div className="flex flex-col gap-3.5 rounded-2xl border border-border/70 bg-muted/35 p-4 sm:p-5">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <InputGroup className="h-12 max-w-xl flex-1 rounded-xl border-input bg-background pl-1.5 shadow-2xs">
+            <InputGroupAddon>
+              <SearchIcon />
+            </InputGroupAddon>
+            <InputGroupInput
+              type="search"
+              aria-label="搜尋付費或封閉軟體"
+              placeholder="搜尋付費軟體或用途（例如 Adobe、Notion、剪片、修圖、雲端相簿）…"
+              className="text-[15px]!"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+            />
+          </InputGroup>
+          <p aria-live="polite" className="text-[14px] font-bold text-muted-foreground tabular-nums">
+            顯示 {filtered.length} / {items.length} 款軟體
+          </p>
+        </div>
 
-        <Choice
-          label="類別"
-          all="所有類別"
-          value={activeGroup}
-          onChange={setActiveGroup}
-          options={groups.map((g) => ({ value: g.label, label: g.label, count: g.count }))}
-        />
-
-        {(query || activeGroup) && (
-          <Button
-            variant="ghost"
-            className="h-10 rounded-xl px-3 text-[14px] text-muted-foreground"
-            onClick={() => {
-              setQuery("");
-              setActiveGroup(null);
-            }}
+        <div className="-mx-4 flex items-center gap-1.5 overflow-x-auto px-4 py-0.5 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0">
+          <button
+            type="button"
+            onClick={() => setActiveGroup(null)}
+            aria-pressed={activeGroup === null}
+            className={cn(
+              "h-9 shrink-0 rounded-full px-3.5 text-[14px] font-semibold ring-1 transition-colors",
+              activeGroup === null
+                ? "bg-primary text-primary-foreground ring-primary"
+                : "bg-background text-foreground ring-border/75 hover:bg-accent",
+            )}
           >
-            <XIcon className="size-3.5" />
-            清除
-          </Button>
-        )}
-
-        <p aria-live="polite" className="ml-auto text-[15px] font-medium text-muted-foreground tabular-nums max-sm:hidden">
-          {filtered.length} 款軟體
-        </p>
+            全部 {items.length}
+          </button>
+          {groups.map((g) => {
+            const active = activeGroup === g.label;
+            return (
+              <button
+                key={g.label}
+                type="button"
+                onClick={() => setActiveGroup(active ? null : g.label)}
+                aria-pressed={active}
+                className={cn(
+                  "inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-[14px] font-semibold ring-1 transition-colors",
+                  active
+                    ? "bg-primary text-primary-foreground ring-primary"
+                    : "bg-background text-foreground ring-border/75 hover:bg-accent",
+                )}
+              >
+                <span>{g.label}</span>
+                <span className={cn("text-[13px] tabular-nums", active ? "text-primary-foreground/85" : "text-muted-foreground")}>
+                  {g.count}
+                </span>
+              </button>
+            );
+          })}
+          {(query || activeGroup) && (
+            <Button
+              variant="ghost"
+              className="h-9 shrink-0 rounded-full px-3 text-[14px]"
+              onClick={() => {
+                setQuery("");
+                setActiveGroup(null);
+              }}
+            >
+              <XIcon className="size-3.5" />
+              清除
+            </Button>
+          )}
+        </div>
       </div>
 
       {filtered.length === 0 ? (
-        <div className="mt-6 rounded-2xl bg-muted px-6 py-12 text-center">
+        <div className="mt-6 rounded-2xl border px-6 py-12 text-center">
           <p className="text-lg font-bold">找不到「{query || activeGroup}」對應的付費軟體</p>
           <p className="mt-1 text-muted-foreground">試試輸入用途關鍵字（如「筆記」、「修圖」、「密碼」），或清除篩選條件。</p>
           <Button
             variant="secondary"
-            className="mt-4 h-11 rounded-xl bg-background px-5 font-bold"
+            className="mt-4 h-11 rounded-full px-5 font-bold"
             onClick={() => {
               setQuery("");
               setActiveGroup(null);

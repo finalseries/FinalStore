@@ -5,6 +5,12 @@ import { PageTitle } from "@/components/site/section";
 import { getRankings, type Ranking } from "@/lib/rank";
 import { cn } from "@/lib/utils";
 
+const medals = [
+  "bg-amber-500/18 text-amber-600 ring-1 ring-amber-500/40 dark:text-amber-400",
+  "bg-slate-400/20 text-slate-600 ring-1 ring-slate-400/45 dark:text-slate-300",
+  "bg-orange-500/16 text-orange-700 ring-1 ring-orange-500/35 dark:text-orange-400",
+];
+
 export function RankingPage({ ranking }: { ranking: Ranking }) {
   const all = getRankings();
   return (
@@ -21,8 +27,8 @@ export function RankingPage({ ranking }: { ranking: Ranking }) {
               href={`/rank/${r.id}/`}
               aria-current={r.id === ranking.id ? "page" : undefined}
               className={cn(
-                "inline-flex h-11 shrink-0 items-center rounded-xl px-4 font-bold transition-colors outline-none focus-visible:ring-3 focus-visible:ring-ring",
-                r.id === ranking.id ? "bg-primary text-primary-foreground" : "bg-muted hover:bg-accent",
+                "inline-flex h-11 shrink-0 items-center rounded-full px-4.5 font-bold transition-colors outline-none focus-visible:ring-3 focus-visible:ring-ring",
+                r.id === ranking.id ? "bg-primary text-primary-foreground shadow-2xs" : "bg-muted hover:bg-accent",
               )}
             >
               {r.title}
@@ -30,22 +36,33 @@ export function RankingPage({ ranking }: { ranking: Ranking }) {
           ))}
         </nav>
         <p className="mt-4 max-w-[62ch] text-muted-foreground">{ranking.description}</p>
-        <ol className="-mx-3 mt-4 grid gap-x-10 gap-y-1 lg:grid-cols-2">
-          {ranking.apps.map((app, i) => (
-            <li key={app.id} className="flex min-w-0 items-center">
-              <span
+        <ol className="mt-5 grid gap-x-8 gap-y-1.5 lg:grid-cols-2">
+          {ranking.apps.map((app, i) => {
+            const podium = i < 3;
+            return (
+              <li
+                key={app.id}
                 className={cn(
-                  "w-12 shrink-0 text-center text-xl font-bold tabular-nums",
-                  i < 3 ? "text-primary" : "text-muted-foreground",
+                  "flex min-w-0 items-center gap-1 rounded-2xl pl-2 transition-colors",
+                  podium && "border border-border/70 bg-muted/35",
                 )}
               >
-                {i + 1}
-              </span>
-              <div className="min-w-0 flex-1">
-                <AppRow app={app} note={ranking.value(app)} />
-              </div>
-            </li>
-          ))}
+                <span
+                  className={cn(
+                    "grid shrink-0 place-items-center font-extrabold tabular-nums",
+                    podium
+                      ? cn("ml-1 size-8 rounded-full text-[14px]", medals[i])
+                      : "w-10 text-center text-lg text-muted-foreground",
+                  )}
+                >
+                  {i + 1}
+                </span>
+                <div className="min-w-0 flex-1">
+                  <AppRow app={app} note={ranking.value(app)} />
+                </div>
+              </li>
+            );
+          })}
         </ol>
       </div>
     </>

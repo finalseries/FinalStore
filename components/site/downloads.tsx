@@ -83,6 +83,12 @@ export function PrimaryGet({
 
       {action.kind === "download" && (
         <>
+          {device && (
+            <p className="flex items-center gap-1.5 text-[13px] font-semibold text-foreground/85">
+              <span aria-hidden className="size-2 rounded-full bg-emerald-500" />
+              <span>已偵測你的系統：{platformLabels[device]}</span>
+            </p>
+          )}
           <div className="flex flex-wrap gap-2">
             {action.files.map((file, i) => (
               <a
@@ -235,11 +241,18 @@ export function AllFiles({
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="overflow-x-auto">
                 <TabsList className="h-11!">
-                  {platforms.map((p) => (
-                    <TabsTrigger key={p} value={p} className="min-w-20 px-3.5 text-[15px]">
-                      {platformLabels[p]}
-                    </TabsTrigger>
-                  ))}
+                  {platforms.map((p) => {
+                    const isOwn = device === p;
+                    return (
+                      <TabsTrigger key={p} value={p} className="min-w-20 gap-1.5 px-3.5 text-[15px]">
+                        {isOwn && <span aria-hidden className="size-2 shrink-0 rounded-full bg-emerald-500" />}
+                        <span>{platformLabels[p]}</span>
+                        {isOwn && (
+                          <span className="text-[13px] font-semibold text-muted-foreground max-sm:hidden">你的系統</span>
+                        )}
+                      </TabsTrigger>
+                    );
+                  })}
                 </TabsList>
               </div>
               <span className="text-[13px] text-muted-foreground">

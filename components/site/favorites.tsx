@@ -167,12 +167,12 @@ export function Favorites() {
         </div>
       )}
 
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <p className="text-lg font-bold tabular-nums">
-          {viewingShared ? `分享清單：${apps.length} 套軟體` : `${apps.length} 套收藏軟體`}
+      <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-border/70 bg-muted/35 p-3.5 sm:px-5">
+        <p className="text-base font-extrabold tabular-nums">
+          {viewingShared ? `分享清單：${apps.length} 套軟體` : `已收藏 ${apps.length} 套軟體`}
         </p>
-        <div className="flex flex-wrap items-center gap-1.5">
-          <Button variant="secondary" className="h-10 rounded-xl px-4 text-[14px] font-bold" onClick={copyShareUrl}>
+        <div className="flex flex-wrap items-center gap-2">
+          <Button variant="secondary" className="h-10 rounded-full px-4 text-[14px] font-bold" onClick={copyShareUrl}>
             {copiedLink ? (
               <CheckIcon aria-hidden className="size-4 text-emerald-600 dark:text-emerald-400" />
             ) : (
@@ -180,18 +180,14 @@ export function Favorites() {
             )}
             {copiedLink ? "已複製分享網址" : "複製分享網址"}
           </Button>
-          <Button
-            variant="ghost"
-            className="h-10 rounded-xl px-3 text-[14px] text-muted-foreground"
-            onClick={exportMarkdown}
-          >
+          <Button variant="outline" className="h-10 rounded-full px-4 text-[14px] font-bold" onClick={exportMarkdown}>
             <DownloadIcon aria-hidden className="size-4" />
-            匯出 .md
+            匯出裝機清單 (.md)
           </Button>
         </div>
       </div>
 
-      {categories.length > 1 && apps.length > 12 && (
+      {categories.length > 1 && apps.length >= 4 && (
         <div className="-mx-4 flex items-center gap-1.5 overflow-x-auto px-4 py-0.5 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0">
           <button
             type="button"

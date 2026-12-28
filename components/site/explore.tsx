@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeftIcon, ArrowRightIcon, XIcon } from "lucide-react";
+import { ArrowLeftIcon, ArrowLeftRightIcon, ArrowRightIcon, StarIcon, XIcon } from "lucide-react";
 
 import type { ExploreDetails } from "@/app/explore.json/route";
 import { AppIcon } from "@/components/site/app-icon";
@@ -246,8 +246,18 @@ function Explorer({
             重設
           </Button>
         )}
-        {left > 0 && (
-          <p className="ml-auto text-[14px] text-muted-foreground tabular-nums">還有 {left} 個沒看過</p>
+        {total.length > 0 && (
+          <div className="ml-auto flex items-center gap-2.5">
+            <span className="text-[14px] font-semibold text-muted-foreground tabular-nums">
+              已探索 {total.length - left} / {total.length}
+            </span>
+            <span className="hidden h-1.5 w-20 overflow-hidden rounded-full bg-muted sm:block">
+              <span
+                className="block h-full rounded-full bg-primary transition-[width] duration-300"
+                style={{ width: `${Math.min(100, ((total.length - left) / total.length) * 100)}%` }}
+              />
+            </span>
+          </div>
         )}
       </div>
 
@@ -448,40 +458,44 @@ function About({
       <div className="flex items-center gap-4 lg:block">
         {showIcon && <AppIcon app={app} eager className="size-16 lg:mb-4 lg:size-20" />}
         <div>
-          <span className="text-[13px] font-medium text-muted-foreground">{categoryLabels[app.category]}</span>
-          <h2 className="mt-0.5 min-w-0 text-[26px] leading-tight font-extrabold break-words lg:text-[32px]">
+          <span className="inline-block rounded-full bg-muted px-2.5 py-0.5 text-[13px] font-bold text-muted-foreground">
+            {categoryLabels[app.category]}
+          </span>
+          <h2 className="mt-1 min-w-0 text-[26px] leading-tight font-extrabold break-words lg:text-[32px]">
             {app.name}
           </h2>
         </div>
       </div>
       <p className="mt-3 text-lg leading-normal font-bold">{app.tagline}</p>
+      {replaces.length > 0 && (
+        <div className="mt-3 flex flex-wrap gap-1.5">
+          {replaces.map((p) => (
+            <Link
+              key={p.slug}
+              href={`/alternatives/${p.slug}/`}
+              className="inline-flex items-center gap-1 rounded-full bg-primary-soft px-3 py-0.5 text-[13px] font-bold text-primary hover:bg-primary-soft/75"
+            >
+              <ArrowLeftRightIcon aria-hidden className="size-3" />
+              可取代 {p.name}
+            </Link>
+          ))}
+        </div>
+      )}
       <p className="mt-3 text-base leading-[1.75]">{summary}</p>
-      <dl className="mt-5 grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-2 border-t pt-4 text-[15px]">
+      <dl className="mt-5 grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-2 rounded-2xl border border-border/60 bg-muted/35 p-3.5 text-[14.5px]">
         <dt className="text-muted-foreground">平台</dt>
-        <dd>{app.platforms.map((p) => platformLabels[p]).join("、")}</dd>
-        {replaces.length > 0 && (
-          <>
-            <dt className="text-muted-foreground">可取代</dt>
-            <dd>
-              {replaces.map((p, i) => (
-                <span key={p.slug}>
-                  <Link href={`/alternatives/${p.slug}/`} className="font-bold text-primary hover:underline">
-                    {p.name}
-                  </Link>
-                  {i < replaces.length - 1 && "、"}
-                </span>
-              ))}
-            </dd>
-          </>
-        )}
+        <dd className="font-medium">{app.platforms.map((p) => platformLabels[p]).join("、")}</dd>
         {sources.length > 0 && (
           <>
             <dt className="text-muted-foreground">推薦來源</dt>
-            <dd>{sources.join("、")}</dd>
+            <dd className="font-medium">{sources.join("、")}</dd>
           </>
         )}
         <dt className="text-muted-foreground">GitHub</dt>
-        <dd className="tabular-nums">{starsText(app.stars)}</dd>
+        <dd className="inline-flex items-center gap-1 font-semibold tabular-nums">
+          <StarIcon aria-hidden className="size-3.5 fill-amber-400 text-amber-500" />
+          {starsText(app.stars)}
+        </dd>
       </dl>
     </div>
   );

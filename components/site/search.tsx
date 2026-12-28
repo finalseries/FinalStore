@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, useSyncExternalStore } from "react";
-import { ArrowLeftRightIcon, ClockIcon, SearchIcon } from "lucide-react";
+import { ArrowLeftRightIcon, ClockIcon, SearchIcon, StarIcon } from "lucide-react";
 
 import { AppIcon } from "@/components/site/app-icon";
 import { Command, CommandDialog, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
@@ -226,8 +226,12 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
                         <span className="truncate font-bold">
                           <Highlight text={app.name} query={q} />
                         </span>
-                        <span className="shrink-0 text-[13px] text-muted-foreground tabular-nums">
-                          {summarizePlatforms(app.platforms)} · {formatStars(app.stars)} 星
+                        <span className="inline-flex shrink-0 items-center gap-1.5 text-[13px] text-muted-foreground tabular-nums">
+                          <span className="inline-flex items-center gap-0.5 font-semibold text-foreground/80">
+                            <StarIcon aria-hidden className="size-3 fill-amber-400 text-amber-500" />
+                            {formatStars(app.stars)}
+                          </span>
+                          <span className="max-sm:hidden">· {summarizePlatforms(app.platforms)}</span>
                         </span>
                       </div>
                       <p className="truncate text-[13px] text-muted-foreground">
