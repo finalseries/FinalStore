@@ -1,6 +1,6 @@
 import { getRising, getSummaries } from "@/lib/catalog";
 import type { AppSummary } from "@/lib/catalog/types";
-import { formatDate, starsText } from "@/lib/labels";
+import { formatDate, sourceLabels, starsText } from "@/lib/labels";
 import { byRecommended, sourceCount } from "@/lib/recommended";
 
 export interface Ranking {
@@ -37,7 +37,10 @@ export function getRankings(): Ranking[] {
         .filter((a) => a.sources.length > 0)
         .sort(byRecommended)
         .slice(0, LIMIT),
-      value: (app) => `${sourceCount(app)} 個來源`,
+      value: (app) => {
+        const names = [...new Set(app.sources.map((s) => sourceLabels[s.source]))];
+        return `${sourceCount(app)} 來源（${names.join("、")}）· ${starsText(app.stars)}`;
+      },
     },
     {
       id: "stars",
@@ -51,7 +54,7 @@ export function getRankings(): Ranking[] {
       title: "最新收錄",
       description: "最近才加進這個網站的軟體。",
       apps: [...apps].sort((a, b) => b.addedAt.localeCompare(a.addedAt) || byRecommended(a, b)).slice(0, LIMIT),
-      value: (app) => `${formatDate(app.addedAt)} 收錄`,
+      value: (app) => `${formatDate(app.addedAt)} 收錄 · ${starsText(app.stars)}`,
     },
     {
       id: "updated",
@@ -61,7 +64,7 @@ export function getRankings(): Ranking[] {
         .filter((a) => a.version)
         .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))
         .slice(0, LIMIT),
-      value: (app) => formatDate(app.updatedAt),
+      value: (app) => [app.version, formatDate(app.updatedAt)].filter(Boolean).join(" · "),
     },
   ];
 }

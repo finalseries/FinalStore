@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
-import { ProductGrid } from "@/components/site/product-card";
+import { AlternativesBrowser } from "@/components/site/alternatives-browser";
+import { toProductCardData } from "@/components/site/product-card";
 import { PageTitle } from "@/components/site/section";
 import { getProducts } from "@/lib/catalog";
 
@@ -10,12 +11,13 @@ export const metadata: Metadata = {
 };
 
 export default function AlternativesPage() {
+  const items = getProducts().map(toProductCardData);
   return (
     <>
-      <PageTitle title="找替代品">從你正在用的軟體找起。功能不會完全一樣，換之前先看看介紹和畫面。</PageTitle>
-      <div className="page-x py-6">
-        <ProductGrid products={getProducts()} />
-      </div>
+      <PageTitle title="找替代品">
+        從你正在用的 {items.length} 款付費或封閉軟體找起。功能不會完全一樣，換之前先看看介紹和畫面。
+      </PageTitle>
+      <AlternativesBrowser items={items} />
     </>
   );
 }

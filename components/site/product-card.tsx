@@ -1,34 +1,29 @@
-import Link from "next/link";
-
-import { AppIcon } from "@/components/site/app-icon";
+import { ProductCardView, type ProductCardData } from "@/components/site/product-card-view";
 import { getAlternatives } from "@/lib/catalog";
 import type { Product } from "@/lib/catalog/types";
-import { cn } from "@/lib/utils";
+
+export { ProductCardView, type ProductCardData };
+
+export function toProductCardData(product: Product): ProductCardData {
+  const apps = getAlternatives(product.slug);
+  return {
+    slug: product.slug,
+    name: product.name,
+    kind: product.kind,
+    aliases: product.aliases,
+    totalCount: product.appIds.length,
+    previewApps: apps.slice(0, 4).map((a) => ({
+      id: a.id,
+      name: a.name,
+      icon: a.icon,
+      category: a.category,
+    })),
+  };
+}
 
 /** A product people already use, with the icons of what can replace it. */
 export function ProductCard({ product }: { product: Product }) {
-  return (
-    <Link
-      href={`/alternatives/${product.slug}/`}
-      prefetch={false}
-      className="flex h-full flex-col justify-between gap-5 rounded-2xl bg-muted p-4 outline-none sm:p-5 hover:bg-accent focus-visible:ring-3 focus-visible:ring-ring"
-    >
-      <span>
-        <span className="block text-lg leading-snug font-extrabold">{product.name}</span>
-        <span className="mt-0.5 block text-[15px] text-muted-foreground">{product.kind}</span>
-      </span>
-      <span className="flex items-center gap-1.5 sm:gap-2">
-        {getAlternatives(product.slug)
-          .slice(0, 4)
-          .map((app, i) => (
-            <AppIcon key={app.id} app={app} className={cn("size-9 sm:size-10", i === 3 && "max-sm:hidden")} />
-          ))}
-        <span className="ml-auto text-[15px] max-sm:hidden font-semibold whitespace-nowrap text-primary">
-          {product.appIds.length} 個
-        </span>
-      </span>
-    </Link>
-  );
+  return <ProductCardView item={toProductCardData(product)} />;
 }
 
 export function ProductGrid({ products }: { products: Product[] }) {

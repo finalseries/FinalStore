@@ -1,18 +1,58 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
-import { SearchIcon } from "lucide-react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import { ArrowLeftRightIcon, ClockIcon, SearchIcon, StarIcon } from "lucide-react";
 
 import { AppIcon } from "@/components/site/app-icon";
 import { Command, CommandDialog, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command";
+import { Skeleton } from "@/components/ui/skeleton";
 import { searchApps } from "@/lib/catalog/search";
+import type { PlatformId } from "@/lib/catalog/types";
+import { formatStars, platformLabels } from "@/lib/labels";
+import { clearRecentApps, useRecentApps } from "@/lib/recent";
 import { useIndex } from "@/lib/use-index";
 import { cn } from "@/lib/utils";
 
-const OpenSearch = createContext<() => void>(() => {});
+const OpenSearch = createContext<(initialQuery?: string) => void>(() => {});
 
 const fold = (s: string) => s.toLowerCase().replace(/\s+/g, "");
+const noop = () => () => {};
+const detectApple = () => /mac|iphone|ipad|ipod/i.test(navigator.platform || navigator.userAgent);
+
+function useShortcutLabel() {
+  return useSyncExternalStore(noop, () => (detectApple() ? "⌘K" : "Ctrl K"), () => "Ctrl K");
+}
+
+function summarizePlatforms(platforms: PlatformId[]): string {
+  const desktop = ["windows", "macos", "linux"].every((p) => platforms.includes(p as PlatformId));
+  const mobile = platforms.includes("android") || platforms.includes("ios");
+  if (desktop && mobile) return "全平台";
+  if (desktop) return "桌面全平台";
+  return platforms
+    .slice(0, 2)
+    .map((p) => platformLabels[p])
+    .join(" · ");
+}
+
+function Highlight({ text, query }: { text: string; query: string }) {
+  const needle = query.trim();
+  if (!needle) return text;
+  const idx = text.toLowerCase().indexOf(needle.toLowerCase());
+  if (idx === -1) return text;
+  const end = idx + needle.length;
+  return (
+    <>
+      {text.slice(0, idx)}
+      <mark className="rounded-xs bg-amber-300/45 px-0.5 font-bold text-foreground dark:bg-amber-400/25">
+        {text.slice(idx, end)}
+      </mark>
+      {text.slice(end)}
+    </>
+  );
+}
+
+const popularSlugs = ["notion", "photoshop", "1password", "microsoft-office", "adobe-acrobat", "teamviewer"];
 
 export function SearchProvider({ children }: { children: React.ReactNode }) {
   const router = useRouter();
@@ -20,12 +60,17 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
   const [query, setQuery] = useState("");
   const [wanted, setWanted] = useState(false);
   const { index, failed, retry } = useIndex(wanted);
+  const recentIds = useRecentApps();
 
-  const show = useCallback(() => {
-    setOpen(true);
-    setWanted(true);
-    if (failed) retry();
-  }, [failed, retry]);
+  const show = useCallback(
+    (initialQuery?: string) => {
+      if (typeof initialQuery === "string") setQuery(initialQuery);
+      setOpen(true);
+      setWanted(true);
+      if (failed) retry();
+    },
+    [failed, retry],
+  );
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -39,9 +84,23 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
   }, [show]);
 
   const q = query.trim();
+  const recentApps = useMemo(() => {
+    if (!index || q) return [];
+    const byId = new Map(index.apps.map((a) => [a.id, a]));
+    return recentIds.flatMap((id) => byId.get(id) ?? []);
+  }, [index, q, recentIds]);
+
   const { apps, products } = useMemo(() => {
     if (!index) return { apps: [], products: [] };
-    if (!q) return { apps: index.apps.slice(0, 5), products: index.products.slice(0, 5) };
+    if (!q) {
+      const topProducts = popularSlugs
+        .flatMap((slug) => index.products.find((p) => p.slug === slug) ?? [])
+        .slice(0, 5);
+      return {
+        apps: index.apps.slice(0, 5),
+        products: topProducts.length > 0 ? topProducts : index.products.slice(0, 5),
+      };
+    }
     const f = fold(q);
     return {
       apps: searchApps(index.apps, index.products, q, index.tags).slice(0, 8),
@@ -63,28 +122,65 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
         onOpenChange={setOpen}
         title="搜尋軟體"
         description="輸入軟體名稱、用途，或你想換掉的軟體"
-        className="top-[12%] sm:max-w-xl"
+        className="top-[10%] sm:max-w-xl"
       >
         <Command shouldFilter={false} loop>
           <CommandInput
             value={query}
             onValueChange={setQuery}
-            placeholder="例如 Notion、相簿、螢幕錄影"
+            placeholder="例如 Notion、相簿、螢幕錄影、PDF…"
             className="text-base"
           />
-          <CommandList className="max-h-[min(60dvh,480px)]">
-            {!index && (
+          <CommandList className="max-h-[min(64dvh,500px)]">
+            {!index && !failed && (
+              <div className="space-y-2.5 p-3" role="status" aria-label="正在載入軟體清單">
+                {Array.from({ length: 5 }).map((_, i) => (
+                  <div key={i} className="flex items-center gap-3 px-2 py-1.5">
+                    <Skeleton className="size-8 shrink-0 rounded-lg" />
+                    <div className="flex-1 space-y-1.5">
+                      <Skeleton className="h-3.5 w-28" />
+                      <Skeleton className="h-3 w-52 max-w-full" />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+            {!index && failed && (
               <p className="px-3 py-8 text-center text-muted-foreground" role="status">
-                {failed ? "搜尋資料載入失敗，請檢查網路後再開一次。" : "正在載入軟體清單"}
+                搜尋資料載入失敗，請檢查網路後再開一次。
               </p>
             )}
             {index && q && apps.length === 0 && products.length === 0 && (
               <p className="px-3 py-8 text-center text-muted-foreground" role="status">
-                找不到「{q}」。試試用途，例如「筆記」或「備份」。
+                找不到「{q}」。試試用途，例如「筆記」、「剪輯」或「備份」。
               </p>
             )}
+            {recentApps.length > 0 && (
+              <CommandGroup heading="最近看過">
+                {recentApps.map((app) => (
+                  <CommandItem
+                    key={`recent:${app.id}`}
+                    value={`recent:${app.id}`}
+                    onSelect={() => go(`/apps/${app.id}/`)}
+                    className="min-h-11"
+                  >
+                    <ClockIcon aria-hidden className="size-4 shrink-0 text-muted-foreground" />
+                    <AppIcon app={app} className="size-7" />
+                    <span className="shrink-0 font-bold">{app.name}</span>
+                    <span className="truncate text-muted-foreground">{app.tagline}</span>
+                  </CommandItem>
+                ))}
+                <CommandItem
+                  value="recent:clear"
+                  onSelect={() => clearRecentApps()}
+                  className="min-h-9 justify-center text-xs text-muted-foreground"
+                >
+                  清除最近瀏覽紀錄
+                </CommandItem>
+              </CommandGroup>
+            )}
             {products.length > 0 && (
-              <CommandGroup heading="換掉這個軟體">
+              <CommandGroup heading={q ? "換掉這個軟體" : "熱門付費軟體替代方案"}>
                 {products.map((p) => (
                   <CommandItem
                     key={p.slug}
@@ -92,26 +188,44 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
                     onSelect={() => go(`/alternatives/${p.slug}/`)}
                     className="min-h-11"
                   >
-                    <span className="font-bold">{p.name}</span>
+                    <ArrowLeftRightIcon aria-hidden className="size-4 shrink-0 text-primary" />
+                    <span className="font-bold">
+                      <Highlight text={p.name} query={q} />
+                    </span>
                     <span className="truncate text-muted-foreground">
-                      {p.kind}，{p.appIds.length} 個替代品
+                      {p.kind} · {p.appIds.length} 個開源替代品
                     </span>
                   </CommandItem>
                 ))}
               </CommandGroup>
             )}
             {apps.length > 0 && (
-              <CommandGroup heading="開源軟體">
+              <CommandGroup heading={q ? "開源軟體" : "熱門開源軟體"}>
                 {apps.map((app) => (
                   <CommandItem
                     key={app.id}
                     value={`app:${app.id}`}
                     onSelect={() => go(`/apps/${app.id}/`)}
-                    className="min-h-12"
+                    className="min-h-13 items-center gap-3"
                   >
                     <AppIcon app={app} className="size-8" />
-                    <span className="shrink-0 font-bold">{app.name}</span>
-                    <span className="truncate text-muted-foreground">{app.tagline}</span>
+                    <div className="min-w-0 flex-1">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="truncate font-bold">
+                          <Highlight text={app.name} query={q} />
+                        </span>
+                        <span className="inline-flex shrink-0 items-center gap-1.5 text-xs text-muted-foreground tabular-nums">
+                          <span className="inline-flex items-center gap-0.5 font-semibold text-foreground/75">
+                            <StarIcon aria-hidden className="size-3 fill-amber-400 text-amber-500" />
+                            {formatStars(app.stars)}
+                          </span>
+                          <span className="max-sm:hidden">· {summarizePlatforms(app.platforms)}</span>
+                        </span>
+                      </div>
+                      <p className="truncate text-xs text-muted-foreground">
+                        <Highlight text={app.tagline} query={q} />
+                      </p>
+                    </div>
                   </CommandItem>
                 ))}
               </CommandGroup>
@@ -121,9 +235,9 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
                 <CommandItem
                   value="all"
                   onSelect={() => go(`/apps/?q=${encodeURIComponent(q)}`)}
-                  className="min-h-11 font-medium text-primary"
+                  className="min-h-11 font-bold text-primary"
                 >
-                  看「{q}」的所有結果
+                  看「{q}」的所有搜尋結果
                 </CommandItem>
               </CommandGroup>
             )}
@@ -134,25 +248,41 @@ export function SearchProvider({ children }: { children: React.ReactNode }) {
   );
 }
 
+/** Hook for opening the global search dialog, optionally pre-filled. */
+export function useOpenSearch() {
+  return useContext(OpenSearch);
+}
+
 /** Looks like a search field and opens the dialog. */
-export function SearchButton({ className, compact = false }: { className?: string; compact?: boolean }) {
+export function SearchButton({
+  className,
+  compact = false,
+  placeholder = "搜尋軟體，或你想換掉的軟體",
+}: {
+  className?: string;
+  compact?: boolean;
+  placeholder?: string;
+}) {
   const open = useContext(OpenSearch);
+  const shortcut = useShortcutLabel();
   return (
     <button
       type="button"
-      onClick={open}
+      onClick={() => open()}
       aria-label={compact ? "搜尋軟體" : undefined}
       className={cn(
-        "flex items-center gap-2.5 rounded-xl bg-muted text-left text-muted-foreground outline-none hover:bg-accent focus-visible:ring-3 focus-visible:ring-ring",
-        compact ? "size-11 justify-center bg-transparent text-foreground" : "min-h-13 px-4 text-base",
+        "flex items-center gap-2.5 rounded-xl bg-muted text-left text-muted-foreground transition-colors outline-none hover:bg-accent focus-visible:ring-3 focus-visible:ring-ring",
+        compact ? "size-11 justify-center bg-transparent text-foreground" : "min-h-12 px-4 text-[15px]",
         className,
       )}
     >
       <SearchIcon aria-hidden className="size-5 shrink-0" />
       {!compact && (
         <>
-          <span className="flex-1 truncate">搜尋軟體，或你想換掉的軟體</span>
-          <kbd className="hidden rounded-md bg-background px-1.5 py-0.5 font-sans text-xs sm:block">Ctrl K</kbd>
+          <span className="flex-1 truncate">{placeholder}</span>
+          <kbd className="hidden rounded-md border border-border/80 bg-background px-1.5 py-0.5 font-sans text-xs font-semibold text-foreground/80 sm:block">
+            {shortcut}
+          </kbd>
         </>
       )}
     </button>

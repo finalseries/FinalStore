@@ -1,0 +1,40 @@
+import {
+  BriefcaseIcon,
+  CheckSquareIcon,
+  Code2Icon,
+  CpuIcon,
+  DownloadIcon,
+  FileTextIcon,
+  FolderArchiveIcon,
+  Gamepad2Icon,
+  GlobeIcon,
+  GraduationCapIcon,
+  HomeIcon,
+  MessageCircleIcon,
+  PaletteIcon,
+  PlayCircleIcon,
+  ShieldCheckIcon,
+  SparklesIcon,
+  type LucideIcon,
+} from "lucide-react";
+
+import type { CategoryId } from "@/lib/catalog/types";
+
+export const categoryIcons: Record<CategoryId, LucideIcon> = {
+  ai: SparklesIcon,
+  productivity: CheckSquareIcon,
+  notes: FileTextIcon,
+  design: PaletteIcon,
+  media: PlayCircleIcon,
+  download: DownloadIcon,
+  network: GlobeIcon,
+  security: ShieldCheckIcon,
+  files: FolderArchiveIcon,
+  system: CpuIcon,
+  developer: Code2Icon,
+  communication: MessageCircleIcon,
+  business: BriefcaseIcon,
+  home: HomeIcon,
+  education: GraduationCapIcon,
+  games: Gamepad2Icon,
+};

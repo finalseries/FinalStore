@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ShuffleIcon } from "lucide-react";
+import { ArrowLeftRightIcon, ShuffleIcon } from "lucide-react";
 
 import { AppGrid } from "@/components/site/app-row";
 import { Elsewhere } from "@/components/site/elsewhere";
@@ -9,6 +9,7 @@ import { SearchButton } from "@/components/site/search";
 import { Section } from "@/components/site/section";
 import { getProducts, getRecentlyRecommended, getRecentlyUpdated, getRising, getSummaries } from "@/lib/catalog";
 import { CATEGORY_IDS } from "@/lib/catalog/types";
+import { categoryIcons } from "@/lib/category-icons";
 import { everyday, leadFeatures, moreFeatures } from "@/lib/features";
 import { categoryLabels, formatDate, starsText } from "@/lib/labels";
 import { byRecommended, sourceCount } from "@/lib/recommended";
@@ -29,6 +30,8 @@ const known = [
   "figma",
 ];
 
+const quickPicks = ["notion", "photoshop", "1password", "microsoft-office", "adobe-acrobat", "teamviewer"];
+
 export default function Home() {
   const products = getProducts();
   const summaries = getSummaries();
@@ -43,22 +46,53 @@ export default function Home() {
     id,
     count: summaries.filter((a) => a.category === id).length,
   })).filter((c) => c.count > 0);
+  const quickProducts = quickPicks.flatMap((slug) => products.find((p) => p.slug === slug) ?? []);
 
   return (
     <>
       <div className="page-x pt-6 pb-2 sm:pt-8">
-        <div className="flex flex-wrap items-center justify-between gap-x-6">
-          <h1 className="text-[32px] leading-tight font-extrabold sm:text-[40px]">值得一裝的開源軟體</h1>
-          <SearchButton className="mt-4 w-full md:hidden" />
+        <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-4">
+          <div>
+            <h1 className="text-[32px] leading-tight font-extrabold sm:text-[42px]">值得一裝的開源軟體</h1>
+            <p className="mt-1.5 text-[16px] text-muted-foreground sm:text-[17px]">
+              精選 <strong className="font-bold text-foreground tabular-nums">{summaries.length}</strong>{" "}
+              套持續維護的免費開源軟體，可接手{" "}
+              <strong className="font-bold text-foreground tabular-nums">{products.length}</strong> 款常見付費軟體。
+            </p>
+          </div>
           <Link
             href="/explore/"
-            className="inline-flex h-12 items-center justify-center gap-2.5 rounded-full bg-primary-soft px-6 text-base font-bold text-primary outline-none hover:bg-primary-soft/70 focus-visible:ring-3 focus-visible:ring-ring/50 max-md:mt-3 max-md:w-full"
+            className="inline-flex h-12 items-center justify-center gap-2.5 rounded-full bg-primary-soft px-6 text-base font-bold text-primary transition-colors outline-none hover:bg-primary-soft/75 focus-visible:ring-3 focus-visible:ring-ring/50 max-sm:w-full"
           >
             <ShuffleIcon aria-hidden className="size-5" />
             隨機探索
           </Link>
         </div>
-        <div className="mt-5">
+
+        <div className="mt-5 flex flex-col gap-3">
+          <SearchButton
+            placeholder="輸入想換掉的付費軟體或用途（例如 Notion、相簿、剪片、PDF）…"
+            className="min-h-13 w-full max-w-2xl rounded-2xl border border-border/80 bg-muted/70 px-4 text-base shadow-2xs hover:bg-accent/75"
+          />
+          <div className="flex flex-wrap items-center gap-1.5 text-sm">
+            <span className="mr-1 inline-flex items-center gap-1 font-medium text-muted-foreground">
+              <ArrowLeftRightIcon aria-hidden className="size-3.5" />
+              熱門替代：
+            </span>
+            {quickProducts.map((p) => (
+              <Link
+                key={p.slug}
+                href={`/alternatives/${p.slug}/`}
+                prefetch={false}
+                className="inline-flex h-8 items-center rounded-full bg-muted px-3 text-[13px] font-semibold text-foreground/90 transition-colors hover:bg-primary-soft hover:text-primary"
+              >
+                {p.name}
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-6">
           <LeadFeatures features={leadFeatures} />
         </div>
       </div>
@@ -113,19 +147,27 @@ export default function Home() {
       )}
 
       <Section title="依用途找">
-        <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3 lg:grid-cols-4">
-          {categories.map((c) => (
-            <li key={c.id}>
-              <Link
-                href={`/apps/?category=${c.id}`}
-                prefetch={false}
-                className="flex min-h-14 items-center justify-between gap-2 rounded-xl bg-muted px-4 font-bold outline-none hover:bg-accent focus-visible:ring-3 focus-visible:ring-ring sm:px-5 sm:text-[17px]"
-              >
-                {categoryLabels[c.id]}
-                <span className="text-[15px] font-medium text-muted-foreground tabular-nums">{c.count}</span>
-              </Link>
-            </li>
-          ))}
+        <ul className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3 lg:grid-cols-4">
+          {categories.map((c) => {
+            const Icon = categoryIcons[c.id];
+            return (
+              <li key={c.id}>
+                <Link
+                  href={`/apps/?category=${c.id}`}
+                  prefetch={false}
+                  className="group flex min-h-15 items-center justify-between gap-2.5 rounded-2xl border border-border/60 bg-muted/65 px-3.5 py-2.5 font-bold transition-colors outline-none hover:border-primary/30 hover:bg-accent focus-visible:ring-3 focus-visible:ring-ring sm:px-4 sm:text-[16.5px]"
+                >
+                  <span className="flex min-w-0 items-center gap-2.5">
+                    <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-primary-soft text-primary transition-transform group-hover:scale-105">
+                      <Icon aria-hidden className="size-4.5" />
+                    </span>
+                    <span className="truncate">{categoryLabels[c.id]}</span>
+                  </span>
+                  <span className="shrink-0 text-sm font-semibold text-muted-foreground tabular-nums">{c.count}</span>
+                </Link>
+              </li>
+            );
+          })}
         </ul>
       </Section>
 

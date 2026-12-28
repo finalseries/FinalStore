@@ -1,11 +1,16 @@
 import Link from "next/link";
+import { ArrowLeftRightIcon, StarIcon } from "lucide-react";
 
+import productsData from "@/data/products.json";
 import { AppIcon } from "@/components/site/app-icon";
+import { FavoriteButton } from "@/components/site/favorite-button";
 import type { AppSummary } from "@/lib/catalog/types";
 import { platformLabels, starsText } from "@/lib/labels";
 import { cn } from "@/lib/utils";
 
-/** Looks like a button, but the whole row around it is the link. */
+const productNames = new Map(productsData.map((p) => [p.slug, p.name]));
+
+/** Looks like a button, used on hero/featured cards where the whole card is the link. */
 export function ViewPill({ className }: { className?: string }) {
   return (
     <span
@@ -20,24 +25,75 @@ export function ViewPill({ className }: { className?: string }) {
   );
 }
 
-/** One app in a list. `note` replaces the platform line, for example with who recommended it. */
-export function AppRow({ app, note }: { app: AppSummary; note?: string }) {
+/** One app in a list. `note` replaces the default stars/platforms line, for example with who recommended it. */
+export function AppRow({
+  app,
+  note,
+  hideFavorite = false,
+}: {
+  app: AppSummary;
+  note?: string;
+  hideFavorite?: boolean;
+}) {
+  const firstReplace = app.alternativeTo.map((slug) => productNames.get(slug)).find(Boolean);
+  const shownPlatforms = app.platforms.slice(0, 3).map((p) => platformLabels[p]);
+  const extraPlatforms = app.platforms.length - shownPlatforms.length;
+
   return (
-    <Link
-      href={`/apps/${app.id}/`}
-      prefetch={false}
-      className="flex min-w-0 items-center gap-4 rounded-2xl p-3 outline-none hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring"
-    >
-      <AppIcon app={app} className="size-15" />
-      <span className="min-w-0 flex-1">
-        <span className="block truncate text-[17px] leading-snug font-bold">{app.name}</span>
-        <span className="line-clamp-2 text-[15px] leading-snug text-pretty">{app.tagline}</span>
-        <span className="mt-1 block truncate text-[13px] text-muted-foreground">
-          {note ?? `${starsText(app.stars)}　${app.platforms.map((p) => platformLabels[p]).join("、")}`}
+    <div className="group relative flex min-w-0 items-center rounded-2xl transition-colors hover:bg-muted/85">
+      <Link
+        href={`/apps/${app.id}/`}
+        prefetch={false}
+        className={cn(
+          "flex min-w-0 flex-1 items-center gap-3.5 rounded-2xl p-3 outline-none focus-visible:ring-3 focus-visible:ring-ring",
+          !hideFavorite && "pr-12",
+        )}
+      >
+        <AppIcon app={app} className="size-15" />
+        <span className="min-w-0 flex-1">
+          <span className="flex items-center gap-2">
+            <span className="truncate text-[17px] leading-snug font-bold transition-colors group-hover:text-primary">
+              {app.name}
+            </span>
+            {firstReplace && (
+              <span className="inline-flex max-w-36 shrink-0 items-center gap-1 truncate rounded-md bg-primary-soft px-1.5 py-0.5 text-[11.5px] leading-tight font-bold text-primary">
+                <ArrowLeftRightIcon aria-hidden className="size-3 shrink-0" />
+                <span className="truncate">{firstReplace}</span>
+              </span>
+            )}
+          </span>
+          <span className="mt-0.5 line-clamp-2 text-[15px] leading-snug text-pretty text-foreground/90">
+            {app.tagline}
+          </span>
+          {note ? (
+            <span className="mt-1.5 block truncate text-[13px] font-medium text-muted-foreground">{note}</span>
+          ) : (
+            <span className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[12.5px] text-muted-foreground">
+              <span className="inline-flex items-center gap-1 font-semibold text-foreground/80 tabular-nums">
+                <StarIcon aria-hidden className="size-3.5 fill-amber-400 text-amber-500" />
+                {starsText(app.stars)}
+              </span>
+              <span aria-hidden className="text-border">
+                ·
+              </span>
+              <span className="truncate">
+                {shownPlatforms.join("、")}
+                {extraPlatforms > 0 ? ` +${extraPlatforms}` : ""}
+              </span>
+            </span>
+          )}
         </span>
-      </span>
-      <ViewPill className="max-sm:hidden" />
-    </Link>
+      </Link>
+      {!hideFavorite && (
+        <FavoriteButton
+          id={app.id}
+          name={app.name}
+          compact
+          subtle
+          className="absolute right-1.5 size-9 sm:opacity-0 sm:group-focus-within:opacity-100 sm:group-hover:opacity-100 sm:aria-pressed:opacity-100"
+        />
+      )}
+    </div>
   );
 }
 

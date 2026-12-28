@@ -4,23 +4,30 @@ import { ArrowRightIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 export function Section({
+  id,
   title,
+  icon,
   description,
   more,
   className,
   children,
 }: {
+  id?: string;
   title: string;
+  icon?: React.ReactNode;
   description?: string;
   more?: { href: string; label: string };
   className?: string;
   children: React.ReactNode;
 }) {
   return (
-    <section className={cn("page-x py-7 sm:py-9", className)}>
+    <section id={id} className={cn("page-x py-7 sm:py-9", className)}>
       <div className="mb-5 flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
         <div>
-          <h2 className="text-2xl font-extrabold sm:text-[26px]">{title}</h2>
+          <h2 className="flex items-center gap-2.5 text-2xl font-extrabold sm:text-[26px]">
+            {icon}
+            {title}
+          </h2>
           {description && <p className="mt-1 text-muted-foreground">{description}</p>}
         </div>
         {more && (
@@ -43,7 +50,7 @@ export function PageTitle({ title, children }: { title: string; children?: React
     <div className="page-x pt-6 pb-2 sm:pt-10">
       <h1 className="text-[32px] leading-tight font-extrabold sm:text-[40px]">{title}</h1>
       {children && (
-        <div className="mt-2 max-w-[62ch] text-[17px] leading-relaxed text-muted-foreground">{children}</div>
+        <div className="mt-2 max-w-[64ch] text-[17px] leading-relaxed text-muted-foreground">{children}</div>
       )}
     </div>
   );

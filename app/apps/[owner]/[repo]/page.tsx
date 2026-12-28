@@ -1,14 +1,37 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ExternalLinkIcon } from "lucide-react";
+import {
+  ArrowLeftRightIcon,
+  AwardIcon,
+  CalendarIcon,
+  ClockIcon,
+  Code2Icon,
+  ExternalLinkIcon,
+  GlobeIcon,
+  MonitorSmartphoneIcon,
+  ScaleIcon,
+  StarIcon,
+  TagIcon,
+} from "lucide-react";
 
 import { AppIcon } from "@/components/site/app-icon";
 import { AppGrid } from "@/components/site/app-row";
 import { Downloads } from "@/components/site/downloads";
+import { LicenseText } from "@/components/site/explain";
 import { FavoriteButton } from "@/components/site/favorite-button";
+import { ScreenshotsGallery } from "@/components/site/screenshots-gallery";
 import { Section } from "@/components/site/section";
+import { ShareAppButton } from "@/components/site/share-app-button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import {
+  Breadcrumb,
+  BreadcrumbItem,
+  BreadcrumbLink,
+  BreadcrumbList,
+  BreadcrumbPage,
+  BreadcrumbSeparator,
+} from "@/components/ui/breadcrumb";
 import { buttonVariants } from "@/components/ui/button";
 import { getAllApps, getApp, getCatalogDate, getProduct, getRelated, getTags } from "@/lib/catalog";
 import { categoryLabels, formatDate, formatStars, platformLabels } from "@/lib/labels";
@@ -49,13 +72,27 @@ export default async function AppPage({ params }: Props) {
   const oldRelease =
     app.release && Date.parse(getCatalogDate()) - Date.parse(app.release.publishedAt) > twoYears ? app.release : null;
   const tags = getTags().filter((t) => app.tags.includes(t.id));
-  const facts: [string, React.ReactNode][] = [
-    ["版本", app.version ?? "沒有發布版本"],
-    [app.release ? "發布日期" : "最近更新", formatDate(app.updatedAt)],
-    ["平台", app.platforms.map((p) => platformLabels[p]).join("、")],
-    ["授權", app.license],
-    ["GitHub 星數", formatStars(app.stars)],
-    ["收錄日期", formatDate(app.addedAt)],
+  const facts: [React.ReactNode, string, React.ReactNode][] = [
+    [<TagIcon key="v" aria-hidden className="size-4" />, "版本", app.version ?? "沒有發布版本"],
+    [
+      <CalendarIcon key="d" aria-hidden className="size-4" />,
+      app.release ? "發布日期" : "最近更新",
+      formatDate(app.updatedAt),
+    ],
+    [
+      <MonitorSmartphoneIcon key="p" aria-hidden className="size-4" />,
+      "平台",
+      app.platforms.map((p) => platformLabels[p]).join("、"),
+    ],
+    [<ScaleIcon key="l" aria-hidden className="size-4" />, "授權", <LicenseText key="lic" license={app.license} />],
+    [
+      <StarIcon key="s" aria-hidden className="size-4 text-amber-500" />,
+      "GitHub 星數",
+      <span key="stars" className="tabular-nums">
+        {formatStars(app.stars)}
+      </span>,
+    ],
+    [<ClockIcon key="a" aria-hidden className="size-4" />, "收錄日期", formatDate(app.addedAt)],
   ];
 
   const jsonLd = {
@@ -78,30 +115,74 @@ export default async function AppPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
-      <div className="page-x flex flex-wrap items-center gap-x-7 gap-y-5 pt-6 pb-2 sm:pt-10">
-        <AppIcon app={app} eager className="size-24 sm:size-32" />
+
+      <div className="page-x pt-5 sm:pt-8">
+        <Breadcrumb>
+          <BreadcrumbList className="text-[14px]">
+            <BreadcrumbItem>
+              <BreadcrumbLink render={<Link href="/apps/" />}>全部軟體</BreadcrumbLink>
+            </BreadcrumbItem>
+            <BreadcrumbSeparator />
+            <BreadcrumbItem>
+              <BreadcrumbLink render={<Link href={`/apps/?category=${app.category}`} />}>
+                {categoryLabels[app.category]}
+              </BreadcrumbLink>
+            </BreadcrumbItem>
+            <BreadcrumbSeparator />
+            <BreadcrumbItem>
+              <BreadcrumbPage className="font-semibold">{app.name}</BreadcrumbPage>
+            </BreadcrumbItem>
+          </BreadcrumbList>
+        </Breadcrumb>
+      </div>
+
+      <div className="page-x flex flex-wrap items-center gap-x-7 gap-y-5 pt-4 pb-2 sm:pt-6">
+        <AppIcon app={app} eager className="size-24 sm:size-30" />
         <div className="min-w-0 flex-1 basis-72">
-          <h1 className="text-[34px] leading-tight font-extrabold break-words sm:text-[48px]">{app.name}</h1>
+          <h1 className="text-[32px] leading-tight font-extrabold break-words sm:text-[46px]">{app.name}</h1>
           <p className="mt-1.5 text-lg text-muted-foreground sm:text-xl">{app.tagline}</p>
           {products.length > 0 && (
-            <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1">
-              <span>可以取代</span>
+            <div className="mt-3 flex flex-wrap items-center gap-2">
               {products.map((p) => (
                 <Link
                   key={p.slug}
                   href={`/alternatives/${p.slug}/`}
-                  className="inline-flex min-h-8 items-center font-bold text-primary underline-offset-4 hover:underline"
+                  className="inline-flex min-h-8 items-center gap-1.5 rounded-full bg-primary-soft px-3.5 py-1 text-[14px] font-bold text-primary transition-colors hover:bg-primary-soft/75"
                 >
-                  {p.name}
+                  <ArrowLeftRightIcon aria-hidden className="size-3.5" />
+                  可取代 {p.name}
                 </Link>
               ))}
-            </p>
+            </div>
           )}
         </div>
-        <FavoriteButton id={app.id} name={app.name} />
+        <div className="flex flex-wrap items-center gap-2">
+          {app.homepage && (
+            <a
+              href={app.homepage}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={cn(buttonVariants({ variant: "outline" }), "h-11 rounded-full px-4 text-[15px] font-bold")}
+            >
+              <GlobeIcon aria-hidden className="size-4" />
+              官網
+            </a>
+          )}
+          <a
+            href={app.repoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={cn(buttonVariants({ variant: "outline" }), "h-11 rounded-full px-4 text-[15px] font-bold")}
+          >
+            <Code2Icon aria-hidden className="size-4" />
+            GitHub
+          </a>
+          <ShareAppButton appId={app.id} appName={app.name} />
+          <FavoriteButton id={app.id} name={app.name} />
+        </div>
       </div>
 
-      <div className="page-x grid gap-x-14 gap-y-10 py-8 lg:grid-cols-[minmax(0,1fr)_320px]">
+      <div className="page-x grid gap-x-12 gap-y-10 py-8 lg:grid-cols-[minmax(0,1fr)_336px]">
         <div className="min-w-0 space-y-10">
           <section aria-label="下載">
             {oldRelease && app.assets.length > 0 && (
@@ -126,30 +207,7 @@ export default async function AppPage({ params }: Props) {
             )}
           </section>
 
-          {app.screenshots.length > 0 && (
-            <section>
-              <h2 className="sr-only">畫面</h2>
-              <ul className="flex snap-x gap-4 overflow-x-auto pb-3" tabIndex={0} aria-label={`${app.name} 的畫面`}>
-                {app.screenshots.map((src, i) => (
-                  <li key={src} className={app.screenshots.length === 1 ? "min-w-0" : "shrink-0 snap-start"}>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={src}
-                      alt={`${app.name} 畫面 ${i + 1}`}
-                      loading="lazy"
-                      referrerPolicy="no-referrer"
-                      className={cn(
-                        "rounded-2xl bg-muted object-contain",
-                        app.screenshots.length === 1
-                          ? "max-h-[600px] w-auto max-w-full"
-                          : "h-64 w-auto max-w-[85vw] sm:h-[420px] lg:max-w-[760px]",
-                      )}
-                    />
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
+          <ScreenshotsGallery name={app.name} screenshots={app.screenshots} />
 
           <section>
             <h2 className="text-2xl font-extrabold">這是什麼</h2>
@@ -197,32 +255,46 @@ export default async function AppPage({ params }: Props) {
           )}
         </div>
 
-        <aside className="min-w-0 space-y-8">
-          <dl className="divide-y border-y">
-            {facts.map(([term, value]) => (
-              <div key={term} className="flex justify-between gap-4 py-3">
-                <dt className="shrink-0 text-muted-foreground">{term}</dt>
-                <dd className="min-w-0 text-right font-medium break-words">{value}</dd>
+        <aside className="min-w-0 space-y-6 lg:sticky lg:top-22 lg:self-start">
+          <dl className="divide-y rounded-2xl border border-border/70 bg-muted/30 px-4">
+            {facts.map(([icon, term, value]) => (
+              <div key={term} className="flex items-center justify-between gap-4 py-3 text-[15px]">
+                <dt className="flex shrink-0 items-center gap-2 text-muted-foreground">
+                  {icon}
+                  <span>{term}</span>
+                </dt>
+                <dd className="min-w-0 text-right font-semibold break-words">{value}</dd>
               </div>
             ))}
           </dl>
 
           {app.sources.length > 0 && (
-            <div>
-              <h2 className="font-extrabold">收錄與推薦</h2>
-              <ul className="mt-1">
+            <div className="rounded-2xl border border-border/70 bg-muted/25 p-4">
+              <h2 className="flex items-center gap-2 font-extrabold">
+                <AwardIcon aria-hidden className="size-4.5 text-primary" />
+                收錄與推薦
+              </h2>
+              <ul className="mt-2.5 grid gap-2">
                 {app.sources.map((s) => (
                   <li key={s.url + s.label}>
-                    <External href={s.url}>{s.label}</External>
+                    <a
+                      href={s.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex min-h-10 items-center justify-between gap-2 rounded-xl border border-border/60 bg-background px-3.5 py-2 text-[14.5px] font-bold text-foreground transition-colors hover:border-primary/40 hover:text-primary"
+                    >
+                      <span>{s.label}</span>
+                      <ExternalLinkIcon aria-hidden className="size-3.5 shrink-0 text-muted-foreground" />
+                    </a>
                   </li>
                 ))}
               </ul>
             </div>
           )}
 
-          <div>
-            <h2 className="font-extrabold">連結</h2>
-            <ul className="mt-1">
+          <div className="rounded-2xl border border-border/70 bg-muted/25 p-4">
+            <h2 className="font-extrabold">相關連結</h2>
+            <ul className="mt-1 divide-y divide-border/50">
               <li>
                 <External href={app.repoUrl}>GitHub 原始碼</External>
               </li>
@@ -263,7 +335,7 @@ export default async function AppPage({ params }: Props) {
 function NoDownloads({ app }: { app: { platforms: string[]; repoUrl: string; homepage: string | null } }) {
   const hosted = app.platforms.includes("selfhosted");
   return (
-    <div className="rounded-xl bg-muted p-5">
+    <div className="rounded-2xl border border-border/70 bg-muted/40 p-5">
       <p className="text-lg font-bold">{hosted ? "要自己架在主機或 NAS 上" : "GitHub 上沒有安裝檔"}</p>
       <p className="mt-1 text-muted-foreground">
         {hosted ? "這類軟體多半用 Docker 安裝，步驟請看官方說明。" : "請到官方網站看取得方式。"}
@@ -286,7 +358,7 @@ function TagLink({ href, children }: { href: string; children: React.ReactNode }
     <Link
       href={href}
       prefetch={false}
-      className="inline-flex min-h-10 items-center rounded-full bg-muted px-4 text-[15px] font-medium outline-none hover:bg-accent focus-visible:ring-3 focus-visible:ring-ring"
+      className="inline-flex min-h-10 items-center rounded-full bg-muted px-4 text-[15px] font-medium transition-colors outline-none hover:bg-accent focus-visible:ring-3 focus-visible:ring-ring"
     >
       {children}
     </Link>
@@ -299,10 +371,10 @@ function External({ href, children }: { href: string; children: React.ReactNode 
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex min-h-11 items-center gap-1.5 font-medium text-primary underline-offset-4 hover:underline"
+      className="inline-flex min-h-10.5 items-center gap-1.5 text-[15px] font-medium text-primary underline-offset-4 hover:underline"
     >
       {children}
-      <ExternalLinkIcon aria-hidden className="size-4 shrink-0" />
+      <ExternalLinkIcon aria-hidden className="size-3.5 shrink-0" />
     </a>
   );
 }

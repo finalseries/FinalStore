@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { toast } from "sonner";
 
 const KEY = "finalstore:favorites";
 const none: string[] = [];
@@ -31,6 +32,18 @@ function read(): string[] {
   return ids;
 }
 
+function write(ids: string[]) {
+  const unique = [...new Set(ids)];
+  const next = JSON.stringify(unique);
+  memory = next;
+  try {
+    window.localStorage.setItem(KEY, next);
+  } catch {
+    // Private windows can refuse storage; `memory` still holds the list.
+  }
+  listeners.forEach((l) => l());
+}
+
 function subscribe(listener: () => void) {
   const onStorage = (e: StorageEvent) => {
     if (e.key === KEY || e.key === null) listener();
@@ -46,17 +59,43 @@ function subscribe(listener: () => void) {
 /** Newest first. Kept only in this browser. */
 export const useFavorites = () => useSyncExternalStore(subscribe, read, () => none);
 
+export function setFavorites(ids: string[]) {
+  write(ids);
+}
+
+/** Merges imported IDs into existing favorites and returns how many new apps were added. */
+export function mergeFavorites(incoming: readonly string[]): number {
+  const current = read();
+  const existing = new Set(current);
+  const added = incoming.filter((id) => !existing.has(id));
+  if (added.length > 0) write([...added, ...current]);
+  return added.length;
+}
+
 /** Returns whether the app is a favourite afterwards. */
 export function toggleFavorite(id: string) {
   const ids = read();
   const add = !ids.includes(id);
-  const next = JSON.stringify(add ? [id, ...ids] : ids.filter((x) => x !== id));
-  memory = next;
-  try {
-    window.localStorage.setItem(KEY, next);
-  } catch {
-    // Private windows can refuse storage; `memory` still holds the list.
-  }
-  listeners.forEach((l) => l());
+  write(add ? [id, ...ids] : ids.filter((x) => x !== id));
   return add;
+}
+
+/** Toggles favorite and offers an immediate undo toast on removal. */
+export function toggleFavoriteWithToast(id: string, name: string) {
+  const previous = read();
+  const added = toggleFavorite(id);
+  if (added) {
+    toast.success(`已收藏 ${name}`);
+  } else {
+    toast(`已從收藏移除 ${name}`, {
+      action: {
+        label: "復原",
+        onClick: () => {
+          write(previous);
+          toast.success(`已復原 ${name}`);
+        },
+      },
+    });
+  }
+  return added;
 }

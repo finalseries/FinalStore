@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeftIcon, ArrowRightIcon, ChevronDownIcon } from "lucide-react";
+import { ArrowLeftIcon, ArrowLeftRightIcon, ArrowRightIcon, ChevronDownIcon, StarIcon, XIcon } from "lucide-react";
 
 import type { ExploreDetails } from "@/app/explore.json/route";
 import { AppIcon } from "@/components/site/app-icon";
@@ -15,6 +16,7 @@ import {
   DropdownMenuRadioItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import { Skeleton } from "@/components/ui/skeleton";
 import {
   CATEGORY_IDS,
   PLATFORM_IDS,
@@ -24,6 +26,7 @@ import {
   type Product,
 } from "@/lib/catalog/types";
 import { matching, startWalk, walkReducer, type Pool, type Saved, type Step } from "@/lib/explore";
+import { toggleFavoriteWithToast } from "@/lib/favorites";
 import { categoryLabels, platformLabels, sourceLabels, starsText } from "@/lib/labels";
 import { lazyJson } from "@/lib/lazy-json";
 import { useIndex, type SearchIndex } from "@/lib/use-index";
@@ -35,8 +38,9 @@ const WALK = "finalstore:explore";
 
 /** Fills the screen at every size, so the buttons stay in the same place from one app to the next. */
 const stage =
-  "grid gap-x-8 max-lg:min-h-[calc(100svh-8.5rem)] max-lg:grid-rows-[auto_1fr_auto] lg:h-[calc(100dvh-11.5rem)] lg:max-h-[780px] lg:min-h-[500px] lg:grid-cols-[minmax(0,1fr)_380px] lg:grid-rows-[minmax(0,1fr)_auto]";
-const frame = "relative aspect-[4/3] overflow-hidden rounded-3xl bg-muted lg:row-span-2 lg:aspect-auto";
+  "grid gap-x-8 max-lg:min-h-[calc(100svh-9.5rem)] max-lg:grid-rows-[auto_1fr_auto] lg:h-[calc(100dvh-12.5rem)] lg:max-h-[780px] lg:min-h-[500px] lg:grid-cols-[minmax(0,1fr)_380px] lg:grid-rows-[minmax(0,1fr)_auto]";
+const frame =
+  "relative aspect-[4/3] overflow-hidden rounded-3xl border border-border/60 bg-muted/70 lg:row-span-2 lg:aspect-auto";
 
 function stored<T>(storage: "localStorage" | "sessionStorage", key: string): T | null {
   try {
@@ -61,7 +65,11 @@ export function Explore(props: { categories: CategoryId[]; platforms: PlatformId
   if (index && details) return <Explorer index={index} details={details} {...props} />;
   return (
     <div className="page-x pt-4 pb-8 sm:pt-6">
-      <h1 className="flex min-h-11 items-center text-[28px] leading-tight font-extrabold">探索</h1>
+      <div className="flex items-center gap-3">
+        <h1 className="flex min-h-11 items-center text-[28px] leading-tight font-extrabold">探索</h1>
+        <Skeleton className="h-10 w-28 rounded-full" />
+        <Skeleton className="h-10 w-28 rounded-full" />
+      </div>
       <div className={cn(stage, "mt-4")}>
         <div className={cn(frame, "grid place-items-center")} role="status">
           {indexFailed || detailsFailed ? (
@@ -78,8 +86,17 @@ export function Explore(props: { categories: CategoryId[]; platforms: PlatformId
               </Button>
             </div>
           ) : (
-            <span className="text-muted-foreground">正在挑選軟體</span>
+            <div className="flex flex-col items-center gap-3">
+              <Skeleton className="size-28 rounded-[22%] sm:size-36" />
+              <span className="text-sm text-muted-foreground">正在挑選軟體…</span>
+            </div>
           )}
+        </div>
+        <div className="hidden space-y-4 pt-2 lg:block">
+          <Skeleton className="size-20 rounded-[22%]" />
+          <Skeleton className="h-8 w-48" />
+          <Skeleton className="h-5 w-full" />
+          <Skeleton className="h-24 w-full" />
         </div>
       </div>
     </div>
@@ -98,6 +115,7 @@ function Explorer({
   categories: CategoryId[];
   platforms: PlatformId[];
 }) {
+  const router = useRouter();
   const pool = useMemo<Pool>(
     () => ({ apps: index.apps, hasPicture: (id) => (details[id]?.screenshots.length ?? 0) > 0 }),
     [index, details],
@@ -123,6 +141,8 @@ function Explorer({
   const upcoming = byId.get(trail[at + 1] ?? "");
   const total = matching(index.apps, filters);
   const left = total.filter((a) => !seen.has(a.id)).length;
+  const explored = total.length - left;
+  const hasFilters = Boolean(filters.category || filters.platform);
 
   useEffect(() => store("localStorage", SEEN, [...seen]), [seen]);
   useEffect(() => store("sessionStorage", WALK, { trail, at, filters }), [trail, at, filters]);
@@ -151,16 +171,29 @@ function Explorer({
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
-      if (e.target instanceof Element && e.target.closest("input, textarea, select, [role=menu], [role=dialog]")) return;
-      if (e.key === "ArrowRight") step({ type: "next" });
-      else if (e.key === "ArrowLeft") step({ type: "previous" });
-      else return;
-      e.preventDefault();
+      if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.target instanceof Element && e.target.closest("input, textarea, select, [role=menu], [role=dialog]")) {
+        return;
+      }
+      if (!e.shiftKey && e.key === "ArrowRight") {
+        e.preventDefault();
+        step({ type: "next" });
+      } else if (!e.shiftKey && e.key === "ArrowLeft") {
+        e.preventDefault();
+        step({ type: "previous" });
+      } else if (!e.shiftKey && e.key.toLowerCase() === "f" && app) {
+        if (e.target instanceof Element && e.target.closest("button, a")) return;
+        e.preventDefault();
+        toggleFavoriteWithToast(app.id, app.name);
+      } else if (!e.shiftKey && e.key === "Enter" && app) {
+        if (e.target instanceof Element && e.target.closest("button, a")) return;
+        e.preventDefault();
+        router.push(`/apps/${app.id}/`);
+      }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [step]);
+  }, [step, app, router]);
 
   const touch = useRef<{ x: number; y: number } | null>(null);
   const swipe = {
@@ -186,8 +219,8 @@ function Explorer({
 
   return (
     <div className="page-x pt-4 sm:pt-6 lg:pb-8">
-      <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
-        <h1 className="mr-3 text-[28px] leading-tight font-extrabold">探索</h1>
+      <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5">
+        <h1 className="mr-2 text-[28px] leading-tight font-extrabold">探索</h1>
         <Choice
           label="用途"
           all="所有用途"
@@ -202,10 +235,28 @@ function Explorer({
           options={platforms.map((p) => [p, platformLabels[p]])}
           onChange={(platform) => step({ type: "filter", filters: { ...filters, platform } })}
         />
-        {left > 0 && (
-          <p className="ml-auto text-[15px] text-muted-foreground tabular-nums max-sm:hidden">
-            還有 {left} 個沒看過
-          </p>
+        {hasFilters && (
+          <Button
+            variant="ghost"
+            className="h-10 rounded-full px-3 text-sm font-semibold"
+            onClick={() => step({ type: "filter", filters: { category: null, platform: null } })}
+          >
+            <XIcon className="size-3.5" />
+            重設
+          </Button>
+        )}
+        {total.length > 0 && (
+          <div className="ml-auto flex items-center gap-2.5">
+            <span className="text-[13.5px] font-semibold text-muted-foreground tabular-nums">
+              已看 {explored} / {total.length}
+            </span>
+            <span className="hidden h-1.5 w-20 overflow-hidden rounded-full bg-muted sm:block">
+              <span
+                className="block h-full rounded-full bg-primary transition-[width] duration-300"
+                style={{ width: `${Math.min(100, (explored / total.length) * 100)}%` }}
+              />
+            </span>
+          </div>
         )}
       </div>
 
@@ -213,7 +264,7 @@ function Explorer({
         {app ? `${app.name}：${app.tagline}` : "符合條件的軟體都看過了"}
       </p>
 
-      <div className={cn(stage, "mt-4")}>
+      <div className={cn(stage, "mt-3.5")}>
         {app ? (
           <>
             <div className={frame} {...swipe}>
@@ -231,7 +282,7 @@ function Explorer({
             </div>
           </>
         ) : (
-          <div className={cn(frame, "grid place-items-center p-6 text-center lg:row-span-1 lg:col-span-2")} {...swipe}>
+          <div className={cn(frame, "grid place-items-center p-6 text-center lg:col-span-2 lg:row-span-1")} {...swipe}>
             <div>
               <p className="text-2xl font-extrabold">
                 {total.length > 0 ? `這 ${total.length} 個都看過了` : "沒有符合的軟體"}
@@ -239,23 +290,34 @@ function Explorer({
               <p className="mt-2 text-muted-foreground">
                 {total.length > 0 ? "可以換個用途或平台，或從頭再看一次。" : "請換個用途或平台。"}
               </p>
-              {total.length > 0 && (
-                <Button
-                  variant="outline"
-                  className="mt-5 h-12 rounded-full px-6 text-base font-bold"
-                  onClick={() => step({ type: "restart" })}
-                >
-                  再看一次
-                </Button>
-              )}
+              <div className="mt-5 flex flex-wrap justify-center gap-2.5">
+                {total.length > 0 && (
+                  <Button
+                    variant="outline"
+                    className="h-12 rounded-full px-6 text-base font-bold"
+                    onClick={() => step({ type: "restart" })}
+                  >
+                    再看一次
+                  </Button>
+                )}
+                {hasFilters && (
+                  <Button
+                    variant="secondary"
+                    className="h-12 rounded-full px-6 text-base font-bold"
+                    onClick={() => step({ type: "filter", filters: { category: null, platform: null } })}
+                  >
+                    重設篩選條件
+                  </Button>
+                )}
+              </div>
             </div>
           </div>
         )}
 
         <div
           className={cn(
-            "sticky bottom-0 z-10 max-lg:row-start-3 -mx-[clamp(16px,4vw,40px)] grid grid-cols-[52px_52px_1fr_1fr] gap-2 border-t bg-background px-[clamp(16px,4vw,40px)] pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]",
-            "lg:static lg:mx-0 lg:grid-cols-2 lg:gap-3 lg:border-0 lg:p-0 lg:pt-4",
+            "sticky bottom-0 z-10 -mx-[clamp(16px,4vw,40px)] grid grid-cols-[52px_52px_1fr_1fr] gap-2 border-t bg-background/90 px-[clamp(16px,4vw,40px)] pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur-md max-lg:row-start-3",
+            "lg:static lg:mx-0 lg:grid-cols-2 lg:gap-3 lg:border-0 lg:bg-transparent lg:p-0 lg:pt-4 lg:backdrop-blur-none",
             !app && "lg:col-start-2",
           )}
         >
@@ -266,7 +328,7 @@ function Explorer({
                 className={cn(
                   buttonVariants({ variant: "secondary" }),
                   control,
-                  "bg-primary-soft text-primary hover:bg-primary-soft/70 max-lg:order-3",
+                  "bg-primary-soft text-primary hover:bg-primary-soft/75 max-lg:order-3",
                 )}
               >
                 <span className="lg:hidden">查看</span>
@@ -297,8 +359,8 @@ function Explorer({
             下一個
             <ArrowRightIcon aria-hidden className="size-5" />
           </Button>
-          <p className="col-span-2 text-center text-[13px] text-muted-foreground max-lg:hidden">
-            也可以按鍵盤的 ← 和 →
+          <p className="col-span-2 text-center text-[12.5px] text-muted-foreground max-lg:hidden">
+            快捷鍵：← → 切換 · F 收藏 · Enter 看詳情
           </p>
         </div>
       </div>
@@ -312,26 +374,30 @@ function Picture({ app, shots, className }: { app: AppSummary; shots: string[]; 
   const [loaded, setLoaded] = useState<string | null>(null);
   const usable = shots.filter((s) => !broken.includes(s));
   const shot = usable.find((s) => s === chosen) ?? usable[0];
+  const ready = Boolean(shot && loaded === shot);
 
   return (
     <div className={cn("absolute inset-0 flex flex-col p-3 sm:p-6", className)}>
-      {/* The icon stands in until the screenshot has arrived, and for apps without one. */}
-      {loaded !== shot && (
-        <div className="absolute inset-0 grid place-items-center">
-          {app.icon && (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              src={app.icon}
-              alt=""
-              referrerPolicy="no-referrer"
-              className="absolute inset-0 size-full scale-150 object-cover opacity-35 blur-3xl saturate-150"
-            />
+      {/* Ambient icon glow stays subtly alive behind screenshots so the stage feels like a lit showcase. */}
+      {app.icon && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={app.icon}
+          alt=""
+          referrerPolicy="no-referrer"
+          className={cn(
+            "pointer-events-none absolute inset-0 size-full scale-150 object-cover blur-3xl saturate-150 transition-opacity duration-500",
+            ready ? "opacity-18 dark:opacity-22" : "opacity-35",
           )}
+        />
+      )}
+      {!ready && (
+        <div className="absolute inset-0 grid place-items-center">
           <AppIcon app={app} eager className="relative size-32 shadow-xl sm:size-48" />
         </div>
       )}
       {shot && (
-        <div className="grid min-h-0 flex-1 place-items-center">
+        <div className="relative grid min-h-0 flex-1 place-items-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             key={shot}
@@ -342,8 +408,8 @@ function Picture({ app, shots, className }: { app: AppSummary; shots: string[]; 
             onLoad={() => setLoaded(shot)}
             onError={() => setBroken((b) => [...b, shot])}
             className={cn(
-              "max-h-full min-h-0 max-w-full rounded-xl object-contain transition-opacity duration-200 motion-reduce:transition-none",
-              loaded === shot ? "opacity-100" : "opacity-0",
+              "max-h-full min-h-0 max-w-full rounded-xl object-contain shadow-lg transition-opacity duration-200 motion-reduce:transition-none",
+              ready ? "opacity-100" : "opacity-0",
             )}
           />
         </div>
@@ -392,29 +458,45 @@ function About({
     <div className={className}>
       <div className="flex items-center gap-4 lg:block">
         {showIcon && <AppIcon app={app} eager className="size-16 lg:mb-4 lg:size-20" />}
-        <h2 className="min-w-0 text-[26px] leading-tight font-extrabold break-words lg:text-[32px]">
-          {app.name}
-        </h2>
+        <div>
+          <span className="inline-block rounded-full bg-muted px-2.5 py-0.5 text-xs font-bold text-muted-foreground">
+            {categoryLabels[app.category]}
+          </span>
+          <h2 className="mt-1 min-w-0 text-[26px] leading-tight font-extrabold break-words lg:text-[32px]">
+            {app.name}
+          </h2>
+        </div>
       </div>
       <p className="mt-3 text-lg leading-snug font-semibold">{app.tagline}</p>
+      {replaces.length > 0 && (
+        <div className="mt-3 flex flex-wrap gap-1.5">
+          {replaces.map((p) => (
+            <Link
+              key={p.slug}
+              href={`/alternatives/${p.slug}/`}
+              className="inline-flex items-center gap-1 rounded-full bg-primary-soft px-3 py-0.5 text-[13px] font-bold text-primary hover:bg-primary-soft/75"
+            >
+              <ArrowLeftRightIcon aria-hidden className="size-3" />
+              可取代 {p.name}
+            </Link>
+          ))}
+        </div>
+      )}
       <p className="mt-3 text-base leading-[1.75]">{summary}</p>
-      <dl className="mt-5 grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-1.5 text-[15px]">
+      <dl className="mt-5 grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-2 rounded-2xl border border-border/60 bg-muted/35 p-3.5 text-[14.5px]">
         <dt className="text-muted-foreground">平台</dt>
-        <dd>{app.platforms.map((p) => platformLabels[p]).join("、")}</dd>
-        {replaces.length > 0 && (
-          <>
-            <dt className="text-muted-foreground">可以取代</dt>
-            <dd>{replaces.map((p) => p.name).join("、")}</dd>
-          </>
-        )}
+        <dd className="font-medium">{app.platforms.map((p) => platformLabels[p]).join("、")}</dd>
         {sources.length > 0 && (
           <>
             <dt className="text-muted-foreground">推薦來源</dt>
-            <dd>{sources.join("、")}</dd>
+            <dd className="font-medium">{sources.join("、")}</dd>
           </>
         )}
         <dt className="text-muted-foreground">GitHub</dt>
-        <dd>{starsText(app.stars)}</dd>
+        <dd className="inline-flex items-center gap-1 font-semibold tabular-nums">
+          <StarIcon aria-hidden className="size-3.5 fill-amber-400 text-amber-500" />
+          {starsText(app.stars)}
+        </dd>
       </dl>
     </div>
   );
@@ -440,7 +522,7 @@ function Choice<T extends string>({
           <Button
             variant="secondary"
             aria-label={`${label}：${options.find(([id]) => id === value)?.[1] ?? all}`}
-            className={cn("h-11 rounded-full pr-3 pl-4 text-[15px]", value && "bg-primary-soft text-primary")}
+            className={cn("h-10 rounded-full pr-3 pl-4 text-[14.5px] font-bold", value && "bg-primary-soft text-primary")}
           />
         }
       >

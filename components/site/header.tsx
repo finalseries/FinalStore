@@ -2,58 +2,96 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { HeartIcon, MenuIcon } from "lucide-react";
 
 import { SearchButton } from "@/components/site/search";
 import { ThemeToggle } from "@/components/site/theme";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
+import { useFavorites } from "@/lib/favorites";
 import { moreNav, nav, site } from "@/lib/site";
 import { cn } from "@/lib/utils";
+
+function BrandMark() {
+  return (
+    <span
+      aria-hidden
+      className="grid size-7 shrink-0 place-items-center rounded-[7px] bg-primary text-primary-foreground shadow-2xs"
+    >
+      <svg viewBox="0 0 32 32" className="size-5 fill-current">
+        <path d="M10 7.5h13v4.2h-8.3v3.5h7.3v4.1h-7.3v5.2H10z" />
+      </svg>
+    </span>
+  );
+}
 
 export function Header() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const favCount = useFavorites().length;
   const isCurrent = (href: string) => pathname.startsWith(href.replace(/\/$/, ""));
 
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   return (
-    <header className="sticky top-0 z-40 bg-background">
+    <header
+      className={cn(
+        "sticky top-0 z-40 border-b bg-background/85 backdrop-blur-md transition-[border-color,box-shadow] supports-backdrop-filter:bg-background/75",
+        scrolled ? "border-border shadow-2xs" : "border-transparent",
+      )}
+    >
       <div className="page-x flex h-16 items-center gap-2 sm:h-18">
         <Link
           href="/"
-          className="mr-4 flex min-h-11 items-center gap-2 rounded-lg text-[22px] font-extrabold tracking-[-0.01em] outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
+          className="mr-3 flex min-h-11 items-center gap-2.5 rounded-lg text-[21px] font-extrabold tracking-[-0.01em] outline-none focus-visible:ring-3 focus-visible:ring-ring/50 sm:mr-4 sm:text-[22px]"
         >
+          <BrandMark />
           {site.name}
         </Link>
-        <nav aria-label="主選單" className="hidden items-center md:flex">
-          {nav.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              aria-current={isCurrent(item.href) ? "page" : undefined}
-              className={cn(
-                "flex min-h-11 items-center rounded-lg px-2 font-semibold whitespace-nowrap outline-none lg:px-3 hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50",
-                isCurrent(item.href) ? "text-primary" : "text-foreground",
-              )}
-            >
-              {item.label}
-            </Link>
-          ))}
+        <nav aria-label="主選單" className="hidden items-center gap-1 md:flex">
+          {nav.map((item) => {
+            const active = isCurrent(item.href);
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                aria-current={active ? "page" : undefined}
+                className={cn(
+                  "flex min-h-10 items-center rounded-full px-3 text-[15px] font-bold whitespace-nowrap transition-colors outline-none lg:px-3.5 focus-visible:ring-3 focus-visible:ring-ring/50",
+                  active
+                    ? "bg-primary-soft text-primary"
+                    : "text-foreground/85 hover:bg-muted hover:text-foreground",
+                )}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
         </nav>
-        <div className="ml-auto flex items-center">
-          <SearchButton className="mr-1 hidden min-h-11 w-60 lg:flex xl:w-90" />
+        <div className="ml-auto flex items-center gap-0.5">
+          <SearchButton className="mr-1 hidden min-h-11 w-60 lg:flex xl:w-88" />
           <SearchButton compact className="lg:hidden" />
           <Link
             href="/favorites/"
-            aria-label="我的收藏"
+            aria-label={favCount > 0 ? `我的收藏（${favCount} 個）` : "我的收藏"}
             aria-current={isCurrent("/favorites/") ? "page" : undefined}
             className={cn(
-              buttonVariants({ variant: "ghost", size: "icon" }),
-              "size-11 aria-[current=page]:text-primary max-sm:hidden",
+              buttonVariants({ variant: "ghost", size: favCount > 0 ? "sm" : "icon" }),
+              favCount > 0
+                ? "h-10 gap-1.5 rounded-full px-3 font-bold"
+                : "size-11 max-sm:hidden",
+              isCurrent("/favorites/") && "bg-primary-soft text-primary",
             )}
           >
-            <HeartIcon className="size-5" />
+            <HeartIcon className={cn("size-5", favCount > 0 && "fill-rose-500 text-rose-500")} />
+            {favCount > 0 && <span className="text-[13px] tabular-nums">{favCount}</span>}
           </Link>
           <ThemeToggle />
           <Sheet open={open} onOpenChange={setOpen}>
@@ -64,20 +102,35 @@ export function Header() {
             </SheetTrigger>
             <SheetContent side="right">
               <SheetHeader>
-                <SheetTitle>選單</SheetTitle>
+                <SheetTitle className="flex items-center gap-2.5">
+                  <BrandMark />
+                  {site.name}
+                </SheetTitle>
               </SheetHeader>
-              <nav aria-label="手機選單" className="grid px-2">
-                {[...nav, ...moreNav].map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    onClick={() => setOpen(false)}
-                    aria-current={isCurrent(item.href) ? "page" : undefined}
-                    className="flex min-h-12 items-center rounded-lg px-3 text-lg font-bold hover:bg-muted aria-[current=page]:text-primary"
-                  >
-                    {item.label}
-                  </Link>
-                ))}
+              <nav aria-label="手機選單" className="grid gap-1 px-2">
+                {[...nav, ...moreNav].map((item) => {
+                  const active = isCurrent(item.href);
+                  const isFav = item.href === "/favorites/";
+                  return (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      onClick={() => setOpen(false)}
+                      aria-current={active ? "page" : undefined}
+                      className={cn(
+                        "flex min-h-12 items-center justify-between rounded-xl px-3.5 text-lg font-bold transition-colors",
+                        active ? "bg-primary-soft text-primary" : "hover:bg-muted",
+                      )}
+                    >
+                      <span>{item.label}</span>
+                      {isFav && favCount > 0 && (
+                        <span className="rounded-full bg-rose-500/15 px-2.5 py-0.5 text-sm font-extrabold text-rose-600 tabular-nums dark:text-rose-400">
+                          {favCount}
+                        </span>
+                      )}
+                    </Link>
+                  );
+                })}
               </nav>
             </SheetContent>
           </Sheet>
