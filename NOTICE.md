@@ -1,21 +1,20 @@
-# FinalStore 來源與授權
+# FinalStore sources and licenses
 
-FinalStore 的原創程式碼依 [GNU Affero General Public License 第 3 版](LICENSE)（AGPL-3.0-only）提供。以下列出另有授權的第三方程式碼與資料來源。
+FinalStore's own code is available under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0-only). The third-party code and data below have their own licenses.
 
-## 推薦資料
+## Recommendation data
 
-- [阮一峰《科技愛好者週刊》](https://github.com/ruanyf/weekly) 的推薦紀錄只保留專案識別碼、期數和連結。本站不收錄原刊介紹。
-- 延伸閱讀連回 [HiWiki 開源軟體指南](https://hiwiki.org/zh/articles/)，只列出原文標題與網址。
+- [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) and [awesome-selfhosted-data](https://github.com/awesome-selfhosted/awesome-selfhosted-data) are licensed by their contributors under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). We take source code addresses from the software list, pick the matching projects, and turn them into recommendation records. This adapted data remains under CC BY-SA 3.0.
+- [HelloGitHub](https://github.com/521xueweihan/HelloGitHub) is edited by 削微寒 and its community under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). We record only the featured projects, issue numbers, and links. We do not copy or translate its descriptions.
+- [Ruan Yifeng's Weekly](https://github.com/ruanyf/weekly) (阮一峰《科技愛好者週刊》) records contain only the project, issue number, and link. We do not include its descriptions.
+- [OpenAlternative](https://github.com/piotrkulpinski/openalternative) is compiled by Piotr Kulpinski and contributors under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). We match names in the list and link back to its pages.
+- Further reading on the Chinese pages links to the [HiWiki open-source software guides](https://hiwiki.org/zh/articles/). We list only the original titles and addresses.
 
-- [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) 與 [awesome-selfhosted-data](https://github.com/awesome-selfhosted/awesome-selfhosted-data) 的貢獻者以 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 授權。本站從軟體清單擷取原始碼網址，篩選相符的專案並整理為推薦紀錄。這部分改編資料沿用 CC BY-SA 3.0。
-- [HelloGitHub](https://github.com/521xueweihan/HelloGitHub) 由削微寒與社群編輯。本站只記錄入選專案、期數及原文連結，沒有重製或翻譯原刊介紹。原刊採 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)。
-- [OpenAlternative](https://github.com/piotrkulpinski/openalternative) 由 Piotr Kulpinski 與貢獻者整理，依 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 提供。本站比對清單中的名稱並連回收錄頁面。
-
-專案名稱、標誌、畫面截圖、原始英文說明與軟體屬於各自的權利人。授權以各專案原始檔案為準。本站依據各專案 README 另寫繁體中文介紹，收錄不表示原作者或推薦來源為本站背書。
+Project names, logos, screenshots, original descriptions, and software belong to their respective owners. Each project's own files determine its license. FinalStore's English and Chinese descriptions are written separately, based on each project's README. A listing does not mean that the authors or the recommending sources endorse this site.
 
 ## GetFoss
 
-GitHub GraphQL 批次處理與發行檔案分類參考 [GetFoss](https://github.com/nitheeshdr/getfoss)。
+The GitHub GraphQL batching and release file classification are based on [GetFoss](https://github.com/nitheeshdr/getfoss).
 
 ```
 MIT License

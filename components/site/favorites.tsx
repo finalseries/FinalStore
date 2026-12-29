@@ -1,17 +1,17 @@
 "use client";
 
-import Link from "next/link";
 import { useMemo, useState, useSyncExternalStore } from "react";
 import { CheckIcon, DownloadIcon, FolderPlusIcon, Link2Icon, ShuffleIcon } from "lucide-react";
 import { toast } from "sonner";
 
 import { AppRow } from "@/components/site/app-row";
+import { Link, useI18n } from "@/components/site/lang";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import type { CategoryId } from "@/lib/catalog/types";
 import { mergeFavorites, useFavorites } from "@/lib/favorites";
 import { buildFavoritesMarkdown, encodeFavoritesParam, parseFavoritesParam } from "@/lib/favorites-share";
-import { categoryLabels } from "@/lib/labels";
+import { plural } from "@/lib/i18n";
 import { useIndex } from "@/lib/use-index";
 import { cn } from "@/lib/utils";
 
@@ -25,6 +25,7 @@ function useSharedListParam() {
 }
 
 export function Favorites() {
+  const { lang, t, L } = useI18n();
   const localIds = useFavorites();
   const rawShared = useSharedListParam();
   const [dismissedShared, setDismissedShared] = useState(false);
@@ -42,13 +43,13 @@ export function Favorites() {
   if (activeIds.length === 0) {
     return (
       <div className="rounded-2xl bg-muted px-6 py-12 text-center">
-        <p className="text-xl font-bold">還沒有收藏</p>
+        <p className="text-xl font-bold">{t("Nothing saved yet", "還沒有收藏")}</p>
         <p className="mt-1.5 text-muted-foreground">
-          在軟體列或軟體頁按愛心，就能建立你的個人開源軟體裝機清單。
+          {t("Tap the heart next to any app to keep it here.", "在軟體列或軟體頁按愛心，就能建立你的個人開源軟體裝機清單。")}
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <Link href="/apps/" className={cn(buttonVariants(), "h-12 rounded-xl px-6 text-base font-bold")}>
-            逛逛全部軟體
+            {t("Browse all apps", "逛逛全部軟體")}
           </Link>
           <Link
             href="/explore/"
@@ -58,7 +59,7 @@ export function Favorites() {
             )}
           >
             <ShuffleIcon aria-hidden className="size-4.5" />
-            隨機探索
+            {t("Surprise me", "隨機探索")}
           </Link>
         </div>
       </div>
@@ -68,13 +69,13 @@ export function Favorites() {
   if (!index) {
     return failed ? (
       <div role="status" className="py-10 text-center text-muted-foreground">
-        軟體資料載入失敗，請檢查網路。
+        {t("The apps could not load. Check your connection.", "軟體資料載入失敗，請檢查網路。")}
         <Button variant="secondary" className="ml-3 h-11 rounded-xl px-5" onClick={retry}>
-          再試一次
+          {t("Try again", "再試一次")}
         </Button>
       </div>
     ) : (
-      <div role="status" aria-label="正在載入收藏" className="-mx-3 grid gap-x-6 gap-y-2 md:grid-cols-2">
+      <div role="status" aria-label={t("Loading favorites", "正在載入收藏")} className="-mx-3 grid gap-x-6 gap-y-2 md:grid-cols-2">
         {Array.from({ length: Math.min(6, activeIds.length) }).map((_, i) => (
           <div key={i} className="flex items-center gap-3.5 p-3">
             <Skeleton className="size-15 shrink-0 rounded-[22%]" />
@@ -111,14 +112,14 @@ export function Favorites() {
       await navigator.clipboard.writeText(url);
       setCopiedLink(true);
       setTimeout(() => setCopiedLink(false), 2000);
-      toast.success("已複製收藏清單分享網址，換電腦打開即可一鍵匯入");
+      toast.success(t("Link copied. Open it on another device to import the list.", "已複製收藏清單分享網址，換電腦打開即可一鍵匯入"));
     } catch {
-      toast.error("瀏覽器不允許自動複製，請手動複製網址。");
+      toast.error(t("Your browser blocked copying the link.", "瀏覽器不允許自動複製，請手動複製網址。"));
     }
   };
 
   const exportMarkdown = () => {
-    const md = buildFavoritesMarkdown(apps, window.location.origin + (process.env.NEXT_PUBLIC_BASE_PATH ?? ""));
+    const md = buildFavoritesMarkdown(lang, apps, window.location.origin + (process.env.NEXT_PUBLIC_BASE_PATH ?? ""));
     const blob = new Blob([md], { type: "text/markdown;charset=utf-8" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
@@ -126,7 +127,7 @@ export function Favorites() {
     a.download = "finalstore-favorites.md";
     a.click();
     URL.revokeObjectURL(url);
-    toast.success("已匯出 Markdown 裝機清單");
+    toast.success(t("Exported as Markdown", "已匯出 Markdown 裝機清單"));
   };
 
   const exitSharedView = () => {
@@ -139,11 +140,16 @@ export function Favorites() {
       {viewingShared && (
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-primary-soft p-4">
           <div>
-            <p className="font-bold text-foreground">正在檢視分享的開源軟體清單（共 {apps.length} 套）</p>
+            <p className="font-bold text-foreground">
+              {t(`You are viewing a shared list of ${plural(apps.length, "app")}`, `正在檢視分享的開源軟體清單（共 ${apps.length} 套）`)}
+            </p>
             <p className="text-[14px] text-muted-foreground">
               {missingFromLocal.length > 0
-                ? `其中有 ${missingFromLocal.length} 套還不在你的瀏覽器收藏裡。`
-                : "這份清單的所有軟體都已經在你的收藏裡了。"}
+                ? t(
+                    `${missingFromLocal.length} not in your favorites yet.`,
+                    `其中有 ${missingFromLocal.length} 套還不在你的瀏覽器收藏裡。`,
+                  )
+                : t("You have already saved all of them.", "這份清單的所有軟體都已經在你的收藏裡了。")}
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
@@ -152,16 +158,16 @@ export function Favorites() {
                 className="h-10 rounded-xl px-4 font-bold"
                 onClick={() => {
                   const added = mergeFavorites(apps.map((a) => a.id));
-                  toast.success(`已匯入 ${added} 套軟體到我的收藏`);
+                  toast.success(t(`Added ${plural(added, "app")} to your favorites`, `已匯入 ${added} 套軟體到我的收藏`));
                   exitSharedView();
                 }}
               >
                 <FolderPlusIcon aria-hidden className="size-4" />
-                全部收入我的收藏
+                {t("Save all", "全部收入我的收藏")}
               </Button>
             )}
             <Button variant="secondary" className="h-10 rounded-xl bg-background px-4 font-bold" onClick={exitSharedView}>
-              回到我的收藏
+              {t("Back to my favorites", "回到我的收藏")}
             </Button>
           </div>
         </div>
@@ -169,7 +175,9 @@ export function Favorites() {
 
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-border/70 bg-muted/35 p-3.5 sm:px-5">
         <p className="text-base font-extrabold tabular-nums">
-          {viewingShared ? `分享清單：${apps.length} 套軟體` : `已收藏 ${apps.length} 套軟體`}
+          {viewingShared
+            ? t(`Shared list: ${plural(apps.length, "app")}`, `分享清單：${apps.length} 套軟體`)
+            : t(`${plural(apps.length, "app")} saved`, `已收藏 ${apps.length} 套軟體`)}
         </p>
         <div className="flex flex-wrap items-center gap-2">
           <Button variant="secondary" className="h-10 rounded-full px-4 text-[14px] font-bold" onClick={copyShareUrl}>
@@ -178,11 +186,11 @@ export function Favorites() {
             ) : (
               <Link2Icon aria-hidden className="size-4" />
             )}
-            {copiedLink ? "已複製分享網址" : "複製分享網址"}
+            {copiedLink ? t("Link copied", "已複製分享網址") : t("Copy share link", "複製分享網址")}
           </Button>
           <Button variant="outline" className="h-10 rounded-full px-4 text-[14px] font-bold" onClick={exportMarkdown}>
             <DownloadIcon aria-hidden className="size-4" />
-            匯出裝機清單 (.md)
+            {t("Export list (.md)", "匯出裝機清單 (.md)")}
           </Button>
         </div>
       </div>
@@ -198,7 +206,7 @@ export function Favorites() {
               categoryFilter === null ? "bg-primary text-primary-foreground" : "bg-muted hover:bg-accent",
             )}
           >
-            全部 {apps.length}
+            {t("All", "全部")} {apps.length}
           </button>
           {categories.map((c) => {
             const active = categoryFilter === c.id;
@@ -213,7 +221,7 @@ export function Favorites() {
                   active ? "bg-primary text-primary-foreground" : "bg-muted hover:bg-accent",
                 )}
               >
-                <span>{categoryLabels[c.id]}</span>
+                <span>{L.category[c.id]}</span>
                 <span className={cn("text-[13px] tabular-nums", active ? "text-primary-foreground/85" : "text-muted-foreground")}>
                   {c.count}
                 </span>
@@ -226,12 +234,19 @@ export function Favorites() {
       <ul className="-mx-3 grid gap-x-6 gap-y-1 md:grid-cols-2 xl:grid-cols-3">
         {visibleApps.map((app) => (
           <li key={app.id} className="min-w-0">
-            <AppRow app={app} />
+            <AppRow lang={lang} app={app} />
           </li>
         ))}
       </ul>
 
-      {gone > 0 && <p className="mt-4 text-[14px] text-muted-foreground">另有 {gone} 個收藏的軟體已經下架或改名。</p>}
+      {gone > 0 && (
+        <p className="mt-4 text-[14px] text-muted-foreground">
+          {t(
+            `${plural(gone, "saved app")} no longer listed here, or renamed.`,
+            `另有 ${gone} 個收藏的軟體已經下架或改名。`,
+          )}
+        </p>
+      )}
     </div>
   );
 }

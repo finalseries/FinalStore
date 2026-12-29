@@ -15,6 +15,8 @@
     ],
     "tagline": "在同一個區域網路裡跨裝置傳送檔案",
     "summary": "LocalSend 是區域網路檔案傳輸工具。同一個網路上的手機和電腦能直接互傳照片、文件或文字，無須先上傳到雲端。",
+    "taglineEn": "Send files directly between devices on the same network",
+    "summaryEn": "LocalSend is a file sharing app for phones and computers on the same local network. Photos, documents, and text go straight to the other device without a trip through cloud storage.",
     "icon": "https://raw.githubusercontent.com/localsend/localsend/HEAD/app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
@@ -31,6 +33,8 @@
     ],
     "tagline": "讓多台電腦持續同步指定資料夾的內容",
     "summary": "Syncthing 是讓多台裝置直接交換檔案的同步工具。每個資料夾能分別指定要同步的電腦，例如只把工作文件同步到筆電。",
+    "taglineEn": "Choose which computers stay in sync for each folder",
+    "summaryEn": "Syncthing keeps folders up to date by exchanging files directly between devices. Choose a different set of computers for each folder so your work documents, for example, sync only to your laptop.",
     "icon": "https://raw.githubusercontent.com/syncthing/syncthing/HEAD/assets/logo-128.png"
   },
   {
@@ -45,6 +49,8 @@
     ],
     "tagline": "替 Windows 檔案加上標籤並分組整理",
     "summary": "Files 是能用標籤歸類檔案的 Windows 檔案管理員，讓不同資料夾裡的文件也能按專案分組。想先試新功能時，可以同時安裝預覽版與穩定版。",
+    "taglineEn": "Tag Windows files and group them by project across folders",
+    "summaryEn": "Files is a Windows file manager that uses tags to group documents even when they're in different folders. To try upcoming features, you can install the preview version alongside the stable release.",
     "icon": "https://raw.githubusercontent.com/files-community/files/HEAD/src/Files.App/Assets/AppTiles/Release/Square44x44Logo.targetsize-256.png"
   },
   {
@@ -62,6 +68,8 @@
     ],
     "tagline": "解開多種壓縮檔，也能加密和檢查檔案",
     "summary": "PeaZip 是圖形化壓縮工具，可建立加密壓縮檔、解開多種格式並計算檔案雜湊值。重複的壓縮工作能匯出成指令稿，日後從命令列執行。",
+    "taglineEn": "Encrypt archives, unpack files, and check file hashes",
+    "summaryEn": "PeaZip is a graphical archive manager that opens formats such as RAR, ZIP, and 7z. Create encrypted archives or calculate file hashes, then export routine compression jobs as scripts to run from the command line.",
     "icon": "https://raw.githubusercontent.com/peazip/peazip/HEAD/PeaZip.ShellEx/PeaZip.Package/Images/peazip.svg"
   },
   {
@@ -78,6 +86,8 @@
     ],
     "tagline": "在自己的伺服器同步檔案、聯絡人和行事曆",
     "summary": "Nextcloud 是能自行架設的雲端協作平台。除了讓手機和電腦同步資料夾，也能透過通訊錄和行事曆應用程式管理聯絡人與行程。",
+    "taglineEn": "Host your own cloud for files, contacts, and calendars",
+    "summaryEn": "Nextcloud is a self-hosted platform for sharing files and working together. Sync folders across phones and computers, then use the Contacts and Calendar apps to manage your address book and schedule.",
     "screenshots": [
       "https://raw.githubusercontent.com/nextcloud/screenshots/master/nextcloud-hub-25-files.png"
     ],
@@ -95,6 +105,8 @@
     ],
     "tagline": "在 Windows 按空白鍵快速預覽檔案",
     "summary": "QuickLook 是 Windows 檔案預覽工具。在檔案總管選取文件或圖片後按空白鍵就能預覽，還可透過外掛增加支援的格式。",
+    "taglineEn": "Press the space bar to preview files in Windows",
+    "summaryEn": "QuickLook adds instant file previews to Windows File Explorer. Select a picture or document and press the space bar to see it. Plugins add support for more formats.",
     "screenshots": [
       "https://raw.githubusercontent.com/QL-Win/QuickLook/refs/heads/master/Build/Assets/Branding/01.png"
     ],
@@ -112,6 +124,8 @@
     "alternativeTo": [],
     "tagline": "在終端機以樹狀檢視搜尋和切換目錄",
     "summary": "broot 是在終端機瀏覽目錄的檔案管理工具。展開專案的檔案樹後，輸入關鍵字就能縮小範圍，並讓 Shell 切換到找到的資料夾。",
+    "taglineEn": "Search a directory tree and jump to a folder in your terminal",
+    "summaryEn": "The broot file manager displays your directories as a tree in the terminal. Type a keyword to narrow down a large project, then switch your shell to the folder you found.",
     "screenshots": [
       "https://raw.githubusercontent.com/canop/broot/HEAD/website/src/img/20230930-overview.png",
       "https://raw.githubusercontent.com/canop/broot/HEAD/website/src/img/20230930-cd.png",
@@ -133,6 +147,8 @@
     ],
     "tagline": "在 Mac 先看壓縮檔內容再拖出需要的檔案",
     "summary": "MacPacker 是可在 Mac 預覽 ZIP、RAR 和 7z 內容的壓縮檔工具。只想取出其中一份文件時，直接拖出來即可。",
+    "taglineEn": "Peek inside an archive on your Mac and drag out one file",
+    "summaryEn": "MacPacker is a Mac utility for browsing ZIP, RAR, and 7z files, even when one archive sits inside another. Drag out the document you need without unpacking the rest.",
     "icon": "https://raw.githubusercontent.com/macpacker/macpacker/HEAD/assets/AppIcon-iOS-Default-1024x1024%401x.jpeg"
   },
   {
@@ -149,6 +165,8 @@
     ],
     "tagline": "架設能同步和分享檔案的團隊雲端硬碟",
     "summary": "ownCloud 是能自行架設的檔案同步與分享服務，這裡收錄 Classic 版伺服器。支援 WebDAV，可搭配相容的用戶端存取。",
+    "taglineEn": "Set up a shared cloud drive for your team",
+    "summaryEn": "This is the Classic edition of the ownCloud server for syncing and sharing files. Host it on your own network and let teammates open their files with any compatible WebDAV client.",
     "icon": "https://raw.githubusercontent.com/owncloud/core/HEAD/core/img/favicon.svg"
   },
   {
@@ -161,6 +179,8 @@
     "alternativeTo": [],
     "tagline": "從相機、手機和記憶卡匯入照片及影片",
     "summary": "Rapid Photo Downloader 是在 Linux 匯入照片和影片的桌面工具。可同時從多張記憶卡或相機複製檔案，依拍攝日期重新命名並整理到不同資料夾。",
+    "taglineEn": "Import photos and videos from cameras, phones, and memory cards",
+    "summaryEn": "Rapid Photo Downloader is a Linux desktop app for importing photos and videos. Copy files from several cameras or memory cards at once and use the date each shot was taken to rename files and sort them into folders.",
     "screenshots": [
       "https://raw.githubusercontent.com/damonlynch/rapid-photo-downloader/HEAD/.github/mainwindow.png"
     ],
@@ -178,6 +198,8 @@
     "alternativeTo": [],
     "tagline": "在本機和多家雲端硬碟之間搬移或同步資料夾",
     "summary": "Rclone 是支援多種雲端儲存服務的命令列工具。設定好遠端位置後，可以用相同方式將不同雲端的檔案同步回電腦。",
+    "taglineEn": "Move and sync folders across cloud storage services",
+    "summaryEn": "Rclone manages local and cloud files from the command line. Once you set up your accounts, the same commands can sync folders from Google Drive, Dropbox, or S3 to your computer.",
     "icon": "https://raw.githubusercontent.com/rclone/rclone/HEAD/graphics/logo/logo_symbol/logo_symbol_color_128px.png"
   },
   {
@@ -192,6 +214,8 @@
     "alternativeTo": [],
     "tagline": "替多台電腦的工作資料建立可還原的備份",
     "summary": "restic 是支援加密與去重複儲存的命令列備份工具。第一次備份後只需保存新增或變動的資料，還原時可以選擇快照中的單一檔案或整個目錄。",
+    "taglineEn": "Back up several computers and restore individual files",
+    "summaryEn": "The restic command-line tool creates encrypted backups and saves only new or changed data after the first run. Pick a snapshot to recover a single file or restore a whole directory.",
     "icon": "https://raw.githubusercontent.com/restic/restic/HEAD/doc/logo/logo.png"
   },
   {
@@ -206,6 +230,8 @@
     "alternativeTo": [],
     "tagline": "為重要資料夾保留不同時間點的備份快照",
     "summary": "Kopia 是檔案備份和還原工具。需要找回先前的內容時，可以從不同時間點的快照選擇要還原的版本。",
+    "taglineEn": "Back up folders and restore files from an earlier date",
+    "summaryEn": "Kopia is a backup tool that saves encrypted snapshots of your files. It stores only changes between backups, and you can browse snapshots by date to find the version you want to restore.",
     "icon": "https://raw.githubusercontent.com/kopia/kopia/HEAD/app/public/logo192.png"
   },
   {
@@ -220,6 +246,8 @@
     "alternativeTo": [],
     "tagline": "把 Nextcloud 雲端檔案同步到電腦資料夾",
     "summary": "Nextcloud Desktop 是將 Nextcloud 雲端檔案同步到電腦資料夾的桌面用戶端。使用前需有可連線的 Nextcloud 伺服器和帳號。",
+    "taglineEn": "Keep a local folder in sync with Nextcloud",
+    "summaryEn": "Nextcloud Desktop syncs files between a folder on your computer and the cloud. You'll need an account on a Nextcloud server your computer can reach.",
     "screenshots": [
       "https://raw.githubusercontent.com/nextcloud/desktop/HEAD/doc/images/main_dialog_christine.png"
     ],
@@ -237,6 +265,8 @@
     ],
     "tagline": "並排比較兩份檔案或資料夾並合併修改",
     "summary": "WinMerge 是 Windows 的圖形比對工具，會標出檔案內容和資料夾之間的差異。可以逐段檢查要保留的變更，再合併版本。",
+    "taglineEn": "Compare files or folders side by side and merge changes",
+    "summaryEn": "WinMerge is a visual comparison tool for Windows. It highlights differences between folders or file versions so you can review changes one section at a time and merge the ones you want to keep.",
     "icon": "https://raw.githubusercontent.com/winmerge/winmerge/HEAD/Src/res/LogoImages/WinMergeLogo.png"
   },
   {
@@ -251,6 +281,8 @@
     "alternativeTo": [],
     "tagline": "用一組短碼在兩台電腦之間直接傳送資料夾",
     "summary": "croc 是跨電腦傳檔的命令列工具，能處理單一檔案或整份資料夾。傳送端提供連線代碼，接收端輸入代碼取回檔案。",
+    "taglineEn": "Transfer a directory between computers with a short code",
+    "summaryEn": "The croc command sends a file or an entire directory from one computer to another. The sender gets a short code when the transfer starts. The recipient enters that code to retrieve the files.",
     "screenshots": [
       "https://raw.githubusercontent.com/schollz/croc/HEAD/web/src/assets/croc.jpg"
     ],
@@ -268,6 +300,8 @@
     "alternativeTo": [],
     "tagline": "在兩台電腦間用短代碼交接大型檔案",
     "summary": "Magic Wormhole 是附有程式庫的命令列傳檔工具。兩端用同一組短碼建立連線後，可以傳送檔案或整個目錄。",
+    "taglineEn": "Pair two computers with a code to transfer large files",
+    "summaryEn": "Magic Wormhole provides a command-line tool and a software library for file transfers. Choose a file or directory on the sending computer, then type the short code it shows into the receiving computer.",
     "useOrgIcon": true
   },
   {
@@ -285,6 +319,8 @@
     ],
     "tagline": "同時開啟來源和目的資料夾來整理檔案",
     "summary": "Double Commander 是參考 Total Commander 操作方式的雙窗格檔案管理員。可以左右並排或上下堆疊兩個目錄，方便對照內容。",
+    "taglineEn": "Keep source and destination folders open in two panes",
+    "summaryEn": "Double Commander is a file manager modeled on Total Commander. Place two folders side by side or stack them vertically to compare their contents while you organize files.",
     "icon": "https://raw.githubusercontent.com/doublecmd/doublecmd/HEAD/pixmaps/mainicon/papirus/doublecmd.svg"
   },
   {
@@ -297,6 +333,8 @@
     "alternativeTo": [],
     "tagline": "整理手機資料夾、壓縮檔案並建立常用捷徑",
     "summary": "Fossify File Manager 是支援搜尋、排序和壓縮檔案的 Android 檔案管理員。可以設定開啟時顯示的資料夾，將常用位置加入最愛。",
+    "taglineEn": "Sort and compress files on your Android phone",
+    "summaryEn": "Fossify File Manager helps you find and organize files on Android without ads. Pick a folder to open at startup, mark others as favorites, or search for a file and compress it before sharing.",
     "icon": "https://raw.githubusercontent.com/FossifyOrg/File-Manager/HEAD/graphics/icon.webp",
     "screenshots": [
       "https://raw.githubusercontent.com/fossifyorg/file-manager/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
@@ -317,6 +355,8 @@
     ],
     "tagline": "在 Windows 檔案總管建立和解開壓縮檔",
     "summary": "NanaZip 是從 7-Zip 衍生的 Windows 壓縮工具，可從檔案總管的快顯選單操作。專案另提供安裝封裝，核心元件沿用上游授權。",
+    "taglineEn": "Create and unpack archives from Windows File Explorer",
+    "summaryEn": "NanaZip brings 7-Zip compression tools to the right-click menu in Windows File Explorer. The project offers its own installation package, and the core components retain their original licenses.",
     "license": "MIT",
     "screenshots": [
       "https://raw.githubusercontent.com/m2team/nanazip/HEAD/Documents/ContextMenu.png",
@@ -339,6 +379,8 @@
     ],
     "tagline": "讓組織成員從不同裝置同步和分享檔案",
     "summary": "ownCloud Infinite Scale 是讓組織成員同步與分享文件的檔案平台，伺服器程式與 ownCloud Classic 分開維護。可在組織內部署，再讓成員用相容的用戶端存取檔案。",
+    "taglineEn": "Sync and share documents across your organization",
+    "summaryEn": "ownCloud Infinite Scale is a file sharing platform you can deploy within your organization. Members use compatible apps to sync documents across devices. The project maintains this server separately from ownCloud Classic.",
     "icon": null
   },
   {
@@ -356,6 +398,8 @@
     "alternativeTo": [],
     "tagline": "用瀏覽器管理 NAS、SFTP 和雲端硬碟的檔案",
     "summary": "Filestash 是能連接多種儲存空間的網頁檔案管理員。架好服務後，家中共享的網路資料夾、遠端的 SFTP 伺服器和 S3 雲端儲存空間都能從瀏覽器開啟。",
+    "taglineEn": "Browse network folders and cloud drives from the web",
+    "summaryEn": "Filestash is a web file manager you run on a server. Once you set it up, you can open a shared folder on your home network, a remote SFTP server, and S3 storage from the same browser.",
     "icon": "https://raw.githubusercontent.com/mickael-kerjean/filestash/HEAD/public/assets/logo/app_icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/mickael-kerjean/filestash_images/HEAD/.assets/photo.jpg"
@@ -374,6 +418,8 @@
     "alternativeTo": [],
     "tagline": "把網頁內容和畫面存成可離線查看的檔案",
     "summary": "ArchiveBox 是用來保存網頁的封存工具。同一個網址可以留下 HTML、整頁截圖和 PDF 等多份副本，日後即使原站改版，仍能用瀏覽器或閱讀器開啟舊資料。",
+    "taglineEn": "Save web pages and full-page screenshots for offline viewing",
+    "summaryEn": "ArchiveBox is a self-hosted web archive that can save the same page as HTML, a screenshot, and a PDF. Even after the original site changes, you can open the older copies in a browser or PDF reader.",
     "icon": "https://raw.githubusercontent.com/ArchiveBox/ArchiveBox/HEAD/publicsite/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/ArchiveBox/ArchiveBox/HEAD/docs/images/snapshot-view-googledocs-desktop.png",
@@ -390,6 +436,8 @@
     "alternativeTo": [],
     "tagline": "架設能用瀏覽器存取的檔案傳輸伺服器",
     "summary": "SFTPGo 是可自架的檔案傳輸伺服器。社群版包含網頁檔案管理介面，也支援 SFTP 和 WebDAV，收到的檔案可以放在本機磁碟或雲端儲存空間。",
+    "taglineEn": "Host a file transfer server with browser access",
+    "summaryEn": "SFTPGo is a self-hosted server for transferring files to local disks or cloud storage. The Community Edition includes a web file manager and supports SFTP and WebDAV clients.",
     "icon": "https://raw.githubusercontent.com/drakkan/sftpgo/HEAD/windows-installer/icon.ico"
   },
   {
@@ -404,6 +452,8 @@
     "alternativeTo": [],
     "tagline": "在終端機裡快速瀏覽和管理檔案",
     "summary": "Yazi 是在終端機裡操作的檔案管理員。在支援圖片顯示的終端機可以直接預覽圖片，搬移大量檔案時也能查看工作進度或取消操作。",
+    "taglineEn": "Browse files and monitor transfers in your terminal",
+    "summaryEn": "Yazi is a terminal file manager that shows progress as you move files. You can cancel a move while it's running and preview images directly in terminals that support graphics.",
     "icon": null
   },
   {
@@ -418,6 +468,8 @@
     "alternativeTo": [],
     "tagline": "跨硬碟和裝置搜尋所有檔案",
     "summary": "Spacedrive 是能替多個儲存裝置建立索引的檔案管理工具。即使外接硬碟已經拔掉，仍可查詢之前建立的清單，確認檔案放在哪裡。Windows 版仍屬測試性質，建議先備份資料。",
+    "taglineEn": "Find out which drive holds a file, even when unplugged",
+    "summaryEn": "Spacedrive is a file manager that indexes files across drives and devices. Its searchable catalog can tell you which external drive to plug in to retrieve a file. The Windows version is experimental, so back up your data first.",
     "icon": "https://raw.githubusercontent.com/spacedriveapp/spacedrive/HEAD/apps/mobile/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/spacedriveapp/spacedrive/HEAD/docs/public/SDGridView.webp"
@@ -433,6 +485,8 @@
     "alternativeTo": [],
     "tagline": "在自架網頁批次轉換多種檔案格式",
     "summary": "ConvertX 是用瀏覽器操作的自架轉檔工具。它把圖片、電子書等格式需要的轉換程式放在同一個介面，能一次處理多個檔案，也支援分開建立使用者帳號。",
+    "taglineEn": "Convert batches of files in a web app you host yourself",
+    "summaryEn": "ConvertX brings tools for converting images, ebooks, and other files into one self-hosted web interface. Process several files in one batch and set up separate accounts for everyone who uses the service.",
     "icon": "https://raw.githubusercontent.com/C4illin/ConvertX/HEAD/public/apple-touch-icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/C4illin/ConvertX/HEAD/images/preview.png"
@@ -451,6 +505,8 @@
     ],
     "tagline": "加密保存檔案並指定他人能讀取的範圍",
     "summary": "Peergos 是採用端對端加密的檔案儲存與分享服務。可以單獨分享一份文件，也可以把整個資料夾的連結傳給協作者。可自行架設或使用官方付費空間。",
+    "taglineEn": "Choose which encrypted files and folders others can open",
+    "summaryEn": "Peergos uses end-to-end encryption to store and share files. Send a collaborator a single document or a link to a whole folder. You can host the service yourself or pay for storage from Peergos.",
     "icon": "https://raw.githubusercontent.com/Peergos/Peergos/HEAD/assets/logo.png",
     "screenshots": [
       "https://raw.githubusercontent.com/Peergos/Peergos/HEAD/assets/images.jpg"
@@ -471,6 +527,8 @@
     ],
     "tagline": "用團隊空間分享檔案並同步到電腦",
     "summary": "Sync-in 是自架的團隊檔案同步平台。可以替不同專案建立空間，分別設定成員與訪客的權限。伺服器上的檔案仍保留一般檔案格式，能直接從檔案系統讀取。",
+    "taglineEn": "Share project folders and sync them to team computers",
+    "summaryEn": "Sync-in gives teams a self-hosted space to share and sync files. Set separate permissions for members and guests on each project. Files stay in their original formats, so you can also read them directly from the server's file system.",
     "icon": "https://raw.githubusercontent.com/Sync-in/server/HEAD/frontend/src/assets/favicon.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/Sync-in/assets/HEAD/server-dark.png"
@@ -486,6 +544,8 @@
     "alternativeTo": [],
     "tagline": "從同一個網頁搜尋多處資料夾的檔案",
     "summary": "FileBrowser Quantum 是可連接多個檔案來源的自架網頁檔案管理員。管理者能指定要納入或排除的資料夾，使用者輸入關鍵字時就會看到搜尋結果陸續更新。",
+    "taglineEn": "Search several file collections from one browser tab",
+    "summaryEn": "FileBrowser Quantum brings files from multiple sources into a self-hosted web file manager. Administrators choose which folders to include or exclude, and search results update as you type.",
     "icon": "https://raw.githubusercontent.com/gtsteffaniak/filebrowser/HEAD/frontend/public/img/icons/favicon.png"
   },
   {
@@ -500,6 +560,8 @@
     "alternativeTo": [],
     "tagline": "用顏色、圖示和樹狀清單辨認檔案",
     "summary": "lsd 是用來列出資料夾內容的命令列工具。可以用樹狀清單一次看清子資料夾的層次，並用顏色區分檔案類型。要顯示圖示，終端機還得選用包含對應符號的字型。",
+    "taglineEn": "See folder trees and color-coded files in your terminal",
+    "summaryEn": "The lsd command lists files and folders in your terminal. A tree view shows how subfolders fit together, and colors distinguish file types. To see icons, choose a terminal font that includes the right symbols.",
     "useOrgIcon": true,
     "screenshots": [
       "https://raw.githubusercontent.com/lsd-rs/lsd/assets/screen_lsd.png"
@@ -515,6 +577,8 @@
     "alternativeTo": [],
     "tagline": "在 Mac 用圖形介面設定資料夾同步",
     "summary": "RsyncUI 是替 macOS 上的 rsync 同步工具加上圖形介面的應用程式。常用的同步工作可以分開保存，各自設定參數，下次執行就不用重新輸入整串指令。",
+    "taglineEn": "Set up reusable folder sync jobs on a Mac",
+    "summaryEn": "RsyncUI gives macOS users a graphical interface for rsync. Save each folder sync job with its own options so you can run it again without retyping a long command.",
     "icon": null,
     "screenshots": [
       "https://raw.githubusercontent.com/rsyncOSX/RsyncUI/HEAD/images/rsyncui.png"
@@ -532,6 +596,8 @@
     "alternativeTo": [],
     "tagline": "先預覽再批次更改檔案和資料夾名稱",
     "summary": "F2 是批次重新命名檔案與資料夾的命令列工具。預設只列出修改前後的名稱，確認結果符合預期再執行。改錯時也可以復原上一次的操作。",
+    "taglineEn": "Preview new names before renaming files and folders in bulk",
+    "summaryEn": "F2 is a command-line tool for batch renaming. By default, it lists the current and proposed names so you can check them before applying the changes. You can also undo the last operation.",
     "icon": null
   },
   {
@@ -545,6 +611,8 @@
     "alternativeTo": [],
     "tagline": "從掃描文件裡搜尋收據和保固資料",
     "summary": "Papra 是能從圖片和掃描檔擷取文字的文件管理工具。把收據和保固書存進去，即使忘了當初的檔名，也能輸入文件上的文字找回原件。",
+    "taglineEn": "Find receipts and warranties by searching the words on them",
+    "summaryEn": "Papra turns scans and images into a searchable document archive. If you forget what you named a receipt, try looking up a store name or another phrase printed on it.",
     "icon": "https://raw.githubusercontent.com/papra-hq/papra/HEAD/apps/docs/public/favicon-96x96.png",
     "screenshots": [
       "https://raw.githubusercontent.com/papra-hq/papra/HEAD/.github/papra-screenshot.png"
@@ -562,6 +630,8 @@
     ],
     "tagline": "分享檔案並設定下載幾次後自動刪除",
     "summary": "Gokapi 是自架的臨時檔案分享服務。上傳時可以決定檔案保留幾天，或限制可供下載的次數。達到限制後，伺服器會自動移除檔案。",
+    "taglineEn": "Set a time or download limit on shared files",
+    "summaryEn": "Gokapi is a temporary file sharing service you host yourself. Choose how many days a file should stay online or how many times people can download it. The server deletes the file when it reaches the limit.",
     "homepage": "https://gokapi.readthedocs.io/en/stable/",
     "icon": "https://raw.githubusercontent.com/Forceu/Gokapi/HEAD/internal/webserver/web/static/defaultFavicon.png",
     "screenshots": [
@@ -582,6 +652,8 @@
     ],
     "tagline": "架設自己的網路硬碟",
     "summary": "Cloudreve 是可以把本機硬碟、OneDrive 和 S3 等空間接在一起的自架網路硬碟。能從網頁翻閱電子書、播放影片或查看壓縮檔內容，也可以替分享連結設定到期日。",
+    "taglineEn": "Run your own cloud drive across local disks, OneDrive, and S3",
+    "summaryEn": "Cloudreve combines several storage services and local drives in a self-hosted file manager. Read ebooks, play videos, or look inside archives in your browser. When you share a link, you can set an expiration date.",
     "icon": "https://raw.githubusercontent.com/cloudreve/frontend/HEAD/public/static/img/logo192.png",
     "screenshots": [
       "https://raw.githubusercontent.com/cloudreve/docs/HEAD/images/homepage.png"
@@ -601,6 +673,8 @@
     "alternativeTo": [],
     "tagline": "把電腦資料夾開放給其他裝置上傳和下載",
     "summary": "copyparty 是讓電腦充當檔案伺服器的分享工具。其他裝置用瀏覽器就能傳檔，大檔案中途斷線也能接著傳。啟動前要留意開放的資料夾和讀寫權限。",
+    "taglineEn": "Share a folder so other devices can upload and download files",
+    "summaryEn": "With copyparty, your computer becomes a file server that other devices can reach in a browser. Large uploads can resume after a dropped connection. Before starting the server, check which folders you're sharing and who can read or write to them.",
     "icon": "https://raw.githubusercontent.com/9001/copyparty/HEAD/docs/logo-sq.svg",
     "screenshots": [
       "https://user-images.githubusercontent.com/241032/129636211-abd20fa2-a953-4366-9423-1c88ebb96ba9.png",
@@ -617,6 +691,8 @@
     "alternativeTo": [],
     "tagline": "用取件碼分享暫存的檔案與文字",
     "summary": "015 是能暫存檔案和文字的自架分享網站。把簡短的取件碼告訴對方就能交接資料，分享時還可以加上密碼、限制下載次數或指定失效時間。",
+    "taglineEn": "Share temporary files and text with a pickup code",
+    "summaryEn": "015 is a self-hosted site for sharing files and text for a limited time. Give the recipient a short pickup code and choose whether to require a password, cap downloads, or set an expiration time.",
     "icon": null,
     "screenshots": [
       "https://raw.githubusercontent.com/keven1024/015/HEAD/.github/image/0.png",
@@ -635,6 +711,8 @@
     "alternativeTo": [],
     "tagline": "把同一份稿件轉成網頁、文件或電子書",
     "summary": "Pandoc 是能轉換多種文件格式的命令列工具。同一份 Markdown 稿件可以轉成 Word 文件交給編輯，或輸出成 HTML 網頁和 EPUB 電子書。",
+    "taglineEn": "Turn one draft into a Word document, web page, or ebook",
+    "summaryEn": "Pandoc converts documents between formats from the command line. You can send an editor a Word copy of your Markdown draft, publish it as HTML, and make an EPUB ebook from the same source.",
     "icon": null
   },
   {
@@ -650,6 +728,8 @@
     ],
     "tagline": "Windows 上反應快速的雙窗格檔案總管",
     "summary": "Arke 是支援雙窗格和垂直分頁的檔案管理員。可以讓左右兩邊同步切換資料夾，比較兩處的檔案。主要提供 Windows 版，Linux 版還在預覽階段。",
+    "taglineEn": "Compare folders side by side with linked navigation",
+    "summaryEn": "Arke pairs two file browsing panes with vertical tabs. Link the panes to move through matching folders together and compare their contents. Windows is the main platform, and the Linux version is still in preview.",
     "icon": "https://raw.githubusercontent.com/Koimsurai/Arke/HEAD/crates/app/assets/brand/arke.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/Koimsurai/Arke/HEAD/.github/assets/split-view.webp",
@@ -672,6 +752,8 @@
     ],
     "tagline": "在電腦看手機通知並互傳檔案和剪貼簿內容",
     "summary": "NectarLink 是連接 Android 手機與電腦的工具。兩邊都裝好程式後，可以在電腦查看手機通知、傳送照片，或直接貼上手機複製的文字。支援 Windows 和 Linux，Mac 版仍在預覽階段。",
+    "taglineEn": "See Android alerts and share a clipboard with your computer",
+    "summaryEn": "NectarLink connects an Android phone to a computer for notifications, file transfers, and clipboard sharing. Install it on both devices to send a photo or paste text you copied on your phone. It supports Windows and Linux, with a Mac version in preview.",
     "icon": "https://raw.githubusercontent.com/thtbee/nectarlink/HEAD/assets/brand/icon-512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/thtbee/nectarlink/HEAD/docs/screenshots/desktop-glass-home.png",
@@ -689,6 +771,8 @@
     "alternativeTo": [],
     "tagline": "在自己的伺服器轉換和壓縮各類檔案",
     "summary": "Transmute 是透過網頁操作的自架轉檔工具。從試算表、文件到字幕和字型都能處理，檔案會在自己的伺服器上轉換，適合不想把原稿交給外部網站的使用者。",
+    "taglineEn": "Convert and compress files on your own server",
+    "summaryEn": "Transmute is a self-hosted file converter you use in a browser. It handles spreadsheets, documents, subtitles, fonts, and media files while keeping the originals on your own server.",
     "icon": "https://raw.githubusercontent.com/transmute-app/transmute/HEAD/frontend/public/icons/icon-512.png"
   },
   {
@@ -701,6 +785,8 @@
     "alternativeTo": [],
     "tagline": "自架檔案庫並用連結分享整批檔案",
     "summary": "chibisafe 是用來收藏和分享檔案的自架服務。可以把照片、影片和文件按資料夾或標籤歸類，再用一個連結分享整個集合，收件人不必逐一開啟多個網址。",
+    "taglineEn": "Host a file collection and share it with a single link",
+    "summaryEn": "chibisafe is a self-hosted library for photos, videos, and documents. Use folders or tags to group related files, then send one link so recipients can browse the whole collection.",
     "icon": "https://raw.githubusercontent.com/chibisafe/chibisafe/HEAD/apps/frontend/public/apple-touch-icon.png"
   },
   {
@@ -715,6 +801,8 @@
     ],
     "tagline": "把 Windows 桌面檔案分區整理",
     "summary": "PecoFence 是將 Windows 桌面圖示分組擺放的工具。可以把同一個專案的檔案和捷徑收進半透明的區塊，切換分頁時就能換到另一組工作資料。",
+    "taglineEn": "Group Windows desktop icons into sections and tabs",
+    "summaryEn": "PecoFence organizes the desktop on Windows 10 and 11 into translucent sections. Keep a project's files and shortcuts together in one section, then switch tabs to bring up a different set of work files.",
     "icon": "https://raw.githubusercontent.com/DayuanJiang/PecoFence/HEAD/crates/app/assets/pecofence.ico",
     "screenshots": [
       "https://raw.githubusercontent.com/DayuanJiang/PecoFence/HEAD/docs/assets/plugins.png"
@@ -730,6 +818,8 @@
     "alternativeTo": [],
     "tagline": "在手機離線開啟辦公文件和影音檔",
     "summary": "Gander 是 Android 上的多格式檔案檢視器。收到 Word 文件、試算表、簡報或 ZIP 壓縮檔時，都能用同一個程式開啟。閱讀檔案的過程不需要網路。",
+    "taglineEn": "Open office documents and play media offline on Android",
+    "summaryEn": "Gander is an offline file viewer for Android. The same app opens Word documents, spreadsheets, presentations, and ZIP archives, and plays audio and video without an internet connection.",
     "icon": "https://raw.githubusercontent.com/mokshablr/gander/HEAD/docs/press/assets/gander-icon-512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/mokshablr/gander/HEAD/docs/screenshots/home.png",
@@ -747,6 +837,8 @@
     "alternativeTo": [],
     "tagline": "備份 Android 手機的應用程式和資料",
     "summary": "DataBackup 是能備份 Android 應用程式和資料的工具。它可以分別處理手機上的多個使用者，也支援雲端備份。手機必須已經取得 Root 權限才能使用。",
+    "taglineEn": "Back up apps and data on a rooted Android phone",
+    "summaryEn": "DataBackup saves Android apps and their data, with separate backups for each user on the phone. You can also back up to cloud storage. The app requires root access.",
     "icon": "https://raw.githubusercontent.com/XayahSuSuSu/Android-DataBackup/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/XayahSuSuSu/Android-DataBackup/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/01.jpg",
@@ -764,6 +856,8 @@
     "alternativeTo": [],
     "tagline": "從電腦瀏覽器管理手機照片和檔案",
     "summary": "PlainApp 是讓電腦透過區域網路存取 Android 手機的工具。兩台裝置連上同一個 Wi-Fi 後，在電腦輸入手機顯示的網址，就能看照片、搬移檔案或檢視手機畫面。電腦端不用另外安裝程式。",
+    "taglineEn": "Manage Android photos and files from a desktop browser",
+    "summaryEn": "PlainApp gives your computer access to your Android phone over Wi-Fi. Connect both devices to the same network and open the address shown on the phone to view photos, move files, or see the phone screen. Your computer needs no extra software.",
     "icon": "https://raw.githubusercontent.com/plainhub/plain-app/HEAD/fastlane/metadata/android/en-US/images/icon.png"
   },
   {
@@ -778,6 +872,8 @@
     "alternativeTo": [],
     "tagline": "拖曳檔案就能在電腦離線轉檔",
     "summary": "Filee 是跟著滑鼠游標出現的桌面轉檔工具。按住快捷鍵拖動檔案，游標周圍就會列出適用的輸出格式。把檔案放到想要的格式上，轉好的副本會存回原資料夾。Mac 版仍在預覽階段。",
+    "taglineEn": "Drag a file onto an output format to convert it offline",
+    "summaryEn": "Filee is a desktop converter that shows format choices around your pointer when you hold a shortcut key and drag a file. Drop it on a format to save a converted copy in the original folder. The Mac version is still in preview.",
     "icon": "https://raw.githubusercontent.com/KnifeLemon/Filee/HEAD/src/Filee.App/Assets/Icons/filee.png",
     "screenshots": [
       "https://raw.githubusercontent.com/KnifeLemon/Filee/HEAD/docs/media/page-toolbar-en.png",
@@ -798,6 +894,8 @@
     "alternativeTo": [],
     "tagline": "替本機檔案加標籤、分類和搜尋",
     "summary": "TagSpaces 是不用連上雲端就能整理檔案的管理工具。可以直接把標籤寫進檔名，也能讓標籤另外存檔，保留原來的名稱。找資料時用標籤或部分檔名就能篩選。",
+    "taglineEn": "Tag and find local files without a cloud account",
+    "summaryEn": "TagSpaces is an offline file organizer that filters documents by tag or part of a filename. Write tags into filenames or save them in separate files to keep the original names intact.",
     "icon": "https://raw.githubusercontent.com/tagspaces/tagspaces/HEAD/web/assets/icon128.png"
   },
   {
@@ -811,6 +909,8 @@
     "alternativeTo": [],
     "tagline": "用瀏覽器在手機和電腦之間傳送檔案",
     "summary": "File Transfer Go 是讓兩台裝置透過瀏覽器互傳檔案的工具。傳送端選好檔案或資料夾，對方掃碼或輸入六位數取件碼就能接收。雙方都得保持網頁開啟，傳完後伺服器不會留下可供下載的副本。",
+    "taglineEn": "Scan a code to send files between two browsers",
+    "summaryEn": "File Transfer Go connects two browsers for a direct file transfer. Choose a file or folder, then have the recipient scan a QR code or enter six digits. Both pages must stay open until the transfer finishes because the server keeps no copy for later downloads.",
     "icon": "https://raw.githubusercontent.com/MatrixSeven/file-transfer-go/HEAD/docs/images/swift.png",
     "screenshots": [
       "https://raw.githubusercontent.com/MatrixSeven/file-transfer-go/HEAD/docs/images/receiving.png",
@@ -828,6 +928,8 @@
     "alternativeTo": [],
     "tagline": "自架截圖和檔案上傳分享服務",
     "summary": "Zipline 是能接收 ShareX 截圖的檔案分享伺服器。可以把上傳的圖片和影片分到不同資料夾、加上標籤，再用短網址分享。也能替分享內容設定密碼。",
+    "taglineEn": "Host screenshots and other files and share them with short links",
+    "summaryEn": "Zipline is a self-hosted file sharing service that accepts screenshot uploads from ShareX. Sort images and videos into folders, add tags, and share a short link. You can also protect shared content with a password.",
     "icon": "https://raw.githubusercontent.com/diced/zipline/HEAD/public/favicon-128x128.png"
   },
   {
@@ -842,6 +944,8 @@
     "alternativeTo": [],
     "tagline": "在終端機開啟和查詢試算表資料",
     "summary": "Tabiew 是能直接讀取 CSV、Excel 和 Parquet 等檔案的表格檢視器。可以用鍵盤在多張表格間移動，輸入關鍵字模糊搜尋，或用 SQL 查出需要的列。",
+    "taglineEn": "Browse spreadsheets and query rows in the terminal",
+    "summaryEn": "Tabiew opens CSV, Excel, and Parquet files in a terminal table viewer. Switch tables with the keyboard, try a fuzzy search for a partial match, or write a SQL query to pick out specific rows.",
     "homepage": "https://github.com/shshemi/tabiew/wiki",
     "icon": null
   },
@@ -857,6 +961,8 @@
     "alternativeTo": [],
     "tagline": "在電腦操作 Android 手機和管理檔案",
     "summary": "LinkAndroid 是把 Android 手機畫面投到電腦上操作的桌面程式。手機開啟偵錯功能並授權連線後，就能用滑鼠和鍵盤控制手機，也可以錄製畫面或整理手機裡的檔案。",
+    "taglineEn": "Control your Android phone with a mouse and keyboard",
+    "summaryEn": "LinkAndroid mirrors your Android screen on your computer and lets you control the phone from your desk. You can also record the screen and organize files. First, turn on debugging on the phone and approve the connection.",
     "icon": "https://raw.githubusercontent.com/modstart-lib/linkandroid/HEAD/logo.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/modstart-lib/linkandroid/HEAD/demo/image/home.png",
@@ -874,6 +980,8 @@
     "alternativeTo": [],
     "tagline": "整理家中掃描文件和電子郵件附件",
     "summary": "Docspell 是可供家庭或小團隊共用的文件歸檔系統。把紙本掃描檔和郵件裡的文件集中匯入後，可以標記寄件者、加上分類標籤，或自訂欄位記錄文件編號。",
+    "taglineEn": "File scanned paperwork and email attachments in one archive",
+    "summaryEn": "Docspell is a self-hosted document archive for households and small teams. Import scans and email attachments, identify senders, and add tags by category. Use custom fields to record details such as document numbers.",
     "icon": "https://raw.githubusercontent.com/eikek/docspell/HEAD/modules/webapp/src/main/webjar/favicon/android-icon-192x192.png",
     "screenshots": [
       "https://raw.githubusercontent.com/eikek/docspell/HEAD/website/site/content/docs/webapp/dashboards-01_dark.png",
@@ -891,6 +999,8 @@
     "alternativeTo": [],
     "tagline": "在手機離線轉換圖片和 PDF 格式",
     "summary": "ZenConverter 是直接在 Android 裝置上轉換檔案格式的工具。可以把幾張相片做成 PDF、合併多份文件，或將圖片轉為其他格式。處理大型影片時要預留足夠的手機空間。",
+    "taglineEn": "Convert images and merge PDFs offline on Android",
+    "summaryEn": "ZenConverter is an Android file converter that works without uploads or an account. Combine photos into a PDF, merge documents, or change image formats on your device. Leave plenty of free space on your phone when converting large videos.",
     "icon": "https://raw.githubusercontent.com/Jasonzhu1207/ZenConverter/HEAD/app/src/main/res/drawable-nodpi/zenconverter.webp"
   },
   {
@@ -903,6 +1013,8 @@
     "alternativeTo": [],
     "tagline": "自架檔案轉換、文字辨識和影音轉錄工具",
     "summary": "File Wizard 是能在自己主機上處理文件和影音的網頁轉檔工具。除了轉換文件和影音格式，也能辨識掃描 PDF 裡的文字，或把錄音和影片中的對話轉成逐字稿。",
+    "taglineEn": "Convert files, extract text from scans, and transcribe recordings",
+    "summaryEn": "File Wizard runs a web-based file converter on your own server. Use it to change document and media formats, extract text from scanned PDFs, or turn speech in audio and video files into a transcript.",
     "icon": null,
     "screenshots": [
       "https://raw.githubusercontent.com/LoredCast/filewizard/HEAD/screenshot.png"
@@ -920,6 +1032,8 @@
     "alternativeTo": [],
     "tagline": "建立加密檔案備份並還原指定時間的版本",
     "summary": "Plakar 是能保留多個時間點備份的命令列工具。相同資料只需儲存一份，每次備份後都能檢查內容或選擇要還原的檔案。清理舊備份前可以先預覽哪些版本會被刪除。",
+    "taglineEn": "Back up files and preview which snapshots a cleanup would delete",
+    "summaryEn": "Plakar is a command-line backup tool that encrypts snapshots and stores repeated data only once. Browse a backup to restore individual files, or preview which versions a cleanup would remove before you run it.",
     "icon": "https://raw.githubusercontent.com/PlakarKorp/plakar/HEAD/ui/web/src/packages/ui/assets/light/logo-icon.svg"
   },
   {
@@ -935,6 +1049,8 @@
     ],
     "tagline": "用瀏覽器在附近的手機和電腦之間傳檔",
     "summary": "PairDrop 是不必安裝程式的跨裝置傳檔工具。在同一個區域網路裡，雙方開啟網頁就能找到彼此。相隔兩地時，也可以先配對或加入同一個臨時房間傳送檔案。",
+    "taglineEn": "Send files to nearby or remote devices from your browser",
+    "summaryEn": "PairDrop transfers files between browsers without asking you to install an app or sign up. Devices on the same local network find each other when both open the page. For remote transfers, pair the devices or join the same temporary room.",
     "icon": "https://raw.githubusercontent.com/schlagmichdoch/PairDrop/HEAD/public/images/apple-touch-icon.png"
   },
   {
@@ -953,6 +1069,8 @@
     ],
     "tagline": "在裝置之間直接傳送大檔案和資料夾",
     "summary": "DashBeam 是讓兩台裝置直接交換檔案的傳輸工具。可以用連結或 QR Code 讓對方接收，常用的裝置配對後就不用反覆交換代碼。傳到一半中斷時還能續傳。",
+    "taglineEn": "Send large folders and resume interrupted transfers",
+    "summaryEn": "DashBeam transfers files directly between devices using a link or QR code. Pair devices you use often to skip exchanging codes each time. If the connection drops, you can pick up where you left off.",
     "icon": "https://raw.githubusercontent.com/tonyantony300/dashbeam/HEAD/src-tauri/fastlane/metadata/android/en-US/images/icon.png"
   },
   {
@@ -965,6 +1083,8 @@
     "alternativeTo": [],
     "tagline": "替 Windows 檔案總管加上分頁和預覽",
     "summary": "QTTabBar 是擴充 Windows 檔案總管的工具。可以在同一個視窗開啟多個資料夾分頁，將游標移到文字檔或照片上就能預覽內容。這裡收錄 indiff 維護的版本。",
+    "taglineEn": "Add tabs and hover previews to Windows File Explorer",
+    "summaryEn": "QTTabBar extends File Explorer on Windows with folder tabs and file previews. Open several folders in one window and hover over a photo or text file to see what's inside. This is the version maintained by indiff.",
     "icon": "https://raw.githubusercontent.com/indiff/qttabbar/HEAD/Installer/QTTabBar.ico",
     "screenshots": [
       "https://raw.githubusercontent.com/indiff/qttabbar/HEAD/docs/images/win11-enable-on-every-window.png"
@@ -986,6 +1106,8 @@
     ],
     "tagline": "用無線網路在手機和電腦間傳檔",
     "summary": "Flying Carpet 是跨裝置的近距離傳檔工具。兩台裝置可以沿用家裡的網路，外出時也能透過 Wi-Fi 熱點直接傳送。若兩端版本不相容，要先更新才能互傳。",
+    "taglineEn": "Transfer files over Wi-Fi even without a router",
+    "summaryEn": "Flying Carpet sends files between nearby phones and computers. Use your home network or connect the devices over a Wi-Fi hotspot while traveling. If the two versions are incompatible, update the apps before transferring files.",
     "icon": "https://raw.githubusercontent.com/spieglt/FlyingCarpet/HEAD/Flying%20Carpet/src-tauri/icons/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/spieglt/FlyingCarpet/HEAD/screenshots/android.png",
@@ -1003,6 +1125,8 @@
     "alternativeTo": [],
     "tagline": "在手機管理本機與網路共享檔案",
     "summary": "Material Files 是 Android 用的檔案管理器。除了整理手機裡的資料夾，也能連上家中 NAS 的 SMB 共享目錄，或直接瀏覽壓縮檔裡的內容。",
+    "taglineEn": "Browse phone storage, network shares, and archives on Android",
+    "summaryEn": "Material Files is an Android file manager for local and network storage. Organize folders on your phone, connect to an SMB share on a home storage drive, or look inside a compressed archive.",
     "icon": "https://raw.githubusercontent.com/zhanghai/MaterialFiles/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/zhanghai/MaterialFiles/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
@@ -1022,6 +1146,8 @@
     ],
     "tagline": "在檔案總管按右鍵批次轉檔",
     "summary": "File Converter 是整合到 Windows 檔案總管的轉檔工具。選取多張照片或多段影片後，按右鍵就能指定輸出格式，常用的縮圖和壓縮設定也可以存成預設組合。",
+    "taglineEn": "Right-click to convert a batch of files in Windows",
+    "summaryEn": "File Converter adds format choices to the right-click menu in File Explorer. Select several photos or videos to convert together and save your usual resizing and compression settings as a preset.",
     "icon": "https://raw.githubusercontent.com/Tichau/FileConverter/HEAD/Resources/Icons/ApplicationIcon-256x256.ico"
   },
   {
@@ -1034,11 +1160,14 @@
     "alternativeTo": [],
     "tagline": "用 USB 在 Mac 和手機間傳檔",
     "summary": "OpenMTP 是讓 Mac 透過 USB 讀寫 Android 裝置檔案的工具。視窗兩側分別列出電腦和手機的資料夾，拖曳檔案就能把照片搬到電腦，或把音樂放回手機。",
+    "taglineEn": "Move files between a Mac and an Android phone over USB",
+    "summaryEn": "OpenMTP is a Mac app for transferring files to and from Android devices. Plug in your phone to see its folders alongside those on your Mac, then drag photos or music from one side to the other.",
     "icon": "https://raw.githubusercontent.com/ganeshrvel/openmtp/HEAD/build/icon.png"
   },
   {
     "repo": "honmaple/maple-file",
     "name": "紅楓雲盤",
+    "nameEn": "MapleFile",
     "category": "files",
     "platforms": [
       "windows",
@@ -1049,6 +1178,8 @@
     "alternativeTo": [],
     "tagline": "用同一個介面管理多個雲端硬碟",
     "summary": "紅楓雲盤是能連接多種儲存空間的檔案管理器。除了 Google 雲端硬碟和 OneDrive，家裡的共享資料夾與 WebDAV 空間也能加入，無須另架中轉伺服器。",
+    "taglineEn": "Manage cloud drives and shared folders in one place",
+    "summaryEn": "MapleFile brings cloud accounts and network folders into one file manager. Connect Google Drive, OneDrive, shared folders, or WebDAV storage directly without setting up a separate server.",
     "icon": "https://raw.githubusercontent.com/honmaple/maple-file/HEAD/app/web/icons/Icon-512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/honmaple/maple-file/HEAD/example/screenshot/02.png",
@@ -1068,6 +1199,8 @@
     "alternativeTo": [],
     "tagline": "管理雲端檔案並掛載成電腦磁碟",
     "summary": "REM 是替雲端檔案工具 rclone 設計的桌面介面。連好遠端儲存空間後，可以把雲端空間掛載成電腦上的磁碟，直接瀏覽資料夾、預覽影片或傳送檔案。",
+    "taglineEn": "Open cloud storage as a drive on your computer",
+    "summaryEn": "REM gives the rclone file transfer tool a desktop interface. Once you connect a cloud account, you can mount it as a drive, browse folders, preview videos, and transfer files.",
     "icon": "https://raw.githubusercontent.com/liriliri/rem/HEAD/build/icon.png"
   },
   {
@@ -1080,6 +1213,8 @@
     "alternativeTo": [],
     "tagline": "從手機上傳圖片並取得分享連結",
     "summary": "PicHoro 是 Android 上的圖片上傳與管理工具。已在電腦使用 PicGo 或 PicList 的人，可以掃描 QR Code 匯入設定，再把手機照片上傳到同一個儲存空間。",
+    "taglineEn": "Upload photos from Android and get links to share",
+    "summaryEn": "PicHoro manages image uploads and cloud storage on Android. If you already use PicGo or PicList on your computer, scan a QR code to import your settings and send phone photos to the same account.",
     "icon": null
   },
   {
@@ -1094,6 +1229,8 @@
     ],
     "tagline": "讓 Mac 讀寫 NTFS 外接硬碟",
     "summary": "ezNTFS 是讓 Mac 能在 Finder 裡寫入 Windows 格式硬碟的工具。裝好 macFUSE 和 NTFS-3G 後，就能替常用的 NTFS 硬碟開啟自動掛載，免去重新格式化的麻煩。",
+    "taglineEn": "Save files to NTFS drives from your Mac",
+    "summaryEn": "With ezNTFS, you can read and write files on an external NTFS drive in Finder without reformatting the drive. Install macFUSE and NTFS-3G first, then choose which drives your Mac should mount automatically.",
     "icon": "https://raw.githubusercontent.com/ixiehao/ezNTFS/HEAD/Resources/Brand/AppIcon.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/ixiehao/ezNTFS/HEAD/website/assets/ezntfs-en.webp",
@@ -1114,6 +1251,8 @@
     "alternativeTo": [],
     "tagline": "套用多個規則批次更改檔名",
     "summary": "FreeReNamer 是一次替多個檔案改名的工具。可以把常用的改名規則存成不同組合，再拖入檔案或整個資料夾套用。網頁版需要瀏覽器授權操作檔案，開發者建議用 Chrome。",
+    "taglineEn": "Combine and save rules for renaming batches of files",
+    "summaryEn": "FreeReNamer applies a series of naming rules to multiple files at once. Save common combinations of rules and drag in files or a whole folder to apply them. The web version needs permission to access your files, and the developer recommends Chrome.",
     "homepage": "https://renamer.cyhuajuan.online/",
     "icon": "https://raw.githubusercontent.com/cyhuajuan/FreeReNamer/HEAD/src-tauri/icons/icon.png",
     "screenshots": [
@@ -1135,6 +1274,8 @@
     ],
     "tagline": "雙向同步兩台電腦上的資料夾",
     "summary": "Unison 是比對兩份資料夾並同步變更的工具。筆電和桌機各自離線修改過檔案後，重新連線就能交換更新。兩邊都改到同一份檔案時，它會標出衝突，讓你決定保留哪一份。",
+    "taglineEn": "Sync folder changes in both directions between two computers",
+    "summaryEn": "Unison compares two folders and syncs changes made on either computer. Work offline on a laptop and desktop, then reconnect to exchange updates. If you edited the same file on both, Unison flags the conflict so you can choose which version to keep.",
     "icon": "https://raw.githubusercontent.com/bcpierce00/unison/HEAD/src/win32rc/U.ico"
   },
   {
@@ -1148,6 +1289,8 @@
     "alternativeTo": [],
     "tagline": "將圖片上傳到自己的雲端並複製連結",
     "summary": "uPic 是為 Mac、iPhone 和 iPad 設計的圖片與檔案上傳工具。寫文章時可以把截圖送到自己的雲端空間，再取得能直接貼進 Markdown 文件的圖片連結。",
+    "taglineEn": "Upload images to your own storage and copy Markdown links",
+    "summaryEn": "With uPic, you can upload images and files from a Mac, iPhone, or iPad to your own cloud storage. Send a screenshot straight to your account and paste the image link into a Markdown draft.",
     "icon": "https://raw.githubusercontent.com/gee1k/uPic/HEAD/Brand/AppIcon-Master.png"
   },
   {
@@ -1164,6 +1307,8 @@
     ],
     "tagline": "用一組短碼傳送檔案和資料夾",
     "summary": "Rymdport 是讓兩台裝置用短碼配對傳檔的桌面工具。傳送端選好資料夾後，只要把畫面上的代碼告訴對方，就能用相容的 Magic Wormhole 工具接收。純文字也可以用同一種方式傳送。",
+    "taglineEn": "Send a folder or a few lines of text with a short code",
+    "summaryEn": "Rymdport is a desktop app for encrypted transfers between devices. Select a file, folder, or piece of text and give the recipient the short code on your screen. They can enter it in any compatible Magic Wormhole app.",
     "icon": "https://raw.githubusercontent.com/Jacalz/rymdport/HEAD/internal/assets/icons/icon-256.png",
     "screenshots": [
       "https://raw.githubusercontent.com/Jacalz/rymdport/HEAD/internal/assets/screenshot2.png"
@@ -1179,6 +1324,8 @@
     "alternativeTo": [],
     "tagline": "在 Linux 隨打隨找檔案與資料夾",
     "summary": "FSearch 是能依名稱搜尋電腦檔案的 Linux 桌面工具。先替指定的資料夾建立索引，之後只要輸入幾個字就會列出符合的項目，還能用萬用字元縮小範圍。",
+    "taglineEn": "Find files and folders as you type on Linux",
+    "summaryEn": "FSearch is a Linux desktop search tool that finds files and folders by name. Index the folders you want to search, then type a few letters to see matches or use wildcards to narrow the results.",
     "icon": "https://raw.githubusercontent.com/cboxdoerfer/fsearch/HEAD/data/io.github.cboxdoerfer.FSearch.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/cboxdoerfer/fsearch/HEAD/data/screenshots/02-main_window_menubar.png",
@@ -1195,6 +1342,8 @@
     "alternativeTo": [],
     "tagline": "把 Calibre 書庫架成線上圖書館",
     "summary": "Calibre-Web 是讓你用瀏覽器閱讀和管理 Calibre 電子書的自架服務。接上現有書庫後，可以替家人建立帳號，分別設定誰能下載書籍、誰能編輯書目。",
+    "taglineEn": "Share your Calibre library with family members online",
+    "summaryEn": "Calibre-Web is a self-hosted site for reading ebooks from your Calibre collection. Give each family member an account and decide who can download books or edit catalog entries.",
     "icon": null
   },
   {
@@ -1212,6 +1361,8 @@
     ],
     "tagline": "把整個網頁存成一份離線檔案",
     "summary": "SingleFile 是用來保存網頁的瀏覽器擴充套件。它會把圖片、字型和排版樣式一起放進同一份 HTML 檔，日後離線打開時就能讀到當時的頁面。",
+    "taglineEn": "Save a complete web page in one file for offline reading",
+    "summaryEn": "SingleFile is a browser extension that saves a page as a single HTML file. It bundles the images, fonts, and styles with the text so the page keeps its layout when you open it offline.",
     "icon": "https://raw.githubusercontent.com/gildas-lormeau/SingleFile/HEAD/src/ui/resources/icon_128.png"
   },
   {
@@ -1226,6 +1377,8 @@
     ],
     "tagline": "用取件碼分享檔案或開連結收作業",
     "summary": "FileCodeBox 是能雙向收發檔案的自架服務。分享一批檔案時，收件人輸入同一組取件碼就能挑選要下載的項目。要收全班的作業，則可以發一個讓大家各自上傳的連結。",
+    "taglineEn": "Share files by code or collect assignments with one link",
+    "summaryEn": "FileCodeBox lets you run your own site for sending and collecting files. Recipients enter one code to choose what to download from a batch. To collect homework, give the class a link where each student can upload a file.",
     "icon": "https://raw.githubusercontent.com/vastsa/FileCodeBox/HEAD/docs/public/logo_small.png",
     "screenshots": [
       "https://raw.githubusercontent.com/vastsa/FileCodeBox/HEAD/.github/images/readme/send.webp",

@@ -14,6 +14,8 @@
     ],
     "tagline": "把手機照片和影片自動備份到自己的伺服器",
     "summary": "Immich 是自架相簿，能把手機新拍的照片和影片備份到自己的伺服器。家人能從瀏覽器翻閱共享相簿，重要原檔仍應另存一份。",
+    "taglineEn": "Back up phone photos and videos to your own server",
+    "summaryEn": "Immich is a self-hosted photo library that automatically backs up new photos and videos from your phone. Family members can browse shared albums on the web. Keep a separate copy of important originals.",
     "screenshots": [
       "https://raw.githubusercontent.com/immich-app/immich/HEAD/design/immich-screenshots.png"
     ],
@@ -32,6 +34,8 @@
     ],
     "tagline": "用手機記下每天的飲食和營養素攝取量",
     "summary": "OpenNutriTracker 是飲食與營養追蹤工具。可以掃描食品條碼，按餐次記下吃喝的份量，再查看當天的熱量、蛋白質、脂肪和碳水化合物攝取量。",
+    "taglineEn": "Scan food labels and track calories and nutrients by meal",
+    "summaryEn": "OpenNutriTracker is a mobile food diary with a barcode scanner. Record portions of food and drinks at each meal to see your daily totals for calories, protein, fat, and carbohydrates.",
     "screenshots": [
       "https://raw.githubusercontent.com/simonoppowa/opennutritracker/HEAD/docs/screenshots/1_en-US.png",
       "https://raw.githubusercontent.com/simonoppowa/opennutritracker/HEAD/docs/screenshots/2_en-US.png",
@@ -50,6 +54,8 @@
     "alternativeTo": [],
     "tagline": "用手機查看磁北方向或切換成真北",
     "summary": "Compass 是可在磁北和真北之間切換的 Android 指南針。需要對準遠方物件時，可切換到瞄準模式。",
+    "taglineEn": "Switch between magnetic and true north on Android",
+    "summaryEn": "Compass shows both magnetic north and true north on an Android phone. Choose the reference you need and use sighting mode to line up with a distant landmark.",
     "screenshots": [
       "https://raw.githubusercontent.com/kr0oked/compass/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
       "https://raw.githubusercontent.com/kr0oked/compass/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
@@ -68,6 +74,8 @@
     "alternativeTo": [],
     "tagline": "用私人通訊錄記下親友近況和生活事件",
     "summary": "Monica 是管理私人聯絡人的通訊錄。除了姓名和電話，還能記錄親友之間的關係、最近一次談話的內容，並設定下次聯絡的提醒。",
+    "taglineEn": "Remember conversations and plan when to catch up with friends",
+    "summaryEn": "Monica is a private address book for keeping up with friends and family. Record how people are related, jot down what you talked about last time, and set a reminder to get in touch again.",
     "screenshots": [
       "https://raw.githubusercontent.com/monicahq/monica/HEAD/docs/github/app_light_mode.webp"
     ],
@@ -89,6 +97,8 @@
     ],
     "tagline": "在自己的相簿裡依人物、物件和照片內容搜尋",
     "summary": "LibrePhotos 是能辨識人臉和畫面中物件的自架相簿。想找一張忘記拍攝日期的照片時，也能用描述內容的方式搜尋。",
+    "taglineEn": "Search your photos by person, object, or description",
+    "summaryEn": "LibrePhotos recognizes faces and objects in a photo library you host yourself. If you can't remember when you took a picture, describe what's in it to find it again.",
     "screenshots": [
       "https://raw.githubusercontent.com/librephotos/librephotos/HEAD/apps/docs/static/img/shots/timeline-light.webp"
     ],
@@ -107,6 +117,8 @@
     ],
     "tagline": "保留原有照片資料夾，從網頁瀏覽攝影作品",
     "summary": "Photoview 是給攝影收藏使用的自架相簿。依照原本的目錄結構瀏覽大量高解析度相片，也能改從時間軸回顧。",
+    "taglineEn": "Browse your existing photo folders as a web gallery",
+    "summaryEn": "Photoview is a self-hosted gallery for large collections of high-resolution photos. Follow the folder structure you already use or switch to a timeline to browse the same pictures by date.",
     "screenshots": [
       "https://raw.githubusercontent.com/photoview/photoview/HEAD/screenshots/timeline.png"
     ],
@@ -125,6 +137,8 @@
     ],
     "tagline": "在網站上管理個人或團隊共用的照片圖庫",
     "summary": "Piwigo 是可自行架設的網路相簿。照片可以分到多個相簿，管理者也能依使用者或群組設定哪些人看得到私人相簿。",
+    "taglineEn": "Manage a shared photo library and control access to albums",
+    "summaryEn": "Piwigo lets you host a personal or team photo gallery on the web. Add a photo to several albums and give individual users or whole groups access to private collections.",
     "useOrgIcon": true
   },
   {
@@ -144,6 +158,8 @@
     ],
     "tagline": "將相片和影片加密備份並跨裝置瀏覽",
     "summary": "Ente Photos 是採用端對端加密的雲端相簿。使用手機備份拍攝內容，再用電腦或瀏覽器開啟同一批照片。",
+    "taglineEn": "Back up photos and videos with end-to-end encryption",
+    "summaryEn": "Ente Photos keeps your photos and videos in an end-to-end encrypted cloud library. Back up new shots from your phone and browse the same collection on your computer or in a web browser.",
     "screenshots": [
       "https://raw.githubusercontent.com/ente-io/ente/HEAD/.github/assets/photos.png"
     ],
@@ -162,6 +178,8 @@
     ],
     "tagline": "把照片上傳到自己的網站整理並分享相簿",
     "summary": "Lychee 是能裝在自有伺服器或網站空間的相片管理工具。可上傳、整理和分享照片，部分進階功能另有贊助版本。",
+    "taglineEn": "Organize and share photo albums on your own website",
+    "summaryEn": "Lychee turns your server or web hosting space into a photo gallery. Upload pictures, organize them into albums, and share them with others. Some advanced features require the Supporter Edition.",
     "icon": "https://raw.githubusercontent.com/lycheeorg/lychee/HEAD/public/img/logo4.svg"
   },
   {
@@ -175,6 +193,8 @@
     "alternativeTo": [],
     "tagline": "用家中的主機集中控制智慧家庭裝置",
     "summary": "Home Assistant 是以本機控制為主的家庭自動化系統。先在家中主機接入感測器與燈具，再設定觸發條件，例如日落後有人進門才開燈。",
+    "taglineEn": "Automate smart home devices from a computer at home",
+    "summaryEn": "Home Assistant connects lights, sensors, and other smart devices to a local home automation system. Set conditions for each action, such as turning on the lights when someone comes in after sunset.",
     "icon": "https://raw.githubusercontent.com/home-assistant/core/HEAD/tests/components/image_upload/logo.png"
   },
   {
@@ -188,6 +208,8 @@
     "alternativeTo": [],
     "tagline": "從家用主機控制燈具和查看溫度感測器",
     "summary": "Domoticz 是家庭自動化系統，可監看感測器讀數及控制燈具與開關。除了桌上型電腦，也能使用 Raspberry Pi 當作控制主機。",
+    "taglineEn": "Control lights and check home sensor readings",
+    "summaryEn": "Domoticz turns a desktop computer or Raspberry Pi into a home automation hub. Monitor temperature readings and operate lights and switches through the same system.",
     "icon": "https://raw.githubusercontent.com/domoticz/domoticz/HEAD/www/images/logo192.png"
   },
   {
@@ -200,6 +222,8 @@
     "alternativeTo": [],
     "tagline": "將不同品牌的 Zigbee 裝置接到家中自動化系統",
     "summary": "Zigbee2MQTT 是讓 Zigbee 裝置透過 MQTT 收發訊息的橋接服務，能回報感測器讀數或接收開關指令。需要準備相容的 Zigbee 介面和 MQTT 服務。",
+    "taglineEn": "Connect Zigbee devices from different brands to one home system",
+    "summaryEn": "Zigbee2MQTT links Zigbee devices to home automation software over MQTT. It passes along sensor readings and sends commands to switches. You'll need a compatible Zigbee adapter and an MQTT broker.",
     "icon": "https://raw.githubusercontent.com/koenkk/zigbee2mqtt/HEAD/images/logo.png"
   },
   {
@@ -215,6 +239,8 @@
     ],
     "tagline": "從網址匯入食譜，安排一週菜單和採買清單",
     "summary": "Mealie 是自架的家庭食譜管理工具，能從料理網頁抓取食材和做法。也能手動加入家傳食譜，接著安排餐點與採買清單。",
+    "taglineEn": "Import recipes from links and plan a week of meals",
+    "summaryEn": "Mealie is a self-hosted family recipe box and meal planner. Paste a recipe link to import ingredients and directions or type in a family favorite. Use the recipes to plan meals and make a shopping list.",
     "icon": "https://raw.githubusercontent.com/mealie-recipes/mealie/HEAD/dev/favicon.png"
   },
   {
@@ -228,6 +254,8 @@
     "alternativeTo": [],
     "tagline": "管理家中食材庫存、購物清單和家事分工",
     "summary": "Grocy 是用瀏覽器操作的家庭管理系統，需自行架設。可以先查食材庫存再規劃菜單，也能把家事列成待辦清單。",
+    "taglineEn": "Plan meals and shopping around what's in the pantry",
+    "summaryEn": "Grocy is a household organizer you host yourself and open in a browser. Check ingredients on hand before planning meals, keep a grocery list, and divide chores among household members.",
     "screenshots": [
       "https://raw.githubusercontent.com/grocy/grocy/master/.github/publication_assets/shoppinglist.png",
       "https://raw.githubusercontent.com/grocy/grocy/master/.github/publication_assets/mealplan.png",
@@ -246,6 +274,8 @@
     "alternativeTo": [],
     "tagline": "在手機分類照片、裁切圖片和找回誤刪相片",
     "summary": "Fossify Gallery 是能瀏覽手機照片與影片的 Android 相簿。內建編輯器能裁切、旋轉、縮放和套用濾鏡，也有復原誤刪項目的功能。",
+    "taglineEn": "Organize photos, edit images, and recover accidental deletions",
+    "summaryEn": "Fossify Gallery is a photo and video library for Android. Crop, rotate, resize, or filter an image in the built-in editor and restore photos you deleted by mistake.",
     "icon": "https://raw.githubusercontent.com/FossifyOrg/Gallery/HEAD/graphics/icon.webp",
     "screenshots": [
       "https://raw.githubusercontent.com/fossifyorg/gallery/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
@@ -263,6 +293,8 @@
     "alternativeTo": [],
     "tagline": "在手機同時查看降雨預報、空氣品質和花粉資訊",
     "summary": "Breezy Weather 是將目前觀測、短時預報和天氣警報整理成圖表的 Android 天氣工具。除了氣溫和降水，也能選擇顯示空氣品質與花粉資料。",
+    "taglineEn": "Check rain forecasts, air quality, and pollen on Android",
+    "summaryEn": "Breezy Weather charts current conditions and short-term forecasts on Android and shows weather alerts. Choose whether to display air quality and pollen alongside temperature and precipitation.",
     "screenshots": [
       "https://raw.githubusercontent.com/breezy-weather/breezy-weather/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/01-main-header-light.png",
       "https://raw.githubusercontent.com/breezy-weather/breezy-weather/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/03-main-blocks-1.png",
@@ -283,6 +315,8 @@
     "alternativeTo": [],
     "tagline": "安排家事輪班，按完成日期排下次清掃",
     "summary": "Donetick 是可以和家人分攤家事的任務清單。倒垃圾能設定固定日期輪流負責，清洗濾網則可從實際洗完那天起算下次提醒。",
+    "taglineEn": "Rotate chores and set reminders based on when you finish",
+    "summaryEn": "Donetick helps households share a chore list and take turns on recurring jobs. Trash duty can rotate on a fixed schedule. For tasks like cleaning a filter, the next reminder can depend on the date you last did the job.",
     "icon": "https://raw.githubusercontent.com/donetick/donetick/HEAD/assets/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/donetick/donetick/HEAD/assets/screenshot.png"
@@ -299,6 +333,8 @@
     "alternativeTo": [],
     "tagline": "沿著拍攝時間和地圖瀏覽旅行相簿",
     "summary": "ChronoFrame 是能依時間與地點展示照片的網路相簿。上傳時會讀取照片中的拍攝資訊，有座標的照片可從地圖找回，也能直接播放原況照片。",
+    "taglineEn": "Browse travel photos by date or find them on a map",
+    "summaryEn": "ChronoFrame is a self-hosted web gallery that reads the date and location details in photos as you upload them. Browse in time order, find pictures with coordinates on a map, or play Live Photos.",
     "icon": "https://raw.githubusercontent.com/HoshinoSuzumi/chronoframe/HEAD/apps/self-hosted/public/apple-touch-icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/HoshinoSuzumi/chronoframe/HEAD/docs/images/screenshot1.png",
@@ -316,6 +352,8 @@
     "alternativeTo": [],
     "tagline": "在家中主機辨識攝影機拍到的物件",
     "summary": "Frigate 是在本機分析網路攝影機畫面的錄影系統。它會先找出畫面中有動靜的區域，再針對那些地方辨識物件。可與 Home Assistant 整合，官方建議搭配顯示卡或 AI 加速器。",
+    "taglineEn": "Identify objects in camera footage on your home server",
+    "summaryEn": "Frigate records network camera footage locally and identifies objects in parts of the frame where it detects motion. It works with Home Assistant. The developers recommend a graphics card or an AI accelerator.",
     "icon": "https://raw.githubusercontent.com/blakeblackshear/frigate/HEAD/web/images/branding/favicon.svg"
   },
   {
@@ -328,6 +366,8 @@
     "alternativeTo": [],
     "tagline": "收藏走過的 GPS 軌跡並規劃新路線",
     "summary": "wanderer 是能自行架設的戶外路線資料庫。把登山或騎車時錄下的軌跡上傳，補上路線資料後就能用條件篩選。下次出發前還可以在地圖上規劃新路線，分享給同行的人。",
+    "taglineEn": "Save GPS tracks and map out your next hike or ride",
+    "summaryEn": "The self-hosted trail database wanderer keeps a searchable record of your hikes and bike rides. Upload tracks and add details to filter routes later. Draw a new route on the map and share it with your group before setting out.",
     "icon": "https://raw.githubusercontent.com/open-wanderer/wanderer/HEAD/docs/public/favicon.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/open-wanderer/wanderer/HEAD/docs/src/assets/hero.png"
@@ -345,6 +385,8 @@
     "alternativeTo": [],
     "tagline": "和旅伴在地圖上排路線並記錄分帳",
     "summary": "TREK 是能讓旅伴一起編排行程的自架旅行規劃工具。大家可以同步在地圖上調整路線，把訂房資訊和共同支出放在同一趟旅行裡。手機版需要連到一台 TREK 伺服器。",
+    "taglineEn": "Plan routes with travel companions and split trip costs",
+    "summaryEn": "TREK is a self-hosted trip planner where everyone can edit a route together on a map. Keep reservations and shared expenses with the itinerary. The mobile app requires a connection to a TREK server.",
     "icon": "https://raw.githubusercontent.com/liketrek/TREK/HEAD/client/fastlane/metadata/android/en-US/images/icon.png"
   },
   {
@@ -357,6 +399,8 @@
     "alternativeTo": [],
     "tagline": "回顧特斯拉的行車路線與電池狀況",
     "summary": "TeslaMate 是替特斯拉車主記錄車輛資料的自架服務。可以從地圖回顧每趟行駛路線，再用圖表查看電池健康狀況。資料保存在自己的 PostgreSQL 資料庫裡。",
+    "taglineEn": "Review your Tesla's routes and battery health",
+    "summaryEn": "TeslaMate logs data from your Tesla in a PostgreSQL database on your own server. Trace individual drives on a map and use charts to see how the battery's health changes over time.",
     "icon": "https://raw.githubusercontent.com/teslamate-org/teslamate/HEAD/grafana/apple-touch-icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/teslamate-org/teslamate/HEAD/website/static/screenshots/web_interface.png",
@@ -375,6 +419,8 @@
     "alternativeTo": [],
     "tagline": "用家中多餘的太陽能替電動車充電",
     "summary": "evcc 是管理家用電力和電動車充電的系統。接上相容的電表和充電設備後，系統會先扣除家中用電，再依剩餘的太陽能發電量調整充電功率。",
+    "taglineEn": "Charge an electric car with your home's surplus solar power",
+    "summaryEn": "The evcc home energy manager adjusts how fast your car charges as solar output changes. Connect a compatible meter and charger so it can use the power left over after your household's needs are met.",
     "icon": "https://raw.githubusercontent.com/evcc-io/evcc/HEAD/assets/public/meta/apple-touch-icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/evcc-io/evcc/HEAD/assets/github/screenshot.webp"
@@ -390,6 +436,8 @@
     "alternativeTo": [],
     "tagline": "在家中主機整合照明、暖氣和攝影機",
     "summary": "Gladys Assistant 是可以裝在小型電腦、NAS 或 Raspberry Pi 上的智慧家庭系統。家裡的燈具、暖氣和攝影機可集中到同一個儀表板，支援本機控制的設備不必經由雲端操作。",
+    "taglineEn": "Control lights, heating, and cameras from one home dashboard",
+    "summaryEn": "Gladys Assistant is a smart home hub that runs on a small computer, a network storage device, or a Raspberry Pi. Devices that support local control work from the dashboard without going through the cloud.",
     "icon": "https://raw.githubusercontent.com/GladysAssistant/Gladys/HEAD/front/src/assets/icons/favicon-96x96.png",
     "screenshots": [
       "https://raw.githubusercontent.com/GladysAssistant/Gladys/HEAD/.github/images/gladys-dashboard-en.webp"
@@ -407,6 +455,8 @@
     "alternativeTo": [],
     "tagline": "在終端機用文字動畫看當地天氣",
     "summary": "weathr 是把即時天氣資料畫成文字動畫的終端機程式。它可以自動判斷所在地，依照當地時間切換日夜，遇到下雨、下雪或雷雨時也會換上相應的畫面。",
+    "taglineEn": "Watch local weather unfold in a text animation",
+    "summaryEn": "The weathr terminal app draws animated scenes from current weather data. It can detect your location, switch between day and night on local time, and show rain, snow, or thunderstorms as conditions change.",
     "icon": null
   },
   {
@@ -422,6 +472,8 @@
     "alternativeTo": [],
     "tagline": "把歷年定位紀錄串成旅行時間軸",
     "summary": "Dawarich 是能在自己伺服器保存位置歷程的工具。匯入 Google 地圖時間軸或 GPX 軌跡後，可以按旅程回顧走過的路線，統計造訪過的國家、城市和總里程。",
+    "taglineEn": "Revisit past trips on a timeline of your location history",
+    "summaryEn": "Dawarich stores your location history on your own server. Import Google Maps Timeline data or GPX tracks to retrace individual trips, count the countries and cities you've visited, and see your total distance.",
     "icon": "https://raw.githubusercontent.com/Freika/dawarich/HEAD/public/icon-192.png",
     "screenshots": [
       "https://raw.githubusercontent.com/Freika/dawarich/HEAD/screenshots/timeline.png",
@@ -441,6 +493,8 @@
     ],
     "tagline": "按拍攝日期瀏覽 Nextcloud 裡的相片",
     "summary": "Memories 是安裝在 Nextcloud 上的相簿工具。照片和影片會依檔案內的拍攝時間排列，可以從時間軸跳回某次旅行，也有 Android 程式方便在手機上瀏覽。",
+    "taglineEn": "Browse Nextcloud photos by the date you took them",
+    "summaryEn": "Memories adds a photo and video timeline to Nextcloud. It reads the capture time from each file so you can jump back to a particular trip. An Android app gives you the same collection on your phone.",
     "icon": "https://raw.githubusercontent.com/pulsejet/memories/HEAD/metadata/en-US/images/icon.png"
   },
   {
@@ -453,6 +507,8 @@
     "alternativeTo": [],
     "tagline": "掃描條碼，替唱片、書籍和遊戲建立收藏目錄",
     "summary": "DVinyl 是記錄家中實體收藏的自架工具。用相機掃描條碼，就能從對應的資料庫查找封面和作品資訊。除了書和唱片，也能自己新增收藏類別。",
+    "taglineEn": "Scan barcodes to catalog records, books, and games",
+    "summaryEn": "DVinyl is a self-hosted catalog for physical collections. Scan a barcode with your camera to look up cover art and item details in a matching database. Add custom categories for anything else you collect.",
     "icon": "https://raw.githubusercontent.com/Kyonew/DVinyl/HEAD/public/ressources/logo.png"
   },
   {
@@ -465,6 +521,8 @@
     "alternativeTo": [],
     "tagline": "用能連續縮放的相片牆瀏覽大型圖庫",
     "summary": "Photofield 是能直接讀取既有相片收藏的自架圖庫。可以先縮小畫面看整面照片，找到想看的區域後一路放大到單張細節，原始檔案仍留在原處。",
+    "taglineEn": "Zoom from a wall of photos into the details of one shot",
+    "summaryEn": "Photofield displays your existing photo collection in a self-hosted gallery without moving the original files. Zoom out to see the whole collection, then zoom in on an area until you reach a single photo.",
     "icon": "https://raw.githubusercontent.com/SmilyOrg/photofield/HEAD/ui/public/android-chrome-512x512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/SmilyOrg/photofield/HEAD/docs/assets/layouts.png",
@@ -481,6 +539,8 @@
     "alternativeTo": [],
     "tagline": "把 Immich 相簿變成輪播照片的電子相框",
     "summary": "Immich Kiosk 是透過瀏覽器輪播 Immich 照片的第三方工具。連上既有的 Immich 伺服器後，可以指定相簿、人物或日期範圍，讓閒置平板展示家人的照片。",
+    "taglineEn": "Turn a spare tablet into a photo frame for Immich albums",
+    "summaryEn": "Immich Kiosk is a third-party slideshow tool that displays photos in a browser. Connect it to an existing Immich server and choose which albums, people, or date ranges should appear on the screen.",
     "icon": "https://raw.githubusercontent.com/damongolding/immich-kiosk/HEAD/frontend/public/assets/images/android-chrome-512x512.png"
   },
   {
@@ -493,6 +553,8 @@
     "alternativeTo": [],
     "tagline": "和親友分享禮物願望清單並認領品項",
     "summary": "Wishlist 是讓家人朋友互相分享禮物清單的自架網站。可以替親友和同事建立不同群組，大家挑好想送的禮物後先認領，買好再做記號，減少重複送禮的機會。",
+    "taglineEn": "Share gift lists and see which items people plan to buy",
+    "summaryEn": "Wishlist gives families, friends, and coworkers a self-hosted site for exchanging gift ideas. Create separate groups, claim an item before shopping, and mark it as purchased so others can avoid buying duplicates.",
     "icon": "https://raw.githubusercontent.com/cmintey/wishlist/HEAD/static/android-chrome-512x512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/cmintey/wishlist/HEAD/assets/homepage-desktop.png",
@@ -513,6 +575,8 @@
     "alternativeTo": [],
     "tagline": "在地圖上追蹤車輛和物品的位置",
     "summary": "Traccar 是能接收多種 GPS 定位器資料的追蹤系統。車主可以把車上的定位器接到自架或官方代管的伺服器，再從網頁或手機查看車輛位置。",
+    "taglineEn": "Locate vehicles and belongings on a live GPS map",
+    "summaryEn": "Traccar is a tracking system that works with a range of GPS devices. Connect a tracker to your own server or the project's managed service, then check its location on your phone or in a browser.",
     "useOrgIcon": true,
     "screenshots": [
       "https://raw.githubusercontent.com/traccar/traccar/HEAD/.github/screenshot.png"
@@ -528,6 +592,8 @@
     "alternativeTo": [],
     "tagline": "建立家中物品清單並記錄收納位置",
     "summary": "HomeBox 是替家中物品建檔的自架管理工具。收起不常用的器材時，可以拍張照片，記下放在哪個房間或櫃子。購買日期、價格和保固文件也能跟著物品一起保存。",
+    "taglineEn": "Remember which room or cabinet holds each item at home",
+    "summaryEn": "HomeBox is a self-hosted household inventory. Add a photo and storage location when you put an item away, and keep the purchase date, price, and warranty documents with its record.",
     "useOrgIcon": true,
     "screenshots": [
       "https://raw.githubusercontent.com/sysadminsmedia/homebox/HEAD/.github/screenshots/2.png",
@@ -545,6 +611,8 @@
     "alternativeTo": [],
     "tagline": "用 Linux 主機集中監看和錄製攝影機畫面",
     "summary": "ZoneMinder 是裝在 Linux 主機上的多攝影機監控系統。可以接收網路攝影機的影像，也支援部分 USB 攝影機和影像擷取卡，讓不同來源的畫面都能在同一處查看和錄影。",
+    "taglineEn": "Monitor and record several cameras on a Linux computer",
+    "summaryEn": "ZoneMinder is a Linux video surveillance system that brings multiple camera feeds into one place. Watch and record network cameras alongside supported USB cameras and video capture cards.",
     "homepage": "https://www.zoneminder.com/",
     "useOrgIcon": true
   },
@@ -558,6 +626,8 @@
     "alternativeTo": [],
     "tagline": "辨識窗外鳥鳴並在螢幕顯示鳥類插畫",
     "summary": "fugleramme 是會依附近鳥叫聲更新畫面的電子鳥類圖鑑。用麥克風收音，在 Raspberry Pi 等主機上辨識鳥種後，就會把對應的十九世紀鳥類插畫送到電子紙或電視上。",
+    "taglineEn": "Identify birds by sound and display vintage illustrations",
+    "summaryEn": "The fugleramme digital bird guide listens for nearby calls through a microphone. A Raspberry Pi or another local computer identifies the species and displays a matching 19th-century illustration on an e-ink screen or TV.",
     "homepage": "https://arnegiacomo.dev/fugleramme/",
     "icon": "https://raw.githubusercontent.com/arnegiacomo/fugleramme/HEAD/src/fugleramme/web/static/icon-512.png",
     "screenshots": [
@@ -575,6 +645,8 @@
     "alternativeTo": [],
     "tagline": "管理 3D 列印線材庫存和用量",
     "summary": "Spoolman 是替每卷 3D 列印線材記錄材質、廠牌和重量的自架工具。和 OctoPrint 或 Klipper 的列印環境連接後，能隨列印進度扣掉已用的線材，方便判斷下一件作品夠不夠用。",
+    "taglineEn": "Track how much 3D printing filament is left on each spool",
+    "summaryEn": "Spoolman is a self-hosted inventory for 3D printer filament that records each spool's material, brand, and weight. Connect it to OctoPrint or Klipper to subtract filament as you print and check whether you have enough for the next job.",
     "homepage": "https://github.com/Donkie/Spoolman/wiki",
     "icon": "https://raw.githubusercontent.com/Donkie/Spoolman/HEAD/client/public/apple-touch-icon-180x180.png",
     "screenshots": [
@@ -593,6 +665,8 @@
     "alternativeTo": [],
     "tagline": "用手機離線看登山地圖和記錄回程路線",
     "summary": "Trail Sense 是給健行和露營使用的 Android 離線工具。可以沿途標記地點、記下走過的路，也能把拍下來的紙本地圖當成底圖。開發者提醒，出門仍要準備備用導航裝備。",
+    "taglineEn": "Trace your way back from a hike with offline maps",
+    "summaryEn": "Trail Sense is an offline Android toolkit for hiking and camping. Mark waypoints, record your route, or use a photo of a paper map as a base map. The developer recommends carrying backup navigation equipment.",
     "icon": "https://raw.githubusercontent.com/kylecorry31/Trail-Sense/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
     "screenshots": [
       "https://raw.githubusercontent.com/kylecorry31/Trail-Sense/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
@@ -611,6 +685,8 @@
     "alternativeTo": [],
     "tagline": "從網頁管理 3D 列印工作",
     "summary": "Mainsail 是給 Klipper 3D 印表機使用的網頁控制台。可以上傳列印檔、安排多件作品的列印順序，還能回頭查看每次列印是否成功和總共用了多少時間。",
+    "taglineEn": "Queue 3D print jobs and review past results in a browser",
+    "summaryEn": "Mainsail is a web control panel for 3D printers running Klipper. Upload print files, put jobs in order, and check the history to see which prints succeeded and how long each took.",
     "icon": "https://raw.githubusercontent.com/mainsail-crew/mainsail/HEAD/public/img/icons/icon-192.png",
     "screenshots": [
       "https://raw.githubusercontent.com/mainsail-crew/docs/master/assets/img/screenshot.png"
@@ -626,6 +702,8 @@
     "alternativeTo": [],
     "tagline": "彙整運動紀錄並分析路線和裝備用量",
     "summary": "Dreeve 是能整合多個運動平台資料的自架分析工具。匯入 Garmin、Strava 或 GPX 紀錄後，可以用熱區圖查看最常走的路線，也能統計每雙跑鞋或每輛單車累積的里程。",
+    "taglineEn": "Map your favorite routes and track mileage on shoes and bikes",
+    "summaryEn": "Dreeve brings Garmin, Strava, and GPX activity records into a self-hosted fitness dashboard. See the routes you use most on a heat map and check the distance you've covered with each bike or pair of running shoes.",
     "icon": "https://raw.githubusercontent.com/dreeveapp/dreeve/HEAD/public/assets/images/manifest/icon-192.png"
   },
   {
@@ -638,6 +716,8 @@
     "alternativeTo": [],
     "tagline": "把會員卡和集點卡條碼存進手機",
     "summary": "Catima 是 Android 手機上用來存放會員卡的電子卡夾。可以收錄商店會員卡上的一維條碼或 QR Code，結帳時叫出對應的卡片給店員掃描，沒有網路也能使用。",
+    "taglineEn": "Keep loyalty card barcodes on your phone for offline use",
+    "summaryEn": "Catima is a digital wallet for store and rewards cards on Android. Save a card's barcode or QR code and bring it up at checkout for the cashier to scan, even without a connection.",
     "icon": "https://raw.githubusercontent.com/CatimaLoyalty/Android/HEAD/fastlane/metadata/android/en-US/images/icon.png"
   },
   {
@@ -650,6 +730,8 @@
     "alternativeTo": [],
     "tagline": "記錄家中植物的成長和照顧工作",
     "summary": "HortusFox 是讓多人一起管理植物的自架園藝日誌。先依陽台、書房等位置替盆栽建檔，再用照片和筆記記錄變化，還可以把待辦的照顧工作排進行事曆。",
+    "taglineEn": "Track plant growth together and schedule care on a calendar",
+    "summaryEn": "HortusFox is a self-hosted gardening journal for people who look after plants together. Group plants by location, such as the balcony or study. Add photos and notes as they grow and schedule care tasks on a shared calendar.",
     "icon": "https://raw.githubusercontent.com/danielbrendel/hortusfox-web/HEAD/public/logo.png",
     "screenshots": [
       "https://raw.githubusercontent.com/danielbrendel/hortusfox-web/HEAD/app/resources/gfx/screenshot-desktop.png"
@@ -668,6 +750,8 @@
     "alternativeTo": [],
     "tagline": "用文字食譜規劃菜單和產生採買清單",
     "summary": "CookCLI 是在命令列管理 Cooklang 文字食譜的工具。選好要做的料理後，可以從食譜整理出需要購買的食材。開啟內建網頁服務，就能在廚房用手機查做法。",
+    "taglineEn": "Turn plain-text recipes into a grocery list",
+    "summaryEn": "CookCLI manages Cooklang recipes from the command line. Pick the meals you want to make and generate a list of ingredients to buy. Start the built-in web server to read the instructions on your phone in the kitchen.",
     "icon": "https://raw.githubusercontent.com/cooklang/cookcli/HEAD/static/apple-touch-icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/cooklang/cookcli/HEAD/docs/screenshots/recipe-list.png",
@@ -687,6 +771,8 @@
     ],
     "tagline": "和家人一起在線上編修家譜",
     "summary": "webtrees 是可自行架設的家族歷史資料庫。家人可以透過網頁補上親屬關係和家族往事，已有的族譜也能利用通用的 GEDCOM 檔案格式在桌面軟體和網站之間搬移。",
+    "taglineEn": "Build a family tree online with relatives",
+    "summaryEn": "The webtrees genealogy site lets you host your own family history database. Relatives can add relationships and stories in a browser, and GEDCOM files let you move an existing tree between the site and desktop software.",
     "icon": "https://raw.githubusercontent.com/fisharebest/webtrees/HEAD/apple-touch-icon.png"
   },
   {
@@ -699,6 +785,8 @@
     "alternativeTo": [],
     "tagline": "追蹤家用太陽能發電量和用電成本",
     "summary": "SOLECTRUS 是可架在 Raspberry Pi 或 Linux 主機上的太陽能儀表板。它會把發電和用電資料放在一起，除了看當下產生多少電，還能估算電費和節省的金額。",
+    "taglineEn": "Track solar generation and estimate savings on electricity",
+    "summaryEn": "SOLECTRUS is a home solar dashboard you can run on a Raspberry Pi or Linux computer. Compare current output with household consumption and see estimates of your electricity bill and savings.",
     "icon": "https://raw.githubusercontent.com/solectrus/solectrus/HEAD/public/manifest-icon-192.png"
   },
   {
@@ -711,6 +799,8 @@
     "alternativeTo": [],
     "tagline": "記錄搭過的航班並在地圖上回顧航線",
     "summary": "AirTrail 是整理個人飛行歷程的自架工具。從 Flighty 或 TripIt 等服務匯入舊航班，就能在世界地圖查看飛過的路線。和親友同搭一班飛機時，也可以共用該次航班紀錄。",
+    "taglineEn": "Map past flights and share records with travel companions",
+    "summaryEn": "AirTrail is a self-hosted flight log that plots your trips on a world map. Import past flights from services such as Flighty and TripIt, then share a flight record with someone who traveled with you.",
     "homepage": "https://airtrail.johan.ohly.dk/",
     "icon": "https://raw.githubusercontent.com/johanohly/AirTrail/HEAD/static/icon-192.png",
     "screenshots": [
@@ -728,6 +818,8 @@
     "alternativeTo": [],
     "tagline": "收集家用氣象站讀數並製作天氣報表",
     "summary": "WeeWX 是接收實體氣象站資料的程式。連接相容的設備後，可以自動把觀測值畫成圖，整理出每月和每年的報表，再把結果發布到自己的網站。",
+    "taglineEn": "Turn home weather station readings into charts and reports",
+    "summaryEn": "WeeWX collects observations from a compatible weather station. It can graph the readings automatically, prepare monthly and annual reports, and publish the results on your website.",
     "homepage": "https://www.weewx.com/",
     "icon": null
   },
@@ -741,6 +833,8 @@
     "alternativeTo": [],
     "tagline": "和親友分享禮物清單並協調誰來買",
     "summary": "Pønskelisten 是用來安排送禮的自架願望清單。親友認領一件禮物後，其他人能看到它已經有人準備，許願的人卻看不到。碰到較貴的禮物，還可以邀大家一起合送。",
+    "taglineEn": "Coordinate gifts with family without spoiling the surprise",
+    "summaryEn": "Pønskelisten is a self-hosted wish list that lets friends and family claim gifts. Everyone except the person who made the list can see which items are taken. For a bigger gift, invite others to chip in.",
     "icon": "https://raw.githubusercontent.com/aunefyren/poenskelisten/HEAD/web/assets/logos/logo-192x192.png",
     "screenshots": [
       "https://raw.githubusercontent.com/aunefyren/poenskelisten/HEAD/.github/assets/wishlists.jpg"
@@ -756,6 +850,8 @@
     "alternativeTo": [],
     "tagline": "集中管理商品保固期限和購買憑證",
     "summary": "Warracker 是管理產品保固和相關文件的自架工具。可以把收據和說明文件附在商品紀錄裡，再列印對應的 QR Code 貼在物品上。需要送修時掃一下就能查到保固資料。",
+    "taglineEn": "Keep warranties and receipts a QR scan away",
+    "summaryEn": "Warracker is a self-hosted tracker for product warranties and expiration dates. Attach receipts and manuals to a product record, then print a QR code for the item so you can pull up its warranty when it needs repair.",
     "icon": "https://raw.githubusercontent.com/sassanix/Warracker/HEAD/frontend/img/favicon-512x512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/sassanix/Warracker/HEAD/images/dashboard-grid-2026.png",
@@ -775,6 +871,8 @@
     "alternativeTo": [],
     "tagline": "在電腦提醒喝水並用手機記錄飲水量",
     "summary": "Shui 是能在電腦和 Android 手機之間同步的喝水提醒工具。桌面會顯示距離下次休息還有多久，時間到了可以全螢幕提醒。手機配對後，從通知就能記下一次飲水量。",
+    "taglineEn": "Get water reminders on your desktop and log drinks on Android",
+    "summaryEn": "Shui syncs water reminders between your computer and Android phone. A desktop countdown shows when your next break is due, with an optional full-screen alert. Once you pair your phone, tap a notification to record how much water you drank.",
     "icon": "https://raw.githubusercontent.com/rock-zhang/Shui/HEAD/src-tauri/icons/icon_256x256.png",
     "screenshots": [
       "https://raw.githubusercontent.com/rock-zhang/Shui/HEAD/public/android-notification-en.png"
@@ -792,6 +890,8 @@
     "alternativeTo": [],
     "tagline": "定時提醒使用電腦的人起身休息",
     "summary": "Stretchly 是在電腦背景執行的休息提醒程式。它會穿插短暫停頓和較長的休息時間，開始前先通知你收尾，再顯示閉眼休息或起身伸展等提示。",
+    "taglineEn": "Get a heads-up when it's time for a screen break",
+    "summaryEn": "Stretchly runs in the background on your computer and alternates short pauses with longer breaks. A notification gives you time to wrap up before a prompt suggests closing your eyes or standing up to stretch.",
     "icon": "https://raw.githubusercontent.com/hovancik/stretchly/HEAD/stretchly_128x128.png",
     "screenshots": [
       "https://raw.githubusercontent.com/hovancik/stretchly/HEAD/break-preview.png",
@@ -810,6 +910,8 @@
     "alternativeTo": [],
     "tagline": "查閱和共同編輯世界各地的街道地圖",
     "summary": "OpenStreetMap 是由各地參與者共同維護的線上地圖。可以在網站上查閱街道和地點，登入後也能補上附近缺少的道路資訊，或上傳 GPS 軌跡作為繪圖參考。",
+    "taglineEn": "Explore a world map and fill in missing streets near you",
+    "summaryEn": "OpenStreetMap is an online map maintained by contributors around the world. Look up streets and places, then sign in to add missing roads in your neighborhood or upload GPS tracks as a reference for other mappers.",
     "icon": "https://raw.githubusercontent.com/openstreetmap/openstreetmap-website/HEAD/app/assets/favicons/apple-touch-icon.png"
   },
   {
@@ -824,6 +926,8 @@
     ],
     "tagline": "自架運動日誌並匯入手錶的訓練紀錄",
     "summary": "Endurain 是讓運動者自行保管訓練資料的追蹤服務。能從 Strava 或 Garmin Connect 帶入活動，也能直接讀取運動裝置記錄的 FIT 檔案，把不同來源的訓練集中查看。",
+    "taglineEn": "Collect workouts from a watch and fitness apps on your server",
+    "summaryEn": "Endurain is a self-hosted training log for activities from multiple sources. Import workouts from Strava or Garmin Connect, or open FIT files recorded by your watch to review everything together.",
     "icon": "https://raw.githubusercontent.com/endurain-project/endurain/HEAD/frontend/public/apple-touch-icon.png"
   },
   {
@@ -836,6 +940,8 @@
     "alternativeTo": [],
     "tagline": "記錄與各地業餘無線電台的通聯",
     "summary": "Wavelog 是給業餘無線電愛好者用的自架通聯紀錄簿。每次和其他電台取得聯繫後，可以從瀏覽器登錄這次通聯，再到地圖查看曾經聯絡過的電台分布。",
+    "taglineEn": "Log amateur radio contacts and map the stations you reach",
+    "summaryEn": "Wavelog is a self-hosted logbook for amateur radio operators. Enter each contact in your browser and open the map to see where the stations you've reached are located.",
     "icon": "https://raw.githubusercontent.com/wavelog/wavelog/HEAD/assets/icons/android/android-launchericon-192-192.png"
   },
   {
@@ -854,6 +960,8 @@
     ],
     "tagline": "安排重量訓練課表並追蹤飲食和體重",
     "summary": "wger 是結合健身課表和飲食日誌的運動管理工具。安排動作和組數時，可以設定往後如何增加訓練重量。也能記錄吃過的食物、身體圍度和照片，比較不同階段的變化。",
+    "taglineEn": "Plan strength workouts and track food, weight, and measurements",
+    "summaryEn": "The wger fitness journal combines strength training plans with a food diary. Choose exercises, plan your sets, and decide when to lift heavier weights. Compare body measurements, weight, and progress photos over time.",
     "icon": "https://raw.githubusercontent.com/wger-project/wger/HEAD/wger/core/static/images/logos/logo-512.png"
   },
   {
@@ -866,6 +974,8 @@
     "alternativeTo": [],
     "tagline": "整理禮物卡、折價券和會員卡",
     "summary": "VoucherVault 是能自行架設的電子票券夾。用手機掃描條碼就能收錄卡券，兌換時再亮出條碼或 QR Code。禮物卡還可以逐筆記錄使用情形，並設定到期通知。",
+    "taglineEn": "Store coupons and track gift card spending and expiration dates",
+    "summaryEn": "VoucherVault is a self-hosted wallet for gift cards, coupons, and loyalty cards. Scan cards with your phone and show a barcode or QR code at checkout. Log each gift card purchase and set reminders before a card expires.",
     "icon": "https://raw.githubusercontent.com/l4rm4nd/VoucherVault/HEAD/myapp/static/assets/img/manifest-icon-192.png",
     "screenshots": [
       "https://raw.githubusercontent.com/l4rm4nd/VoucherVault/HEAD/screenshots/dashboard.png",
@@ -885,6 +995,8 @@
     ],
     "tagline": "記錄每日飲食並計算自製餐點的營養",
     "summary": "kcal 是能自己維護食物資料的飲食日誌。經常自己下廚的人可以先把食材組成食譜，吃飯時再按餐次記錄，對照每天的熱量和營養目標。",
+    "taglineEn": "Log home cooking and compare meals with nutrition goals",
+    "summaryEn": "The kcal food journal lets you maintain your own list of foods and combine ingredients into recipes. Log each meal to see how your daily calories and nutrients compare with your goals.",
     "icon": "https://raw.githubusercontent.com/kcal-app/kcal/HEAD/public/apple-touch-icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/kcal-app/kcal/HEAD/screenshots/desktop.png",
@@ -902,6 +1014,8 @@
     "alternativeTo": [],
     "tagline": "和家人一起記錄餵奶、睡眠和換尿布",
     "summary": "Baby Buddy 是讓多位照顧者共用的育兒日誌。接手照顧時可以查寶寶上一次喝奶、換尿布和睡覺的時間，也能記下每天趴著活動了多久。",
+    "taglineEn": "Share a baby's feeding, sleep, and diaper log with caregivers",
+    "summaryEn": "Baby Buddy gives caregivers a shared journal they can host themselves. When you take over, check when the baby last ate, slept, or had a diaper change. You can also log daily tummy time.",
     "homepage": "https://docs.baby-buddy.net/",
     "icon": "https://raw.githubusercontent.com/babybuddy/babybuddy/HEAD/babybuddy/static_src/root/apple-touch-icon.png",
     "screenshots": [
@@ -919,6 +1033,8 @@
     "alternativeTo": [],
     "tagline": "透過網頁控制 3D 印表機並查看列印進度",
     "summary": "OctoPrint 是用瀏覽器操作家用 3D 印表機的控制軟體。可以從溫度曲線檢查噴頭和熱床狀態，預覽每一層的列印路徑。接上網路攝影機後還能直接查看成品印到哪裡。",
+    "taglineEn": "Watch a 3D print take shape from your browser",
+    "summaryEn": "OctoPrint puts your 3D printer's controls in a web browser. Check nozzle and bed temperatures on a graph, preview the path of each layer, or connect a webcam to watch the print in progress.",
     "icon": "https://raw.githubusercontent.com/OctoPrint/OctoPrint/HEAD/src/octoprint/static/img/apple-touch-icon-144x144.png"
   },
   {
@@ -931,6 +1047,8 @@
     "alternativeTo": [],
     "tagline": "替藏書、郵票和遊戲等實體收藏建檔",
     "summary": "Koillection 是用來管理各種實體收藏的自架工具。每種收藏都能自行設計要填的欄位，例如替書籍記下版本、替郵票記下發行年份。它沒有預設的資料來源，需要自己填寫或設定擷取方式。",
+    "taglineEn": "Catalog books, stamps, and games with fields you choose",
+    "summaryEn": "Koillection is a self-hosted catalog for physical collections. Track an edition for each book or an issue year for each stamp. There are no preset data sources, so enter details yourself or set up a way to import them.",
     "icon": "https://raw.githubusercontent.com/benjaminjonard/koillection/HEAD/assets/img/logos/koillection.png",
     "screenshots": [
       "https://user-images.githubusercontent.com/20560781/168048241-cfcb71ce-c296-4f1b-bbb8-ecfea1e31048.png",
@@ -947,6 +1065,8 @@
     "alternativeTo": [],
     "tagline": "用手機瀏覽網路硬碟相簿和上傳照片",
     "summary": "Pho 是讓 Android 手機直接連到網路儲存空間的相簿。家裡的硬碟若開放 SMB、WebDAV 或 NFS 存取，就能用它看照片或上傳新相片，無須再架設相簿服務。",
+    "taglineEn": "Browse photos on a network drive from Android",
+    "summaryEn": "Pho connects your Android photo gallery directly to network storage. If your home drive supports SMB, WebDAV, or NFS, you can view and upload photos without setting up a separate photo server.",
     "icon": "https://raw.githubusercontent.com/fregie/pho/HEAD/assets/icon/pho_icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/fregie/pho/HEAD/assets/screenshot/screenshot_local.png",
@@ -965,6 +1085,8 @@
     "alternativeTo": [],
     "tagline": "安排健身課表並記錄每組訓練",
     "summary": "openGym 是一款能離線使用的重訓日誌。排課表時可以看動作示範，練習時再逐組記下重量和次數。手機版可單獨使用，想在電腦上接著整理紀錄也能自架伺服器同步。",
+    "taglineEn": "Plan strength workouts and log each set offline",
+    "summaryEn": "With openGym, you can watch exercise demonstrations while planning a routine and log weights and reps as you train. The workout journal works on your phone alone. To sync your records to a computer, you can run your own server.",
     "icon": "https://raw.githubusercontent.com/DuarteSantos8/openGym/HEAD/frontend/public/icon-512.png"
   },
   {
@@ -977,6 +1099,8 @@
     "alternativeTo": [],
     "tagline": "掃描和製作條碼與 QR Code",
     "summary": "Binary Eye 是用手機相機讀取條碼的 Android 應用程式。碰到深色底、淺色線條的反白條碼也能辨識，還能把自己輸入的文字編成 QR Code。",
+    "taglineEn": "Scan barcodes and turn your own text into QR codes",
+    "summaryEn": "Binary Eye uses your Android camera to read barcodes, even ones with light bars on a dark background. Type in your own text to make a QR code that someone else can scan.",
     "icon": "https://raw.githubusercontent.com/markusfisch/BinaryEye/HEAD/app/src/main/res/drawable-xxxhdpi/logo.png",
     "screenshots": [
       "https://raw.githubusercontent.com/markusfisch/BinaryEye/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/screencap-scanning.png",
@@ -997,6 +1121,8 @@
     "alternativeTo": [],
     "tagline": "整理遊戲、影音和書籍收藏",
     "summary": "Tonkatsu Box 是將遊戲、電影、動漫和書籍收在一起的個人收藏管理器。同一套收藏還能納入音樂與 Podcast。更新時資料格式可能改變，開發者建議先用內建功能備份。",
+    "taglineEn": "Track games, movies, anime, and books in one collection",
+    "summaryEn": "Tonkatsu Box organizes your personal media library, including games, movies, anime, books, music, and podcasts. Updates may change how the app stores data, so the developers recommend using its built-in backup tool before updating.",
     "icon": "https://raw.githubusercontent.com/hacan359/tonkatsu_box/HEAD/web/icons/Icon-512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/hacan359/tonkatsu_box/HEAD/docs/screenshots/mockup_main_themes.jpg"
@@ -1012,6 +1138,8 @@
     "alternativeTo": [],
     "tagline": "調整手機手電筒的照明亮度",
     "summary": "FlashDim 是能分段調整亮度的 Android 手電筒。夜裡只想照亮手邊的物品時，可以把閃光燈調暗。調光需要 Android 13 以上，手機硬體也得支援。",
+    "taglineEn": "Dim your Android flashlight for a little light at night",
+    "summaryEn": "FlashDim is a flashlight app that gives you several brightness levels for lighting up nearby objects. Dimming requires Android 13 or later and a phone that supports adjustable flash brightness.",
     "icon": "https://raw.githubusercontent.com/cyb3rko/flashdim/HEAD/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
     "screenshots": [
       "https://raw.githubusercontent.com/cyb3rko/flashdim/HEAD/metadata/en-US/images/phoneScreenshots/1.png",
@@ -1029,6 +1157,8 @@
     "alternativeTo": [],
     "tagline": "追蹤影集觀看進度與待看電影",
     "summary": "Showly 是用來記錄電影和影集觀看進度的 Android 應用程式。逐集勾選看過的內容，下次打開就知道要接著看哪一集，也能和 Trakt 帳號同步。",
+    "taglineEn": "Track TV episodes and keep a list of movies to watch",
+    "summaryEn": "Showly is an Android app for tracking the movies and TV shows you watch. Check off episodes as you finish them to see where to pick up next time, and sync your progress with a Trakt account.",
     "homepage": "https://www.showlyapp.com/",
     "icon": "https://raw.githubusercontent.com/trakt/showly/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher_gray.png",
     "screenshots": [
@@ -1047,6 +1177,8 @@
     "alternativeTo": [],
     "tagline": "混合雨聲與海浪聲當專注背景音",
     "summary": "Ambie 是 Windows 上的環境音播放器。可以把雨聲、浪聲等聲音混在一起，分別調整音量，搭配專注計時器安排一段不受打擾的工作時間。",
+    "taglineEn": "Mix rain and ocean sounds for a timed focus session",
+    "summaryEn": "Ambie plays ambient sounds and white noise on Windows. Set the volume of rain and waves independently to create your own mix, then start the focus timer for a block of work.",
     "icon": "https://raw.githubusercontent.com/jenius-apps/ambie/HEAD/src/AmbientSounds.Uwp/Assets/Square44x44Logo.altform-unplated_targetsize-256.png"
   },
   {
@@ -1059,6 +1191,8 @@
     "alternativeTo": [],
     "tagline": "提醒久坐的 Mac 使用者起身休息",
     "summary": "HealthTick 是放在 Mac 選單列的休息計時器。休息時如果又開始打字或移動滑鼠，倒數就會暫停。每天休息幾次可以自己訂，提早休息也能補記。",
+    "taglineEn": "Take timed breaks that pause when you go back to work",
+    "summaryEn": "HealthTick is a break timer in the Mac menu bar. Typing or moving the mouse pauses the break countdown. Set a daily break goal and add breaks you took ahead of schedule.",
     "icon": "https://raw.githubusercontent.com/lifedever/health-tick-release/HEAD/logo.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/lifedever/health-tick-release/HEAD/screenshot.png",
@@ -1075,6 +1209,8 @@
     "alternativeTo": [],
     "tagline": "用手機辨認方位和記錄行走軌跡",
     "summary": "MBCompass 是結合指南針和 GPS 軌跡記錄的 Android 應用程式。對照地圖時可切換真北與磁北，走過的路線也能留在地圖上查看。",
+    "taglineEn": "Check your bearings and map your walk on Android",
+    "summaryEn": "MBCompass combines a compass with a GPS track recorder. Switch between true north and magnetic north when reading a map, then look back at the route you walked.",
     "icon": "https://raw.githubusercontent.com/CompassMB/MBCompass/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/CompassMB/MBCompass/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
@@ -1094,6 +1230,8 @@
     "alternativeTo": [],
     "tagline": "模擬住宅在不同季節的日照與遮蔭",
     "summary": "Building Sunlight Simulator 是用來估算住宅採光的日照模擬工具。在建案平面圖上描出各棟建築，輸入位置和高度，就能拖動時間看鄰棟的影子會落在哪裡。線上示範只提供範例，分析自己的圖面要下載使用。",
+    "taglineEn": "See how nearby buildings shade a home through the seasons",
+    "summaryEn": "Building Sunlight Simulator estimates how much sun reaches a home. Trace buildings on a site plan, enter their locations and heights, and move through time to see where shadows fall. The online demo uses samples only, so download the app to analyze your own plans.",
     "icon": "https://raw.githubusercontent.com/SeanWong17/building-sunlight-simulator/HEAD/src-tauri/icons/Square310x310Logo.png",
     "screenshots": [
       "https://raw.githubusercontent.com/SeanWong17/building-sunlight-simulator/HEAD/examples/vis.png",
@@ -1110,6 +1248,8 @@
     "alternativeTo": [],
     "tagline": "替愛車記錄保養項目和油耗",
     "summary": "LubeLogger 是架在自己伺服器上的車輛保養日誌。把每次加油的里程和油量記下來，就能追蹤油耗變化，查保養紀錄時也不用再翻找紙本收據。",
+    "taglineEn": "Keep a service history and track your car's fuel economy",
+    "summaryEn": "LubeLogger is a vehicle maintenance log you run on your own server. Record mileage and fuel at each fill-up to see how fuel economy changes, and look up past service without digging through receipts.",
     "icon": "https://raw.githubusercontent.com/hargata/lubelog/HEAD/wwwroot/defaults/lubelogger_icon_192.png"
   },
   {
@@ -1122,6 +1262,8 @@
     "alternativeTo": [],
     "tagline": "在地圖標記足跡並和旅伴排行程",
     "summary": "AdventureLog 是把旅行紀錄和行程規劃放在同一張地圖上的自架服務。可以標出走訪過的國家和城市，再邀請旅伴一起整理景點清單，把下一趟旅行排成逐日行程。",
+    "taglineEn": "Map past travels and plan the next trip together",
+    "summaryEn": "AdventureLog combines a travel diary and trip planner on a map you host yourself. Mark countries and cities you've visited, then invite travel companions to collect places to see and build a day-by-day itinerary.",
     "icon": "https://raw.githubusercontent.com/seanmorley15/AdventureLog/HEAD/documentation/public/icon-512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/seanmorley15/AdventureLog/HEAD/brand/screenshots/map-light.webp",
@@ -1142,6 +1284,8 @@
     ],
     "tagline": "和朋友分攤開銷並算出誰該付給誰",
     "summary": "Spliit 是適合團體旅行和室友共用的分帳工具。每筆費用都能指定參加的人，也能依不同金額分攤。結算時會列出每人應收或應付的差額，還款後再登記就好。",
+    "taglineEn": "Split shared expenses and see who owes whom",
+    "summaryEn": "Spliit keeps a running tally of expenses for roommates or group trips. Choose who shares each bill and assign different amounts if needed. When it's time to settle up, check each person's balance and record repayments.",
     "icon": "https://raw.githubusercontent.com/spliit-app/spliit/HEAD/public/logo/256x256.png"
   }
 ]

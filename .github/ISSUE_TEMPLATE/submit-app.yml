@@ -1,32 +1,32 @@
-name: 推薦軟體
-description: 推薦一款能安裝、執行或自行架設的開源軟體。
-title: "推薦軟體｜"
+name: Suggest an app (English)
+description: Suggest an open-source app that people can install, run, or host themselves.
+title: "App suggestion | "
 body:
   - type: input
     id: repository
     attributes:
-      label: GitHub 專案網址
+      label: GitHub repository URL
       placeholder: https://github.com/owner/repo
     validations:
       required: true
   - type: textarea
     id: purpose
     attributes:
-      label: 這款軟體能做什麼？
-      description: 請用自己的話簡介用途，舉一個實際使用的例子。
+      label: What does the app do?
+      description: Describe it in your own words and give an example of how you use it.
     validations:
       required: true
   - type: input
     id: alternative
     attributes:
-      label: 可以取代哪款產品？哪些功能可以取代？
-      description: 沒有對應產品時請填「無」。
+      label: Which product and features can it replace?
+      description: Enter "None" if it does not replace another product.
     validations:
       required: true
   - type: dropdown
     id: platforms
     attributes:
-      label: 支援的平台（可複選）
+      label: Supported platforms (select all that apply)
       multiple: true
       options:
         - Windows
@@ -34,23 +34,23 @@ body:
         - Linux
         - Android
         - iOS
-        - 網頁
-        - 自行架設
+        - Web
+        - Self-hosted
     validations:
       required: true
   - type: dropdown
     id: author
     attributes:
-      label: 你是這款軟體的作者或維護者嗎？
+      label: Are you an author or maintainer of this app?
       options:
-        - 是
-        - 否
+        - "Yes"
+        - "No"
     validations:
       required: true
   - type: checkboxes
     id: license
     attributes:
-      label: 開源授權
+      label: Open-source license
       options:
-        - label: 我已確認專案公開原始碼，並列出允許使用、修改與再散布的開源授權。
+        - label: I checked that the source code is public and the license lets people use, modify, and redistribute it.
           required: true

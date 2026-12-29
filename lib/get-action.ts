@@ -1,5 +1,6 @@
-import type { App, AppSummary, Asset, PlatformId } from "@/lib/catalog/types";
-import { archLabel, formatSize, platformLabels } from "@/lib/labels";
+import type { App, AppSummary, Asset, Lang } from "@/lib/catalog/types";
+import { i18n } from "@/lib/i18n";
+import { formatSize } from "@/lib/labels";
 
 export type DevicePlatform = Asset["platform"];
 
@@ -17,19 +18,20 @@ const ARCH_ORDER: Record<DevicePlatform, Asset["arch"][]> = {
   ios: ["universal", "arm64", "unknown", "x64", "x86"],
 };
 
-export function packageKind(format: string): string {
+export function packageKind(lang: Lang, format: string): string {
+  const { t } = i18n(lang);
   const f = format.toLowerCase();
-  if (ARCHIVES.has(f)) return "免安裝壓縮包";
-  if (f === "appimage") return "免安裝執行檔";
-  if (["exe", "msi", "dmg", "pkg", "deb", "rpm", "apk", "ipa"].includes(f)) return "安裝檔";
+  if (ARCHIVES.has(f)) return t("Archive, no install", "免安裝壓縮包");
+  if (f === "appimage") return t("Runs without installing", "免安裝執行檔");
+  if (["exe", "msi", "dmg", "pkg", "deb", "rpm", "apk", "ipa"].includes(f)) return t("Installer", "安裝檔");
   return "";
 }
 
-export function describeAsset(asset: Asset, version?: string | null): string {
+export function describeAsset(lang: Lang, asset: Asset, version?: string | null): string {
   return [
     version ?? null,
-    packageKind(asset.format),
-    archLabel(asset.arch, asset.platform),
+    packageKind(lang, asset.format),
+    i18n(lang).L.arch(asset.arch, asset.platform),
     `.${asset.format}`,
     formatSize(asset.size),
   ]
@@ -50,14 +52,17 @@ export function isReadyToUse(app: Pick<AppSummary, "platforms">): boolean {
 }
 
 /** Short human label describing how a visitor gets the app. */
-export function acquisitionLabel(app: Pick<AppSummary, "platforms" | "files">): string {
+export function acquisitionLabel(lang: Lang, app: Pick<AppSummary, "platforms" | "files">): string {
+  const { t } = i18n(lang);
   if (!isReadyToUse(app)) {
-    return MOBILE_ORDER.some((p) => app.platforms.includes(p)) ? "需自架主機（有手機 App）" : "需自架主機";
+    return MOBILE_ORDER.some((p) => app.platforms.includes(p)) 
+      ? t("Needs your own server (has a phone app)", "需自架主機（有手機 App）")
+      : t("Needs your own server", "需自架主機");
   }
   const nativeFiles = (app.files ?? []).filter((p) => app.platforms.includes(p));
-  if (nativeFiles.length > 0) return "直接下載安裝";
-  if (NATIVE_ORDER.some((p) => app.platforms.includes(p))) return "官網／商店取得";
-  return "開啟網頁即用";
+  if (nativeFiles.length > 0) return t("Direct download", "直接下載安裝");
+  if (NATIVE_ORDER.some((p) => app.platforms.includes(p))) return t("From its website or an app store", "官網／商店取得");
+  return t("Opens in the browser", "開啟網頁即用");
 }
 
 /** Whether the app works directly on the visitor's device without setting up a server. */
@@ -125,12 +130,14 @@ export type GetAction =
  * Resolves the single primary call-to-action on an app page without contradictions.
  */
 export function resolveGetAction(
+  lang: Lang,
   app: Pick<App, "platforms" | "assets" | "homepage" | "repoUrl" | "version">,
   device: DevicePlatform | null,
 ): GetAction {
+  const { t, L } = i18n(lang);
   const hasHomepage = Boolean(app.homepage);
   const officialUrl = app.homepage ?? app.repoUrl;
-  const officialPlace = hasHomepage ? "官網" : "GitHub 專案頁";
+  const officialPlace = hasHomepage ? t("its website", "官網") : t("GitHub", "GitHub 專案頁");
   const clientAssets = app.assets.filter((a) => app.platforms.includes(a.platform));
 
   // 1. Server-first apps (including self-hosted services with companion mobile apps like Immich)
@@ -139,10 +146,10 @@ export function resolveGetAction(
     return {
       kind: "external",
       url: officialUrl,
-      label: "看架設與安裝說明",
+      label: t("Read the setup guide", "看架設與安裝說明"),
       note: hasMobileCompanion
-        ? "需先架設在主機或 NAS（另有手機 App 可連線）"
-        : "需自行架設在主機或 NAS（多半使用 Docker）",
+        ? t("Set it up on a server or NAS first, then connect with its phone app", "需先架設在主機或 NAS（另有手機 App 可連線）")
+        : t("Runs on your own server or NAS, usually with Docker", "需自行架設在主機或 NAS（多半使用 Docker）"),
     };
   }
 
@@ -156,18 +163,23 @@ export function resolveGetAction(
           kind: "download",
           platform: device,
           files,
-          label: armOnly ? `下載 ${platformLabels[device]} 版（ARM64）` : `下載 ${platformLabels[device]} 版`,
-          note: describeAsset(files[0], app.version),
+          label: armOnly
+            ? t(`Download for ${L.platform[device]} (ARM64)`, `下載 ${L.platform[device]} 版（ARM64）`)
+            : t(`Download for ${L.platform[device]}`, `下載 ${L.platform[device]} 版`),
+          note: describeAsset(lang, files[0], app.version),
         };
       }
       return {
         kind: "external",
         url: officialUrl,
-        label: `前往${officialPlace}取得 ${platformLabels[device]} 版`,
+        label: t(
+          `Get the ${L.platform[device]} version from ${officialPlace}`,
+          `前往${officialPlace}取得 ${L.platform[device]} 版`,
+        ),
         note:
           device === "ios" || device === "android"
-            ? `透過${officialPlace}或應用程式商店安裝`
-            : `安裝檔發布於${officialPlace}`,
+            ? t(`Install it from ${officialPlace} or an app store`, `透過${officialPlace}或應用程式商店安裝`)
+            : t(`The installer is on ${officialPlace}`, `安裝檔發布於${officialPlace}`),
       };
     }
 
@@ -175,16 +187,21 @@ export function resolveGetAction(
       return {
         kind: "external",
         url: officialUrl,
-        label: hasHomepage ? "開啟網頁版" : "前往 GitHub 專案頁取得",
-        note: hasHomepage ? "免安裝，直接在瀏覽器使用" : "支援瀏覽器或擴充套件",
+        label: hasHomepage ? t("Open the web app", "開啟網頁版") : t("Get it on GitHub", "前往 GitHub 專案頁取得"),
+        note: hasHomepage
+          ? t("Runs in your browser, nothing to install", "免安裝，直接在瀏覽器使用")
+          : t("Runs in the browser or as an extension", "支援瀏覽器或擴充套件"),
       };
     }
 
-    const supported = app.platforms.map((p: PlatformId) => platformLabels[p]).join("、");
+    const supported = L.list(app.platforms.map((p) => L.platform[p]));
     return {
       kind: "unsupported",
       device,
-      supportedText: `沒有 ${platformLabels[device]} 版，支援 ${supported}`,
+      supportedText: t(
+        `Not available for ${L.platform[device]}. Works on ${supported}.`,
+        `沒有 ${L.platform[device]} 版，支援 ${supported}`,
+      ),
       fallbackUrl: officialUrl,
       hasHomepage,
     };
@@ -195,8 +212,8 @@ export function resolveGetAction(
   if (assetPlatforms.length > 0) {
     return {
       kind: "choose-platform",
-      label: "選擇系統下載",
-      note: [app.version, assetPlatforms.map((p) => platformLabels[p]).join("、")].filter(Boolean).join(" · "),
+      label: t("Choose your system", "選擇系統下載"),
+      note: [app.version, L.list(assetPlatforms.map((p) => L.platform[p]))].filter(Boolean).join(" · "),
     };
   }
 
@@ -204,15 +221,20 @@ export function resolveGetAction(
     return {
       kind: "external",
       url: officialUrl,
-      label: hasHomepage ? "開啟網頁版" : "前往 GitHub 專案頁取得",
-      note: hasHomepage ? "免安裝，直接在瀏覽器使用" : "支援瀏覽器或擴充套件",
+      label: hasHomepage ? t("Open the web app", "開啟網頁版") : t("Get it on GitHub", "前往 GitHub 專案頁取得"),
+      note: hasHomepage
+          ? t("Runs in your browser, nothing to install", "免安裝，直接在瀏覽器使用")
+          : t("Runs in the browser or as an extension", "支援瀏覽器或擴充套件"),
     };
   }
 
   return {
     kind: "external",
     url: officialUrl,
-    label: hasHomepage ? "前往官方網站下載" : "前往 GitHub 專案頁",
-    note: `支援 ${app.platforms.map((p) => platformLabels[p]).join("、")}`,
+    label: hasHomepage ? t("Get it from its website", "前往官方網站下載") : t("Get it on GitHub", "前往 GitHub 專案頁"),
+    note: t(
+      `Works on ${L.list(app.platforms.map((p) => L.platform[p]))}`,
+      `支援 ${L.list(app.platforms.map((p) => L.platform[p]))}`,
+    ),
   };
 }

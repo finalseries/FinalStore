@@ -1,15 +1,16 @@
 "use client";
 
-import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { HeartIcon, MenuIcon } from "lucide-react";
 
+import { LanguageSwitch, Link, useI18n } from "@/components/site/lang";
 import { SearchButton } from "@/components/site/search";
 import { ThemeToggle } from "@/components/site/theme";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { useFavorites } from "@/lib/favorites";
+import { barePath } from "@/lib/i18n";
 import { moreNav, nav, site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
@@ -27,7 +28,8 @@ function BrandMark() {
 }
 
 export function Header() {
-  const pathname = usePathname();
+  const { lang, t } = useI18n();
+  const pathname = barePath(usePathname());
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const favCount = useFavorites().length;
@@ -55,7 +57,7 @@ export function Header() {
           <BrandMark />
           {site.name}
         </Link>
-        <nav aria-label="主選單" className="hidden items-center gap-1 md:flex">
+        <nav aria-label={t("Main", "主選單")} className="hidden items-center gap-0.5 lg:flex xl:gap-1">
           {nav.map((item) => {
             const active = isCurrent(item.href);
             return (
@@ -64,23 +66,23 @@ export function Header() {
                 href={item.href}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "flex min-h-10 items-center rounded-full px-3 text-[15px] font-bold whitespace-nowrap transition-colors outline-none lg:px-3.5 focus-visible:ring-3 focus-visible:ring-ring/50",
+                  "flex min-h-10 items-center rounded-full px-2.5 text-[15px] font-bold whitespace-nowrap transition-colors outline-none xl:px-3.5 focus-visible:ring-3 focus-visible:ring-ring/50",
                   active
                     ? "bg-primary-soft text-primary"
                     : "text-foreground/85 hover:bg-muted hover:text-foreground",
                 )}
               >
-                {item.label}
+                {item.label[lang]}
               </Link>
             );
           })}
         </nav>
         <div className="ml-auto flex items-center gap-0.5">
-          <SearchButton className="mr-1 hidden min-h-11 w-60 lg:flex xl:w-88" />
-          <SearchButton compact className="lg:hidden" />
+          <SearchButton className="mr-1 hidden min-h-11 w-62 xl:flex 2xl:w-88" />
+          <SearchButton compact className="xl:hidden" />
           <Link
             href="/favorites/"
-            aria-label={favCount > 0 ? `我的收藏（${favCount} 個）` : "我的收藏"}
+            aria-label={favCount > 0 ? t(`Favorites (${favCount})`, `我的收藏（${favCount} 個）`) : t("Favorites", "我的收藏")}
             aria-current={isCurrent("/favorites/") ? "page" : undefined}
             className={cn(
               buttonVariants({ variant: "ghost", size: favCount > 0 ? "sm" : "icon" }),
@@ -93,10 +95,11 @@ export function Header() {
             <HeartIcon className={cn("size-5", favCount > 0 && "fill-rose-500 text-rose-500")} />
             {favCount > 0 && <span className="text-[13px] tabular-nums">{favCount}</span>}
           </Link>
+          <LanguageSwitch className="max-sm:hidden" />
           <ThemeToggle />
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger
-              render={<Button variant="ghost" size="icon" className="size-11 md:hidden" aria-label="開啟選單" />}
+              render={<Button variant="ghost" size="icon" className="size-11 lg:hidden" aria-label={t("Open menu", "開啟選單")} />}
             >
               <MenuIcon className="size-5" />
             </SheetTrigger>
@@ -107,7 +110,7 @@ export function Header() {
                   {site.name}
                 </SheetTitle>
               </SheetHeader>
-              <nav aria-label="手機選單" className="grid gap-1 px-2">
+              <nav aria-label={t("Menu", "手機選單")} className="grid gap-1 px-2">
                 {[...nav, ...moreNav].map((item) => {
                   const active = isCurrent(item.href);
                   const isFav = item.href === "/favorites/";
@@ -122,7 +125,7 @@ export function Header() {
                         active ? "bg-primary-soft text-primary" : "hover:bg-muted",
                       )}
                     >
-                      <span>{item.label}</span>
+                      <span>{item.label[lang]}</span>
                       {isFav && favCount > 0 && (
                         <span className="rounded-full bg-rose-500/15 px-2.5 py-0.5 text-sm font-extrabold text-rose-600 tabular-nums dark:text-rose-400">
                           {favCount}
@@ -131,6 +134,7 @@ export function Header() {
                     </Link>
                   );
                 })}
+                <LanguageSwitch className="mt-1 h-12 justify-start rounded-xl px-3.5 text-lg sm:hidden" />
               </nav>
             </SheetContent>
           </Sheet>

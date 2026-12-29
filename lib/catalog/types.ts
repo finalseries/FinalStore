@@ -3,6 +3,9 @@
  * Plain TypeScript with no framework imports, so the pipeline runs outside Next.js.
  */
 
+export const LANGS = ["en", "zh"] as const;
+export type Lang = (typeof LANGS)[number];
+
 export const PLATFORM_IDS = ["windows", "macos", "linux", "android", "ios", "selfhosted", "web"] as const;
 export type PlatformId = (typeof PLATFORM_IDS)[number];
 
@@ -56,7 +59,7 @@ export type SourceId = "awesome-selfhosted" | "hellogithub" | "openalternative" 
 /** Who recommended the app. We store the fact and a link, never the source's own text. */
 export interface SourceMention {
   source: SourceId;
-  /** Shown as is, e.g. "HelloGitHub 第 128 期". */
+  /** Periodicals include the issue number in either language. */
   label: string;
   url: string;
 }
@@ -69,7 +72,7 @@ export interface AppSummary {
   repo: string;
   /** Display name, e.g. "Immich". */
   name: string;
-  /** One line in Traditional Chinese (Taiwan), written for this site. About 15 to 40 characters. */
+  /** One line about what the app does. */
   tagline: string;
   icon: string | null;
   category: CategoryId;
@@ -95,7 +98,7 @@ export interface AppSummary {
 }
 
 export interface App extends AppSummary {
-  /** Two to four sentences in Traditional Chinese (Taiwan), written for this site. */
+  /** A short description written for this site. */
   summary: string;
   /** Original GitHub description. */
   description: string;
@@ -115,9 +118,9 @@ export interface App extends AppSummary {
 export interface Product {
   slug: string;
   name: string;
-  /** Other spellings people search for, including Chinese ones. */
+  /** Other spellings people search for. */
   aliases: string[];
-  /** What it is, in a few Traditional Chinese words, e.g. "雲端相簿". */
+  /** What it is, in a few words, e.g. "cloud photo library". */
   kind: string;
   /** App ids, best first. */
   appIds: string[];
@@ -127,7 +130,7 @@ export interface Product {
 export interface Tag {
   /** Lower-case, safe in a URL, e.g. "markdown". */
   id: string;
-  /** Shown as is: Traditional Chinese where a common word exists, otherwise the usual name, e.g. "終端機" or "Markdown". */
+  /** Display name, e.g. "Terminals" or "Markdown". */
   label: string;
 }
 
@@ -136,4 +139,27 @@ export interface Catalog {
   tags: Tag[];
   apps: App[];
   products: Product[];
+}
+
+/** Stored records keep Traditional Chinese in the original fields. */
+export interface AppData extends App {
+  /** Only when the name itself is written in Chinese. */
+  nameEn?: string;
+  taglineEn: string;
+  summaryEn: string;
+}
+
+export interface ProductData extends Product {
+  kindEn: string;
+}
+
+export interface TagData extends Tag {
+  labelEn: string;
+}
+
+export interface CatalogData {
+  generatedAt: string;
+  tags: TagData[];
+  apps: AppData[];
+  products: ProductData[];
 }

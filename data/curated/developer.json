@@ -14,6 +14,8 @@
     ],
     "tagline": "在同一個介面查詢和管理多種資料庫",
     "summary": "DBeaver 是支援多種資料庫的圖形管理工具。可以用 SQL 查詢資料，切到關聯圖查看資料表怎麼連接，也能在不同資料庫間搬移資料。",
+    "taglineEn": "Query and manage different databases from one desktop app",
+    "summaryEn": "DBeaver is a graphical SQL client that works with many kinds of databases. Run a query, switch to a diagram to see how tables connect, or transfer data between databases.",
     "icon": "https://raw.githubusercontent.com/dbeaver/dbeaver/HEAD/product/community/icons/dbeaver.png"
   },
   {
@@ -30,6 +32,8 @@
     ],
     "tagline": "使用社群編譯的 VS Code 程式碼編輯器",
     "summary": "VSCodium 是社群依據 VS Code 原始碼編譯的程式碼編輯器。預設停用遙測並使用 Open VSX，能安裝的擴充功能與微軟市集有所不同。",
+    "taglineEn": "Edit code in a community build of VS Code with telemetry off",
+    "summaryEn": "VSCodium is a community-built editor compiled from the VS Code source. It disables telemetry by default and uses Open VSX for extensions, so the selection differs from Microsoft's marketplace.",
     "icon": "https://raw.githubusercontent.com/vscodium/vscodium/HEAD/src/stable/src/vs/workbench/browser/media/code-icon.svg"
   },
   {
@@ -44,6 +48,8 @@
     ],
     "tagline": "從 Windows 檔案總管開啟 Git 圖形介面",
     "summary": "Git Extensions 是 Windows 上的 Git 圖形工具，可在獨立視窗管理程式碼版本。也能整合進檔案總管或 Visual Studio，直接從專案開啟。",
+    "taglineEn": "Open a graphical Git client from Windows File Explorer",
+    "summaryEn": "Git Extensions gives Windows users a graphical way to manage Git repositories. Work in a standalone window or open the project directly from File Explorer or Visual Studio.",
     "license": "GPL-3.0",
     "icon": "https://raw.githubusercontent.com/gitextensions/gitextensions/HEAD/setup/assets/Logo/git-extensions-logo-128px.png"
   },
@@ -59,6 +65,8 @@
     "alternativeTo": [],
     "tagline": "替不同命令列環境設定一致的提示字元",
     "summary": "Starship 是跨 Shell 的命令列提示字元工具。可以讓提示列顯示目前的 Git 分支、使用中的程式語言版本和上一道指令花費的時間。",
+    "taglineEn": "Set up a consistent command prompt across shells",
+    "summaryEn": "Starship is a customizable prompt that works across different command shells. Show the current Git branch, the active language version, and how long the last command took right where you type.",
     "icon": "https://raw.githubusercontent.com/starship/starship/HEAD/media/icon.svg"
   },
   {
@@ -73,6 +81,8 @@
     "alternativeTo": [],
     "tagline": "在不同電腦用熟悉的終端機操作文字指令",
     "summary": "Alacritty 是以 OpenGL 繪製文字的終端機，能自訂顯示方式並搭配其他命令列工具使用。專案仍標示為測試版，有些功能尚未完成。",
+    "taglineEn": "Use the same terminal setup on Windows, macOS, and Linux",
+    "summaryEn": "Alacritty is a customizable terminal emulator that draws text with OpenGL. You can tailor the display to your preferences and use it with your usual command-line tools. It's still in beta, and some features are unfinished.",
     "screenshots": [
       "https://raw.githubusercontent.com/alacritty/alacritty/master/extra/promo/alacritty-readme.png"
     ],
@@ -88,6 +98,8 @@
     "alternativeTo": [],
     "tagline": "用分頁集中管理 Windows 命令列視窗",
     "summary": "Windows Terminal 是微軟開發的分頁式終端機。可以在同一個視窗並排開啟 PowerShell、命令提示字元和 WSL，分別設定字型與配色。",
+    "taglineEn": "Organize Windows command-line sessions in tabs and panes",
+    "summaryEn": "Microsoft's Windows Terminal brings PowerShell, Command Prompt, and WSL together in a tabbed window. Run them side by side and choose a different font and color scheme for each shell.",
     "icon": "https://raw.githubusercontent.com/microsoft/terminal/HEAD/res/terminal/Terminal.svg"
   },
   {
@@ -104,6 +116,8 @@
     ],
     "tagline": "用鍵盤選取多處文字再一次套用編輯動作",
     "summary": "Helix 是以鍵盤操作的模式化文字編輯器。先選取文字再執行指令，同一個編輯動作可以一次套用到多個選取範圍。",
+    "taglineEn": "Select several passages with the keyboard and edit them at once",
+    "summaryEn": "Helix is a keyboard-driven text editor with separate modes for different tasks. Select the text first, then issue a command to apply the same change to every selection.",
     "screenshots": [
       "https://raw.githubusercontent.com/helix-editor/helix/HEAD/screenshot.png"
     ],
@@ -124,6 +138,8 @@
     ],
     "tagline": "在桌面編輯器裡直接使用語言伺服器",
     "summary": "Lapce 是以 Rust 開發的程式碼編輯器。內建語言伺服器協定支援，編寫程式時可取得補全建議，也能直接跳到定義。",
+    "taglineEn": "Get code completions and jump to definitions with language servers",
+    "summaryEn": "Lapce is a desktop code editor written in Rust. Built-in support for the Language Server Protocol lets you see completion suggestions as you type and jump straight to a symbol's definition.",
     "screenshots": [
       "https://raw.githubusercontent.com/lapce/lapce/master/extra/images/screenshot.png?raw=true"
     ],
@@ -143,6 +159,8 @@
     ],
     "tagline": "用輕量的整合開發環境編寫小型程式",
     "summary": "Geany 是依賴套件較少的整合開發環境，能在同一個程式裡撰寫和編修程式碼。設計上不綁定特定的桌面環境。",
+    "taglineEn": "Write small programs in a lightweight desktop IDE",
+    "summaryEn": "Geany is a development environment for writing and editing code on Windows, macOS, and Linux. It has few dependencies and doesn't tie you to a particular desktop environment.",
     "icon": "https://raw.githubusercontent.com/geany/geany/HEAD/icons/scalable/geany.svg"
   },
   {
@@ -157,6 +175,8 @@
     ],
     "tagline": "在 Android 編寫程式並使用內建終端機",
     "summary": "Xed-Editor 是支援語法醒目提示和語言伺服器的 Android 程式碼編輯器。要執行命令時，可以直接切到內建的終端機。",
+    "taglineEn": "Write code and run terminal commands on Android",
+    "summaryEn": "Xed-Editor is an Android code editor with syntax highlighting and language server support. When you need to run a command, switch to the built-in terminal without leaving the editor.",
     "screenshots": [
       "https://raw.githubusercontent.com/xed-editor/xed-editor/HEAD//fastlane/metadata/android/en-US/images/phoneScreenshots/01.jpg",
       "https://raw.githubusercontent.com/xed-editor/xed-editor/HEAD//fastlane/metadata/android/en-US/images/phoneScreenshots/03.jpg",
@@ -175,6 +195,8 @@
     "alternativeTo": [],
     "tagline": "在終端機整理試算表、資料庫和 JSON 資料",
     "summary": "VisiData 是用鍵盤瀏覽表格的工具，可直接讀取 CSV、JSON、Excel 和 SQLite。Windows 使用者需要先準備 WSL。",
+    "taglineEn": "Explore spreadsheets, databases, and JSON from the terminal",
+    "summaryEn": "VisiData is a keyboard-driven tool for browsing and organizing data in tables. It reads CSV, JSON, Excel, and SQLite files directly. On Windows, you'll need to set up WSL first.",
     "icon": "https://raw.githubusercontent.com/saulpw/visidata/HEAD/visidata/desktop/icons/48x48/visidata.png"
   },
   {
@@ -187,6 +209,8 @@
     "alternativeTo": [],
     "tagline": "在 Windows 桌面直接查看和查詢 Parquet",
     "summary": "ParquetViewer 是 Windows 上的 Apache Parquet 檔案檢視器。可以直接瀏覽欄位和資料列，也能用 SQL 查詢篩出要看的紀錄。",
+    "taglineEn": "Browse Parquet files on Windows and query them with SQL",
+    "summaryEn": "ParquetViewer opens Apache Parquet files in a Windows desktop app. Look through the rows and columns directly, or write a SQL query to narrow the view to the records you need.",
     "screenshots": [
       "https://raw.githubusercontent.com/mukunku/ParquetViewer/main/wiki_images/main_screenshot5.png"
     ],
@@ -204,6 +228,8 @@
     "alternativeTo": [],
     "tagline": "在終端機用圖形查看 Git 提交歷程",
     "summary": "Serie 是利用終端機圖片顯示功能繪製分支圖的 Git 歷程檢視器。查看多條分支時，可以沿著線條追溯合併關係。",
+    "taglineEn": "Follow Git branches and merges on a graph in your terminal",
+    "summaryEn": "Serie draws a Git commit graph using your terminal's image support. Follow the lines through a busy commit history to see where branches split off and merged again.",
     "screenshots": [
       "https://raw.githubusercontent.com/lusingander/serie/HEAD/img/list.png",
       "https://raw.githubusercontent.com/lusingander/serie/HEAD/img/refs.png",
@@ -224,6 +250,8 @@
     "alternativeTo": [],
     "tagline": "批次檢查、最佳化與簽署 PDF 文件",
     "summary": "pdfcpu 是 Go 程式庫和命令列工具，能驗證 PDF 結構、組合文件及加密。適合把固定的文件處理步驟寫進自動化流程。",
+    "taglineEn": "Validate, optimize, and sign PDFs in batches",
+    "summaryEn": "Available as a Go library and a command-line tool, pdfcpu automates routine PDF work. Build a workflow that checks file structure, combines documents, and encrypts the result.",
     "useOrgIcon": true
   },
   {
@@ -239,6 +267,8 @@
     ],
     "tagline": "在瀏覽器組合 API 請求並檢查伺服器回應",
     "summary": "Hoppscotch 是網頁版 API 測試工具，可選擇 HTTP 方法、填寫參數並檢視回應。團隊也能自行部署服務。",
+    "taglineEn": "Build API requests and inspect responses in your browser",
+    "summaryEn": "Hoppscotch is a web app for testing APIs. Choose an HTTP method, fill in the parameters, and send the request to see what the server returns. Teams can also run Hoppscotch on their own servers.",
     "icon": "https://raw.githubusercontent.com/hoppscotch/hoppscotch/HEAD/packages/hoppscotch-common/public/icon.png"
   },
   {
@@ -255,6 +285,8 @@
     ],
     "tagline": "把 API 測試集合存成團隊能一起管理的本機檔案",
     "summary": "Bruno 是桌面 API 用戶端，將請求集合寫進專案資料夾。能以 YAML 保存設定，讓同事透過版本控制一起檢查修改。",
+    "taglineEn": "Keep API test collections in local files your team can review",
+    "summaryEn": "Bruno is a desktop API client that saves request collections in your project folder. Store settings in YAML so teammates can review changes through the same version control system they use for code.",
     "license": "MIT",
     "screenshots": [
       "https://raw.githubusercontent.com/usebruno/bruno/HEAD/assets/images/landing-2-light.png#gh-dark-mode-only"
@@ -275,6 +307,8 @@
     ],
     "tagline": "整理 REST、GraphQL 和 gRPC 的 API 測試",
     "summary": "Insomnia 是能管理 REST、GraphQL 和 gRPC 請求的跨平台 API 用戶端，也能測試 WebSocket。後端尚未完成時，可搭配模擬伺服器準備測試回應。",
+    "taglineEn": "Organize and test REST, GraphQL, and gRPC requests",
+    "summaryEn": "Insomnia is a desktop API client for REST, GraphQL, gRPC, WebSockets, and more. If the backend is still under development, use a mock server to try out the responses you expect.",
     "screenshots": [
       "https://raw.githubusercontent.com/Kong/insomnia/develop/screenshots/main.png"
     ],
@@ -294,6 +328,8 @@
     ],
     "tagline": "用同一個桌面工具測試一般和串流 API",
     "summary": "Yaak 是支援 REST、GraphQL 和 gRPC 的 API 用戶端。要測試持續送出的訊息時，也可以開啟 SSE 或 WebSocket 連線。",
+    "taglineEn": "Test API requests and live message streams from your desktop",
+    "summaryEn": "Yaak is a desktop client for organizing and sending REST, GraphQL, and gRPC requests. To test a stream of incoming messages, open a WebSocket or Server-Sent Events connection.",
     "icon": "https://raw.githubusercontent.com/mountain-loop/yaak/HEAD/crates-tauri/yaak-app-client/icons/release/128x128.png"
   },
   {
@@ -310,6 +346,8 @@
     ],
     "tagline": "比對多個文字檔，整理三方合併的差異",
     "summary": "KDiff3 是檔案比對及合併工具，適合處理有共同基礎版本的修改。能從 KDE Dolphin 或 Windows 檔案總管的選單開啟。",
+    "taglineEn": "Compare text files and resolve three-way merges",
+    "summaryEn": "KDiff3 is a file and folder comparison tool that can merge two sets of edits against a common original. Start a comparison from the context menu in KDE's Dolphin file manager or Windows File Explorer.",
     "icon": "https://raw.githubusercontent.com/kde/kdiff3/HEAD/logo.png"
   },
   {
@@ -324,6 +362,8 @@
     "alternativeTo": [],
     "tagline": "在一個終端機裡同時處理多個命令列工作",
     "summary": "WezTerm 是以 Rust 開發的跨平台終端機。它以顯示卡加速畫面繪製，並內建多工功能，能在同一個環境管理多個工作階段。",
+    "taglineEn": "Manage multiple command-line sessions in a single terminal",
+    "summaryEn": "WezTerm is a GPU-accelerated terminal written in Rust for Windows, macOS, and Linux. Its built-in multiplexer lets you keep several shell sessions running and switch between them in the same app.",
     "license": "MIT",
     "icon": "https://raw.githubusercontent.com/wezterm/wezterm/HEAD/assets/icon/wezterm-icon.svg"
   },
@@ -342,6 +382,8 @@
     ],
     "tagline": "和其他開發者即時共同編輯程式碼",
     "summary": "Zed 是支援多人協作的桌面程式碼編輯器。可以邀請同伴在同一份程式碼上工作，三大桌面系統都有安裝版本。",
+    "taglineEn": "Edit the same code with teammates in real time",
+    "summaryEn": "Zed is a collaborative desktop code editor for Windows, macOS, and Linux. Invite a teammate into your project to work on the same code together and see each other's edits as they happen.",
     "license": "GPL-3.0-or-later",
     "screenshots": [
       "https://raw.githubusercontent.com/zed-industries/zed/HEAD/assets/readme/screenshot.png"
@@ -361,6 +403,8 @@
     ],
     "tagline": "在 Mac 編寫程式並搜尋整個專案的文字",
     "summary": "CodeEdit 是專為 macOS 開發的程式碼編輯器。編寫時支援語法標示和自動完成，改名時能跨整個專案搜尋與取代。",
+    "taglineEn": "Write code on a Mac and search across an entire project",
+    "summaryEn": "CodeEdit is a code editor built for macOS. Syntax highlighting and autocomplete help as you type, and project-wide search and replace lets you update a name across multiple files.",
     "screenshots": [
       "https://user-images.githubusercontent.com/806104/162766170-60f3b95a-ca30-4015-a3e3-a605df78b98a.png"
     ],
@@ -380,6 +424,8 @@
     "alternativeTo": [],
     "tagline": "同時管理多個 AI 程式設計助理",
     "summary": "Orca 是集中操作 Claude Code、Codex 等程式設計助理的桌面工具。可以在對話介面和終端機之間切換，離開座位後也能用配對的手機回覆助理的提問。",
+    "taglineEn": "Manage several AI coding assistants from one desktop app",
+    "summaryEn": "Orca gives you a shared workspace for coding assistants such as Claude Code and Codex. Switch between chat and terminal views at your desk, then answer questions from a paired phone when you're away. You use your own subscriptions.",
     "icon": "https://raw.githubusercontent.com/stablyai/orca/HEAD/mobile/assets/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/stablyai/orca/HEAD/docs/assets/readme-hero.jpg",
@@ -400,6 +446,8 @@
     "alternativeTo": [],
     "tagline": "打開模型檔，查看神經網路的結構",
     "summary": "Netron 是把機器學習模型畫成節點圖的檢視器。用瀏覽器或桌面版打開 ONNX、TensorFlow Lite 等模型檔，就能沿著連線查看各層的輸入和輸出。",
+    "taglineEn": "Open a model file and explore its neural network layer by layer",
+    "summaryEn": "Netron displays a machine learning model as a diagram of connected nodes. Open an ONNX or TensorFlow Lite file in the browser or desktop app and follow the connections to inspect each layer's inputs and outputs.",
     "icon": "https://raw.githubusercontent.com/lutzroeder/netron/HEAD/publish/icon.png"
   },
   {
@@ -412,6 +460,8 @@
     "alternativeTo": [],
     "tagline": "分享程式碼片段並保留修改紀錄",
     "summary": "Opengist 是以 Git 保存程式碼片段的自架網站。貼上內容後可選擇公開、限有連結的人瀏覽或設為私人，日後也能用 Git 下載和更新。",
+    "taglineEn": "Share code snippets and keep a Git history of edits",
+    "summaryEn": "Opengist is a self-hosted site that stores code snippets in Git. Make a snippet public, share it with anyone who has the link, or keep it private. You can use Git to download and update it later.",
     "icon": "https://raw.githubusercontent.com/thomiceli/opengist/HEAD/docs/public/favicon.svg"
   },
   {
@@ -426,6 +476,8 @@
     "alternativeTo": [],
     "tagline": "在終端機或桌面使用的 AI 程式設計助理",
     "summary": "OpenCode 是能在終端機或桌面使用的 AI 程式設計助理。可以先用唯讀模式查閱專案、整理修改計畫，確認方向後再切換到能編輯檔案的模式。",
+    "taglineEn": "Plan and make code changes with AI on the desktop or in a terminal",
+    "summaryEn": "OpenCode is an AI coding assistant with separate modes for planning and editing. Start in read-only mode to explore a project and outline changes, then switch modes when you're ready to let it edit files.",
     "icon": "https://raw.githubusercontent.com/anomalyco/opencode/HEAD/packages/desktop/apps/desktop/assets/icon-prod/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/anomalyco/opencode/HEAD/services/site/public/v1/docs/assets/lander/screenshot.png"
@@ -443,6 +495,8 @@
     "alternativeTo": [],
     "tagline": "集中切換程式設計助理的模型服務",
     "summary": "CC Switch 是管理 Claude Code、Codex 等工具設定的桌面程式。填好各家服務的連線資料後，就能從清單切換，也能選擇要把哪些擴充工具同步給不同助理。",
+    "taglineEn": "Switch model providers across AI coding assistants",
+    "summaryEn": "CC Switch is a desktop settings manager for Claude Code, Codex, and other coding assistants. Enter each provider's connection details once, then pick a provider from a list. You can also choose which extra tools to sync across assistants.",
     "icon": "https://raw.githubusercontent.com/farion1231/cc-switch/HEAD/src-tauri/icons/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/farion1231/cc-switch/HEAD/assets/release-notes/v4.0.0/main-en.png",
@@ -465,6 +519,8 @@
     "alternativeTo": [],
     "tagline": "從手機接續電腦上的 AI 程式設計工作",
     "summary": "T3 Code 是集中操作多種程式設計助理的應用程式。Claude Code 或 Codex 等助理在你的電腦上執行，離開桌面後仍可從手機查看同一段對話，確認是否進行下一步。",
+    "taglineEn": "Continue an AI coding session from your phone",
+    "summaryEn": "T3 Code brings coding assistants such as Claude Code and Codex into one app. The assistants run on your computer, so you can step away from your desk, read the same conversation on your phone, and approve the next step.",
     "icon": "https://raw.githubusercontent.com/pingdotgg/t3code/HEAD/assets/prod/t3-black-web-icon-512x512.png"
   },
   {
@@ -477,6 +533,8 @@
     "alternativeTo": [],
     "tagline": "自架 Git 服務，和夥伴一起審查程式碼",
     "summary": "Gitea 是可以自己架設的 Git 代管服務。從提出問題、把工作排進看板，到檢查別人送來的修改，都能留在同一個專案裡。",
+    "taglineEn": "Host Git repositories and review code with your team",
+    "summaryEn": "Gitea lets you run a Git hosting service on your own server. File an issue, put it on a project board, and review a teammate's proposed fix without leaving the project.",
     "icon": "https://raw.githubusercontent.com/go-gitea/gitea/HEAD/public/assets/img/logo.png"
   },
   {
@@ -489,6 +547,8 @@
     "alternativeTo": [],
     "tagline": "用佈景主題和外掛架設個人網站",
     "summary": "Halo 是能自行架設的網站內容管理系統。寫部落格或整理知識庫時，可以從應用市集挑選版面，再用外掛擴充功能，部分主題和外掛需另付費。",
+    "taglineEn": "Build a personal site with themes and plugins",
+    "summaryEn": "Halo is a self-hosted content management system for sites such as blogs and knowledge bases. Browse its marketplace for a theme that fits your layout, then add features with plugins. Some themes and plugins cost extra.",
     "icon": "https://raw.githubusercontent.com/halo-dev/halo/HEAD/ui/src/assets/logo.png"
   },
   {
@@ -507,6 +567,8 @@
     ],
     "tagline": "在瀏覽器查資料庫並把結果做成圖表",
     "summary": "LibreDB Studio 是提供網頁介面的資料庫管理工具。把它架在資料庫所在的網路，就能用瀏覽器編寫查詢、篩選結果，還能把資料轉成樞紐分析表。三大桌面系統都能在本機啟動服務，Linux 另有桌面版。",
+    "taglineEn": "Query databases and turn results into charts in your browser",
+    "summaryEn": "LibreDB Studio is a web-based database manager you can run on the same network as your databases. Write queries, filter results, and build charts or pivot tables in a browser. You can run the service locally on Windows, macOS, or Linux, with a separate desktop app for Linux.",
     "icon": "https://raw.githubusercontent.com/libredb/libredb-studio/HEAD/desktop/src-tauri/icons/icon.png"
   },
   {
@@ -520,6 +582,8 @@
     "alternativeTo": [],
     "tagline": "畫出資料表關係並產生 SQL 指令",
     "summary": "drawDB 是在瀏覽器操作的資料庫結構設計工具。可以從既有的 SQL 檔匯入資料表，調整欄位和關聯後再匯出建表指令，使用線上編輯器無須註冊。",
+    "taglineEn": "Design database tables visually and generate SQL",
+    "summaryEn": "With drawDB, you can design a database schema in your browser without signing up. Import tables from an existing SQL file, edit their columns and relationships, then export the SQL statements to create the revised tables.",
     "useOrgIcon": true,
     "screenshots": [
       "https://raw.githubusercontent.com/drawdb-io/drawdb/HEAD/drawdb.png"
@@ -535,6 +599,8 @@
     "alternativeTo": [],
     "tagline": "用單一執行檔架設私人 Git 站台",
     "summary": "Gogs 是能在個人主機上運作的 Git 代管軟體。專案提供多種系統和處理器架構的執行檔，也內建 SSH 伺服器，方便在小型電腦上架站。",
+    "taglineEn": "Run a private Git site from a single executable",
+    "summaryEn": "Gogs is a self-hosted Git service with a built-in SSH server. The project offers executables for a range of operating systems and processors, so you can host repositories even on a small computer.",
     "icon": "https://raw.githubusercontent.com/gogs/gogs/HEAD/public/img/favicon.png"
   },
   {
@@ -549,6 +615,8 @@
     "alternativeTo": [],
     "tagline": "在命令列像整理表格一樣篩選檔案",
     "summary": "Nushell 是能將指令結果當作表格處理的命令列環境。列出資料夾內容後，可以直接依類型篩選、按檔案大小排序，省去拆解每一行文字的步驟。",
+    "taglineEn": "Filter and sort files like table rows at the command line",
+    "summaryEn": "Nushell is a command shell that treats output as structured data. List a directory, filter by file type, and sort by size without having to parse lines of text.",
     "icon": "https://raw.githubusercontent.com/nushell/nushell/HEAD/assets/icons/nushell-original.png"
   },
   {
@@ -562,6 +630,8 @@
     "alternativeTo": [],
     "tagline": "在終端機分割視窗並直接檢視圖片",
     "summary": "kitty 是利用顯示卡繪製畫面的終端機。除了用分頁和分割視窗安排工作，還能用隨附的圖片檢視工具，在指令輸出旁查看圖片。",
+    "taglineEn": "Split terminal windows and view images alongside command output",
+    "summaryEn": "The kitty terminal uses your graphics processor to draw text and images. Arrange tasks in tabs and split windows, then open an image with the included viewer to see it next to your command output.",
     "icon": "https://raw.githubusercontent.com/kovidgoyal/kitty/HEAD/logo/kitty.png"
   },
   {
@@ -580,6 +650,8 @@
     ],
     "tagline": "直接編輯資料表，儲存前預覽 SQL",
     "summary": "DBX 是兼有桌面版和自架網頁版的資料庫用戶端。修改表格裡的值後，可先查看即將執行的 SQL 指令，也能把查詢結果複製成 Markdown 表格或匯出成試算表。",
+    "taglineEn": "Edit database rows and preview the SQL before saving",
+    "summaryEn": "DBX is a database client available as a desktop app or a self-hosted web app. Edit values in a table and review the SQL that will apply your changes. You can also copy results as a Markdown table or export them to a spreadsheet.",
     "icon": "https://raw.githubusercontent.com/t8y2/dbx/HEAD/src-tauri/icons/icon.png"
   },
   {
@@ -594,6 +666,8 @@
     "alternativeTo": [],
     "tagline": "從 Swift 專案建置 iOS 程式",
     "summary": "xtool 是把 Swift 套件專案建置成 iOS 應用程式的命令列工具。它能接著替程式簽署並安裝到裝置上，在 Windows 使用時需要透過 WSL。",
+    "taglineEn": "Build and install iOS apps from Swift packages",
+    "summaryEn": "The xtool command-line utility builds Swift Package Manager projects into iOS apps. It can then sign the app and install it on a device. Windows users need to run xtool through WSL.",
     "icon": "https://raw.githubusercontent.com/xtool-org/xtool/HEAD/Linux/xtool.png",
     "screenshots": [
       "https://raw.githubusercontent.com/xtool-org/xtool/HEAD/Documentation/xtool.docc/Resources/Cover.png"
@@ -611,6 +685,8 @@
     "alternativeTo": [],
     "tagline": "在終端機查看 Git 專案的語言分布",
     "summary": "Onefetch 是讀取本機 Git 儲存庫並整理專案統計的命令列工具。離線就能查看程式語言的使用比例，也能把文件和資料檔一起算進去。",
+    "taglineEn": "See the mix of languages in a Git project from the terminal",
+    "summaryEn": "Onefetch reads a local Git repository and displays project statistics at the command line. Check what share of the project each language accounts for, even offline, and choose whether to include documentation and data files.",
     "icon": "https://raw.githubusercontent.com/o2sh/onefetch/HEAD/assets/onefetch.ico",
     "screenshots": [
       "https://raw.githubusercontent.com/o2sh/onefetch/HEAD/assets/screenshot-1.png",
@@ -628,6 +704,8 @@
     "alternativeTo": [],
     "tagline": "在網頁上協作翻譯軟體介面",
     "summary": "Weblate 是能與版本控制系統同步的軟體翻譯平台。譯者可參考畫面截圖和共用詞彙表，再把譯文直接送回專案，省去來回傳送語言檔的步驟。",
+    "taglineEn": "Translate software interfaces together in the browser",
+    "summaryEn": "Weblate is a translation platform that syncs with your project's version control system. Translators can consult screenshots and a shared glossary, then send translations straight back to the project without passing language files around.",
     "icon": "https://raw.githubusercontent.com/WeblateOrg/weblate/HEAD/weblate/static/logo-1024.png"
   },
   {
@@ -642,6 +720,8 @@
     "alternativeTo": [],
     "tagline": "在終端機讀檔時標出語法和修改處",
     "summary": "bat 是能在命令列顯示文字檔內容的檢視工具。閱讀原始碼時，不同語法會以顏色區分，行號旁的記號則指出哪些地方和 Git 暫存區不同。",
+    "taglineEn": "Read code in the terminal with syntax highlighting and Git markers",
+    "summaryEn": "The bat command displays text files in your terminal with syntax highlighting. When you read source code, marks beside the line numbers show where the file differs from the version staged in Git.",
     "icon": null
   },
   {
@@ -656,6 +736,8 @@
     "alternativeTo": [],
     "tagline": "自動統一 Python 程式碼的排版",
     "summary": "Black 是替 Python 程式碼排版的工具。團隊採用同一套格式後，審查修改時較少碰到純粹因空白和換行習慣不同而產生的差異。",
+    "taglineEn": "Format Python code automatically across a project",
+    "summaryEn": "Black is a Python code formatter that applies a consistent style across files. When a team uses the same formatting rules, reviewers see fewer changes caused by differences in spacing and line breaks.",
     "icon": null
   },
   {
@@ -670,6 +752,8 @@
     "alternativeTo": [],
     "tagline": "替 Git 提交訊息挑選表情符號",
     "summary": "gitmoji-cli 是在終端機撰寫 Git 提交訊息的互動工具。輸入關鍵字就能找出代表這次修改的圖示，也可以設成每次提交時自動詢問。",
+    "taglineEn": "Pick an emoji for each Git commit from the terminal",
+    "summaryEn": "With gitmoji-cli, you can write Git commit messages at an interactive prompt. Search by keyword for an emoji that describes your change, or set up the prompt to appear every time you commit.",
     "icon": null,
     "screenshots": [
       "https://user-images.githubusercontent.com/7629661/41189947-1de56124-6bd6-11e8-9567-e7f1a8e99500.png",
@@ -690,6 +774,8 @@
     ],
     "tagline": "在桌面撰寫 SQL 並請 AI 解釋查詢",
     "summary": "openhare 是支援多種資料庫的桌面 SQL 用戶端。讀不懂既有查詢時，可以請內建的 AI 助手說明用途。執行被標為高風險的指令前，程式會要求再次確認。",
+    "taglineEn": "Write SQL on your desktop and ask AI to explain a query",
+    "summaryEn": "The openhare desktop client works with multiple databases and includes an AI assistant that explains unfamiliar SQL. If a command is flagged as high risk, the app asks you to confirm before running it.",
     "icon": "https://raw.githubusercontent.com/sjjian/openhare/HEAD/client/assets/icons/logo.png",
     "screenshots": [
       "https://raw.githubusercontent.com/sjjian/openhare/HEAD/product.png"
@@ -707,6 +793,8 @@
     "alternativeTo": [],
     "tagline": "在終端機並排比對 Git 修改前後的程式碼",
     "summary": "delta 是替 Git 差異比對結果加上語法顏色的檢視器。可以把修改前後的內容排在左右兩欄，長行會自動折行，還能用按鍵跳到下一段變更。",
+    "taglineEn": "Review Git changes side by side in the terminal",
+    "summaryEn": "The delta viewer adds syntax highlighting to Git diffs. Put the old and new code in two columns, wrap long lines to fit the screen, and use the keyboard to jump to the next change.",
     "icon": null,
     "screenshots": [
       "https://user-images.githubusercontent.com/52205/86275526-76792100-bba1-11ea-9e78-6be9baa80b29.png",
@@ -724,6 +812,8 @@
     "alternativeTo": [],
     "tagline": "錄下 Android 手機操作並反覆測試",
     "summary": "SoloPi 是在 Android 實機上錄製和重播操作步驟的測試工具。可以指定哪些文字或畫面必須出現，測完再從報告查看哪一步和預期不同。另有適用於 Apple 晶片 Mac 的桌面用戶端。",
+    "taglineEn": "Record and replay tests on an Android device",
+    "summaryEn": "SoloPi records actions on a physical Android device and replays them as automated tests. Specify the text or screens you expect to see, then check the report for the first step that went wrong. A desktop client is also available for Macs with Apple silicon.",
     "icon": "https://raw.githubusercontent.com/alipay/SoloPi/HEAD/solopi-app/assets/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/alipay/SoloPi/HEAD/readme-assets/solopi-harness/on-device-home.png",
@@ -743,6 +833,8 @@
     "alternativeTo": [],
     "tagline": "分開統計程式碼、註解和空白行數",
     "summary": "cloc 是能依程式語言統計原始碼行數的命令列工具。除了計算一個資料夾有多少行程式，也可以比較兩個版本，分別看出程式碼和註解增減了多少。",
+    "taglineEn": "Count lines of code, comments, and blank lines separately",
+    "summaryEn": "Run cloc at the command line to count lines of source code by programming language. Scan a directory or compare two releases to see how many lines of code and comments were added or removed.",
     "icon": null
   },
   {
@@ -757,6 +849,8 @@
     ],
     "tagline": "用瀏覽器連到自己的 VS Code 開發環境",
     "summary": "code-server 是把 VS Code 部署在遠端主機上的工具。專案和開發環境留在主機上，換一台電腦或改用平板時，從瀏覽器連回去就能接著編輯。",
+    "taglineEn": "Connect to your own VS Code workspace from a browser",
+    "summaryEn": "With code-server, you run VS Code on a server you manage. Your project files and development tools stay on that host, so you can switch to another computer or a tablet and pick up where you left off in a browser.",
     "icon": "https://raw.githubusercontent.com/coder/code-server/HEAD/src/browser/media/pwa-icon-512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/coder/code-server/HEAD/docs/assets/screenshot-1.png",
@@ -775,6 +869,8 @@
     "alternativeTo": [],
     "tagline": "從資料庫匯出保留關聯的部分資料",
     "summary": "Jailer 是從關聯式資料庫擷取一小部分資料的桌面工具。挑出幾筆訂單後，可以連同相關的顧客和商品資料一起匯出，方便準備能重現問題的測試資料。",
+    "taglineEn": "Export a slice of a database with related records intact",
+    "summaryEn": "Jailer is a desktop tool for extracting subsets of a relational database. To reproduce a bug, select a few orders and export them along with the matching customers and products as a test dataset.",
     "icon": "https://raw.githubusercontent.com/Wisser/Jailer/HEAD/admin/jailer.png"
   },
   {
@@ -789,6 +885,8 @@
     "alternativeTo": [],
     "tagline": "在終端機逐層查看和轉換 JSON",
     "summary": "fx 是能以互動方式瀏覽 JSON 資料的命令列工具。收到一大份巢狀回應時，可以先展開感興趣的部分，再用 JavaScript 運算式取出需要的欄位。",
+    "taglineEn": "Explore and transform nested JSON in the terminal",
+    "summaryEn": "The fx command-line tool gives you an interactive view of JSON data. Expand just the part of a large response you want to inspect, then use a JavaScript expression to extract individual fields.",
     "icon": null
   },
   {
@@ -801,6 +899,8 @@
     "alternativeTo": [],
     "tagline": "從瀏覽器開啟和編輯 SQLite 資料庫",
     "summary": "sqlite-web 是以 Python 啟動的 SQLite 網頁管理工具。指定電腦上的資料庫檔案後，就能在瀏覽器查看資料表、修改欄位，或匯入和匯出 CSV 檔。",
+    "taglineEn": "Browse and edit a SQLite database from a web page",
+    "summaryEn": "The sqlite-web app provides a browser interface for SQLite. Start it with Python and point it at a local database file to inspect tables, change columns, or import and export CSV files.",
     "icon": null
   },
   {
@@ -815,6 +915,8 @@
     "alternativeTo": [],
     "tagline": "從 Git 提交紀錄整理版本更新說明",
     "summary": "git-cliff 是讀取 Git 歷程並產生更新日誌的工具。可以依提交訊息把新功能和錯誤修正分開列出，也能自訂辨識規則和發布時的排版。",
+    "taglineEn": "Turn Git commit history into release notes",
+    "summaryEn": "The git-cliff changelog generator groups commits by what their messages say. List new features separately from bug fixes, customize the rules for recognizing each kind of change, and choose how the release notes look.",
     "icon": "https://raw.githubusercontent.com/orhun/git-cliff/HEAD/website/static/img/git-cliff.png"
   },
   {
@@ -829,6 +931,8 @@
     "alternativeTo": [],
     "tagline": "逐層檢查 Docker 映像檔占用的空間",
     "summary": "dive 是拆開容器映像檔、逐層查看內容的終端機工具。在左側選取其中一層，右側的檔案樹就會標出新增、修改和刪除的檔案，方便找出重複占用空間的地方。",
+    "taglineEn": "Track down wasted space in Docker image layers",
+    "summaryEn": "The dive terminal tool lets you explore a container image one layer at a time. Select a layer on the left and the file tree on the right highlights additions, changes, and deletions. Compare layers to spot files that take up space more than once.",
     "icon": null
   },
   {
@@ -841,6 +945,8 @@
     "alternativeTo": [],
     "tagline": "拖放元件設計網站和網路商店",
     "summary": "Vvveb 是內建視覺化網頁編輯器的網站管理系統。除了拖放元件安排版面，還能在後台管理商品選項、折價券和訂閱，並為不同語言製作各自的頁面。",
+    "taglineEn": "Build websites and online stores by dragging components into place",
+    "summaryEn": "Vvveb is a self-hosted content management system with a visual page editor. Arrange page elements by dragging them, create versions in different languages, and manage product options, coupons, and subscriptions from the admin panel.",
     "icon": null
   },
   {
@@ -855,6 +961,8 @@
     "alternativeTo": [],
     "tagline": "在終端機逐行挑選要提交的 Git 變更",
     "summary": "GitUI 是用鍵盤操作的 Git 介面。當同一個檔案裡混著幾項修改時，可以只把選定的幾行放入暫存區，再分次提交。",
+    "taglineEn": "Choose which lines to commit in Git from the terminal",
+    "summaryEn": "GitUI is a keyboard-driven terminal interface for Git. When a file contains several unrelated changes, stage just the lines that belong together and save the rest for a separate commit.",
     "useOrgIcon": true,
     "screenshots": [
       "https://raw.githubusercontent.com/gitui-org/gitui/HEAD/assets/light-theme.png"
@@ -871,6 +979,8 @@
     "alternativeTo": [],
     "tagline": "從大型資料庫挑出相關資料表畫關聯圖",
     "summary": "Azimutt 是用來探索資料庫結構和內容的視覺化工具。可以從一張表開始，沿著外部索引鍵找出相關資料，只在圖上保留需要的欄位，再替它們加上說明。",
+    "taglineEn": "Trace relationships across tables in a large database",
+    "summaryEn": "Azimutt helps you explore and document a database visually. Start with one table, follow foreign keys to related data, and keep only the fields you need on the diagram. Add notes to explain what those fields mean.",
     "icon": "https://raw.githubusercontent.com/azimuttapp/azimutt/HEAD/assets/azimutt-icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/azimuttapp/azimutt/HEAD/assets/azimutt-screenshot.png"
@@ -888,6 +998,8 @@
     "alternativeTo": [],
     "tagline": "用顏色區分檔案裡的各類位元組",
     "summary": "hexyl 是在終端機用十六進位顯示檔案內容的檢視器。零值、空白和可列印字元各有不同顏色，方便從二進位檔案裡辨認文字片段。",
+    "taglineEn": "Inspect binary files with color-coded bytes",
+    "summaryEn": "The hexyl viewer displays file contents in hexadecimal in your terminal. Separate colors for zero bytes, whitespace, and printable characters help you spot fragments of text in binary data.",
     "icon": null
   },
   {
@@ -902,6 +1014,8 @@
     ],
     "tagline": "用手機編輯程式碼和管理 Git 分支",
     "summary": "Squircle CE 是結合檔案管理和版本控制的 Android 程式碼編輯器。可以從手機開啟遠端檔案，也能在編輯器內切換 Git 分支、提交修改並推送到遠端。",
+    "taglineEn": "Edit code and manage Git branches on Android",
+    "summaryEn": "Squircle CE is an Android code editor with built-in file management and version control. Open remote files from your phone, switch Git branches, commit changes, and push them to a remote repository from the editor.",
     "icon": "https://raw.githubusercontent.com/massivemadness/Squircle-CE/HEAD/.github/images/svg/ic_launcher_web.svg"
   },
   {
@@ -916,6 +1030,8 @@
     "alternativeTo": [],
     "tagline": "把 Git 儲存庫轉成可瀏覽的靜態網站",
     "summary": "Gitmal 是將 Git 專案輸出成靜態網頁的命令列工具。把產生的資料夾放到網站上，讀者就能查看檔案樹、帶有語法標示的原始碼和提交紀錄。",
+    "taglineEn": "Publish a Git repository as a static website",
+    "summaryEn": "Gitmal turns a Git project into static web pages from the command line. Upload the resulting folder to a web host so readers can browse the file tree, read syntax-highlighted code, and explore the commit history.",
     "icon": "https://raw.githubusercontent.com/antonmedv/gitmal/HEAD/img/gitmal-color-logo.webp",
     "screenshots": [
       "https://raw.githubusercontent.com/antonmedv/gitmal/HEAD/img/gitmal-screenshot-file-tree.webp",
@@ -934,6 +1050,8 @@
     "alternativeTo": [],
     "tagline": "從電腦查看 Android 畫面和執行紀錄",
     "summary": "AYA 是替 Android 除錯工具 ADB 提供圖形介面的桌面程式。連上手機後，可以一邊看畫面，一邊檢查應用程式的執行紀錄、記憶體用量和畫面更新率。",
+    "taglineEn": "Watch an Android screen and inspect app logs from your computer",
+    "summaryEn": "AYA gives Android Debug Bridge (ADB) a desktop interface. Connect your phone to see its screen while you check an app's logs, memory use, and frame rate.",
     "icon": "https://raw.githubusercontent.com/liriliri/aya/HEAD/build/icon.png"
   },
   {
@@ -948,6 +1066,8 @@
     "alternativeTo": [],
     "tagline": "從命令列批次轉換文字和命名格式",
     "summary": "sttr 是能從檔案或鍵盤讀入文字的命令列轉換工具。要把一組欄位名稱改成駝峰式命名，或改用底線、連字號分隔單字時，可以直接指定想要的格式。",
+    "taglineEn": "Convert batches of text between naming styles at the command line",
+    "summaryEn": "The sttr command-line tool transforms text you type or read from a file. Give it a list of field names and choose camelCase, snake_case, or kebab-case to convert them all at once.",
     "icon": "https://raw.githubusercontent.com/abhimanyu003/sttr/HEAD/media/logo.png"
   },
   {
@@ -961,6 +1081,8 @@
     "alternativeTo": [],
     "tagline": "採用系統原生介面的快速終端機",
     "summary": "Ghostty 是分別採用 macOS 和 Linux 原生介面元件的終端機。可以把同一個專案的幾個工作並排顯示，再替分頁改名或上色，方便在專案間切換。",
+    "taglineEn": "Run terminal sessions side by side on macOS and Linux",
+    "summaryEn": "Ghostty is a GPU-accelerated terminal that uses native controls on both macOS and Linux. Split a tab into panes for related tasks, then give each project's tab a name or color to make it easy to find.",
     "icon": "https://raw.githubusercontent.com/ghostty-org/ghostty/HEAD/images/gnome/512.png"
   },
   {
@@ -975,6 +1097,8 @@
     "alternativeTo": [],
     "tagline": "用樹狀清單瀏覽和編輯 Redis 資料",
     "summary": "Another Redis Desktop Manager 是管理 Redis 資料的桌面用戶端。可以從樹狀清單尋找特定的鍵，遇到以 JSON 儲存的內容時，能直接展開查看和編輯。",
+    "taglineEn": "Browse Redis keys in a tree and edit JSON values",
+    "summaryEn": "Another Redis Desktop Manager is a graphical client for working with Redis data. Find a key in the tree view, then expand a JSON value to inspect and edit its contents directly.",
     "icon": "https://raw.githubusercontent.com/qishibo/AnotherRedisDesktopManager/HEAD/pack/electron/icons/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/qishibo/img/HEAD/ardm/20260729160531924.png",
@@ -993,6 +1117,8 @@
     "alternativeTo": [],
     "tagline": "用純文字寫下連續的 API 測試步驟",
     "summary": "Hurl 是從文字檔依序送出 HTTP 請求的命令列工具。例如可以先從回應取出新建項目的編號，再帶入下一次查詢，檢查傳回的內容是否符合預期。",
+    "taglineEn": "Write a sequence of API tests in plain text",
+    "summaryEn": "Hurl is a command-line tool that runs HTTP requests in order from a text file. Capture a new item's ID from one response, pass it to the next request, and check that the returned data matches your expectations.",
     "icon": "https://raw.githubusercontent.com/Orange-OpenSource/hurl/HEAD/bin/windows/logo.png",
     "screenshots": [
       "https://raw.githubusercontent.com/Orange-OpenSource/hurl/HEAD/docs/assets/img/home-waterfall-light.png"
@@ -1011,6 +1137,8 @@
     ],
     "tagline": "下載程式開發文件，離線搜尋用法",
     "summary": "Zeal 是能離線查閱程式語言和框架文件的桌面工具。先下載需要的 Dash 格式文件集，查詢時就能選定一種語言，或同時在幾套文件裡找同一個名稱。",
+    "taglineEn": "Download developer documentation and search it offline",
+    "summaryEn": "Zeal is an offline documentation browser for Windows and Linux. Download Dash docsets for your languages and frameworks, then look up a name in one language or search several collections at once.",
     "icon": "https://raw.githubusercontent.com/zealdocs/zeal/HEAD/assets/freedesktop/512-apps-zeal.png",
     "screenshots": [
       "https://raw.githubusercontent.com/zealdocs/media/main/screenshots/windows/readme-light.png"
@@ -1029,6 +1157,8 @@
     ],
     "tagline": "用手機寫網頁並立即預覽效果",
     "summary": "Acode 是能在手機和平板上編輯程式碼的應用程式。修改網頁後，可以開啟瀏覽器預覽，用內建的 JavaScript 主控台查看訊息，或切到終端機執行指令。",
+    "taglineEn": "Write and preview web pages on a phone or tablet",
+    "summaryEn": "Acode is a mobile code editor for Android and iOS. Preview your page in a browser after an edit, check messages in the built-in JavaScript console, or switch to the terminal to run a command.",
     "icon": "https://raw.githubusercontent.com/Acode-Foundation/Acode/HEAD/res/logo_1.png"
   },
   {
@@ -1043,6 +1173,8 @@
     "alternativeTo": [],
     "tagline": "查看 AI 程式設計工具的用量和費用",
     "summary": "CodeBurn 是從本機對話紀錄估算 AI 使用費用的工具。它會讀取 Claude Code、Codex 等程式留下的用量資料，讓你按模型、專案或工作內容比對開銷。",
+    "taglineEn": "Compare token use and estimated costs across AI coding tools",
+    "summaryEn": "CodeBurn estimates what you spend on AI coding tools from the conversation logs on your computer. Compare usage in Claude Code, Codex, and other tools by model, project, or task.",
     "icon": "https://raw.githubusercontent.com/getagentseal/codeburn/HEAD/windows/src-tauri/icons/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/getagentseal/codeburn/HEAD/assets/readme/terminal.png",
@@ -1064,6 +1196,8 @@
     ],
     "tagline": "在電腦或手機連上遠端主機操作終端機",
     "summary": "Pebrel 是整合本機終端機與遠端連線的工作區。登入 SSH 主機後，能在同一個介面透過 SFTP 收發檔案，也有 Android 版可在外出時使用。",
+    "taglineEn": "Connect to remote terminals from a computer or Android phone",
+    "summaryEn": "Pebrel puts local terminals and remote SSH sessions in one workspace. Once you sign in to a host, you can send and receive files over SFTP in the same interface. An Android version is available for working on the go.",
     "icon": "https://raw.githubusercontent.com/Kuddev/pebrel/HEAD/extra/logo/nebula.png",
     "screenshots": [
       "https://raw.githubusercontent.com/Kuddev/pebrel/HEAD/docs/screenshots/split-ai-workflows.png"
@@ -1083,6 +1217,8 @@
     ],
     "tagline": "編輯、執行和除錯程式的輕量開發環境",
     "summary": "Lithe 是把編輯、執行和除錯放在同一個視窗的開發環境。搜尋專案時可以一起找檔名、函式和操作指令，需要特定語言的建置或除錯功能時再載入外掛。",
+    "taglineEn": "Write, run, and debug code in one window",
+    "summaryEn": "Lithe is a lightweight development environment with a single search for files, functions, and commands. Load language plugins as you need them to build or debug a particular project.",
     "icon": null
   },
   {
@@ -1097,6 +1233,8 @@
     "alternativeTo": [],
     "tagline": "在瀏覽器即時篩選本機程式日誌",
     "summary": "Logdy 是自帶網頁介面的本機日誌檢視器。從命令列指定檔案，或把執行中的程式輸出交給它，就可以在瀏覽器篩選新訊息，並自訂要看的欄位。",
+    "taglineEn": "Filter live logs from local programs in your browser",
+    "summaryEn": "Logdy is a local log viewer with a built-in web interface. Point it at a file or pipe in output from a running program, then choose which fields to display and filter messages as they arrive.",
     "useOrgIcon": true
   },
   {
@@ -1111,6 +1249,8 @@
     "alternativeTo": [],
     "tagline": "在桌面整理 JSON、轉換編碼和時間",
     "summary": "MooTool 是把開發時常用的資料轉換工具集中在一起的桌面程式。拿到一段難讀的 JSON 可以先整理縮排，再切到其他頁籤換算時間戳記或測試正規表示式。",
+    "taglineEn": "Format JSON and convert encodings and timestamps on your desktop",
+    "summaryEn": "MooTool collects common developer utilities in a tabbed desktop app. Add indentation to a dense block of JSON, then switch tabs to convert a timestamp or test a regular expression.",
     "icon": "https://raw.githubusercontent.com/rememberber/MooTool/HEAD/next/resources/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/rememberber/MooTool/HEAD/screen_shoot/json_mac_2.png",
@@ -1131,6 +1271,8 @@
     ],
     "tagline": "沿用 VS Code 的設定和快捷鍵寫程式",
     "summary": "RSCode 是以 Rust 重新實作 VS Code 操作介面的程式碼編輯器。可以匯入原本的設定，也能執行部分未經修改的 VS Code 擴充套件，常用功能的相容程度可先查閱專案對照表。",
+    "taglineEn": "Keep your VS Code settings and shortcuts in a Rust editor",
+    "summaryEn": "RSCode recreates the VS Code interface in a code editor written in Rust. You can import your settings and run some VS Code extensions unchanged. Check the project's compatibility chart for the features you rely on.",
     "icon": "https://raw.githubusercontent.com/rokartur/rscode/HEAD/port/AppIcon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/rokartur/rscode/HEAD/port/assets/readme-editor.png"
@@ -1150,6 +1292,8 @@
     ],
     "tagline": "用圖形介面建立和管理容器",
     "summary": "Podman Desktop 是用圖形介面管理容器和映像檔的桌面程式。初次使用可以由它協助安裝和設定 Podman，之後再從儀表板查看執行中的容器和掛載的儲存空間。",
+    "taglineEn": "Build and manage containers from a desktop dashboard",
+    "summaryEn": "Podman Desktop is a graphical app for working with containers and images. It can guide you through installing and configuring Podman, then show you which containers are running and what storage they have mounted.",
     "icon": "https://raw.githubusercontent.com/podman-desktop/podman-desktop/HEAD/buildResources/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/podman-desktop/podman-desktop/HEAD/website/static/img/features/homepage.webp"
@@ -1167,6 +1311,8 @@
     "alternativeTo": [],
     "tagline": "在桌面集中查看不同程式碼平台的通知",
     "summary": "Gitify 是常駐選單列或系統匣的開發專案通知工具。可以同時連接 GitHub、GitLab 和 Gitea 等平台的帳號，再用篩選條件挑出需要處理的通知。",
+    "taglineEn": "Check GitHub, GitLab, and Gitea notifications in one place",
+    "summaryEn": "Gitify collects project notifications in your menu bar or system tray. Connect accounts from several code hosting services at once, then filter the list to see which updates need your attention.",
     "icon": "https://raw.githubusercontent.com/gitify-app/gitify/HEAD/assets/images/app-icon.ico"
   },
   {
@@ -1182,6 +1328,8 @@
     "alternativeTo": [],
     "tagline": "用方塊圖找出 Go 程式裡最占空間的套件",
     "summary": "go-size-analyzer 是分析 Go 執行檔大小的工具。把檔案交給網頁版，就能從圖上看出各個套件占了多少空間，本機版還能比較兩次編譯結果的差異。",
+    "taglineEn": "Find the packages taking up the most space in a Go binary",
+    "summaryEn": "The go-size-analyzer tool breaks down the size of a compiled Go program by package. Open the binary in the web app to compare packages as blocks in a chart, or use the local version to compare two builds.",
     "icon": null
   },
   {
@@ -1196,6 +1344,8 @@
     "alternativeTo": [],
     "tagline": "切換 Electron 版本測試同一段程式",
     "summary": "Electron Fiddle 是用小型範例實驗 Electron 桌面功能的開發工具。從內建範本改幾行程式就能執行，遇到問題還能把範例存成資料夾或 GitHub Gist，方便別人重現。",
+    "taglineEn": "Test the same code across different Electron versions",
+    "summaryEn": "Electron Fiddle is a desktop playground for small Electron experiments. Modify a few lines in a built-in example and run it with different versions of Electron. Save the example as a folder or GitHub Gist so others can reproduce a bug.",
     "icon": "https://raw.githubusercontent.com/electron/fiddle/HEAD/packages/app/assets/icons/fiddle.png"
   },
   {
@@ -1212,6 +1362,8 @@
     ],
     "tagline": "在桌面測試 API 和伺服器負載",
     "summary": "EasyPostman 是兼做 API 測試和效能測試的桌面工具。平常用來反覆檢查請求和回應，也能用同一組請求模擬多人操作，觀察服務在負載增加後的表現。測試資料預設保存在本機。",
+    "taglineEn": "Reuse API requests to test how a server handles heavier loads",
+    "summaryEn": "EasyPostman is a desktop app for debugging APIs and testing server performance. Check a request and its response, then run the same request as multiple simulated users to see how the service holds up. Test data stays on your computer by default.",
     "icon": "https://raw.githubusercontent.com/lakernote/easy-postman/HEAD/docs/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/lakernote/easy-postman/HEAD/docs/collections.png",
@@ -1231,6 +1383,8 @@
     "alternativeTo": [],
     "tagline": "在同一本筆記裡執行程式、畫圖和寫說明",
     "summary": "Livebook 是把 Markdown 說明和可執行的 Elixir 程式放在一起的互動筆記本。分析資料時，可以直接在段落下方顯示表格和地圖，再和夥伴一起編修筆記。",
+    "taglineEn": "Run Elixir code and document the results in a shared notebook",
+    "summaryEn": "Livebook is an interactive notebook that pairs runnable Elixir code with Markdown explanations. Display tables and maps right below the text that discusses them, then edit the notebook with teammates.",
     "icon": "https://raw.githubusercontent.com/livebook-dev/livebook/HEAD/rel/app/src-tauri/icons/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/livebook-dev/livebook/HEAD/.github/imgs/welcome.png"
@@ -1246,6 +1400,8 @@
     "alternativeTo": [],
     "tagline": "架設多語網站並分配文章編輯權限",
     "summary": "Joomla! 是讓多人共同維護網站的內容管理系統。可以在同一個後台管理不同語言的文章和選單，並按成員的工作分配編輯、審核和發布權限。",
+    "taglineEn": "Run a multilingual website and control who can publish",
+    "summaryEn": "Joomla helps teams manage website content on their own server. Organize articles and menus in several languages from one admin panel, and decide which team members can edit, review, or publish each article.",
     "useOrgIcon": true
   },
   {
@@ -1260,6 +1416,8 @@
     "alternativeTo": [],
     "tagline": "在本機模擬尚未完成的 API 回應",
     "summary": "Mockoon 是在桌面設計和啟動模擬 API 的工具。後端還沒做好時，前端開發者可以自己設定要傳回的資料和狀態碼，先測試成功或出錯時的畫面，無須另外部署伺服器。",
+    "taglineEn": "Simulate API responses locally while the backend is in progress",
+    "summaryEn": "Mockoon is a desktop app for building and running mock APIs. Set the response data and status codes yourself to test how your interface handles both success and failure. You don't need an account or a remote server.",
     "icon": "https://raw.githubusercontent.com/mockoon/mockoon/HEAD/packages/app/build-res/icon_512x512x32.png"
   },
   {
@@ -1274,6 +1432,8 @@
     "alternativeTo": [],
     "tagline": "用熟悉的分頁介面編輯文字和程式碼",
     "summary": "Notepad Next 是依照 Notepad++ 操作方式設計的跨平台文字編輯器。可以並排查看兩份檔案，對照不同段落的程式碼。部分功能尚未完成，作者建議避免直接用它處理關鍵文件。",
+    "taglineEn": "Edit text and code in tabs or view two files side by side",
+    "summaryEn": "Notepad Next brings the tabbed editing style of Notepad++ to Windows, macOS, and Linux. Open two files side by side to compare sections of code. Some features are unfinished, and the developer advises against using it for critical documents.",
     "icon": "https://raw.githubusercontent.com/dail8859/NotepadNext/HEAD/icon/NotepadNext.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/dail8859/NotepadNext/HEAD/doc/screenshot.png"
@@ -1289,6 +1449,8 @@
     "alternativeTo": [],
     "tagline": "在 Mac 安裝和切換 Xcode 版本",
     "summary": "Xcodes.app 是管理 Apple 開發工具 Xcode 的 Mac 應用程式。維護舊專案時可以保留原本的開發環境，另裝新版測試，再從清單切換要使用的版本。",
+    "taglineEn": "Install and switch between Xcode versions on a Mac",
+    "summaryEn": "Xcodes.app manages multiple installations of Apple's Xcode development tools. Keep an older version for an existing project, install a newer one for testing, and choose the active version from a list.",
     "icon": "https://raw.githubusercontent.com/XcodesOrg/XcodesApp/HEAD/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/XcodesOrg/XcodesApp/HEAD/screenshot_light.png",
@@ -1307,6 +1469,8 @@
     "alternativeTo": [],
     "tagline": "在終端機裡預覽和編輯遠端檔案",
     "summary": "Wave Terminal 是把命令列、檔案預覽和編輯器放在同一個視窗的終端機。連上遠端主機後，可以一邊執行指令，一邊查看輸出的圖片、PDF 或 CSV 表格。",
+    "taglineEn": "Preview and edit remote files alongside your terminal",
+    "summaryEn": "Wave Terminal combines a command line, file previews, and an editor in one window. Connect to a remote host and view images, PDFs, or CSV tables as you run the commands that produce them.",
     "icon": "https://raw.githubusercontent.com/wavetermdev/waveterm/HEAD/public/logos/wave-logo-256.png",
     "screenshots": [
       "https://raw.githubusercontent.com/wavetermdev/waveterm/HEAD/assets/wave-screenshot.webp"
@@ -1324,6 +1488,8 @@
     "alternativeTo": [],
     "tagline": "找出占用連接埠的程式並結束執行",
     "summary": "PortKiller 是查看電腦上 TCP 連接埠使用情況的工具。測試網站啟動失敗時，輸入連接埠號碼就能找到占用它的程式，再決定是否結束該程序。",
+    "taglineEn": "Find and stop the program occupying a TCP port",
+    "summaryEn": "PortKiller shows which processes are using TCP ports on your computer. If a local web server won't start, look up its port number to identify the program using it and decide whether to stop it.",
     "icon": "https://raw.githubusercontent.com/productdevbook/port-killer/HEAD/platforms/macos/Resources/AppIcon.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/productdevbook/port-killer/HEAD/.github/assets/windows.jpeg"
@@ -1341,6 +1507,8 @@
     "alternativeTo": [],
     "tagline": "在本機格式化資料、比對文字和轉碼",
     "summary": "DevToys 是把多種程式開發小工具放在一起的桌面軟體。複製一段資料後，它會依剪貼簿內容建議合適的工具，例如排版 JSON、解開網址編碼或預覽 Markdown。",
+    "taglineEn": "Format data, compare text, and decode URLs locally",
+    "summaryEn": "DevToys brings a collection of developer utilities to your desktop. Copy some text and the app suggests a tool based on what's on the clipboard, such as a JSON formatter, URL decoder, or Markdown previewer.",
     "icon": "https://raw.githubusercontent.com/DevToys-app/DevToys/HEAD/assets/logo/Windows-Linux/Stable/Icon-Windows-Linux.png",
     "screenshots": [
       "https://raw.githubusercontent.com/DevToys-app/DevToys/HEAD/assets/hero-screenshot.png"
@@ -1358,6 +1526,8 @@
     "alternativeTo": [],
     "tagline": "拖入大型紀錄檔直接瀏覽內容",
     "summary": "Giant Log Viewer 是用來閱讀大型純文字紀錄檔的桌面工具。把好幾 GB 的檔案拖進視窗，就能用鍵盤或滑鼠翻閱，不必先把整份檔案載入記憶體。",
+    "taglineEn": "Drag in a multi-gigabyte log file and start reading",
+    "summaryEn": "Giant Log Viewer is a portable desktop reader for large plain-text logs. Drop a file into the window and scroll with the keyboard or mouse without loading the entire file into memory.",
     "icon": "https://raw.githubusercontent.com/sunny-chung/giant-log-viewer/HEAD/appicon/appicon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/sunny-chung/giant-log-viewer/HEAD/doc/media/screenshot-viewer.png"
@@ -1374,6 +1544,8 @@
     "alternativeTo": [],
     "tagline": "查看 AI 程式設計工具的額度重設時間",
     "summary": "CodexBar 是追蹤多個 AI 程式設計服務用量的桌面工具。在 Mac 上可以替每個服務各放一個選單列圖示，也能合併顯示，查看剩餘額度和下次重設時間。",
+    "taglineEn": "See when your AI coding limits reset",
+    "summaryEn": "CodexBar tracks usage across AI coding services such as Codex and Claude Code. On a Mac, use separate menu bar icons or a combined view to see how much of each limit you have left and when it resets.",
     "icon": "https://raw.githubusercontent.com/steipete/CodexBar/HEAD/docs/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/steipete/CodexBar/HEAD/docs/codexbar.png"
@@ -1390,6 +1562,8 @@
     "alternativeTo": [],
     "tagline": "用手機接續電腦上的 AI 程式設計工作",
     "summary": "Happy Engineering 是從手機接手程式設計助理工作階段的工具。離開電腦後，仍能在手機上接續與 Claude Code 或 Codex 的對話，也可以邀請同事進入同一個工作階段。",
+    "taglineEn": "Join a coding assistant session from your phone or invite a teammate",
+    "summaryEn": "Happy Engineering is a mobile app for continuing AI coding sessions you started on your computer. Pick up a conversation with Claude Code or Codex from your phone, or invite a colleague to join the same session.",
     "useOrgIcon": true
   },
   {
@@ -1402,6 +1576,8 @@
     "alternativeTo": [],
     "tagline": "找出 Xcode 留下的快取和編譯檔案",
     "summary": "DevCleaner 是清理 Xcode 自動產生檔案的 Mac 工具。你可以先檢視累積的快取和除錯符號，再挑選用不到的項目刪除，並設定下次掃描的提醒。",
+    "taglineEn": "Find and clear old Xcode caches and build files",
+    "summaryEn": "DevCleaner helps Mac users reclaim space taken up by files Xcode generates. Review accumulated caches and debug symbols, select the ones you no longer need, and set a reminder for your next scan.",
     "homepage": "https://apps.apple.com/app/id1388020431",
     "icon": "https://raw.githubusercontent.com/vashpan/xcode-dev-cleaner/HEAD/DevCleaner/Resources/Manual/Icon-128pt%402x.png"
   },
@@ -1417,6 +1593,8 @@
     "alternativeTo": [],
     "tagline": "同時預覽網站在不同螢幕上的排版",
     "summary": "Responsively App 是測試網頁在各種螢幕尺寸下如何顯示的開發工具。在其中一個預覽畫面點選按鈕，其他尺寸的畫面會跟著操作，還能一次擷取所有預覽圖。",
+    "taglineEn": "Preview a website at several screen sizes at once",
+    "summaryEn": "Responsively App is a browser for testing layouts on different screen sizes. Click a button in one preview and the others follow along, so you can compare the results and capture screenshots of every size at once.",
     "icon": "https://raw.githubusercontent.com/responsively-org/responsively-app/HEAD/desktop-app/src/renderer/assets/img/logo.png"
   },
   {
@@ -1429,6 +1607,8 @@
     "alternativeTo": [],
     "tagline": "用圖形介面追蹤 Linux 程式執行過程",
     "summary": "Seer 是替 Linux 除錯器 GDB 加上圖形介面的工具。程式停在中斷點時，可以查看變數和呼叫堆疊，還能把陣列畫成圖，找出數值從哪裡開始異常。",
+    "taglineEn": "Step through Linux programs with a graphical interface for GDB",
+    "summaryEn": "Seer is a graphical front end for GDB on Linux. When execution stops at a breakpoint, inspect variables and the call stack or plot an array to see where its values start to look unusual.",
     "icon": "https://raw.githubusercontent.com/epasveer/seer/HEAD/images/seergdb-logo.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/epasveer/seer/HEAD/images/mainview.png",
@@ -1446,6 +1626,8 @@
     "alternativeTo": [],
     "tagline": "把多層 JSON 資料展開成互動圖",
     "summary": "JSON Crack 是將結構化資料畫成互動圖的網頁工具。遇到層層包覆的 JSON，可以沿著節點查看欄位之間的關係，也能將整理好的圖匯出成圖片。",
+    "taglineEn": "Explore nested JSON as an interactive diagram",
+    "summaryEn": "JSON Crack is a web app that draws interactive graphs from JSON, YAML, XML, and CSV. Follow the connections between nodes to see how fields relate, then export the graph as an image.",
     "icon": "https://raw.githubusercontent.com/AykutSarac/jsoncrack.com/HEAD/apps/www/public/assets/192.png",
     "screenshots": [
       "https://raw.githubusercontent.com/AykutSarac/jsoncrack.com/HEAD/apps/www/public/assets/editor.webp"
@@ -1461,6 +1643,8 @@
     "alternativeTo": [],
     "tagline": "用圖解編輯和測試正規表示式",
     "summary": "Regex Vis 是把正規表示式拆成圖形的線上編輯器。遇到看不懂的比對條件，可以在圖上修改其中一段，再輸入範例文字測試結果。",
+    "taglineEn": "Edit regular expressions visually and test them on sample text",
+    "summaryEn": "Regex Vis turns a regular expression into an editable diagram in your browser. If a matching rule is hard to follow, change that part of the diagram and try the revised pattern on sample text.",
     "icon": "https://raw.githubusercontent.com/Bowen7/regex-vis/HEAD/public/favicon.png"
   },
   {
@@ -1474,6 +1658,8 @@
     "alternativeTo": [],
     "tagline": "從資料庫結構畫出資料表關聯圖",
     "summary": "ChartDB 是把資料庫結構整理成關聯圖的網頁工具。在自己的資料庫執行查詢後，把回傳的 JSON 匯入，就能拖動資料表調整版面，無須把資料庫密碼交給網站。",
+    "taglineEn": "Diagram a database schema with the results of one query",
+    "summaryEn": "ChartDB is a web editor for database diagrams. Run a query on your own database and import the JSON results, so you never have to give the site your database password. Drag tables around to make their relationships easier to see.",
     "useOrgIcon": true,
     "screenshots": [
       "https://raw.githubusercontent.com/chartdb/chartdb/HEAD/public/chartdb.png"

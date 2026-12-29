@@ -1,10 +1,12 @@
-import Link from "next/link";
+import { Link } from "@/components/site/lang";
 import { ArrowLeftRightIcon } from "lucide-react";
 
 import productsData from "@/data/products.json";
 import { AppIcon } from "@/components/site/app-icon";
 import { ViewPill } from "@/components/site/app-row";
+import type { Lang } from "@/lib/catalog/types";
 import type { Feature } from "@/lib/features";
+import { i18n } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
 const productNames = new Map(productsData.map((p) => [p.slug, p.name]));
@@ -29,7 +31,7 @@ function Shot({ src, className, eager = false }: { src: string; className?: stri
   );
 }
 
-function ReplaceTag({ slugs, dark }: { slugs: string[]; dark?: boolean }) {
+function ReplaceTag({ lang, slugs, dark }: { lang: Lang; slugs: string[]; dark?: boolean }) {
   const first = slugs.map((s) => productNames.get(s)).find(Boolean);
   if (!first) return null;
   return (
@@ -40,13 +42,13 @@ function ReplaceTag({ slugs, dark }: { slugs: string[]; dark?: boolean }) {
       )}
     >
       <ArrowLeftRightIcon aria-hidden className="size-3" />
-      可取代 {first}
+      {i18n(lang).t("Replaces", "可取代")} {first}
     </span>
   );
 }
 
 /** One large card and two small ones, filled with the apps' own screenshots. */
-export function LeadFeatures({ features }: { features: Feature[] }) {
+export function LeadFeatures({ lang, features }: { lang: Lang; features: Feature[] }) {
   const [big, ...small] = features;
   if (!big) return null;
   return (
@@ -61,7 +63,7 @@ export function LeadFeatures({ features }: { features: Feature[] }) {
             <Shot src={big.shot} eager className={cn("size-full object-cover object-top", zoom)} />
             {big.app.alternativeTo.length > 0 && (
               <span className="absolute top-4 left-4">
-                <ReplaceTag slugs={big.app.alternativeTo} dark={big.dark} />
+                <ReplaceTag lang={lang} slugs={big.app.alternativeTo} dark={big.dark} />
               </span>
             )}
           </span>
@@ -71,7 +73,7 @@ export function LeadFeatures({ features }: { features: Feature[] }) {
               <span className="block text-xl leading-tight font-extrabold sm:text-[26px]">{big.app.name}</span>
               <span className="mt-1 block opacity-85">{big.app.tagline}</span>
             </span>
-            <ViewPill className="bg-white text-[#16181d] shadow-xs max-sm:hidden" />
+            <ViewPill lang={lang} className="bg-white text-[#16181d] shadow-xs max-sm:hidden" />
           </span>
         </Link>
       </li>
@@ -101,8 +103,8 @@ export function LeadFeatures({ features }: { features: Feature[] }) {
               }}
             />
             <span className="relative flex flex-col gap-2">
-              <ReplaceTag slugs={f.app.alternativeTo} dark={f.dark} />
-              <span className="max-w-[11ch] text-xl leading-snug font-extrabold whitespace-pre-line sm:text-2xl">
+              <ReplaceTag lang={lang} slugs={f.app.alternativeTo} dark={f.dark} />
+              <span className="max-w-[12ch] text-xl leading-snug font-extrabold whitespace-pre-line sm:text-2xl">
                 {f.headline}
               </span>
             </span>

@@ -14,6 +14,8 @@
     ],
     "tagline": "用本機加密資料庫保管帳號和密碼",
     "summary": "KeePassXC 是將帳密保存在本機加密資料庫的密碼管理員。搭配瀏覽器擴充功能，就能在登入頁面填入對應的帳號和密碼。",
+    "taglineEn": "Keep passwords in an encrypted database on your computer",
+    "summaryEn": "KeePassXC stores usernames and passwords in a local encrypted database. Its browser extension can fill in the matching credentials when you reach a site's login page.",
     "license": "GPL-2.0 OR GPL-3.0",
     "icon": "https://raw.githubusercontent.com/keepassxreboot/keepassxc/HEAD/share/icons/application/256x256/apps/keepassxc.png"
   },
@@ -31,6 +33,8 @@
     ],
     "tagline": "先在電腦加密檔案再交給雲端硬碟同步",
     "summary": "Cryptomator 是為雲端硬碟設計的檔案加密工具。解鎖保險庫後可以照常開啟和編輯文件，同步到雲端的則是加密後的檔案。",
+    "taglineEn": "Encrypt files on your computer before they sync to the cloud",
+    "summaryEn": "Cryptomator creates an encrypted vault for files you keep in cloud storage. Once you open the vault, you can read and edit documents as usual while your cloud drive syncs the encrypted copies.",
     "icon": "https://raw.githubusercontent.com/cryptomator/cryptomator/HEAD/dist/linux/common/org.cryptomator.Cryptomator.svg"
   },
   {
@@ -44,6 +48,8 @@
     "alternativeTo": [],
     "tagline": "讓自架應用程式透過通行密鑰登入",
     "summary": "Pocket ID 是以通行密鑰驗證身分的 OpenID Connect 服務。把支援這項協定的自架應用程式接上後，使用者能從同一個入口登入。",
+    "taglineEn": "Sign in to self-hosted apps with passkeys",
+    "summaryEn": "Pocket ID is an OpenID Connect service that verifies your identity with a passkey. Connect your compatible self-hosted apps to give users one place to sign in.",
     "screenshots": [
       "https://raw.githubusercontent.com/pocket-id/pocket-id/HEAD/.github/assets/screenshot-light.png"
     ],
@@ -59,6 +65,8 @@
     "alternativeTo": [],
     "tagline": "用掛載目錄的方式讀寫加密資料夾",
     "summary": "gocryptfs 是透過 FUSE 掛載的加密檔案系統。從掛載點開啟或編輯一般檔案時，底層目錄會保存加密後的檔名與內容。",
+    "taglineEn": "Mount an encrypted folder and work with files as usual",
+    "summaryEn": "On Linux, gocryptfs uses FUSE to mount an encrypted file system. Open and edit files at the mount point while the underlying directory stores both names and contents in encrypted form.",
     "icon": null
   },
   {
@@ -73,6 +81,8 @@
     "alternativeTo": [],
     "tagline": "在終端機管理加密密碼檔和版本紀錄",
     "summary": "gopass 是在命令列使用的密碼管理員。每筆密碼各存成加密檔案，團隊能透過 Git 分享指定資料夾並保留變更紀錄。",
+    "taglineEn": "Manage passwords in the terminal and track changes with Git",
+    "summaryEn": "The command-line password manager gopass stores each password in a separate encrypted file. Teams can share selected folders through Git and keep a history of changes.",
     "useOrgIcon": true
   },
   {
@@ -92,6 +102,8 @@
     ],
     "tagline": "讓手機和電腦共用 KeePass 格式的密碼庫",
     "summary": "AuthPass 是跨平台密碼管理器，可以開啟 KeePass 2.x 使用的 KDBX 3.x 檔案。已有密碼庫的人可先確認格式版本再匯入。",
+    "taglineEn": "Use a KeePass password vault on your phone and computer",
+    "summaryEn": "AuthPass is a cross-platform password manager that opens KeePass 2.x vaults in KDBX 3.x format. Check the file format version of your existing vault before importing it.",
     "screenshots": [
       "https://raw.githubusercontent.com/authpass/authpass/HEAD/_docs/authpass-platform-composition.png"
     ],
@@ -110,6 +122,8 @@
     ],
     "tagline": "在 Android 編輯密碼庫並自動填寫登入表單",
     "summary": "KeePassDX 是把登入資料放在單一加密檔案的 Android 密碼管理員。支援 KeePass 格式，能直接從密碼庫把資料填進表單。",
+    "taglineEn": "Edit a KeePass vault and autofill login forms on Android",
+    "summaryEn": "KeePassDX is an Android password manager that keeps your logins in a single encrypted KeePass file. Edit entries on your phone or fill in forms directly from the vault.",
     "screenshots": [
       "https://raw.githubusercontent.com/Kunzisoft/KeePassDX/master/art/screen.jpg"
     ],
@@ -129,6 +143,8 @@
     ],
     "tagline": "為團隊架設能分享和分配密碼的管理工具",
     "summary": "Passbolt 是團隊共用的密碼管理系統，能把登入資料分享給指定成員。這裡提供社群版伺服器，部署後再搭配用戶端使用。",
+    "taglineEn": "Host a password manager and share logins with selected teammates",
+    "summaryEn": "Passbolt is a team password manager for sharing login details with specific members. This repository provides the Community Edition server, which you deploy and then connect to a Passbolt client.",
     "screenshots": [
       "https://raw.githubusercontent.com/passbolt/passbolt-links/main/assets/readme/passbolt-insitu.png"
     ],
@@ -147,6 +163,8 @@
     ],
     "tagline": "在 Android 手機和平板取用 Bitwarden 密碼庫",
     "summary": "Bitwarden Android 是可在 Android 手機與平板共用密碼庫的密碼管理員。系統至少需要 Android 10，介面支援直向和橫向顯示。",
+    "taglineEn": "Access your password vault on Android phones and tablets",
+    "summaryEn": "Bitwarden Android is a password manager that gives you access to the same vault on your phone and tablet. It works in portrait and landscape and requires Android 10 or later.",
     "useOrgIcon": true
   },
   {
@@ -162,6 +180,8 @@
     ],
     "tagline": "在 iPhone 管理密碼並搭配驗證器登入",
     "summary": "Bitwarden iOS 是在 iPhone 上保存和填入登入資料的密碼管理員。這個專案也提供獨立的 Bitwarden Authenticator，用來產生雙重驗證所需的代碼。",
+    "taglineEn": "Save and fill in passwords on your iPhone",
+    "summaryEn": "Bitwarden iOS stores login details and fills them in on your iPhone. The project also offers a separate Bitwarden Authenticator app for generating two-factor login codes.",
     "screenshots": [
       "https://raw.githubusercontent.com/bitwarden/ios/HEAD/.github/images/ios-light.png"
     ],
@@ -177,6 +197,8 @@
     "alternativeTo": [],
     "tagline": "自架能搭配 Bitwarden 使用的密碼庫",
     "summary": "Vaultwarden 是相容於 Bitwarden 官方用戶端的第三方密碼管理伺服器。家人可繼續使用熟悉的手機程式和瀏覽器擴充功能，把密碼庫同步到自家的主機。",
+    "taglineEn": "Host a password vault for the official Bitwarden apps",
+    "summaryEn": "Vaultwarden is an unofficial password server compatible with Bitwarden clients. Your family can keep using the official mobile apps and browser extensions while syncing their vaults to a server at home.",
     "icon": "https://raw.githubusercontent.com/dani-garcia/vaultwarden/HEAD/resources/vaultwarden-icon.svg"
   },
   {
@@ -192,6 +214,8 @@
     ],
     "tagline": "按資料夾分配團隊共用密碼的權限",
     "summary": "Teampass 是讓團隊在自家伺服器保管密碼的工具。管理者可以依角色指定成員能開啟哪些資料夾，成員也有自己的私人資料夾，無須把所有帳密混在一起。",
+    "taglineEn": "Give teammates access to passwords by folder",
+    "summaryEn": "Teampass keeps team passwords on your own server. Administrators choose which folders each role can open, and members get private folders for logins they don't share.",
     "icon": null,
     "screenshots": [
       "https://raw.githubusercontent.com/nilsteampassnet/TeamPass/HEAD/docs/_media/tp3_subfolders_1.png",
@@ -208,6 +232,8 @@
     "alternativeTo": [],
     "tagline": "在 Android 產生登入驗證碼並備份",
     "summary": "Aegis Authenticator 是在 Android 上產生雙重驗證碼的應用程式。可以掃描 QR Code 加入帳號，或從其他驗證器匯入既有項目，再將加密的保險庫自動備份到指定位置。",
+    "taglineEn": "Generate two-step login codes and back up your vault on Android",
+    "summaryEn": "Aegis Authenticator generates two-factor authentication codes on Android. Scan a QR code to add an account or import accounts from another authenticator. Choose where to save automatic backups of your encrypted vault.",
     "icon": "https://raw.githubusercontent.com/beemdevelopment/Aegis/HEAD/metadata/en-US/images/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/beemdevelopment/Aegis/HEAD/metadata/en-US/images/phoneScreenshots/screenshot1.png",
@@ -226,6 +252,8 @@
     "alternativeTo": [],
     "tagline": "用會到期的連結分享密碼和檔案",
     "summary": "Password Pusher 是替密碼、文字和檔案建立限時分享連結的服務。可以同時限制開啟次數和有效時間，事後還能查閱存取紀錄。官方提供線上服務，也可自行架設。",
+    "taglineEn": "Share passwords and files with links that expire",
+    "summaryEn": "Password Pusher creates temporary links for passwords, text, and files. Set both a time limit and a view limit, then check the access log afterward. Use the official website or host your own instance.",
     "icon": "https://raw.githubusercontent.com/pglombardo/PasswordPusher/HEAD/app/assets/images/android-icon-192x192.png",
     "screenshots": [
       "https://raw.githubusercontent.com/pglombardo/PasswordPusher/HEAD/app/assets/images/features/front-page-large.png",
@@ -242,6 +270,8 @@
     "alternativeTo": [],
     "tagline": "找出手機程式使用的追蹤服務",
     "summary": "TrackerControl 是用來辨認和封鎖 Android 應用程式追蹤活動的工具。它借用系統的 VPN 功能在手機上分析連線，預設不經外部 VPN 伺服器。Google Play 版的封鎖選項較少。",
+    "taglineEn": "See which trackers Android apps contact and block them",
+    "summaryEn": "TrackerControl identifies and blocks tracking services used by Android apps. It uses Android's VPN feature to analyze connections on your phone without an external VPN server by default. The Google Play edition has fewer blocking options.",
     "icon": "https://raw.githubusercontent.com/TrackerControl/tracker-control-android/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/TrackerControl/tracker-control-android/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
@@ -262,6 +292,8 @@
     ],
     "tagline": "替瀏覽器以外的桌面程式過濾廣告",
     "summary": "Zen 是在整台電腦上過濾廣告和追蹤請求的工具。它透過本機代理伺服器處理不同程式的網路請求，初次使用時會要求安裝根憑證，才能過濾 HTTPS 連線。",
+    "taglineEn": "Filter ads and trackers in browsers and desktop apps",
+    "summaryEn": "Zen is a system-wide ad blocker for Windows, macOS, and Linux. It sends network requests from your apps through a local proxy. During setup, it asks you to install a root certificate so it can filter HTTPS traffic.",
     "icon": "https://raw.githubusercontent.com/irbis-sh/zen-desktop/HEAD/build/appicon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/irbis-sh/zen-desktop/HEAD/assets/screenshots/main-dark.png",
@@ -278,6 +310,8 @@
     "alternativeTo": [],
     "tagline": "分享開啟一次就失效的加密訊息",
     "summary": "Yopass 是能自行架設的加密訊息和檔案分享服務。內容在瀏覽器裡先加密才上傳，分享時可選擇只讓對方讀取一次，或允許在期限內重複開啟。",
+    "taglineEn": "Share encrypted messages that expire after one view",
+    "summaryEn": "Yopass is a self-hosted sharing service that encrypts messages and files in your browser before uploading them. Let the recipient open a link once or allow repeat visits until it expires.",
     "icon": "https://raw.githubusercontent.com/jhaals/yopass/HEAD/website/public/apple-touch-icon.png"
   },
   {
@@ -296,6 +330,8 @@
     ],
     "tagline": "替不同網站建立專用的信箱別名和密碼",
     "summary": "AliasVault 是能建立電子郵件別名的密碼管理員。註冊新網站時，可為它產生獨立的收信地址，登入時再由瀏覽器擴充套件填入對應的帳密。除了線上服務，也能自架。",
+    "taglineEn": "Create a different email alias and password for each site",
+    "summaryEn": "AliasVault pairs a password manager with an email alias service. Generate a separate address for each signup and let the browser extension fill in the matching login when you return. Use the hosted service or run your own.",
     "icon": "https://raw.githubusercontent.com/aliasvault/aliasvault/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "screenshots": [
       "https://github.com/user-attachments/assets/fa5bf64a-704d-4f09-b4e0-0310ab662204",
@@ -312,6 +348,8 @@
     "alternativeTo": [],
     "tagline": "從自架網頁取得各帳號的雙重驗證碼",
     "summary": "2FAuth 是在瀏覽器管理雙重驗證帳號的自架工具。掃描 QR Code 加入帳號後，可以按用途分組，從手機或電腦登入同一個站台取得驗證碼。",
+    "taglineEn": "Get two-factor codes from a website you host",
+    "summaryEn": "2FAuth is a self-hosted web app for managing two-factor authentication codes. Scan QR codes to add accounts, group them by purpose, and sign in to the same site on your phone or computer to get a code.",
     "icon": "https://raw.githubusercontent.com/Bubka/2FAuth/HEAD/public/favicon_lg.png",
     "screenshots": [
       "https://user-images.githubusercontent.com/858858/100485897-18c21400-3102-11eb-9c72-ea0b1b46ef2e.png"
@@ -330,6 +368,8 @@
     ],
     "tagline": "在手機開啟 KeePass 密碼庫",
     "summary": "Keepass2Android 是能讀寫 KeePass 密碼庫的 Android 密碼管理器。電腦上用 KeePassXC 儲存的帳號可以沿用，透過雲端硬碟同步同一份檔案，也有不連網的版本可選。",
+    "taglineEn": "Open and update your desktop KeePass vault on Android",
+    "summaryEn": "Keepass2Android reads and writes KeePass password files on your phone. A cloud drive can sync the same vault you use with KeePassXC on your computer. A separate offline version is also available.",
     "icon": "https://raw.githubusercontent.com/PhilippC/keepass2android/HEAD/src/keepass2android-app/Resources/mipmap-xxxhdpi/ic_launcher_online.png"
   },
   {
@@ -344,6 +384,8 @@
     ],
     "tagline": "決定哪些 Mac 程式可以對外連線",
     "summary": "LuLu 是管理 Mac 程式對外連線的防火牆。遇到尚未設定規則的連線時，會列出發起連線的程式和目的地，讓你決定放行或封鎖。",
+    "taglineEn": "Allow or block outgoing connections from Mac apps",
+    "summaryEn": "LuLu is a macOS firewall for outgoing connections. When no existing rule applies, it shows which app wants to connect and where, so you can allow or block the request.",
     "icon": "https://raw.githubusercontent.com/objective-see/LuLu/HEAD/LuLu/App/Assets.xcassets/AppIcon.appiconset/icon_256x256.png"
   },
   {
@@ -358,6 +400,8 @@
     "alternativeTo": [],
     "tagline": "把陌生附件逐頁重製成 PDF",
     "summary": "Dangerzone 是將來路不明的文件轉成 PDF 副本的工具。它在隔離環境裡把每一頁拆成像素，再用這些像素重建文件，讓你閱讀內容時不必直接開啟原始附件。",
+    "taglineEn": "Turn unfamiliar attachments into PDFs before reading them",
+    "summaryEn": "Dangerzone creates PDF copies of attachments so you can read them without opening the originals yourself. It converts each page to pixels in an isolated environment and builds a new document from those pixels.",
     "icon": "https://raw.githubusercontent.com/freedomofpress/dangerzone/HEAD/assets/logo.png",
     "screenshots": [
       "https://raw.githubusercontent.com/freedomofpress/dangerzone/HEAD/assets/screenshot1.png",
@@ -374,6 +418,8 @@
     "alternativeTo": [],
     "tagline": "逐一管理 Linux 程式的網路連線",
     "summary": "OpenSnitch 是能按程式管理對外連線的 Linux 防火牆。看到陌生的連線要求時，可以當場決定如何處理，也能在圖形介面設定哪些服務可接受外部連線。",
+    "taglineEn": "Choose which Linux apps can connect to the internet",
+    "summaryEn": "OpenSnitch is a Linux firewall that asks you how to handle outgoing connections from individual apps. Its graphical interface also lets you choose which services can accept incoming connections.",
     "icon": "https://raw.githubusercontent.com/evilsocket/opensnitch/HEAD/ui/opensnitch/res/icon.png",
     "screenshots": [
       "https://user-images.githubusercontent.com/2742953/85205382-6ba9cb00-b31b-11ea-8e9a-bd4b8b05a236.png"
@@ -389,6 +435,8 @@
     "alternativeTo": [],
     "tagline": "留意一路跟著你的藍牙追蹤器",
     "summary": "AirGuard 是用 Android 手機偵測附近藍牙追蹤器的工具。若在不同地點反覆遇見同一個追蹤器，程式會發出提醒。遇到支援的 AirTag，還能讓它發聲以便尋找。",
+    "taglineEn": "Get alerts when a Bluetooth tracker travels with you",
+    "summaryEn": "AirGuard uses your Android phone to detect nearby Bluetooth trackers. It alerts you if the same tracker keeps appearing at different locations. For supported AirTags, you can play a sound to help locate the tag.",
     "homepage": "https://f-droid.org/packages/de.seemoo.at_tracking_detection/",
     "icon": "https://raw.githubusercontent.com/seemoo-lab/AirGuard/HEAD/fastlane/metadata/android/en-US/images/icon.png"
   },
@@ -402,6 +450,8 @@
     "alternativeTo": [],
     "tagline": "用指紋核准 SSH 金鑰的使用",
     "summary": "Secretive 是把 SSH 金鑰存放在 Mac 安全隔離區的管理工具。可以為個別金鑰設定使用條件，讓連上伺服器前多一道 Touch ID 或 Apple Watch 確認。",
+    "taglineEn": "Approve SSH key use with Touch ID or Apple Watch",
+    "summaryEn": "Secretive manages SSH keys in your Mac's Secure Enclave. Set rules for each key to decide when to require confirmation with Touch ID or your Apple Watch before connecting to a server.",
     "icon": null,
     "screenshots": [
       "https://raw.githubusercontent.com/maxgoedjen/secretive/HEAD/.github/readme/app-dark.png",

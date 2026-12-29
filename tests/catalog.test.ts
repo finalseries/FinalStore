@@ -13,6 +13,8 @@ function fixture(i: number): Curated {
     platforms: ["windows"],
     tagline: "測試",
     summary: "測試。測試。",
+    taglineEn: "Check sample data " + i,
+    summaryEn: "Test " + i + " checks sample data.",
     alternativeTo: [],
   };
 }
@@ -42,6 +44,29 @@ function input() {
     now,
   };
 }
+
+test("ingest keeps both languages for apps, products and tags", () => {
+  const data = input();
+  const app = data.curated[0];
+  app.alternativeTo = ["example"];
+  const product = {
+    slug: "example",
+    name: "Example",
+    kind: "筆記",
+    kindEn: "notes",
+    aliases: [],
+  };
+  const { catalog } = buildCatalog({ ...data, products: [product] });
+  for (const key of ["tagline", "summary", "taglineEn", "summaryEn"] as const) {
+    assert.equal(catalog.apps[0][key], app[key]);
+  }
+  assert.deepEqual(catalog.products, [{ ...product, appIds: [app.repo] }]);
+  assert.deepEqual(catalog.tags.find((t) => t.id === "note-taking"), {
+    id: "note-taking",
+    label: "筆記",
+    labelEn: "Note-taking",
+  });
+});
 
 test("topics become at most six tags, with synonyms collapsed and generic topics ignored", () => {
   assert.deepEqual(

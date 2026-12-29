@@ -1,53 +1,68 @@
-# 資料說明
+# Catalog data
 
-FinalStore 是靜態網站。GitHub Actions 每天更新 `data/catalog.json`，網站再用它產生所有頁面。安裝檔不會存放在這裡，也不會經過代理，下載連結一律指向原專案的 GitHub Release。
+English | [繁體中文](data.zh-TW.md)
 
-## 檔案
+FinalStore is a static site. GitHub Actions updates `data/catalog.json` daily. The site builds every page from that file. Download links go directly to each project's GitHub release. FinalStore never hosts or proxies installers.
 
-| 檔案 | 內容 | 怎麼更新 |
+## Files
+
+| File | Contents | How to update it |
 |---|---|---|
-| `data/curated/<分類>.json` | 收錄的軟體、分類、平台、中文介紹、可取代的產品 | 手動修改對應分類 |
-| `data/products.json` | 可被取代的產品、別名、用途 | 手動修改 |
-| `data/catalog.json` | 頁面使用的完整資料 | `npm run ingest` 產生 |
-| `data/stars.json` | 每日星數，用來計算 7 天增幅 | `npm run ingest` 產生 |
-| `data/aliases.json` | 舊名稱對應到目前的 repo，包含來源中使用的舊名稱 | 匯入時依 GitHub 重新導向更新 |
-| `data/first-listed.json` | 首次收錄日期，移除後仍保留 | 匯入時只補缺漏 |
-| `data/tags.json` | 標籤代號、正體中文名稱和 GitHub 主題別名 | 手動維護 |
-| `data/tag-supplements.json` | 專案缺少主題時，依實際功能補上的標籤代號 | 手動維護 |
-| `data/guides.json` | hiwiki 專文標題、網址及對應的 repo | 手動核對 |
-| `data/hellogithub.json`、`data/ruanyifeng.json` | 各期介紹的 repo，鍵為期數 | 匯入時只補新期數 |
-| `data/openalternative.json` | 顯示名稱不同時，指定 OpenAlternative 的產品名稱。若同名但實為不同產品，填 `null` | 手動核對 |
+| `data/curated/<category>.json` | Apps, categories, platforms, descriptions in both languages, and products each app can replace | Edit the category file |
+| `data/products.json` | Products, search aliases, and a short description of each product in both languages | Edit by hand |
+| `data/catalog.json` | Complete catalog for the site | Run `npm run ingest` |
+| `data/stars.json` | Daily star counts for the seven-day change | Run `npm run ingest` |
+| `data/aliases.json` | Old repository names, including names used by recommendation sources, mapped to current names | Ingest follows GitHub redirects |
+| `data/first-listed.json` | Date each app first appeared, even if later removed | Ingest fills in missing dates |
+| `data/tags.json` | Tag IDs, labels in both languages, and GitHub topic aliases | Edit by hand |
+| `data/tag-supplements.json` | Extra tag IDs for features missing from a project's topics | Verify features and edit by hand |
+| `data/guides.json` | hiwiki article titles, links, and related repositories | Check each link by hand |
+| `data/hellogithub.json`, `data/ruanyifeng.json` | Repositories featured in each issue, keyed by issue number | Ingest adds new issues |
+| `data/openalternative.json` | OpenAlternative names that differ from ours, or `null` for unrelated products with the same name | Verify each match by hand |
 
-型別定義在 [`lib/catalog/types.ts`](../lib/catalog/types.ts)，頁面只透過 [`lib/catalog/index.ts`](../lib/catalog/index.ts) 讀取資料。
+## Write both versions
 
-## 分工與驗證
+English (`en`) is the default. Traditional Chinese (`zh`) uses the original field names. Include both languages in the same record.
 
-1. 從 [分類清單](../lib/catalog/types.ts) 選一個主要分類。編輯對應的 JSON 陣列，例如 `data/curated/ai.json`。每個項目的 `category` 必須與檔名相同。跨分類搬移時，請同步移除原本的項目。
-2. 依專案官網或 README 核對名稱、授權、支援平台和功能。候選清單中的分類與平台僅供參考。若需新增可替代的產品，先在 `data/products.json` 建立唯一的 `slug`。
-3. 先執行 `npm test`。合併各分類後，在環境變數設定具備公開專案讀取權限的 `GITHUB_TOKEN`，再由一人執行 `npm run ingest`。請勿將權杖寫入資料或版本庫。完成後再次執行測試並檢查產出差異。
+| Field | Traditional Chinese | English | English guidelines |
+|---|---|---|---|
+| Name | `name` | `nameEn` | Add only if the name is in Chinese. Use the English name or a transliteration. |
+| Tagline | `tagline` | `taglineEn` | Write one unique line of 12 to 70 characters about what people can do. Leave off the final punctuation. |
+| Summary | `summary` | `summaryEn` | Use 110 to 360 characters. Name the app in the first sentence. Use `nameEn` if there is one. |
+| Product type | `kind` | `kindEn` | Use a few lowercase words, such as `cloud photo library`. Keep names and acronyms capitalized. |
+| Tag label | `label` | `labelEn` | Use sentence case, as in `Note-taking` or `Markdown`. |
 
-## 來源與配對
+Use plain American English. Avoid sales language, long dashes, and Han characters in the English fields.
 
-- Awesome Selfhosted 以軟體資料檔中的原始碼網址配對。OpenAlternative 讀取其 GitHub 清單，忽略名稱中的大小寫、空格、點、底線與連字號。名稱不同或可能同名時，先到專案官網或 GitHub 核對，再維護名稱對應表。
-- HelloGitHub 解析各期專案的跳轉網址。阮一峰週刊只自動採用工具、軟體或資源段落中，以 GitHub 專案首頁為標題連結的編號項目。只連到官網的介紹，可人工確認無誤後將 repo 補入該期。新聞、投稿者連結和順帶提到的專案不計。
-- 每天只查兩份期刊的檔案清單，下載尚未收錄的期數。完整通過檢查後才更新該來源的快取。若舊刊更正，請核對原文並修訂對應期數。只存期數和小寫的 `owner/repo`，由檔名產生連結，不保存或改寫刊物內文。
-- 每次配對都會查詢新舊 repo 名稱，相同連結只留一筆。不同期介紹同一專案可分別列出，統計推薦來源數時依來源去重。
+The [stored types](../lib/catalog/types.ts) keep both versions in `data/catalog.json`. Pages read the [catalog](../lib/catalog/index.ts) with the language first, as in `getApp("en", "immich-app", "immich")`. Only the selected copy goes to the browser. English pages omit product aliases and GitHub descriptions containing Han characters, along with Chinese hiwiki articles. Each language uses its own label for a periodical and keeps the same issue number and link.
 
-## 更新規則
+## Add or edit an app
 
-- 首批收錄日期取自首次列出該專案的 Git 提交，後續依臺灣日期記錄首次匯入。改名或合併時保留最早日期。
-- 主要程式語言直接取自 GitHub。只採用對應表內的主題，每個專案至多六個標籤，合併同義詞，略過平台、程式語言與泛稱。沒有依據時可留空。
-- 每批查詢 25 個專案，版本紀錄只取版本標籤、發布時間、連結和預覽版狀態。排除草稿並按發布時間由新到舊排列，至多十筆，包含 GitHub 指定的最新正式版。只有最新正式版會進一步查詢下載檔。
+1. Pick one [primary category](../lib/catalog/types.ts). Edit its JSON array, such as `data/curated/ai.json`. The app's `category` must match the filename without its extension. When moving an app, remove the old entry.
+2. Check the name, license, platforms, and features against the project's website or README. Treat suggestions about categories and platforms as starting points. If the app replaces a new product, add that product to `data/products.json` with a unique `slug` first.
+3. Run `npm test`. After combining changes across categories, have one person set the `GITHUB_TOKEN` environment variable to a token with read access to public repositories and run `npm run ingest`. Keep the token out of the data and the repository. Run the tests again and review the generated changes.
 
-- 某個來源或某批資料抓取失敗時，沿用上一次的紀錄。缺少超過 10% 就中止，不會寫入。
-- repo 改名會自動跟上，重複的會合併，已封存的會移除並留下原因。
-- 抓回來的內容都當成不可信的文字，只接受 `https:` 網址，下載檔只接受 `github.com` 的 Release。
-- 查不到的資料留空，不會估算。
+## How recommendations match apps
 
-## 收錄標準
+- Awesome Selfhosted supplies a source code URL for each project. For OpenAlternative, the importer reads its GitHub list and compares names without regard to case, spaces, periods, underscores, or hyphens. Check possible mismatches against the project's website or repository before updating the name map.
+- HelloGitHub uses redirect links for featured projects. For Ruan Yifeng's Weekly, the importer checks numbered items under tools, software, or resources. The title must link to a GitHub repository. If it links only to the project's website, verify the match before adding the repository to that issue by hand. Skip news, contributor links, and passing mentions.
+- Each day, the importer checks both publications' file lists and downloads only new issues. It updates each cache after all new issues for that source pass validation. For a correction to an older issue, check the original and edit the cached entry. Store only issue numbers and lowercase `owner/repo` IDs. The importer builds links from filenames.
+- Matching includes past and current repository names. Duplicate links count once. An app can appear in several issues, but each publication counts as one source.
 
-- 必須使用開源授權，而且仍有人維護。
-- 「可以取代」只寫在軟體真的能做到該產品主要用途時。
-- 中文介紹要自己寫，依據是專案的 README，並說清楚它是什麼、能做什麼、有什麼限制。
-- 不收盜版工具，或主要用途違法的軟體。
-- 不複製 HelloGitHub 的介紹。它的授權禁止改作，這裡只記錄期數和連結。
+## How updates work
+
+- The first group of apps uses the date of the first Git commit that listed each app. Later entries use the date of first import in Taiwan. Renames and merges keep the earliest date.
+- GitHub supplies the main programming language. Each app gets up to six tags from known topics and manual additions. Combine synonyms and skip platform names, programming languages, and generic terms. Leave the list empty if no tag fits.
+- The importer requests up to 25 repositories at a time. It keeps up to ten releases, newest first, including GitHub's designated latest release. It skips drafts and records each tag, publication date, link, and prerelease status. Only the latest release gets a list of downloads.
+- If a source or a request fails, the importer keeps the previous records when available. If more than 10% of apps lack valid data, it stops before writing.
+- The importer follows renames, combines duplicates, and logs the removal of archived repositories.
+- Treat all fetched text as untrusted. Use HTTPS links only. Downloads must point to releases on `github.com`.
+- Leave unknown values empty. Never estimate them.
+
+## What qualifies
+
+- Projects must have an open-source license and active maintainers.
+- List an app as an alternative only if it can do the main job of the product it replaces.
+- Write both descriptions in your own words using the project README. Explain what the app is, what it does, and any limits.
+- Exclude piracy tools and software primarily intended for illegal activity.
+- HelloGitHub's license prohibits adaptations. Record only the issue number and link. Do not copy or rephrase its descriptions.

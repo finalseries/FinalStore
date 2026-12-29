@@ -1,14 +1,14 @@
 "use client";
 
-import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ArrowLeftIcon, ArrowLeftRightIcon, ArrowRightIcon, StarIcon, XIcon } from "lucide-react";
 
-import type { ExploreDetails } from "@/app/explore.json/route";
+import type { ExploreDetails } from "@/components/pages/json";
 import { AppIcon } from "@/components/site/app-icon";
 import { Choice } from "@/components/site/choice";
 import { FavoriteButton } from "@/components/site/favorite-button";
+import { Link, useI18n } from "@/components/site/lang";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import {
@@ -22,7 +22,7 @@ import {
 import { useDevice } from "@/lib/device";
 import { matching, startWalk, walkReducer, type Pool, type Saved, type Step } from "@/lib/explore";
 import { toggleFavoriteWithToast } from "@/lib/favorites";
-import { categoryLabels, platformLabels, sourceLabels, starsText } from "@/lib/labels";
+import { localePath } from "@/lib/i18n";
 import { lazyJson } from "@/lib/lazy-json";
 import { useIndex, type SearchIndex } from "@/lib/use-index";
 import { cn } from "@/lib/utils";
@@ -53,6 +53,7 @@ function store(storage: "localStorage" | "sessionStorage", key: string, value: u
 }
 
 export function Explore(props: { categories: CategoryId[]; platforms: PlatformId[] }) {
+  const { t } = useI18n();
   const { index, failed: indexFailed, retry: retryIndex } = useIndex();
   const { data: details, failed: detailsFailed, retry: retryDetails } = useDetails();
 
@@ -60,7 +61,7 @@ export function Explore(props: { categories: CategoryId[]; platforms: PlatformId
   return (
     <div className="page-x pt-4 pb-8 sm:pt-6">
       <div className="flex items-center gap-2.5">
-        <h1 className="flex min-h-11 items-center text-[28px] leading-tight font-extrabold">探索</h1>
+        <h1 className="flex min-h-11 items-center text-[28px] leading-tight font-extrabold">{t("Explore", "探索")}</h1>
         <Skeleton className="h-11 w-28 rounded-xl" />
         <Skeleton className="h-11 w-28 rounded-xl" />
       </div>
@@ -68,7 +69,7 @@ export function Explore(props: { categories: CategoryId[]; platforms: PlatformId
         <div className={cn(frame, "grid place-items-center")} role="status">
           {indexFailed || detailsFailed ? (
             <div className="text-center">
-              <p>軟體資料載入失敗，請檢查網路。</p>
+              <p>{t("The apps could not load. Check your connection.", "軟體資料載入失敗，請檢查網路。")}</p>
               <Button
                 className="mt-4 h-11 rounded-xl px-5 text-[15px]"
                 onClick={() => {
@@ -76,13 +77,13 @@ export function Explore(props: { categories: CategoryId[]; platforms: PlatformId
                   retryDetails();
                 }}
               >
-                再試一次
+                {t("Try again", "再試一次")}
               </Button>
             </div>
           ) : (
             <div className="flex flex-col items-center gap-3">
               <Skeleton className="size-28 rounded-[22%] sm:size-36" />
-              <span className="text-[14px] text-muted-foreground">正在挑選軟體…</span>
+              <span className="text-[14px] text-muted-foreground">{t("Picking an app…", "正在挑選軟體…")}</span>
             </div>
           )}
         </div>
@@ -109,6 +110,7 @@ function Explorer({
   categories: CategoryId[];
   platforms: PlatformId[];
 }) {
+  const { lang, t, L } = useI18n();
   const router = useRouter();
   const device = useDevice();
   const pool = useMemo<Pool>(
@@ -181,16 +183,16 @@ function Explorer({
       } else if (!e.shiftKey && e.key.toLowerCase() === "f" && app) {
         if (e.target instanceof Element && e.target.closest("button, a")) return;
         e.preventDefault();
-        toggleFavoriteWithToast(app.id, app.name);
+        toggleFavoriteWithToast(app.id, app.name, t);
       } else if (!e.shiftKey && e.key === "Enter" && app) {
         if (e.target instanceof Element && e.target.closest("button, a")) return;
         e.preventDefault();
-        router.push(`/apps/${app.id}/`);
+        router.push(localePath(lang, `/apps/${app.id}/`));
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [step, app, router]);
+  }, [step, app, router, lang, t]);
 
   const touch = useRef<{ x: number; y: number } | null>(null);
   const swipe = {
@@ -215,25 +217,25 @@ function Explorer({
   const control = "h-13 rounded-2xl px-3 text-base font-bold";
 
   return (
-    <div className="page-x pt-4 sm:pt-6 lg:pb-8">
+    <div className="page-x overflow-x-clip pt-4 sm:pt-6 lg:pb-8">
       <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5">
-        <h1 className="mr-2 text-[28px] leading-tight font-extrabold">探索</h1>
+        <h1 className="mr-2 text-[28px] leading-tight font-extrabold">{t("Explore", "探索")}</h1>
         <Choice
-          label="平台"
-          all="所有平台"
+          label={t("Platform", "平台")}
+          all={t("All platforms", "所有平台")}
           value={filters.platform}
           options={orderedPlatforms.map((p) => ({
             value: p,
-            label: platformLabels[p],
-            hint: p === device ? "這台裝置" : undefined,
+            label: L.platform[p],
+            hint: p === device ? t("This device", "這台裝置") : undefined,
           }))}
           onChange={(platform) => step({ type: "filter", filters: { ...filters, platform } })}
         />
         <Choice
-          label="用途"
-          all="所有用途"
+          label={t("Purpose", "用途")}
+          all={t("All purposes", "所有用途")}
           value={filters.category}
-          options={categories.map((c) => ({ value: c, label: categoryLabels[c] }))}
+          options={categories.map((c) => ({ value: c, label: L.category[c] }))}
           onChange={(category) => step({ type: "filter", filters: { ...filters, category } })}
         />
         {hasFilters && (
@@ -243,13 +245,13 @@ function Explorer({
             onClick={() => step({ type: "filter", filters: { category: null, platform: null } })}
           >
             <XIcon className="size-3.5" />
-            重設
+            {t("Reset", "重設")}
           </Button>
         )}
         {total.length > 0 && (
           <div className="ml-auto flex items-center gap-2.5">
             <span className="text-[14px] font-semibold text-muted-foreground tabular-nums">
-              已探索 {total.length - left} / {total.length}
+              {t("Seen", "已探索")} {total.length - left} / {total.length}
             </span>
             <span className="hidden h-1.5 w-20 overflow-hidden rounded-full bg-muted sm:block">
               <span
@@ -262,7 +264,9 @@ function Explorer({
       </div>
 
       <p aria-live="polite" className="sr-only">
-        {app ? `${app.name}：${app.tagline}` : "符合條件的軟體都看過了"}
+        {app
+          ? t(`${app.name}: ${app.tagline}`, `${app.name}：${app.tagline}`)
+          : t("You have seen every app that matches", "符合條件的軟體都看過了")}
       </p>
 
       <div className={cn(stage, "mt-3.5")}>
@@ -286,10 +290,14 @@ function Explorer({
           <div className={cn(frame, "grid place-items-center p-6 text-center lg:col-span-2 lg:row-span-1")} {...swipe}>
             <div>
               <p className="text-2xl font-extrabold">
-                {total.length > 0 ? `這 ${total.length} 個都看過了` : "沒有符合的軟體"}
+                {total.length > 0
+                  ? t(`You have seen all ${total.length}`, `這 ${total.length} 個都看過了`)
+                  : t("No apps match", "沒有符合的軟體")}
               </p>
               <p className="mt-2 text-muted-foreground">
-                {total.length > 0 ? "可以換個用途或平台，或從頭再看一次。" : "請換個用途或平台。"}
+                {total.length > 0
+                  ? t("Pick another purpose or platform, or start over.", "可以換個用途或平台，或從頭再看一次。")
+                  : t("Pick another purpose or platform.", "請換個用途或平台。")}
               </p>
               <div className="mt-5 flex flex-wrap justify-center gap-2.5">
                 {total.length > 0 && (
@@ -298,7 +306,7 @@ function Explorer({
                     className="h-12 rounded-xl px-6 text-base font-bold"
                     onClick={() => step({ type: "restart" })}
                   >
-                    再看一次
+                    {t("Start over", "再看一次")}
                   </Button>
                 )}
                 {hasFilters && (
@@ -307,7 +315,7 @@ function Explorer({
                     className="h-12 rounded-xl px-6 text-base font-bold"
                     onClick={() => step({ type: "filter", filters: { category: null, platform: null } })}
                   >
-                    重設篩選條件
+                    {t("Reset filters", "重設篩選條件")}
                   </Button>
                 )}
               </div>
@@ -332,8 +340,8 @@ function Explorer({
                   "bg-primary-soft text-primary hover:bg-primary-soft/75 max-lg:order-3",
                 )}
               >
-                <span className="lg:hidden">查看</span>
-                <span className="max-lg:hidden">查看與下載</span>
+                <span className="lg:hidden">{t("View", "查看")}</span>
+                <span className="max-lg:hidden">{t("View and get", "查看與下載")}</span>
               </Link>
               <FavoriteButton
                 id={app.id}
@@ -350,18 +358,18 @@ function Explorer({
             onClick={() => step({ type: "previous" })}
           >
             <ArrowLeftIcon aria-hidden className="size-5" />
-            <span className="max-lg:sr-only">上一個</span>
+            <span className="max-lg:sr-only">{t("Previous", "上一個")}</span>
           </Button>
           <Button
             className={cn(control, "max-lg:order-4", !app && "max-lg:col-start-4")}
             disabled={!app}
             onClick={() => step({ type: "next" })}
           >
-            下一個
+            {t("Next", "下一個")}
             <ArrowRightIcon aria-hidden className="size-5" />
           </Button>
           <p className="col-span-2 text-center text-[13px] text-muted-foreground max-lg:hidden">
-            快捷鍵：← → 切換 · F 收藏 · Enter 看詳情
+            {t("Keys: ← → to move · F to save · Enter for details", "快捷鍵：← → 切換 · F 收藏 · Enter 看詳情")}
           </p>
         </div>
       </div>
@@ -370,6 +378,7 @@ function Explorer({
 }
 
 function Picture({ app, shots, className }: { app: AppSummary; shots: string[]; className: string }) {
+  const { t } = useI18n();
   const [broken, setBroken] = useState<string[]>([]);
   const [chosen, setChosen] = useState<string | null>(null);
   const [loaded, setLoaded] = useState<string | null>(null);
@@ -402,7 +411,7 @@ function Picture({ app, shots, className }: { app: AppSummary; shots: string[]; 
           <img
             key={shot}
             src={shot}
-            alt={`${app.name} 的畫面`}
+            alt={t(`${app.name} screenshot`, `${app.name} 的畫面`)}
             referrerPolicy="no-referrer"
             draggable={false}
             onLoad={() => setLoaded(shot)}
@@ -417,13 +426,13 @@ function Picture({ app, shots, className }: { app: AppSummary; shots: string[]; 
       {usable.length > 1 && (
         <ul
           className="relative -mb-2 flex shrink-0 justify-center pt-1 sm:-mb-4 sm:pt-2"
-          aria-label={`${app.name} 的畫面`}
+          aria-label={t(`${app.name} screenshots`, `${app.name} 的畫面`)}
         >
           {usable.map((s, i) => (
             <li key={s}>
               <button
                 type="button"
-                aria-label={`畫面 ${i + 1}`}
+                aria-label={t(`Screenshot ${i + 1}`, `畫面 ${i + 1}`)}
                 aria-pressed={s === shot}
                 onClick={() => setChosen(s)}
                 className="group grid size-9 place-items-center rounded-full outline-none focus-visible:ring-3 focus-visible:ring-ring"
@@ -451,15 +460,16 @@ function About({
   showIcon: boolean;
   className: string;
 }) {
+  const { t, L } = useI18n();
   const replaces = app.alternativeTo.flatMap((slug) => products.find((p) => p.slug === slug) ?? []);
-  const sources = [...new Set(app.sources.map((s) => sourceLabels[s.source]))];
+  const sources = [...new Set(app.sources.map((s) => L.source[s.source]))];
   return (
     <div className={className}>
       <div className="flex items-center gap-4 lg:block">
         {showIcon && <AppIcon app={app} eager className="size-16 lg:mb-4 lg:size-20" />}
         <div>
           <span className="inline-block rounded-full bg-muted px-2.5 py-0.5 text-[13px] font-bold text-muted-foreground">
-            {categoryLabels[app.category]}
+            {L.category[app.category]}
           </span>
           <h2 className="mt-1 min-w-0 text-[26px] leading-tight font-extrabold break-words lg:text-[32px]">
             {app.name}
@@ -476,25 +486,25 @@ function About({
               className="inline-flex items-center gap-1 rounded-full bg-primary-soft px-3 py-0.5 text-[13px] font-bold text-primary hover:bg-primary-soft/75"
             >
               <ArrowLeftRightIcon aria-hidden className="size-3" />
-              可取代 {p.name}
+              {t("Replaces", "可取代")} {p.name}
             </Link>
           ))}
         </div>
       )}
       <p className="mt-3 text-base leading-[1.75]">{summary}</p>
       <dl className="mt-5 grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-2 rounded-2xl border border-border/60 bg-muted/35 p-3.5 text-[14.5px]">
-        <dt className="text-muted-foreground">平台</dt>
-        <dd className="font-medium">{app.platforms.map((p) => platformLabels[p]).join("、")}</dd>
+        <dt className="text-muted-foreground">{t("Platforms", "平台")}</dt>
+        <dd className="font-medium">{L.list(app.platforms.map((p) => L.platform[p]))}</dd>
         {sources.length > 0 && (
           <>
-            <dt className="text-muted-foreground">推薦來源</dt>
-            <dd className="font-medium">{sources.join("、")}</dd>
+            <dt className="text-muted-foreground">{t("Picked by", "推薦來源")}</dt>
+            <dd className="font-medium">{L.list(sources)}</dd>
           </>
         )}
         <dt className="text-muted-foreground">GitHub</dt>
         <dd className="inline-flex items-center gap-1 font-semibold tabular-nums">
           <StarIcon aria-hidden className="size-3.5 fill-amber-400 text-amber-500" />
-          {starsText(app.stars)}
+          {L.stars(app.stars)}
         </dd>
       </dl>
     </div>

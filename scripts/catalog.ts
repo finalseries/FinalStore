@@ -2,8 +2,8 @@ import { z } from "zod";
 import {
   CATEGORY_IDS,
   PLATFORM_IDS,
-  type App,
-  type Catalog,
+  type AppData,
+  type CatalogData,
 } from "../lib/catalog/types";
 import { classifyAssets, https, releaseLink } from "./assets";
 import { repoPattern, type Facts } from "./github";
@@ -19,11 +19,14 @@ export const curatedSchema = z
     z.object({
       repo: z.string().regex(repoPattern),
       name: nonempty,
+      nameEn: nonempty.optional(),
       category: z.enum(CATEGORY_IDS),
       platforms: z.array(z.enum(PLATFORM_IDS)).min(1),
       alternativeTo: z.array(slug),
       tagline: nonempty,
       summary: nonempty,
+      taglineEn: nonempty,
+      summaryEn: nonempty,
       license: z.string().regex(licenses).optional(),
       homepage: z
         .url()
@@ -45,6 +48,9 @@ export const curatedSchema = z
         )
         .max(4)
         .optional(),
+    }).refine((app) => app.nameEn || !/\p{Script=Han}/u.test(app.name), {
+      message: "Add nameEn: the name is written in Chinese",
+      path: ["nameEn"],
     }),
   )
   .min(1);
@@ -53,6 +59,7 @@ export const productsSchema = z.array(
     slug,
     name: nonempty,
     kind: nonempty,
+    kindEn: nonempty,
     aliases: z.array(nonempty),
   }),
 );
@@ -70,8 +77,8 @@ function makeApp(
   sources: Sources,
   addedAt: string,
   ids: string[],
-  old?: App,
-): App | null {
+  old?: AppData,
+): AppData | null {
   const id = f.nameWithOwner.toLowerCase();
   const [owner, repo] = f.nameWithOwner.split("/");
   const r = f.latestRelease;
@@ -100,10 +107,13 @@ function makeApp(
     owner,
     repo,
     name: c.name,
+    ...(c.nameEn && { nameEn: c.nameEn }),
     category: c.category,
     platforms: c.platforms,
     tagline: c.tagline,
     summary: c.summary,
+    taglineEn: c.taglineEn,
+    summaryEn: c.summaryEn,
     alternativeTo: c.alternativeTo,
     icon:
       c.icon ??
@@ -132,7 +142,7 @@ function makeApp(
   };
 }
 
-export function mergeApps(a: App, b: App): App {
+export function mergeApps(a: AppData, b: AppData): AppData {
   return {
     ...a,
     addedAt: a.addedAt < b.addedAt ? a.addedAt : b.addedAt,
@@ -147,7 +157,7 @@ interface Input {
   products: z.infer<typeof productsSchema>;
   facts: Map<string, Facts>;
   sources: Sources;
-  previous?: Catalog;
+  previous?: CatalogData;
   history?: History;
   aliases?: Aliases;
   firstListed?: Record<string, string>;
@@ -166,7 +176,7 @@ export function buildCatalog({
   now,
 }: Input) {
   const old = new Map(previous?.apps.map((app) => [app.id, app]));
-  const byId = new Map<string, App>();
+  const byId = new Map<string, AppData>();
   const fresh = new Set<string>();
   const archived = new Set<string>();
   const redirects: Aliases = {};
@@ -276,7 +286,7 @@ export function buildCatalog({
     )
       throw Error("Invalid app " + app.id);
   }
-  const catalog: Catalog = {
+  const catalog: CatalogData = {
     generatedAt: now,
     tags,
     apps,

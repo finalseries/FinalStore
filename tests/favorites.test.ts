@@ -41,9 +41,14 @@ test("buildFavoritesMarkdown groups apps by category and includes links and plat
       tags: [],
     },
   ];
-  const md = buildFavoritesMarkdown(sample, "https://finalseries.github.io/FinalStore/");
+  const md = buildFavoritesMarkdown("zh", sample, "https://finalseries.github.io/FinalStore/");
   assert.match(md, /# 我的開源軟體裝機清單/);
   assert.match(md, /## 網路與遠端/);
-  assert.match(md, /\[LocalSend\]\(https:\/\/finalseries\.github\.io\/FinalStore\/apps\/localsend\/localsend\/\)/);
+  assert.match(md, /\[LocalSend\]\(https:\/\/finalseries\.github\.io\/FinalStore\/zh\/apps\/localsend\/localsend\/\)/);
   assert.match(md, /Windows、macOS、Android/);
+
+  const en = buildFavoritesMarkdown("en", [{ ...sample[0], tagline: "Send files on the same network" }], "https://example.com");
+  assert.match(en, /# My open-source apps\n\n1 app from/);
+  assert.match(en, /\(https:\/\/example\.com\/apps\/localsend\/localsend\/\)\*\*: Send files .* \(Windows, macOS, Android · 52k stars\)/);
+  assert.doesNotMatch(en, /\p{Script=Han}/u);
 });

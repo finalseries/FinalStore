@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { Link, useI18n } from "@/components/site/lang";
 import { useMemo, useState } from "react";
 import { SearchIcon } from "lucide-react";
 
@@ -15,8 +15,9 @@ export interface TagLinkItem {
 }
 
 function Links({ items, weighted = false }: { items: TagLinkItem[]; weighted?: boolean }) {
+  const { t } = useI18n();
   if (items.length === 0) {
-    return <p className="text-muted-foreground">沒有符合關鍵字的項目。</p>;
+    return <p className="text-muted-foreground">{t("Nothing matches this keyword.", "沒有符合關鍵字的項目。")}</p>;
   }
   return (
     <ul className="flex flex-wrap items-center gap-2">
@@ -55,11 +56,12 @@ function Links({ items, weighted = false }: { items: TagLinkItem[]; weighted?: b
 }
 
 export function TagsBrowser({ tags, languages }: { tags: TagLinkItem[]; languages: TagLinkItem[] }) {
+  const { t } = useI18n();
   const [query, setQuery] = useState("");
   const q = query.trim().toLowerCase();
 
   const filteredTags = useMemo(
-    () => (q ? tags.filter((t) => t.label.toLowerCase().includes(q) || t.href.toLowerCase().includes(q)) : tags),
+    () => (q ? tags.filter((tag) => tag.label.toLowerCase().includes(q) || tag.href.toLowerCase().includes(q)) : tags),
     [tags, q],
   );
   const filteredLanguages = useMemo(
@@ -76,8 +78,11 @@ export function TagsBrowser({ tags, languages }: { tags: TagLinkItem[]; language
           </InputGroupAddon>
           <InputGroupInput
             type="search"
-            aria-label="篩選標籤或程式語言"
-            placeholder={`在 ${tags.length} 個標籤與 ${languages.length} 種語言中搜尋…`}
+            aria-label={t("Filter tags and languages", "篩選標籤或程式語言")}
+            placeholder={t(
+              `Filter ${tags.length} tags and ${languages.length} languages…`,
+              `在 ${tags.length} 個標籤與 ${languages.length} 種語言中搜尋…`,
+            )}
             className="text-base!"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
@@ -85,11 +90,17 @@ export function TagsBrowser({ tags, languages }: { tags: TagLinkItem[]; language
         </InputGroup>
       </div>
 
-      <Section title={`主題標籤（${filteredTags.length}）`} description="數字愈大代表收錄的同主題軟體愈多。">
+      <Section
+        title={t(`Topics (${filteredTags.length})`, `主題標籤（${filteredTags.length}）`)}
+        description={t("The number shows how many apps have the tag.", "數字愈大代表收錄的同主題軟體愈多。")}
+      >
         <Links items={filteredTags} weighted />
       </Section>
 
-      <Section title={`程式語言（${filteredLanguages.length}）`}>
+      <Section title={t(
+          `Programming languages (${filteredLanguages.length})`,
+          `程式語言（${filteredLanguages.length}）`,
+        )}>
         <Links items={filteredLanguages} weighted />
       </Section>
     </>

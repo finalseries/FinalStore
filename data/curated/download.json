@@ -13,6 +13,8 @@
     ],
     "tagline": "從多個來源分段下載同一個大型檔案",
     "summary": "aria2 是命令列下載工具，可同時從多個來源取得檔案。除了 HTTP 和 FTP，也能處理 BitTorrent 與 Metalink。",
+    "taglineEn": "Download parts of a large file from several sources at once",
+    "summaryEn": "The aria2 command-line downloader can fetch different parts of the same file in parallel from multiple sources. It supports HTTP, HTTPS, FTP, SFTP, BitTorrent, and Metalink.",
     "useOrgIcon": true
   },
   {
@@ -32,6 +34,8 @@
     ],
     "tagline": "集中管理一般下載、磁力連結和 FTP 資料夾",
     "summary": "Gopeed 是跨平台下載管理器，可處理 HTTP、FTP 和 BitTorrent 等協定。除了電腦和手機，也有網頁介面可用。",
+    "taglineEn": "Manage web downloads, magnet links, and FTP folders together",
+    "summaryEn": "Gopeed is a download manager for computers, phones, and the web. Use the same app to download files over HTTP or FTP, open magnet links, and manage BitTorrent transfers.",
     "screenshots": [
       "https://raw.githubusercontent.com/gopeedlab/gopeed/HEAD/_docs/img/ui-concept-en.webp"
     ],
@@ -51,6 +55,8 @@
     ],
     "tagline": "從瀏覽器接手大型檔案並在中斷後續傳",
     "summary": "Xtreme Download Manager 是能與瀏覽器整合的桌面下載管理器，簡稱 XDM。遇到網路中斷時，可以接續支援續傳的下載任務，也能管理種子檔。",
+    "taglineEn": "Send browser downloads to a desktop queue and resume them later",
+    "summaryEn": "Xtreme Download Manager (XDM) is a desktop download manager that integrates with your browser. If your connection drops, XDM can pick up where it left off for downloads that support resuming. It can also manage torrent files.",
     "screenshots": [
       "https://raw.githubusercontent.com/subhra74/xdm/HEAD/screenshots/main-window.webp",
       "https://raw.githubusercontent.com/subhra74/xdm/HEAD/screenshots/new-download.webp"
@@ -71,6 +77,8 @@
     ],
     "tagline": "用桌面下載管理器處理多個 BitTorrent 任務",
     "summary": "qBittorrent 是採用 Qt 介面的 BitTorrent 用戶端，能管理不同檔案的傳輸。專案會替發布的執行檔與原始碼封裝簽章。",
+    "taglineEn": "Manage multiple BitTorrent transfers on your desktop",
+    "summaryEn": "qBittorrent is a desktop BitTorrent client with a Qt interface for managing several transfers at once. The project signs both the executables and the source code archives it releases.",
     "license": "GPL-2.0-or-later",
     "icon": "https://raw.githubusercontent.com/qbittorrent/qbittorrent/HEAD/dist/unix/menuicons/128x128/apps/qbittorrent.png"
   },
@@ -86,6 +94,8 @@
     "alternativeTo": [],
     "tagline": "把 iCloud 照片批次下載到本機",
     "summary": "iCloud Photos Downloader 是從命令列下載 iCloud 相片圖庫的工具。可以在筆電或 NAS 上執行，將雲端照片整批存到自己的硬碟。",
+    "taglineEn": "Download your iCloud photos in bulk to a local drive",
+    "summaryEn": "iCloud Photos Downloader is a command-line tool for copying photos from your iCloud library. Run it on a laptop or a network storage device to save a local copy of your collection.",
     "icon": null
   },
   {
@@ -101,6 +111,8 @@
     "alternativeTo": [],
     "tagline": "搜尋並安裝開源軟體的發行版",
     "summary": "Komi Store 是一款從 GitHub、Codeberg 等網站找軟體的應用程式商店。它會從開發者上傳的檔案裡挑出適合你裝置的安裝檔，省去辨認處理器架構和檔案格式的工夫。",
+    "taglineEn": "Find the right installer for open-source apps on your device",
+    "summaryEn": "Komi Store is an app store for software releases on GitHub, Codeberg, and Forgejo. It picks the right installer from the developer's files so you don't have to sort through processor types and file formats yourself.",
     "icon": "https://raw.githubusercontent.com/komi-store/komi-store/HEAD/fastlane/metadata/android/en-US/images/icon.png"
   },
   {
@@ -118,6 +130,8 @@
     ],
     "tagline": "分批排程下載網頁上的檔案",
     "summary": "AB Download Manager 是能安排檔案下載順序和時段的工具。把大型檔案排進同一個佇列，就能留到離峰時段再下載。電腦上還能裝瀏覽器擴充套件，直接接手網頁上的下載。",
+    "taglineEn": "Queue downloads and schedule them for off-peak hours",
+    "summaryEn": "AB Download Manager lets you decide when files download and in what order. Group large files in a queue to run overnight. On a computer, you can also install a browser extension to send downloads straight to the app.",
     "icon": "https://raw.githubusercontent.com/amir1376/ab-download-manager/HEAD/desktop/app/icons/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/amir1376/ab-download-manager/HEAD/assets/screenshots/app-home_dark.png",
@@ -142,6 +156,8 @@
     ],
     "tagline": "管理一般檔案和 BT 下載任務",
     "summary": "FluxDown 是能同時處理網頁連結、FTP 檔案和 BT 種子的下載工具。下載大檔時會依各段的進度重新分配工作。也能讓家裡的 NAS 負責下載，從瀏覽器管理任務。",
+    "taglineEn": "Manage web, FTP, and BitTorrent downloads from a browser or app",
+    "summaryEn": "FluxDown is a download manager that splits large files into parts and shifts work to the parts that still need to finish. You can also leave downloads running on a home network storage device and manage them in a browser.",
     "icon": "https://raw.githubusercontent.com/zerx-lab/FluxDown/HEAD/assets/logo/macos/app_icon_512.png"
   },
   {
@@ -154,6 +170,8 @@
     "alternativeTo": [],
     "tagline": "用圖形介面安裝和更新 Mac 軟體",
     "summary": "Applite 是替 Homebrew Cask 加上圖形介面的 Mac 軟體管理器。搜尋、安裝和移除應用程式都能用滑鼠完成，電腦上還沒裝 Homebrew 也能從這裡開始。",
+    "taglineEn": "Install and update Mac apps through a graphical Homebrew catalog",
+    "summaryEn": "Applite gives Homebrew Cask a native Mac interface for finding, installing, and removing apps. You can do it all with a mouse, even if you haven't installed Homebrew yet.",
     "icon": "https://raw.githubusercontent.com/milanvarady/Applite/HEAD/Applite/AppIcon.icon/Assets/apple-touch-icon-solid-180.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/milanvarady/Applite/HEAD/docs/screenshots/discover-light.png"
@@ -169,6 +187,8 @@
     "alternativeTo": [],
     "tagline": "下載 macOS 安裝程式和韌體",
     "summary": "Mist 是在 Mac 上尋找和下載系統安裝檔的工具。準備重灌前可以依系統版本挑選完整安裝程式，替 Apple 晶片機型復原系統時也能查找對應的韌體檔。",
+    "taglineEn": "Find and download macOS installers and firmware",
+    "summaryEn": "Mist is a Mac utility for downloading system software. Pick a macOS version to get the full installer for a fresh installation, or find the firmware you need to restore a Mac with Apple silicon.",
     "icon": "https://raw.githubusercontent.com/ninxsoft/Mist/HEAD/Mist/Assets.xcassets/App%20Icon%20-%20macOS%20Tahoe.appiconset/icon_256x256.png",
     "screenshots": [
       "https://raw.githubusercontent.com/ninxsoft/Mist/HEAD/README%20Resources/Example.png"
@@ -184,6 +204,8 @@
     "alternativeTo": [],
     "tagline": "替 Raspberry Pi 安裝桌面軟體",
     "summary": "Pi-Apps 是為 Raspberry Pi 電腦整理的圖形化軟體商店。從分類清單找到想用的程式後，按下安裝就會自動執行所需步驟，也能回到清單移除軟體。",
+    "taglineEn": "Find and install desktop apps on a Raspberry Pi",
+    "summaryEn": "Pi-Apps is a graphical store for open-source software on Raspberry Pi computers. Browse by category and click Install to run the setup steps automatically. You can remove apps from the same list.",
     "icon": "https://raw.githubusercontent.com/Botspot/pi-apps/HEAD/icons/logo-128.png",
     "screenshots": [
       "https://raw.githubusercontent.com/Botspot/pi-apps/HEAD/icons/screenshots/main%20window.png",

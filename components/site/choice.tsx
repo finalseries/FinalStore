@@ -2,6 +2,7 @@
 
 import { ChevronDownIcon } from "lucide-react";
 
+import { useI18n } from "@/components/site/lang";
 import { Button } from "@/components/ui/button";
 import {
   DropdownMenu,
@@ -39,6 +40,7 @@ export function Choice<T extends string>({
   highlightActive?: boolean;
   className?: string;
 }) {
+  const { t } = useI18n();
   const chosen = options.find((o) => o.value === value);
   const rawLabel = chosen?.label ?? all ?? options[0]?.label ?? label;
   const buttonText = prefix ? `${prefix}${rawLabel}` : rawLabel;
@@ -49,7 +51,7 @@ export function Choice<T extends string>({
         render={
           <Button
             variant="secondary"
-            aria-label={`${label}：${rawLabel}`}
+            aria-label={t(`${label}: ${rawLabel}`, `${label}：${rawLabel}`)}
             className={cn(
               "h-11 shrink-0 rounded-xl pr-3 pl-3.5 text-[15px] font-bold",
               highlightActive && value ? "bg-primary-soft text-primary hover:bg-primary-soft/80" : "bg-muted hover:bg-accent",

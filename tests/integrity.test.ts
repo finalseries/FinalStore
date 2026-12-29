@@ -1,13 +1,16 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { getAllApps, getProducts } from "../lib/catalog";
+import { getAllApps, getProducts, getSummaries, getTags } from "../lib/catalog";
+import { LANGS } from "../lib/catalog/types";
+import products from "../data/products.json";
+import tags from "../data/tags.json";
 import { https, releaseLink } from "../scripts/assets";
 
 test("committed catalog has valid links, IDs, products and download choices", () => {
-  const apps = getAllApps();
+  const apps = getAllApps("en");
   const byId = new Map(apps.map((app) => [app.id, app]));
   const products = new Map(
-    getProducts().map((product) => [product.slug, product]),
+    getProducts("en").map((product) => [product.slug, product]),
   );
   assert.equal(byId.size, apps.length);
   for (const app of apps) {
@@ -63,6 +66,54 @@ test("committed catalog has valid links, IDs, products and download choices", ()
         byId.get(id)?.alternativeTo.includes(product.slug),
         product.slug,
       );
+    }
+  }
+});
+
+const han = /\p{Script=Han}/u;
+function assertEnglish(text: string, id: string) {
+  assert.ok(text?.trim(), id);
+  assert.doesNotMatch(text, han, id);
+}
+
+test("every product and tag has an English description, including unused entries", () => {
+  for (const { slug, kindEn } of products) assertEnglish(kindEn, slug);
+  for (const { id, labelEn } of tags) assertEnglish(labelEn, id);
+});
+
+test("shown records only include the selected language", () => {
+  for (const lang of LANGS) {
+    const summaries = new Map(getSummaries(lang).map((s) => [s.id, s]));
+    for (const app of getAllApps(lang)) {
+      const card = summaries.get(app.id)!;
+      assert.equal(card.tagline, app.tagline, app.id);
+      assert.deepEqual(card.sources, app.sources, app.id);
+      for (const row of [card, app]) {
+        assert.ok(!("nameEn" in row || "taglineEn" in row || "summaryEn" in row), app.id);
+      }
+      if (lang === "en") {
+        assertEnglish(app.name, app.id);
+        assertEnglish(app.tagline, app.id);
+        assertEnglish(app.summary, app.id);
+        for (const source of app.sources) assertEnglish(source.label, app.id);
+        assert.deepEqual(app.reading, [], app.id);
+      }
+    }
+    for (const product of getProducts(lang)) {
+      const row = products.find((p) => p.slug === product.slug)!;
+      assert.ok(!("kindEn" in product));
+      assert.equal(product.kind, lang === "en" ? row.kindEn : row.kind);
+      assert.deepEqual(
+        product.aliases,
+        lang === "en" ? row.aliases.filter((a) => !han.test(a)) : row.aliases,
+      );
+      if (lang === "en") assertEnglish(product.kind, product.slug);
+    }
+    for (const tag of getTags(lang)) {
+      const row = tags.find((t) => t.id === tag.id)!;
+      assert.ok(!("labelEn" in tag));
+      assert.equal(tag.label, lang === "en" ? row.labelEn : row.label);
+      if (lang === "en") assertEnglish(tag.label, tag.id);
     }
   }
 });

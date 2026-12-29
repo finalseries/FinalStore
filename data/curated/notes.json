@@ -15,6 +15,8 @@
     ],
     "tagline": "用筆記本和標籤整理筆記及待辦事項",
     "summary": "Joplin 是支援 Markdown 的筆記與待辦事項管理工具。可匯入 Evernote 的 ENEX 檔，以筆記本和標籤分類，也能用其他文字編輯器修改筆記。",
+    "taglineEn": "Sort notes and to-dos into notebooks and add tags",
+    "summaryEn": "Joplin organizes Markdown notes and to-dos with notebooks and tags. Import your Evernote collection from ENEX files or open individual notes in your preferred text editor.",
     "license": "AGPL-3.0-or-later",
     "screenshots": [
       "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/WebsiteAssets/images/home-top-img.png"
@@ -38,6 +40,8 @@
     ],
     "tagline": "整理研究筆記、標註 PDF 並追蹤待辦事項",
     "summary": "Logseq 是以大綱組織內容的筆記軟體。讀論文時能直接標註 PDF，再把引文連回研究筆記。檔案版支援 Markdown 和 Org 格式。",
+    "taglineEn": "Link PDF annotations to research notes and track tasks",
+    "summaryEn": "Logseq organizes notes and to-dos in outlines. As you read a paper, mark up the PDF and link quotations back to your research notes. The file-based version supports Markdown and Org files.",
     "screenshots": [
       "https://user-images.githubusercontent.com/25513724/220608753-f33db466-af72-4611-b603-411440c15ed0.png?sanatize=true"
     ],
@@ -55,6 +59,8 @@
     "alternativeTo": [],
     "tagline": "在命令列直接閱讀排版後的 Markdown",
     "summary": "Glow 是終端機裡的 Markdown 閱讀器。從專案目錄找出說明文件後，可以直接閱讀排版過的標題、清單和程式碼區塊。",
+    "taglineEn": "Read formatted Markdown right in your terminal",
+    "summaryEn": "Glow is a command-line Markdown reader that finds documentation in a project directory. Read headings, lists, and code blocks with their formatting in place without leaving the terminal.",
     "icon": null
   },
   {
@@ -72,6 +78,8 @@
     ],
     "tagline": "在講義上手寫筆記，圈選 PDF 文字做重點",
     "summary": "Xournal++ 是可直接在 PDF 講義上書寫的筆記工具。原稿有文字層時，還能複製段落、畫底線或標上刪除線。",
+    "taglineEn": "Write on PDF handouts and underline key passages",
+    "summaryEn": "Xournal++ is a handwriting app for taking notes directly on PDFs. If the original document has a text layer, you can also copy paragraphs, underline words, or strike them out.",
     "icon": "https://raw.githubusercontent.com/xournalpp/xournalpp/HEAD/ui/pixmaps/com.github.xournalpp.xournalpp.svg"
   },
   {
@@ -91,6 +99,8 @@
     ],
     "tagline": "在平板手寫筆記並跨裝置整理不同科目",
     "summary": "Saber 是以手寫為主的筆記本，可以在平板記下圖解和算式。也有手機與桌面版本，方便回到電腦前整理筆記。",
+    "taglineEn": "Write notes by hand on a tablet and organize them on a computer",
+    "summaryEn": "Saber is a digital notebook designed for handwriting. Sketch diagrams and work through equations on a tablet, then use the phone or desktop app to sort notes by subject.",
     "screenshots": [
       "https://raw.githubusercontent.com/saber-notes/saber/main/metadata/en-US/images/phoneScreenshots/1_home.png",
       "https://raw.githubusercontent.com/saber-notes/saber/main/metadata/en-US/images/phoneScreenshots/2_editor.png"
@@ -111,6 +121,8 @@
     ],
     "tagline": "撰寫長篇 Markdown 文章時插入文獻引用",
     "summary": "Zettlr 是整合 Markdown 編輯與書目引用的桌面寫作工具。寫論文時可以沿用自己的參考文獻資料，不必逐筆重打出處。",
+    "taglineEn": "Cite sources from your bibliography as you write in Markdown",
+    "summaryEn": "For research papers and other long documents, Zettlr pairs a desktop Markdown editor with citation tools. Draw on your existing bibliography to insert references without retyping the publication details.",
     "icon": "https://raw.githubusercontent.com/zettlr/zettlr/HEAD/static/tutorial/de/zettlr.png"
   },
   {
@@ -127,6 +139,8 @@
     ],
     "tagline": "編寫 Markdown 時直接查看文章排版",
     "summary": "MarkText 是桌面 Markdown 編輯器，在編輯區呈現標題和段落的格式。三大桌面系統都有版本，適合拿來編修本機文字檔。",
+    "taglineEn": "See headings and paragraphs take shape as you write Markdown",
+    "summaryEn": "In the MarkText desktop editor, Markdown formatting appears right where you type. You can open and revise local text files on Windows, macOS, and Linux.",
     "screenshots": [
       "https://raw.githubusercontent.com/marktext/marktext/HEAD/docs/assets/marktext.png?raw=true"
     ],
@@ -147,6 +161,8 @@
     ],
     "tagline": "用一般文字檔管理 Markdown 筆記和待辦事項",
     "summary": "QOwnNotes 是將每篇筆記存成純文字 Markdown 檔案的桌面記事本。除了整理清單，還能搭配 Nextcloud 或 ownCloud 同步。",
+    "taglineEn": "Manage Markdown notes and to-do lists as plain text",
+    "summaryEn": "QOwnNotes is a desktop notepad that saves each note as a plain text Markdown file. Keep track of tasks alongside your notes and sync with Nextcloud or ownCloud.",
     "screenshots": [
       "https://raw.githubusercontent.com/pbek/qownnotes/HEAD/screenshots/screenshot.webp"
     ],
@@ -166,6 +182,8 @@
     ],
     "tagline": "用樹狀目錄整理富文字筆記和程式碼片段",
     "summary": "CherryTree 是以樹狀結構組織富文字筆記的工具，貼入程式碼時可以標示語法。能把整棵樹或選定的分支匯出成 PDF。",
+    "taglineEn": "Organize rich text and code snippets in a tree of notes",
+    "summaryEn": "CherryTree is a notebook that arranges entries in branches and highlights the syntax of pasted code. Export the entire tree as a PDF or select just the branch you want to share.",
     "license": "GPL-3.0-or-later",
     "screenshots": [
       "https://raw.githubusercontent.com/giuspen/cherrytree/HEAD/docs/cherrytree-main_window_text.png"
@@ -189,6 +207,8 @@
     ],
     "tagline": "用端對端加密的筆記本保存私人文字與檔案",
     "summary": "Standard Notes 是可跨裝置使用的加密記事工具。文字和附件可以放在一起，適合保存不希望由同步服務直接讀取的紀錄。",
+    "taglineEn": "Keep private notes and attachments encrypted across devices",
+    "summaryEn": "With Standard Notes, you can store text and files together in a digital notebook. End-to-end encryption keeps the sync service from reading the contents as it transfers them between devices.",
     "icon": "https://raw.githubusercontent.com/standardnotes/app/HEAD/packages/desktop/build/icon/Icon-512x512.png"
   },
   {
@@ -205,6 +225,8 @@
     ],
     "tagline": "把 Markdown 筆記整理成能共同編輯的團隊維基",
     "summary": "SilverBullet 是以 Markdown 檔案為基礎的網頁知識庫。個人能用來記筆記，團隊可一起編修維基頁面，再用 Space Lua 自訂工作流程。",
+    "taglineEn": "Build a team wiki from Markdown files",
+    "summaryEn": "SilverBullet brings personal notes and shared wiki pages together in a self-hosted web app. Edit Markdown files with your team and use Space Lua to customize how you work with them.",
     "icon": "https://raw.githubusercontent.com/silverbulletmd/silverbullet/HEAD/client/images/favicon.svg"
   },
   {
@@ -218,6 +240,8 @@
     "alternativeTo": [],
     "tagline": "把每天的零碎想法依時間排成私人筆記牆",
     "summary": "Memos 是自架的短筆記服務。每次記下幾句話就會加入個人時間軸，回顧時能依發生順序閱讀。",
+    "taglineEn": "Keep a personal timeline of everyday thoughts",
+    "summaryEn": "Each short note you write in Memos, a self-hosted journal, joins a personal timeline. Read back through your ideas in order and choose which entries to share or keep private.",
     "screenshots": [
       "https://raw.githubusercontent.com/usememos/.github/refs/heads/main/assets/previews/timeline-light.png"
     ],
@@ -243,6 +267,8 @@
     ],
     "tagline": "引用其他筆記裡的特定段落來串連想法",
     "summary": "SiYuan 是以區塊管理內容的筆記軟體，也叫思源筆記。可以直接引用另一篇筆記裡的一個段落，沿著反向連結查回有哪些文件用到了它。",
+    "taglineEn": "Link to a single paragraph and see where else it appears",
+    "summaryEn": "SiYuan is a note-taking app that treats each paragraph as a block you can reference elsewhere. Follow a block's backlinks to find every document that refers to it.",
     "icon": "https://raw.githubusercontent.com/siyuan-note/siyuan/HEAD/app/src/assets/icon256.png"
   },
   {
@@ -263,6 +289,8 @@
     ],
     "tagline": "用多層筆記樹整理長期累積的個人知識",
     "summary": "Trilium Notes 是將筆記按主題逐層展開的個人知識管理工具。可以安裝桌面版，也能架設伺服器，從瀏覽器查閱同一套筆記。",
+    "taglineEn": "Build a personal library of notes with nested topics",
+    "summaryEn": "Trilium Notes organizes your growing collection of notes in a tree that you can expand one topic at a time. Install the desktop app or run a server to browse the same notes on the web.",
     "screenshots": [
       "https://raw.githubusercontent.com/triliumnext/trilium/HEAD/docs/app.png"
     ],
@@ -282,6 +310,8 @@
     ],
     "tagline": "把心智圖、文章與圖表分工作區保存在本機",
     "summary": "Mindolph 是桌面知識管理工具，支援心智圖、Markdown 和 PlantUML。不同專案能各自使用一個工作區，資料留在自己的磁碟。",
+    "taglineEn": "Keep mind maps, articles, and diagrams in local workspaces",
+    "summaryEn": "Mindolph is a desktop notebook for mind maps, Markdown documents, and PlantUML diagrams. Give each project its own workspace and keep the files on your own drive.",
     "screenshots": [
       "https://raw.githubusercontent.com/mindolph/mindolph/HEAD/DemoWorkspace/app_30.png",
       "https://raw.githubusercontent.com/mindolph/mindolph/HEAD/docs/screenshots/mindmap_light_snippet.jpg",
@@ -303,6 +333,8 @@
     ],
     "tagline": "讓同事即時共編維基頁面和內部文件",
     "summary": "Docmost 是能自行架設的團隊知識庫。成員可以一起編輯同一份文件，將討論結果整理成可持續更新的維基頁面。",
+    "taglineEn": "Write team wiki pages and internal guides together",
+    "summaryEn": "A team can host its own collaborative wiki with Docmost. Edit the same document in real time during a discussion, then keep the resulting page up to date as decisions change.",
     "icon": "https://raw.githubusercontent.com/docmost/docmost/HEAD/apps/client/public/icons/app-icon-192x192.png"
   },
   {
@@ -317,6 +349,8 @@
     ],
     "tagline": "把採買清單和隨手筆記放上手機主畫面",
     "summary": "Fossify Notes 是 Android 上的快速記事工具。寫好購物清單後，可用彩色桌面小工具把內容放在主畫面提醒自己。",
+    "taglineEn": "Put a shopping list on your Android home screen",
+    "summaryEn": "With Fossify Notes, you can jot down reminders and lists on Android without ads. Add a colorful widget to keep your shopping list visible on the home screen.",
     "icon": "https://raw.githubusercontent.com/FossifyOrg/Notes/HEAD/graphics/icon.webp",
     "screenshots": [
       "https://raw.githubusercontent.com/fossifyorg/notes/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
@@ -336,6 +370,8 @@
     ],
     "tagline": "用 Android 手機讀寫 Nextcloud 上的筆記",
     "summary": "Nextcloud Notes 是從 Android 手機讀寫 Nextcloud 筆記的用戶端。需要先有提供筆記功能的 Nextcloud 帳號，再從手機存取伺服器裡的筆記。",
+    "taglineEn": "Read and edit your Nextcloud notes on Android",
+    "summaryEn": "The Nextcloud Notes Android app connects your phone to the notes on your server. To read or edit them, you'll need a Nextcloud account with the Notes app enabled.",
     "icon": "https://raw.githubusercontent.com/nextcloud/notes-android/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
@@ -355,6 +391,8 @@
     ],
     "tagline": "跨裝置同步經過端對端加密的筆記",
     "summary": "Notesnook 是支援端對端加密的筆記軟體。筆記會先在裝置上加密再同步，從網頁剪下的資料也能和自己寫的內容收在一起。",
+    "taglineEn": "Sync encrypted notes and web clippings across devices",
+    "summaryEn": "Notesnook is a notebook with end-to-end encryption that protects notes on your device before they sync. Save excerpts from the web alongside your own writing.",
     "icon": "https://raw.githubusercontent.com/streetwriters/notesnook/HEAD/resources/icon.png"
   },
   {
@@ -369,6 +407,8 @@
     ],
     "tagline": "架設團隊可以共同維護的維基網站",
     "summary": "Wiki.js 是用來建立內部手冊或公開知識庫的維基軟體。成員可以用 Markdown 編寫頁面，由管理者決定哪些內容開放閱讀、哪些只供團隊編修。",
+    "taglineEn": "Build a shared wiki and choose who can read or edit each page",
+    "summaryEn": "With Wiki.js, you can host an internal handbook or a public knowledge base. Team members write pages in Markdown, and administrators decide which pages visitors can read and who can edit them.",
     "icon": "https://raw.githubusercontent.com/requarks/wiki/HEAD/frontend/public/_assets/logo-wikijs.svg"
   },
   {
@@ -386,6 +426,8 @@
     ],
     "tagline": "用純文字檔整理筆記並保留每次修改",
     "summary": "Tolaria 是以 Markdown 檔案建立個人知識庫的筆記工具。每個筆記庫都用 Git 記錄版本，想換編輯器時直接開啟原檔即可。iPhone 和 iPad 版需透過 TestFlight 試用。",
+    "taglineEn": "Keep a version history for your Markdown notebooks",
+    "summaryEn": "Tolaria is a personal notebook that uses Git to track changes in each collection of Markdown files. You can open the original files in any text editor. The iPhone and iPad app is in beta through TestFlight.",
     "icon": "https://raw.githubusercontent.com/refactoringhq/tolaria/HEAD/public/icon-512.png"
   },
   {
@@ -400,6 +442,8 @@
     "alternativeTo": [],
     "tagline": "在筆記本裡編寫文章、心智圖和待辦清單",
     "summary": "VNote 是能管理多種文件的桌面筆記軟體。可以先用內建的心智圖編輯器拆解題目，再撰寫 Markdown 筆記，將後續工作列成有期限的清單。",
+    "taglineEn": "Plan an article with a mind map and track follow-up tasks",
+    "summaryEn": "VNote is a desktop notebook with a built-in mind map editor. Break a topic into smaller ideas, develop them into a Markdown article, and give the remaining tasks due dates.",
     "icon": "https://raw.githubusercontent.com/vnotex/vnote/HEAD/src/data/core/logo/256x256/vnote.png",
     "screenshots": [
       "https://raw.githubusercontent.com/vnotex/vnote/HEAD/pics/vnote-md.png",
@@ -424,6 +468,8 @@
     ],
     "tagline": "把網頁摘錄、心智圖和白板收進筆記",
     "summary": "EdgeEver 是可自行架設同步服務的跨裝置筆記軟體。能把從網頁擷取的內容放進筆記，再用白板畫草圖，或整理成心智圖。",
+    "taglineEn": "Collect web clippings, whiteboard sketches, and mind maps",
+    "summaryEn": "The EdgeEver note-taking app works across devices and lets you host your own sync service. Clip material from a page, sketch out ideas on a whiteboard, or organize them into a mind map.",
     "icon": "https://raw.githubusercontent.com/tianma-if/edgeever/HEAD/apps/desktop/assets/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/tianma-if/edgeever/HEAD/assets/readme/edgeever-hero-v8-en.png",
@@ -440,6 +486,8 @@
     "alternativeTo": [],
     "tagline": "用連結邀人共寫筆記，再切換成投影片",
     "summary": "HedgeDoc 是可自行架設的即時 Markdown 共筆工具。把筆記連結交給與會者就能一起補充內容，討論完還能切到簡報模式逐頁展示。",
+    "taglineEn": "Invite people to edit notes by link and present them as slides",
+    "summaryEn": "Host HedgeDoc on your own server to write Markdown notes together in real time. Share the note link with meeting attendees, then switch to presentation mode to walk through the results slide by slide.",
     "icon": "https://raw.githubusercontent.com/hedgedoc/hedgedoc/HEAD/frontend/public/icons/android-chrome-512x512.png"
   },
   {
@@ -456,6 +504,8 @@
     "alternativeTo": [],
     "tagline": "隨手記下想法，再讓 AI 找出相關筆記",
     "summary": "Blinko 是把零碎靈感存成卡片的自架筆記工具。輸入時可用 Markdown 排版，日後想不起原來的措辭，也能用 AI 依內容找回相關卡片。",
+    "taglineEn": "Save ideas as cards and find related notes by meaning",
+    "summaryEn": "In the self-hosted notes app Blinko, you can jot down an idea on a card and format it with Markdown. Later, AI search can find related cards even if you can't remember the words you used.",
     "icon": "https://raw.githubusercontent.com/blinkospace/blinko/HEAD/app/app-icon.png"
   },
   {
@@ -469,6 +519,8 @@
     "alternativeTo": [],
     "tagline": "用會自動存稿的編輯器寫部落格",
     "summary": "WriteFreely 是以長文寫作為主的部落格系統。用一個帳號就能經營多個網誌，將文章釘選成固定頁面，還能讓其他支援 ActivityPub 的站台追蹤更新。",
+    "taglineEn": "Write blog posts in Markdown with automatic draft saving",
+    "summaryEn": "Run several blogs from one account with WriteFreely, a self-hosted publishing platform that saves drafts as you write. Pin a post to make it a permanent page and let readers on other ActivityPub sites follow your updates.",
     "icon": "https://raw.githubusercontent.com/writefreely/writefreely/HEAD/static/img/touch-icon-180.png"
   },
   {
@@ -481,6 +533,8 @@
     "alternativeTo": [],
     "tagline": "用 Markdown 檔案架設說明文件網站",
     "summary": "Typemill 是把文章存成 Markdown 檔案的自架出版工具。適合將產品手冊或操作說明整理成網站，同一批內容也能用來製作電子書，部分外掛另行收費。",
+    "taglineEn": "Publish a documentation site and an ebook from the same files",
+    "summaryEn": "Typemill is a self-hosted publishing tool that stores articles as Markdown files. Organize product manuals or how-to guides into a website and reuse the material for an ebook. Some plug-ins cost extra.",
     "useOrgIcon": true,
     "screenshots": [
       "https://raw.githubusercontent.com/typemill/typemill/HEAD/typemill-editor.webp"
@@ -503,11 +557,14 @@
     ],
     "tagline": "把錄音、截圖和零散想法整理成筆記",
     "summary": "NoteGen 是先收集素材、再整理成 Markdown 文章的筆記軟體。可以先存一張截圖或一段錄音，事後再決定怎麼編排。想請 AI 協助整理，需先設定模型服務。",
+    "taglineEn": "Turn recordings, screenshots, and ideas into Markdown notes",
+    "summaryEn": "Capture material as you go with NoteGen, a Markdown notebook that stores your work locally. Save a screenshot or recording now and decide where it fits later. To get AI help organizing your notes, first configure a model service.",
     "icon": "https://raw.githubusercontent.com/codexu/note-gen/HEAD/src-tauri/icons/icon.png"
   },
   {
     "repo": "tw93/MiaoYan",
     "name": "妙言 MiaoYan",
+    "nameEn": "MiaoYan",
     "category": "notes",
     "platforms": [
       "macos"
@@ -515,6 +572,8 @@
     "alternativeTo": [],
     "tagline": "用 Markdown 寫本機筆記和簡報",
     "summary": "妙言 MiaoYan 是將筆記存在指定資料夾的 Mac 寫作工具。編輯時能並排預覽排版，還可以插入公式、流程圖，或把內容切成投影片播放。",
+    "taglineEn": "Write Markdown notes on a Mac and present them as slides",
+    "summaryEn": "On the Mac, MiaoYan is a Markdown editor that saves notes in a folder you choose. Preview the layout beside your text, add formulas and flowcharts, or divide the document into slides for a presentation.",
     "icon": "https://raw.githubusercontent.com/tw93/MiaoYan/HEAD/Resources/Images.xcassets/alertIcon.imageset/alertIcon.png"
   },
   {
@@ -528,6 +587,8 @@
     "alternativeTo": [],
     "tagline": "用照片和錄音寫日記，回顧心情變化",
     "summary": "moodiary 是能把文字、照片和影音放在一起的手機日記。每天留下心情紀錄後，可以從日曆翻回原文，或用顏色分布和趨勢圖觀察一段時間的起伏。",
+    "taglineEn": "Record daily moods and look back at how they change",
+    "summaryEn": "The mobile journal moodiary brings text, photos, audio, and video together in each entry. Use the calendar to revisit a day or look at color patterns and trend charts to see how your mood has varied over time.",
     "icon": "https://raw.githubusercontent.com/ZhuJHua/moodiary/HEAD/mobile/fastlane/metadata/android/en-US/images/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/ZhuJHua/moodiary/HEAD/res/screenshot/mobile_light_en.webp",
@@ -544,6 +605,8 @@
     "alternativeTo": [],
     "tagline": "在 Mac 編寫 Markdown 文件",
     "summary": "MarkEdit 是專門編輯 Markdown 檔案的 Mac 文字編輯器。寫作時可以沿用 GitHub 的標記語法，也能透過「捷徑」或 AppleScript 串接經常重複的編輯工作。",
+    "taglineEn": "Edit Markdown on a Mac and automate repetitive changes",
+    "summaryEn": "MarkEdit is a Mac text editor dedicated to Markdown files. Write with GitHub's Markdown syntax and use Shortcuts or AppleScript to automate edits you make over and over.",
     "icon": "https://raw.githubusercontent.com/MarkEdit-app/MarkEdit/HEAD/Icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/MarkEdit-app/MarkEdit/HEAD/Screenshots/03.png",
@@ -562,6 +625,8 @@
     ],
     "tagline": "在自己的伺服器管理筆記和核對清單",
     "summary": "jotty·page 是把筆記與可勾選清單放在一起的自架工具。準備出遊時，可以一邊記行程，一邊拖曳調整打包順序，再從進度條確認還有多少東西沒收。",
+    "taglineEn": "Keep notes and checklists together on your own server",
+    "summaryEn": "The self-hosted app jotty·page stores personal notes and checklists as files. For a trip, write down your itinerary, drag packing items into order, and check the progress bar to see how much is left to pack.",
     "icon": "https://raw.githubusercontent.com/fccview/jotty/HEAD/public/app-icons/android-chrome-512x512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/fccview/jotty/HEAD/public/app-screenshots/notes-view-dark.png",
@@ -571,6 +636,7 @@
   {
     "repo": "Yu-Core/SwashbucklerDiary",
     "name": "俠客日記",
+    "nameEn": "SwashbucklerDiary",
     "category": "notes",
     "platforms": [
       "windows",
@@ -581,6 +647,8 @@
     "alternativeTo": [],
     "tagline": "用文字、照片和錄音寫下每天的日記",
     "summary": "俠客日記是把日記保存在本機的跨平台記事工具。除了插入照片和影音，還能用心智圖或流程圖記下想法，並透過 WebDAV 備份。",
+    "taglineEn": "Keep a local diary with photos, recordings, and diagrams",
+    "summaryEn": "SwashbucklerDiary stores journal entries on your device. Add photos, audio, and video to the day's entry, sketch an idea as a mind map or flowchart, and back up your diary over WebDAV.",
     "icon": "https://raw.githubusercontent.com/Yu-Core/SwashbucklerDiary/HEAD/src/SwashbucklerDiary.WebAssembly/wwwroot/icon-512.png"
   },
   {
@@ -599,6 +667,8 @@
     ],
     "tagline": "用觸控筆寫筆記，直接在 PDF 講義上註解",
     "summary": "SpeedyNote 是為觸控筆設計的手寫筆記工具。能把講義和筆跡分層管理，也可以切換到沒有頁面邊界的白板，繼續推演放不下一頁的算式。",
+    "taglineEn": "Write on PDF handouts or work through equations on a whiteboard",
+    "summaryEn": "Designed for a stylus, SpeedyNote keeps your handwriting on a separate layer from an imported PDF. When a calculation outgrows the page, switch to a whiteboard with no page boundaries.",
     "icon": "https://raw.githubusercontent.com/alpha-liu-01/SpeedyNote/HEAD/resources/icons/mainicon-1024.png"
   },
   {
@@ -615,6 +685,8 @@
     ],
     "tagline": "在桌面用互相連結的頁面整理個人筆記",
     "summary": "Zim 是把筆記組成個人維基的桌面編輯器。每頁都能插入圖片或連往其他筆記，內容則存成資料夾裡的純文字檔，方便另外備份。",
+    "taglineEn": "Link notes into a personal wiki on your desktop",
+    "summaryEn": "Zim is a desktop wiki editor that stores pages as plain text files in folders you can back up. Add images to a page and link related notes so you can follow an idea from one entry to the next.",
     "homepage": "https://zim-wiki.org/",
     "icon": "https://raw.githubusercontent.com/zim-desktop-wiki/zim-desktop-wiki/HEAD/website/files/images/zim64.png",
     "screenshots": [
@@ -635,6 +707,8 @@
     ],
     "tagline": "手寫筆記、畫草圖和標註 PDF 文件",
     "summary": "Rnote 是用向量筆跡記錄手寫內容的繪圖工具。可把圖片或 PDF 講義匯進來做註記，分享時能送出整份文件，也能只圈選某張手繪圖匯成圖片。",
+    "taglineEn": "Sketch, take handwritten notes, and mark up PDFs",
+    "summaryEn": "Rnote is a drawing app that saves pen strokes as vectors. Import a picture or PDF handout to write on it, then share the whole document or select just one sketch to export as an image.",
     "icon": "https://raw.githubusercontent.com/flxzt/rnote/HEAD/crates/rnote-ui/data/icons/scalable/apps/rnote.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/flxzt/rnote/HEAD/crates/rnote-ui/data/screenshots/overview.png",
@@ -645,6 +719,7 @@
   {
     "repo": "Achilng/floral-notepaper",
     "name": "花箋",
+    "nameEn": "Floral Notepaper",
     "category": "notes",
     "platforms": [
       "windows",
@@ -656,6 +731,8 @@
     ],
     "tagline": "把隨手筆記和常用文字釘在桌面",
     "summary": "花箋是支援 Markdown 的桌面便條紙。寫好待辦清單或常用回覆後，可以切換到預覽模式，把便條固定在螢幕一角，隨時查看和複製。",
+    "taglineEn": "Pin notes and frequently used replies to your desktop",
+    "summaryEn": "Floral Notepaper is a desktop sticky note app with Markdown editing and preview. Write a checklist or a reply you often reuse, then pin the preview in a corner of your screen to read or copy from it.",
     "icon": "https://raw.githubusercontent.com/Achilng/floral-notepaper/HEAD/src-tauri/icons/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/Achilng/floral-notepaper/HEAD/Docs/images/AI%E7%BB%98%E7%94%BB%E6%88%AA%E5%9B%BE.png"
@@ -677,6 +754,8 @@
     ],
     "tagline": "在本機寫筆記並與夥伴共編文件",
     "summary": "Beaver Notes 是可在文件中插入表格、手繪圖和數學式的筆記軟體。個人工作區留在裝置上，透過 Beaver Sync 還能加密同步資料，和受邀成員一起編輯。",
+    "taglineEn": "Write notes locally and invite others to edit with you",
+    "summaryEn": "Beaver Notes keeps a personal workspace on your device for notes with tables, sketches, and equations. Beaver Sync adds encrypted syncing and lets you invite other people to work on documents together.",
     "icon": "https://raw.githubusercontent.com/Beaver-Notes/Beaver-Notes/HEAD/src-tauri/icons/icon.png"
   },
   {
@@ -689,6 +768,8 @@
     "alternativeTo": [],
     "tagline": "把同一份內容發成網站和訂閱摘要",
     "summary": "microfeed 是架在個人 Cloudflare 帳號裡的內容發布工具。在瀏覽器上傳一系列照片、寫好說明後，就能同時發布成網頁、RSS 和 JSON Feed，讀者可自行選擇閱讀方式。",
+    "taglineEn": "Publish a web page, RSS feed, and JSON Feed in one go",
+    "summaryEn": "Hosted in your own Cloudflare account, microfeed is a publishing tool for the web and feed readers. Upload photos and add captions in your browser, then publish the same collection as a web page, RSS, and JSON Feed.",
     "icon": "https://raw.githubusercontent.com/microfeed/microfeed/HEAD/public/assets/favicon/apple-touch-icon.png",
     "screenshots": [
       "https://github.com/user-attachments/assets/faedf9e4-59aa-4802-847d-41f2c2ba9581"
@@ -704,6 +785,8 @@
     "alternativeTo": [],
     "tagline": "架設內建 AI 寫作輔助的部落格",
     "summary": "VanBlog 是能在文章編輯器內接入 AI 的自架部落格系統。選取一段文字請模型縮寫或翻譯後，可以逐行檢查修改。沒有設定模型時，仍能用 Markdown 或圖文編輯器寫作。",
+    "taglineEn": "Run a blog and review AI edits line by line",
+    "summaryEn": "VanBlog is a self-hosted blogging platform with optional AI writing tools. Select a passage to shorten or translate and review the changes line by line. Without a model configured, you can still write in Markdown or use the visual editor.",
     "icon": null,
     "screenshots": [
       "https://raw.githubusercontent.com/Mereithhh/vanblog/HEAD/docs/public/assets/v2/admin-editor-light.webp",
@@ -723,6 +806,8 @@
     "alternativeTo": [],
     "tagline": "用 AI 整理本機檔案和網頁資料",
     "summary": "Deta Surf 是把網頁瀏覽和資料蒐集放在一起的 AI 筆記軟體。研究一個題目時，可以把檔案、文章和影片連結收進同一個資料庫，再用 @ 指定要交給 AI 參考的內容。",
+    "taglineEn": "Choose which files and web pages AI uses to draft notes",
+    "summaryEn": "Deta Surf combines a web browser with an AI research notebook. Collect local files, articles, and video links in one library, then type @ to select the sources the AI should consult.",
     "icon": "https://raw.githubusercontent.com/deta/surf/HEAD/app/resources/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/deta/surf/HEAD/docs/assets/split-note.webp",
@@ -743,6 +828,8 @@
     ],
     "tagline": "用 Markdown 寫能執行程式碼的筆記",
     "summary": "Yank Note 是適合撰寫技術文件的 Markdown 編輯器。可以直接在筆記裡執行程式碼區塊，插入流程圖或表格，也能翻查舊版本找回先前的寫法。",
+    "taglineEn": "Run code blocks inside Markdown notes",
+    "summaryEn": "For technical writing, the Yank Note Markdown editor combines executable code snippets with flowcharts and tables. Browse earlier versions of a document to recover a previous example or explanation.",
     "icon": "https://raw.githubusercontent.com/purocean/yn/HEAD/build/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/purocean/yn/HEAD/help/1.png",
@@ -763,6 +850,8 @@
     ],
     "tagline": "專心撰寫 Markdown 並預覽網頁排版",
     "summary": "ghostwriter 是為長文寫作設計的 Markdown 編輯器。可以用閱讀模式查看轉成網頁後的樣子，電腦若已安裝 Pandoc，也能改用它處理文件。",
+    "taglineEn": "Write long pieces in Markdown and preview them as web pages",
+    "summaryEn": "The ghostwriter Markdown editor includes a reading view that shows how your writing will look as a web page. If you have Pandoc installed, you can choose it to process your documents.",
     "icon": "https://raw.githubusercontent.com/KDE/ghostwriter/HEAD/resources/icons/256-apps-ghostwriter.png"
   }
 ]

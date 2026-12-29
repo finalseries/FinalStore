@@ -1,8 +1,9 @@
-import Link from "next/link";
+import { Link } from "@/components/site/lang";
 import { ArrowRightIcon } from "lucide-react";
 
 import { AppIcon } from "@/components/site/app-icon";
-import type { CategoryId } from "@/lib/catalog/types";
+import type { CategoryId, Lang } from "@/lib/catalog/types";
+import { i18n, plural } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
 export interface ProductPreviewApp {
@@ -21,8 +22,8 @@ export interface ProductCardData {
   previewApps: ProductPreviewApp[];
 }
 
-/** Pure view safe for both server and client components without pulling catalog.json into client JS. */
-export function ProductCardView({ item }: { item: ProductCardData }) {
+/** A product people already use, with the icons of what can replace it. Pure view safe for both server and client components without pulling catalog.json into client JS. */
+export function ProductCardView({ lang, item }: { lang: Lang; item: ProductCardData }) {
   const extra = item.totalCount - item.previewApps.length;
   return (
     <Link
@@ -58,7 +59,7 @@ export function ProductCardView({ item }: { item: ProductCardData }) {
           )}
         </span>
         <span className="text-[14px] font-bold whitespace-nowrap text-primary tabular-nums">
-          {item.totalCount} 個
+          {i18n(lang).t(plural(item.totalCount, "app"), `${item.totalCount} 個`)}
         </span>
       </span>
     </Link>

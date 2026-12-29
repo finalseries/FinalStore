@@ -80,7 +80,9 @@ jobs:
           app = json.loads(index)["apps"][0]
           path = "/apps/" + app["id"] + "/"
           assert origin + path in get(path)[1]
-          assert "找不到這個頁面" in get("/no-such-page/", 404)[1]
+          chinese = get("/zh" + path)[1]
+          assert 'lang="zh-Hant-TW"' in chinese and origin + path in chinese
+          assert "Page not found" in get("/no-such-page/", 404)[1]
           headers, sitemap = get("/sitemap.xml")
           assert headers.get_content_type() in {"text/xml", "application/xml"}
           assert "<loc>" + origin + "/</loc>" in sitemap

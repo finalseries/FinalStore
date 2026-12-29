@@ -10,6 +10,8 @@
     "alternativeTo": [],
     "tagline": "為工作室建立零件資料和庫存追蹤系統",
     "summary": "InvenTree 是零件庫存管理系統。可以從網頁後台查詢每種零件的存量和流向，也能透過 REST API 將庫存資料接到其他應用程式。",
+    "taglineEn": "Track parts and stock movements in your workshop",
+    "summaryEn": "InvenTree is an inventory system for parts. Use the web dashboard to check how many parts you have and where they went, or connect your inventory to other apps through the REST API.",
     "icon": "https://raw.githubusercontent.com/inventree/inventree/HEAD/assets/images/logo/inventree.svg"
   },
   {
@@ -27,6 +29,8 @@
     ],
     "tagline": "在自架網站共同編輯文件、試算表和簡報",
     "summary": "ONLYOFFICE Docs 是支援多人共編文件、試算表和簡報的線上辦公套件，也能處理表單與 PDF。需要部署文件伺服器，適合整合進現有的協作平台。",
+    "taglineEn": "Edit documents, spreadsheets, and slides together on your site",
+    "summaryEn": "ONLYOFFICE Docs is an online office suite for real-time collaboration on documents, spreadsheets, and presentations. It also handles forms and PDFs. You'll need to deploy a document server to integrate the editors into your existing platform.",
     "useOrgIcon": true
   },
   {
@@ -42,6 +46,8 @@
     ],
     "tagline": "用精簡的專案看板追蹤每件工作的狀態",
     "summary": "Kanboard 是自架的看板式專案管理軟體，能把工作按階段排在不同欄位。專案目前以維護既有功能為主。",
+    "taglineEn": "Move tasks through project stages on a board you host",
+    "summaryEn": "Kanboard is a self-hosted project tracker that groups tasks into columns by stage. The project is in maintenance mode, with work focused on keeping existing features running.",
     "icon": "https://raw.githubusercontent.com/kanboard/kanboard/HEAD/assets/img/favicon.png"
   },
   {
@@ -57,6 +63,8 @@
     ],
     "tagline": "和同事在共用看板上移動任務卡片",
     "summary": "WeKan 是多人協作的網頁看板，能把待辦事項拆成卡片。個人可以規劃旅程，團隊則能在自架的看板追蹤進度。",
+    "taglineEn": "Move task cards across a shared project board",
+    "summaryEn": "WeKan is a web app for organizing to-dos as cards on a board. Plan a trip on your own or host a board where coworkers can move cards as work progresses.",
     "icon": "https://raw.githubusercontent.com/wekan/wekan/HEAD/public/svg-etc/wekan-logo-256.svg"
   },
   {
@@ -73,6 +81,8 @@
     ],
     "tagline": "把問題追蹤、開發週期和產品路線圖放在一起",
     "summary": "Plane 是可自行部署的專案管理工具。先整理問題清單，再分配到不同開發週期，從路線圖查看接下來的安排。",
+    "taglineEn": "Sort issues into development cycles and plan a product roadmap",
+    "summaryEn": "Plane is a project management tool you can host yourself. Review incoming issues, assign them to development cycles, and use the roadmap to see what the team plans to work on next.",
     "icon": "https://raw.githubusercontent.com/makeplane/plane/HEAD/apps/web/public/icons/icon-192x192.png"
   },
   {
@@ -88,6 +98,8 @@
     ],
     "tagline": "不用寫程式就能建立多人共用的線上資料庫",
     "summary": "Baserow 是可用表格介面建置應用程式的線上資料庫，團隊成員能一起編輯欄位和記錄。可選擇託管服務或自行部署，這裡介紹開源核心。",
+    "taglineEn": "Build a shared online database without writing code",
+    "summaryEn": "Baserow is an online database with a table editor where teammates can change fields and records together. You can build apps on top of those tables. This listing covers the open-source core, available as a hosted service or on your own server.",
     "license": "MIT",
     "screenshots": [
       "https://raw.githubusercontent.com/bram2w/baserow/HEAD/docs/assets/screenshot.png",
@@ -108,6 +120,8 @@
     ],
     "tagline": "用試算表介面連結不同資料表的紀錄",
     "summary": "Grist 是結合關聯式資料庫和試算表的工具。可以將客戶和訂單分開建表，再透過欄位把同一位客戶的訂單連起來。",
+    "taglineEn": "Link records across tables in a spreadsheet",
+    "summaryEn": "Grist combines a spreadsheet editor with a relational database. Keep customers and orders in separate tables, then add a reference column to link each order to the right customer.",
     "screenshots": [
       "https://user-images.githubusercontent.com/11277225/228914729-ae581352-b37a-4ca8-b220-b1463dd1ade0.png"
     ],
@@ -126,6 +140,8 @@
     ],
     "tagline": "用熟悉的表格介面管理 PostgreSQL 資料",
     "summary": "Teable 是能自架的資料管理平台，以 PostgreSQL 保存表格內容。可用同一份資料建立工作流程，部分企業功能需要另行授權。",
+    "taglineEn": "Manage data in tables backed by PostgreSQL",
+    "summaryEn": "Teable gives teams a spreadsheet interface for data stored in PostgreSQL. You can build workflows around the same records and host the platform yourself. Some enterprise features need a separate license.",
     "license": "AGPL-3.0",
     "icon": "https://raw.githubusercontent.com/teableio/teable/HEAD/apps/nextjs-app/public/images/favicon/favicon.svg"
   },
@@ -142,6 +158,8 @@
     ],
     "tagline": "在本機記錄個人預算並跨裝置同步變更",
     "summary": "Actual Budget 是採用信封預算法的個人記帳工具。先把可用資金分配給餐費、房租等類別，每筆支出都會扣減該類別的餘額。帳目可存於本機，也能透過伺服器同步。",
+    "taglineEn": "Divide your budget into spending categories and sync across devices",
+    "summaryEn": "Actual Budget uses the envelope method to track personal spending. Set aside money for groceries, rent, and other categories, and each purchase reduces the corresponding balance. Keep your records locally or sync them through a server.",
     "screenshots": [
       "https://raw.githubusercontent.com/actualbudget/actual/HEAD//demo.png"
     ],
@@ -160,6 +178,8 @@
     ],
     "tagline": "在自己的伺服器記錄收入、支出和消費去向",
     "summary": "Firefly III 是自架的個人記帳系統，可追蹤每筆收入和花費。想整合其他工具時，也有 REST API 可用。",
+    "taglineEn": "Track income and spending on your own server",
+    "summaryEn": "Firefly III keeps a personal ledger on a server you manage. Record money coming in, review where it went, and connect other tools to your accounts through a REST API.",
     "screenshots": [
       "https://raw.githubusercontent.com/firefly-iii/firefly-iii/develop/.github/assets/img/imac-complete.png",
       "https://raw.githubusercontent.com/firefly-iii/firefly-iii/develop/.github/assets/img/ipad-complete.png",
@@ -181,6 +201,8 @@
     ],
     "tagline": "用複式簿記整理個人或小型公司的帳目",
     "summary": "GnuCash 是桌面會計軟體，以複式簿記記錄交易的借貸雙方。若需要線上查詢股價與匯率，還要安裝 Perl 等套件。",
+    "taglineEn": "Keep double-entry books for yourself or a small business",
+    "summaryEn": "GnuCash is desktop accounting software that records both the debit and credit sides of a transaction. To look up stock prices and exchange rates online, you'll also need to install Perl and supporting packages.",
     "license": "GPL-2.0",
     "icon": "https://raw.githubusercontent.com/gnucash/gnucash/HEAD/data/pixmaps/hicolor/128x128/apps/gnucash-icon.png"
   },
@@ -199,6 +221,8 @@
     ],
     "tagline": "整理個人收支、編列預算並預估現金流",
     "summary": "Money Manager Ex 是能記錄收支並對照預算和實際花費的桌面記帳工具。也可以用現金流預測檢視接下來的收支安排。",
+    "taglineEn": "Compare spending with your budget and forecast cash flow",
+    "summaryEn": "Money Manager Ex keeps track of personal income and expenses on your desktop. Check how much you spent against your budget, then use the cash flow forecast to review upcoming payments and deposits.",
     "icon": "https://raw.githubusercontent.com/moneymanagerex/moneymanagerex/HEAD/resources/mmexlogo.png"
   },
   {
@@ -212,6 +236,8 @@
     "alternativeTo": [],
     "tagline": "讓採購、庫存和會計共用同一套企業資料",
     "summary": "ERPNext 是可自行部署的企業資源規劃系統。公司能在同一個平台處理會計、採購和庫存，減少部門間重複登錄資料。",
+    "taglineEn": "Share records across purchasing, inventory, and accounting",
+    "summaryEn": "ERPNext is a business management system you can host yourself. Purchasing, warehouse, and accounting teams work from the same records, so they can avoid entering the same details several times.",
     "icon": "https://raw.githubusercontent.com/frappe/erpnext/HEAD/erpnext/public/images/erpnext-logo.svg"
   },
   {
@@ -225,6 +251,8 @@
     "alternativeTo": [],
     "tagline": "把客戶聯絡資料、報價、訂單和庫存串在一起",
     "summary": "Dolibarr 是整合客戶關係與企業資源管理的網頁系統。可以從建立聯絡資料開始，接續處理報價、訂單和庫存，也能管理行程。",
+    "taglineEn": "Track customers, quotes, orders, and stock together",
+    "summaryEn": "Dolibarr brings customer records and business operations into one web app. Look up a contact, prepare a quote, and check stock when the customer places an order. You can also manage invoices and appointments.",
     "icon": "https://raw.githubusercontent.com/dolibarr/dolibarr/HEAD/htdocs/theme/dolibarr.png"
   },
   {
@@ -241,6 +269,8 @@
     ],
     "tagline": "把資料庫查詢結果做成團隊共用的互動圖表",
     "summary": "Apache Superset 是能探索資料並將多張圖表組成互動儀表板的網頁版商業分析工具。部署服務後還需連接要分析的資料來源。",
+    "taglineEn": "Turn database queries into interactive team dashboards",
+    "summaryEn": "Apache Superset is a web app for exploring data and building charts. After you deploy it, connect your data sources and combine charts into interactive dashboards to share with your team.",
     "icon": "https://raw.githubusercontent.com/apache/superset/HEAD/superset-frontend/src/assets/images/favicon.png"
   },
   {
@@ -258,6 +288,8 @@
     ],
     "tagline": "在 PDF 放上欄位，請多人填寫簽名",
     "summary": "DocuSeal 是製作線上簽署表單的工具。把簽名、日期或勾選框放到 PDF 的指定位置，再把欄位分給不同的人，對方用手機就能填完送出。",
+    "taglineEn": "Assign fields on a PDF to different people for signing",
+    "summaryEn": "DocuSeal turns a PDF into a form people can fill out and sign online. Place signature fields, dates, and checkboxes on the page and assign each to a recipient. Signers can complete and submit the form from a phone.",
     "icon": "https://raw.githubusercontent.com/docusealco/docuseal/HEAD/public/apple-touch-icon.png",
     "screenshots": [
       "https://github.com/user-attachments/assets/8344a341-96cf-4df3-aaae-5458a21a65b3"
@@ -276,6 +308,8 @@
     ],
     "tagline": "可匯入 Trello 資料的團隊看板",
     "summary": "Kan 是讓團隊用卡片安排工作的專案看板。可以匯入既有的 Trello 看板，沿用熟悉的分類方式，再從活動紀錄查閱每張卡片改過什麼。",
+    "taglineEn": "Import Trello boards and review changes to each card",
+    "summaryEn": "Kan organizes team projects on boards of task cards. Bring over your existing Trello boards to keep familiar categories, then use the activity history to see what changed on a card.",
     "icon": "https://raw.githubusercontent.com/kanbn/kan/HEAD/apps/web/public/icon-512.png",
     "screenshots": [
       "https://github.com/user-attachments/assets/8490104a-cd5d-49de-afc2-152fd8a93119"
@@ -294,6 +328,8 @@
     ],
     "tagline": "用甘特圖安排專案日程與分工",
     "summary": "OpenProject 是可自行架設的專案管理系統。規劃時能用甘特圖安排工期，執行時再用看板追蹤工作與程式錯誤。官方另提供付費的雲端服務。",
+    "taglineEn": "Plan project schedules and assignments on a Gantt chart",
+    "summaryEn": "OpenProject helps teams schedule work with Gantt charts and track tasks and bugs on boards. You can host the system yourself or pay for the official cloud service.",
     "icon": "https://raw.githubusercontent.com/opf/openproject/HEAD/app/assets/images/apple-touch-icon-120x120.png",
     "screenshots": [
       "https://raw.githubusercontent.com/opf/openproject/HEAD/GitHub-tab-new.png"
@@ -312,6 +348,8 @@
     ],
     "tagline": "把專案目標、工作進度和工時放在一起",
     "summary": "Leantime 是從規劃目標到記錄工時都能用的專案管理工具。同一批工作可用看板或行事曆檢視，也能把討論後的決定寫進專案維基。",
+    "taglineEn": "Plan project goals, track tasks, and log time together",
+    "summaryEn": "Leantime helps teams manage projects from setting goals to tracking hours. Switch between a board and a calendar to see the same tasks, and record decisions from discussions in the project wiki.",
     "icon": "https://raw.githubusercontent.com/Leantime/leantime/HEAD/public/assets/images/icon-512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/Leantime/leantime/HEAD/public/assets/images/Screenshots/mywork-v3.5.png",
@@ -332,6 +370,8 @@
     ],
     "tagline": "依客戶和專案記錄工時並製作請款單",
     "summary": "Kimai 是適合接案者和團隊的工時計算工具。可以切換計時器記錄不同案子的工作時間，結算時再依工時製作請款單或匯出明細。",
+    "taglineEn": "Log hours by client and project and turn them into invoices",
+    "summaryEn": "Freelancers and teams can track billable time with Kimai. Switch timers as you move between projects, then use the recorded hours to create an invoice or export an itemized timesheet.",
     "icon": "https://raw.githubusercontent.com/kimai/kimai/HEAD/public/apple-touch-icon.png"
   },
   {
@@ -347,6 +387,8 @@
     ],
     "tagline": "用看板管理團隊專案和子任務",
     "summary": "Kaneo 是適合小組協作的專案管理工具。每項工作可拆成子任務，註明要先等哪件事完成，還能依程式碼儲存庫的活動自動移動卡片。",
+    "taglineEn": "Break projects into tasks and track dependencies on a team board",
+    "summaryEn": "Kaneo is a project board for small teams. Divide a task into subtasks, mark which ones have to finish first, and let activity in a GitHub repository move cards automatically.",
     "icon": "https://raw.githubusercontent.com/usekaneo/kaneo/HEAD/apps/web/public/web-app-manifest-512x512.png"
   },
   {
@@ -365,6 +407,8 @@
     ],
     "tagline": "按客戶、專案和成員分別計算工時費用",
     "summary": "solidtime 是給接案者和工作室使用的工時管理軟體。同一個案子裡，不同成員可以有不同費率，原本在 Toggl 或 Clockify 記的工時也能匯入。",
+    "taglineEn": "Calculate billable time by client, project, and team member",
+    "summaryEn": "Freelancers and studios can use solidtime to track hours and fees. Set different rates for people working on the same project, and import time entries you've already logged in Toggl or Clockify.",
     "icon": "https://raw.githubusercontent.com/solidtime-io/solidtime/HEAD/public/favicons/android-chrome-512x512.png"
   },
   {
@@ -380,6 +424,8 @@
     ],
     "tagline": "寄出待簽文件並追蹤簽署進度",
     "summary": "Documenso 是線上文件簽署工具。上傳合約後可指定收件人與簽名位置，再寄出邀請，從文件頁面查看還有哪些合約尚未簽完。",
+    "taglineEn": "Send contracts for signature and track who's signed",
+    "summaryEn": "Documenso is an online document signing service. Upload a contract, choose the recipients, and mark where each person should sign. After sending invitations, check the documents page for contracts still awaiting signatures.",
     "icon": "https://raw.githubusercontent.com/documenso/documenso/HEAD/apps/docs/public/apple-touch-icon.png"
   },
   {
@@ -395,6 +441,8 @@
     ],
     "tagline": "收集功能建議，讓使用者投票",
     "summary": "Fider 是收集產品意見的網站工具。使用者能提出新需求，也能替已有的建議投票，讓開發團隊知道哪些改動受到最多人關注。",
+    "taglineEn": "Collect feature requests and let users vote on them",
+    "summaryEn": "Fider gives your product a public feedback board. People can suggest a change or vote for an existing idea, so the team can see which requests draw the most interest.",
     "icon": "https://raw.githubusercontent.com/getfider/fider/HEAD/etc/logo-small.png",
     "screenshots": [
       "https://raw.githubusercontent.com/getfider/fider/HEAD/etc/fidergithub.png"
@@ -412,6 +460,8 @@
     ],
     "tagline": "依服務項目和人員班表開放線上預約",
     "summary": "Easy!Appointments 是能與既有網站整合的自架預約系統。店家可以替不同服務人員安排工作時段，預約後用電子郵件通知顧客，並與 Google 日曆同步。",
+    "taglineEn": "Take online bookings based on services and staff availability",
+    "summaryEn": "Easy!Appointments adds a self-hosted booking system to your website. Set working hours for each staff member, send customers booking emails, and sync appointments with Google Calendar.",
     "icon": "https://raw.githubusercontent.com/alextselegidis/easyappointments/HEAD/assets/img/logo.png",
     "screenshots": [
       "https://raw.githubusercontent.com/alextselegidis/easyappointments/HEAD/screenshot.png"
@@ -430,6 +480,8 @@
     ],
     "tagline": "將查詢結果做成圖表並設定通知",
     "summary": "Redash 是讓團隊從瀏覽器查詢資料和製作圖表的分析工具。熟悉 SQL 的人寫好查詢後，可以把結果做成儀表板分享給同事，也可設定數值達到指定條件時發出通知。",
+    "taglineEn": "Chart query results and set alerts for changing values",
+    "summaryEn": "Redash is a browser-based tool for teams to query and visualize data. Write a SQL query, share the results on a dashboard, and set an alert for when a value meets a condition you specify.",
     "homepage": "https://redash.io/",
     "icon": "https://raw.githubusercontent.com/getredash/redash/HEAD/client/app/assets/images/favicon-96x96.png"
   },
@@ -445,6 +497,8 @@
     ],
     "tagline": "匯入收支明細並自訂圖表分析花費",
     "summary": "ezBookkeeping 是可自行架設的個人記帳工具。除了逐筆記錄日常開銷，也能匯入其他來源的帳目，再按條件找出交易。想比較不同時期的花費時，可以自行選擇圖表要呈現的項目。",
+    "taglineEn": "Import transactions and choose what to compare in spending charts",
+    "summaryEn": "The self-hosted personal finance app ezBookkeeping lets you log expenses by hand or import account records. Filter transactions to find a particular purchase, or choose what to include in a chart to compare spending over time.",
     "icon": "https://raw.githubusercontent.com/mayswind/ezbookkeeping/HEAD/public/img/ezbookkeeping-192.png",
     "screenshots": [
       "https://raw.githubusercontent.com/wiki/mayswind/ezbookkeeping/img/desktop/en.png",
@@ -464,6 +518,8 @@
     ],
     "tagline": "不用 Cookie 也能統計網站流量",
     "summary": "Plausible Analytics 是把網站流量集中在單一儀表板的分析工具。站長可以查看訪客從哪裡來、哪些頁面最常被閱讀，統計時不使用 Cookie。社群版可自架，另有官方代管服務。",
+    "taglineEn": "See where visitors come from without using cookies",
+    "summaryEn": "Plausible Analytics shows website traffic on a single dashboard. See which sites send visitors your way and which pages they read most, all without cookies. Host the Community Edition yourself or use the official cloud service.",
     "icon": "https://raw.githubusercontent.com/plausible/docs/HEAD/static/img/plausible-analytics-icon-top.png",
     "screenshots": [
       "https://raw.githubusercontent.com/plausible/analytics/HEAD/.github/plausible-analytics-dashboard.webp"
@@ -482,6 +538,8 @@
     ],
     "tagline": "在自己的伺服器查看網站即時流量",
     "summary": "Matomo 是可以自行保管訪客資料的網站分析系統。自架時要準備支援 PHP 和 MySQL 的主機，再把追蹤程式碼貼到網站，就能從報表查看即時造訪情形。",
+    "taglineEn": "Monitor live website traffic on your own server",
+    "summaryEn": "Matomo provides website analytics while letting you keep the visitor data yourself. To host it, set up a server with PHP and MySQL and add the tracking code to your site. You can then watch visits in real time.",
     "icon": "https://raw.githubusercontent.com/matomo-org/matomo/HEAD/plugins/CoreHome/images/favicon.png"
   },
   {
@@ -495,6 +553,8 @@
     "alternativeTo": [],
     "tagline": "從網站存取紀錄產生即時流量報表",
     "summary": "GoAccess 是直接讀取網頁伺服器存取紀錄的分析工具。可以在終端機查看持續更新的統計結果，或輸出成 HTML 報表給其他人用瀏覽器閱讀。",
+    "taglineEn": "Watch live website traffic from your server logs",
+    "summaryEn": "GoAccess reads web server access logs and turns them into live traffic reports. Watch the numbers change in a terminal or export an HTML report others can open in a browser.",
     "icon": "https://raw.githubusercontent.com/allinurl/goaccess/HEAD/resources/goaccess.svg"
   },
   {
@@ -508,6 +568,8 @@
     "alternativeTo": [],
     "tagline": "檢視股票、基金和加密貨幣的持有比重",
     "summary": "Ghostfolio 是個人投資組合追蹤工具。匯入交易紀錄後，就能查看股票、ETF 和加密貨幣各占多少比重，也能選擇不同期間比較含股息的報酬。",
+    "taglineEn": "Check your portfolio mix across stocks, ETFs, and crypto",
+    "summaryEn": "Ghostfolio tracks your investments from imported transaction records. See what percentage of your portfolio you hold in each asset and compare returns, including dividends, over different periods.",
     "icon": "https://raw.githubusercontent.com/ghostfolio/ghostfolio/HEAD/apps/client/src/assets/apple-touch-icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/ghostfolio/ghostfolio/HEAD/apps/client/src/assets/images/screenshot.png"
@@ -523,6 +585,8 @@
     "alternativeTo": [],
     "tagline": "把診所預約、電子病歷和帳務放在一起",
     "summary": "OpenEMR 是供醫療院所使用的電子病歷與診所管理系統。櫃檯可以安排看診時間，診所人員則能在同一套系統管理病歷和電子帳單。",
+    "taglineEn": "Manage clinic appointments, patient records, and billing",
+    "summaryEn": "OpenEMR combines electronic health records with medical practice management. Front desk staff can book visits while other clinic staff maintain patient charts and handle electronic billing in the same system.",
     "icon": "https://raw.githubusercontent.com/openemr/openemr/HEAD/public/images/logos/core/menu/primary/logo.svg"
   },
   {
@@ -538,6 +602,8 @@
     ],
     "tagline": "替小型公司記帳、管理庫存和編製報表",
     "summary": "Bigcapital 是整合會計和庫存管理的商用軟體。從開立銷售發票到查看資產負債表，都能在網頁上處理。開源版可自行部署，部分企業功能另有授權。",
+    "taglineEn": "Keep the books and track inventory for a small business",
+    "summaryEn": "Bigcapital combines accounting and inventory management in a web app. Issue sales invoices and review financial reports such as your balance sheet. You can host the open-source edition yourself, though some enterprise features require a separate license.",
     "useOrgIcon": true,
     "screenshots": [
       "https://raw.githubusercontent.com/bigcapitalhq/bigcapital/HEAD/screenshots/accounts-chart.png",
@@ -558,6 +624,8 @@
     ],
     "tagline": "從潛在客戶一路追蹤到成交後的服務",
     "summary": "EspoCRM 是整理客戶資料與銷售機會的管理系統。業務人員可以從一筆潛在客戶資料開始，陸續記下聯絡人和商機，售後的客服案件也能留在同一套系統裡。",
+    "taglineEn": "Follow a customer from first contact through after-sales support",
+    "summaryEn": "EspoCRM helps sales teams manage customer relationships. Record a lead, add contacts and potential deals as talks progress, and keep customer service cases in the same system after the sale.",
     "icon": "https://raw.githubusercontent.com/espocrm/espocrm/HEAD/client/img/favicon-196.png",
     "screenshots": [
       "https://github.com/user-attachments/assets/d0806394-3691-43a1-83a5-16ad2e7314e2"
@@ -576,6 +644,8 @@
     ],
     "tagline": "依案件類型和客服人員工作量分派工單",
     "summary": "Frappe Helpdesk 是讓客戶和客服人員各有操作介面的工單系統。客戶可以自行提出問題，團隊則能按優先順序、問題類型或工作量自動分派，並追蹤是否在約定時間內回覆。",
+    "taglineEn": "Assign support tickets by issue type and team workload",
+    "summaryEn": "Frappe Helpdesk gives customers a place to file tickets and support staff a separate workspace to handle them. Route tickets automatically by priority, issue type, or agent workload, and check whether replies meet agreed deadlines.",
     "icon": "https://raw.githubusercontent.com/frappe/helpdesk/HEAD/desk/public/manifest/apple-icon-180.png",
     "screenshots": [
       "https://raw.githubusercontent.com/frappe/helpdesk/HEAD/.github/AgentListView.png",
@@ -594,6 +664,8 @@
     "alternativeTo": [],
     "tagline": "請 AI 助理整理商機和建立待辦事項",
     "summary": "Relaticle 是內建 AI 助理的客戶關係管理工具。跟進一筆商機時，可以請內建的 Rela 一併更改銷售階段、建立待辦事項和新增筆記，確認提議後才套用修改。",
+    "taglineEn": "Ask AI to update a sales opportunity and add follow-up tasks",
+    "summaryEn": "Relaticle is a customer relationship manager with a built-in AI assistant called Rela. Ask Rela to move a deal to the next sales stage, create a task, and add a note. Review and approve the proposed changes before they take effect.",
     "icon": "https://raw.githubusercontent.com/relaticle/relaticle/HEAD/public/favicon-96x96.png",
     "screenshots": [
       "https://raw.githubusercontent.com/Relaticle/relaticle/HEAD/public/images/github-preview-light.png"
@@ -610,6 +682,8 @@
     "alternativeTo": [],
     "tagline": "了解使用者怎麼使用你的 App",
     "summary": "Aptabase 是讓軟體作者了解使用情形的分析服務。軟體作者先在程式裡加入對應的開發套件，才能在儀表板查看統計。它以每次使用的工作階段為單位，不替使用者建立固定識別碼。",
+    "taglineEn": "Measure app usage without assigning permanent user IDs",
+    "summaryEn": "Aptabase gives developers a dashboard for mobile, desktop, and web app analytics. Add the appropriate SDK to your app to start collecting statistics. Aptabase groups activity by session without giving each person a permanent identifier.",
     "useOrgIcon": true
   },
   {
@@ -625,6 +699,8 @@
     ],
     "tagline": "替社團活動販售門票並管理會員資格",
     "summary": "Revel 是給社團、場館和獨立表演者用的活動售票平台。除了單場門票，也能安排系列活動和會員方案。線上售票的款項直接進入主辦方自己的 Stripe 帳戶。",
+    "taglineEn": "Sell event tickets and memberships for a club or venue",
+    "summaryEn": "Revel is a ticketing platform for community groups, independent venues, and performers. Offer tickets to a single show, plan an event series, or set up membership plans. Online ticket payments go directly to the organizer's Stripe account.",
     "icon": "https://raw.githubusercontent.com/letsrevel/revel-backend/HEAD/src/mcp_server/static/mcp/revel-icon-192.png",
     "screenshots": [
       "https://raw.githubusercontent.com/letsrevel/revel-backend/HEAD/docs/screenshots/2026-10/event-detail-page.png",
@@ -647,6 +723,8 @@
     ],
     "tagline": "讓多位客服從共用信箱接手回信",
     "summary": "FreeScout 是能接上現有電子郵件帳號的自架客服信箱。同事可以在信件旁留下客戶看不到的內部筆記，把同一件事的多封來信合併起來再回覆。",
+    "taglineEn": "Reply to customer emails as a team from a shared inbox",
+    "summaryEn": "FreeScout is a self-hosted support inbox that connects to an existing email account. Leave private notes for coworkers beside a message or merge several emails about the same issue before replying.",
     "icon": "https://raw.githubusercontent.com/freescout-help-desk/freescout/HEAD/public/img/logo-icon-150.png"
   },
   {
@@ -659,6 +737,8 @@
     "alternativeTo": [],
     "tagline": "用 SQL 製作圖表並定期產出報表",
     "summary": "Shaper 是用 SQL 查詢定義圖表的自架報表工具。寫查詢時就能指定橫軸資料和圖表種類，之後可排程產出報表，或用設有密碼的連結分享給客戶。",
+    "taglineEn": "Define charts in SQL and schedule reports",
+    "summaryEn": "Shaper is a self-hosted reporting tool that uses DuckDB. Specify the chart type and horizontal axis in your SQL query, then schedule reports or send clients a password-protected link.",
     "useOrgIcon": true
   },
   {
@@ -672,6 +752,8 @@
     "alternativeTo": [],
     "tagline": "整理每月訂閱支出並在扣款前收到提醒",
     "summary": "Wallos 是專門追蹤訂閱費用的工具。把影音平台和軟體會員費依類別登錄，就能在行事曆查看付款日期。Android 版可以單獨使用，連上自架服務後也能設定電子郵件等扣款提醒。",
+    "taglineEn": "See when subscriptions renew and get reminders before charges",
+    "summaryEn": "Wallos tracks recurring expenses on a payment calendar. Group subscriptions by category to see what you spend on streaming services or software. The Android app works on its own, but reminders by email and other channels require a connection to a self-hosted server.",
     "icon": "https://raw.githubusercontent.com/ellite/Wallos/HEAD/images/icon/apple-touch-icon-180.png",
     "screenshots": [
       "https://raw.githubusercontent.com/ellite/Wallos/HEAD/screenshots/wallos-subscriptions-light.png",
@@ -692,6 +774,8 @@
     ],
     "tagline": "彙整來自電話、郵件和社群的客服案件",
     "summary": "Zammad 是把不同聯絡管道合併管理的客服系統。無論客戶從電子郵件、線上聊天、電話或社群網站提出問題，客服團隊都能透過網頁追蹤案件的處理情形。",
+    "taglineEn": "Track support cases from phone, email, chat, and social media",
+    "summaryEn": "Zammad brings customer requests from several channels into one web-based help desk. Staff can follow the progress of a case whether it started with a phone call, chat, social post, or email.",
     "icon": "https://raw.githubusercontent.com/zammad/zammad/HEAD/public/assets/frontend/app-icon-192.png"
   },
   {
@@ -707,6 +791,8 @@
     ],
     "tagline": "分析網站流量並重播訪客操作",
     "summary": "Rybbit 是可以回放網站操作過程的分析平台。先把註冊或結帳流程拆成幾個步驟，從漏斗圖找出流失最多的地方，再回看訪客當時怎麼操作。",
+    "taglineEn": "Find where website visitors drop out and replay their sessions",
+    "summaryEn": "Rybbit combines website analytics with session recordings. Break signup or checkout into steps, use a funnel chart to spot where the most visitors leave, then replay sessions to see what happened there.",
     "icon": "https://raw.githubusercontent.com/rybbit-io/rybbit/HEAD/client/src/app/icon.svg",
     "screenshots": [
       "https://github.com/user-attachments/assets/7988ba04-64ee-4410-9972-847d278efa2f",
@@ -727,6 +813,8 @@
     ],
     "tagline": "簡潔且重視隱私的網站流量分析",
     "summary": "Umami 是分析網站和線上產品使用情形的工具。除了查看哪些管道帶來訪客，也能追蹤有多少人完成指定動作，以及之後是否再回來使用。可以自架或直接使用雲端版。",
+    "taglineEn": "See how people find your site and whether they return",
+    "summaryEn": "Umami analyzes website and product usage without cookies. Find out which campaigns bring people in, how many visitors complete a chosen action, and how many come back. Host it yourself or use the cloud edition.",
     "icon": "https://raw.githubusercontent.com/umami-software/umami/HEAD/public/apple-touch-icon.png"
   },
   {
@@ -742,6 +830,8 @@
     ],
     "tagline": "用表格編輯 PostgreSQL 資料",
     "summary": "Mathesar 是直接連接 PostgreSQL 的網頁資料管理工具。團隊成員不必寫查詢指令，就能在表格中篩選和修改紀錄。每個人能讀寫哪些內容，沿用資料庫本身的權限設定。",
+    "taglineEn": "Edit PostgreSQL records in a spreadsheet without writing SQL",
+    "summaryEn": "Mathesar connects a web-based table editor directly to PostgreSQL. Teammates can filter and edit records without writing queries. Existing database permissions determine what each person can read or change.",
     "icon": "https://raw.githubusercontent.com/mathesar-foundation/mathesar/HEAD/mathesar/static/non-code/icons/favicon-180x180.png",
     "screenshots": [
       "https://raw.githubusercontent.com/mathesar-foundation/mathesar/HEAD/assets/readme/screenshots/03-schema-page.png",
@@ -762,6 +852,8 @@
     ],
     "tagline": "依顧客的操作安排後續郵件和推播",
     "summary": "Dittofeed 是用來安排自動化顧客訊息的行銷工具。接入顧客資料後，可以按條件分組，例如讓剛註冊的會員收到歡迎信，再依後續操作決定是否發送提醒。",
+    "taglineEn": "Schedule emails and push notifications based on customer activity",
+    "summaryEn": "Dittofeed automates customer messages across email, text, and other channels. Connect your customer data to group people by activity. You might welcome new members by email and send a reminder only to those who haven't taken the next step.",
     "icon": "https://raw.githubusercontent.com/dittofeed/dittofeed/HEAD/packages/dashboard/public/favicon.png"
   },
   {
@@ -779,6 +871,8 @@
     ],
     "tagline": "在自己的主機整理帳戶並用手機查餘額",
     "summary": "Sure 是由社群接手 Maybe Finance 程式碼開發的個人財務管理工具。架好伺服器後，可用瀏覽器整理帳戶和交易紀錄，出門時再從手機查看餘額。",
+    "taglineEn": "Organize accounts on your server and check balances on your phone",
+    "summaryEn": "Sure is a community-run personal finance app built on the code from Maybe Finance. Once you set up the server, you can manage accounts and transactions in a browser and check balances on your phone.",
     "icon": "https://raw.githubusercontent.com/we-promise/sure/HEAD/public/apple-touch-icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/we-promise/sure/HEAD/docs/screenshots/dashboard-light.webp"
@@ -795,6 +889,8 @@
     "alternativeTo": [],
     "tagline": "經營訂閱網站，將文章寄成電子報",
     "summary": "Ghost 是結合網站出版、電子報和會員管理的寫作平台。作者可以把文章寄給訂戶，也能提供付費內容。除了自行架站，還能選用官方的付費代管服務。",
+    "taglineEn": "Publish a members' site and email posts as newsletters",
+    "summaryEn": "Ghost combines web publishing, newsletters, and membership management. Writers can email posts to subscribers and reserve some content for paying members. Run your own site or pay Ghost to host it.",
     "icon": "https://raw.githubusercontent.com/TryGhost/Ghost/HEAD/clients/admin/src/assets/images/ghost-orb.png"
   },
   {
@@ -808,6 +904,8 @@
     "alternativeTo": [],
     "tagline": "讓同事從網頁預約辦公座位和會議室",
     "summary": "Seatsurfing 是管理共用辦公空間的預約系統。採用輪流進辦公室的工作方式時，員工可以先從網頁預訂座位。公司可自行架設，也能使用官方代管服務。",
+    "taglineEn": "Reserve a desk or meeting room before heading to the office",
+    "summaryEn": "Seatsurfing is a web booking system for shared offices. Employees on rotating schedules can reserve desks and rooms in advance. Companies can run it on their own server or use the official hosted service.",
     "icon": "https://raw.githubusercontent.com/seatsurfing/seatsurfing/HEAD/ui/public/favicon-192.png"
   },
   {
@@ -821,6 +919,8 @@
     "alternativeTo": [],
     "tagline": "讓團隊在線上討論提案、投票和記錄決議",
     "summary": "Loomio 是協助團體一起做決定的線上工具。成員能在不同時間閱讀提案、陳述理由並投票。討論和最後的決議會留在一起，日後可以搜尋當初做這個決定的原因。",
+    "taglineEn": "Discuss proposals, vote, and keep a record of group decisions",
+    "summaryEn": "Loomio gives groups an online forum for making decisions. Members can read proposals, explain their reasoning, and vote on their own schedules. The decision stays with the discussion so anyone in the group can look up why it was made.",
     "icon": "https://raw.githubusercontent.com/loomio/loomio/HEAD/ios/LoomioMobile/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
   },
   {
@@ -833,6 +933,8 @@
     "alternativeTo": [],
     "tagline": "用 Linux 電腦控制車床和銑床",
     "summary": "LinuxCNC 是讓電腦依照加工程式控制機具的軟體。除了車床和銑床，也能用於雷射切割機、電漿切割機和機械手臂。使用前要確認機具的控制介面能與主機配合。",
+    "taglineEn": "Control lathes, mills, and cutters from a Linux computer",
+    "summaryEn": "LinuxCNC reads machining programs and directs the movements of computer-controlled equipment. It can also drive laser and plasma cutters, 3D printers, and robot arms. Check that the machine's control interface works with your computer before use.",
     "homepage": "https://linuxcnc.org/",
     "useOrgIcon": true
   },
@@ -846,6 +948,8 @@
     "alternativeTo": [],
     "tagline": "管理社團會員名冊和活動報名",
     "summary": "Admidio 是給社團和協會使用的自架會員管理系統。可以依社團需要增設會員資料欄位，把成員分到不同小組，並按職務決定誰能查看名冊或管理活動。",
+    "taglineEn": "Manage a club roster and take event registrations",
+    "summaryEn": "Admidio is a self-hosted membership system for clubs and associations. Add custom fields to member profiles, organize groups, and decide which roles can view the roster or manage events.",
     "icon": "https://raw.githubusercontent.com/Admidio/admidio/HEAD/system/logo/apple-touch-icon.png"
   },
   {
@@ -861,6 +965,8 @@
     ],
     "tagline": "排程發文到多個社群平台並分析成效",
     "summary": "Postiz 是集中管理社群帳號的發文工具。可以事先替 Instagram、Facebook 和 LinkedIn 等平台安排發布時間，再查看貼文表現。官方提供代管服務，開源版也能裝在自己的伺服器上。",
+    "taglineEn": "Schedule posts across social networks and see how they perform",
+    "summaryEn": "Postiz brings your social accounts into one publishing calendar. Schedule posts for Instagram, Facebook, and LinkedIn, then review their performance. Choose the official hosted service or install the open-source edition on your server.",
     "icon": "https://raw.githubusercontent.com/gitroomhq/postiz-app/HEAD/apps/extension/public/icon-128.png"
   },
   {
@@ -875,6 +981,8 @@
     "alternativeTo": [],
     "tagline": "整理表格資料並統一不一致的寫法",
     "summary": "OpenRefine 是在電腦上執行、用瀏覽器操作的資料清理工具。例如同一家公司在名單裡有多種拼法，可以先把相近的名稱分組，逐組確認後統一寫法，再匯出整理好的表格。",
+    "taglineEn": "Find and standardize inconsistent names in a table",
+    "summaryEn": "OpenRefine is a data cleanup tool that runs on your computer and opens in a browser. Group similar spellings of a company name, review the matches, and pick one spelling for each group before exporting the table.",
     "icon": "https://raw.githubusercontent.com/OpenRefine/OpenRefine/HEAD/main/webapp/modules/core/images/logo-gem-126.png"
   },
   {
@@ -892,6 +1000,8 @@
     "alternativeTo": [],
     "tagline": "在本機追蹤多個帳戶的投資組合",
     "summary": "Wealthfolio 是把投資紀錄保存在自己裝置上的資產管理工具。不用註冊就能手動登錄交易，或匯入券商提供的 CSV 檔案。自動連接券商和跨裝置同步則需要另外訂閱。",
+    "taglineEn": "Track investments across accounts and keep records on your device",
+    "summaryEn": "Wealthfolio stores your investment portfolio locally. Enter trades by hand or import a CSV file from your broker without signing up. Automatic broker connections and syncing across devices require a separate subscription.",
     "icon": "https://raw.githubusercontent.com/wealthfolio/wealthfolio/HEAD/apps/frontend/public/app-icon-192.png",
     "screenshots": [
       "https://raw.githubusercontent.com/wealthfolio/wealthfolio/HEAD/apps/frontend/public/screenshot.webp"
@@ -910,6 +1020,8 @@
     "alternativeTo": [],
     "tagline": "把感測器的連續讀數畫成圖表比對",
     "summary": "PlotJuggler 是用來檢視即時或已錄製量測資料的繪圖工具。把幾次量測的時間軸對齊，就能疊在同一張圖上比較，還可以放大某一瞬間檢查個別讀數。",
+    "taglineEn": "Overlay sensor readings to compare them over time",
+    "summaryEn": "PlotJuggler charts live and recorded measurements. Align the timelines of several runs to compare them on one graph, then zoom in on a moment to inspect individual readings.",
     "icon": "https://raw.githubusercontent.com/PlotJuggler/PlotJuggler/HEAD/resources/plotjuggler.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/PlotJuggler/PlotJuggler/HEAD/docs/images/anymal.png"
@@ -928,6 +1040,8 @@
     ],
     "tagline": "為接案工作製作報價單和追蹤收款",
     "summary": "SolidInvoice 是給自由工作者和小型公司的請款工具。可以先寄報價單給客戶，確認合作後開立請款單並接受線上付款。長期合作的案子還能設定定期請款和付款提醒。",
+    "taglineEn": "Send quotes, invoice clients, and track payments",
+    "summaryEn": "SolidInvoice helps freelancers and small businesses bill clients. Send a quote, issue an invoice once the client agrees, and accept payment online. For ongoing work, set up recurring invoices and payment reminders.",
     "homepage": "https://solidinvoice.co/",
     "useOrgIcon": true,
     "screenshots": [
@@ -947,6 +1061,8 @@
     "alternativeTo": [],
     "tagline": "開設販售在地農產品的線上市集",
     "summary": "Open Food Network 是讓農民、合作社和社區共同經營的農產品交易平台。不同農場可以各自開店，也能透過同一個集貨單位把產品賣給附近居民和商家。",
+    "taglineEn": "Open an online market for locally grown food",
+    "summaryEn": "Open Food Network connects farms and cooperatives with nearby households and businesses. Farmers can run individual online shops or sell together through a shared food hub.",
     "useOrgIcon": true
   },
   {
@@ -960,6 +1076,8 @@
     "alternativeTo": [],
     "tagline": "管理多個網域名稱和續約日期",
     "summary": "Domain Locker 是替網站經營者整理網域資料的工具。把分散在不同註冊商的網域加入清單後，就能查詢各自的到期日，並在需要續約或重要設定發生變更時收到通知。",
+    "taglineEn": "Track domain renewals across registrars",
+    "summaryEn": "Domain Locker keeps a list of your domain names and their expiration dates, even if you use several registrars. Get a reminder when a renewal is due or an alert when an important setting changes.",
     "icon": "https://raw.githubusercontent.com/lissy93/domain-locker/HEAD/src/assets/icons/apple-touch-icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/lissy93/domain-locker/HEAD/.github/screenshots/domain-locker-settings-screenshots.png"
@@ -975,6 +1093,8 @@
     "alternativeTo": [],
     "tagline": "規劃農場工作並記錄田間作業",
     "summary": "farmOS 是透過網頁管理農場的工具。農民可以把田區和作物分別建檔，安排接下來的農務，再用工作紀錄回顧每個田區何時播種、施肥或採收。",
+    "taglineEn": "Plan farm work and keep a history for each field",
+    "summaryEn": "With farmOS, farmers can plan and record fieldwork in a browser. Create separate records for fields and crops, schedule upcoming jobs, and check when you last planted, fertilized, or harvested each field.",
     "useOrgIcon": true
   },
   {
@@ -989,6 +1109,8 @@
     "alternativeTo": [],
     "tagline": "查金融行情與分析投資組合",
     "summary": "Fincept Terminal 是整合市場行情、公司財報和投資組合的桌面分析工具。研究個股時能一邊對照財務數據，一邊查看相關新聞。部分資料來源需要另外申請存取金鑰。",
+    "taglineEn": "Research stocks and review your investment portfolio",
+    "summaryEn": "Fincept Terminal is a desktop app for analyzing markets, company reports, and your portfolio. Compare a company's financial figures with recent news as you research a stock. Some data sources require a separate access key.",
     "icon": "https://raw.githubusercontent.com/Fincept-Corporation/FinceptTerminal/HEAD/fincept-qt/resources/in.fincept.FinceptTerminal.png",
     "screenshots": [
       "https://raw.githubusercontent.com/Fincept-Corporation/FinceptTerminal/HEAD/images/Dashboard.png",
@@ -1006,6 +1128,8 @@
     "alternativeTo": [],
     "tagline": "替旅館架設訂房網站並管理客房",
     "summary": "QloApps 是供旅館自架官網和接收訂房的系統。旅客可以查看房型和空房日期，再直接下訂。櫃檯人員則能在後台管理房價、客房分配與訂單。",
+    "taglineEn": "Run a hotel booking site and manage rooms at the front desk",
+    "summaryEn": "QloApps gives hotels a reservation website they can host themselves. Guests can compare room types, check available dates, and book directly. Front desk staff can set rates, assign rooms, and manage reservations.",
     "useOrgIcon": true
   },
   {
@@ -1018,6 +1142,8 @@
     "alternativeTo": [],
     "tagline": "查詢 CSV 和資料庫內容並繪圖",
     "summary": "sqliteviz 是在瀏覽器裡分析 SQLite 資料庫和 CSV 檔案的工具。用 SQL 篩選資料後，可以把結果畫成圖表或整理成樞紐分析表。資料在本機處理，離線也能使用。",
+    "taglineEn": "Query SQLite and CSV files and chart the results offline",
+    "summaryEn": "The sqliteviz web app analyzes data locally in your browser, even offline. Use SQL to filter a SQLite database or CSV file, then turn the results into a chart or pivot table.",
     "icon": "https://raw.githubusercontent.com/lana-k/sqliteviz/HEAD/public/Logo512x512.png"
   },
   {
@@ -1030,6 +1156,8 @@
     "alternativeTo": [],
     "tagline": "管理電子零件庫存和存放位置",
     "summary": "Part-DB 是給電子工作室和玩家自架的零件庫存系統。同一種電阻分散在幾個抽屜時，可以分別記下位置與數量，並把規格書、照片和採購價格附在零件資料裡。",
+    "taglineEn": "Find electronic parts and count what's in each drawer",
+    "summaryEn": "Part-DB is a self-hosted inventory system for electronics workshops and hobbyists. If you keep the same resistor in several drawers, record the quantity in each one. Attach datasheets, photos, and purchase prices to the part record.",
     "icon": "https://raw.githubusercontent.com/Part-DB/Part-DB-server/HEAD/public/icon/apple-touch-icon.png"
   }
 ]

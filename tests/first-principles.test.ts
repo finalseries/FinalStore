@@ -4,10 +4,15 @@ import { test } from "node:test";
 import { getAllApps, getApp, getProducts, getSummaries } from "../lib/catalog";
 import { searchApps, searchProducts } from "../lib/catalog/search";
 import { acquisitionLabel, choosePlatformAssets, isReadyToUse, resolveGetAction } from "../lib/get-action";
+import { barePath, localePath } from "../lib/i18n";
+import { labels } from "../lib/labels";
+import { getRankings } from "../lib/rank";
 
-const summaries = getSummaries();
-const products = getProducts();
-const allApps = getAllApps();
+const DEVICE_IDS = ["windows", "macos", "linux", "android", "ios"] as const;
+
+const summaries = getSummaries("zh");
+const products = getProducts("zh");
+const allApps = getAllApps("zh");
 
 test("searchApps ranks exact/primary matches above incidental matches and expands spoken synonyms accurately", () => {
   const photo = searchApps(summaries, products, "相簿").map((a) => a.id);
@@ -39,7 +44,7 @@ test("searchApps ranks exact/primary matches above incidental matches and expand
 });
 
 test("choosePlatformAssets prefers unlabeled mainstream installers over ARM64-only builds on Windows and Linux", () => {
-  const brave = getApp("brave", "brave-browser")!;
+  const brave = getApp("zh", "brave", "brave-browser")!;
   const winFiles = choosePlatformAssets(brave.assets, "windows");
   assert.equal(winFiles.length, 1);
   assert.notEqual(winFiles[0].arch, "arm64", `Expected x64/unlabeled Brave installer, got ${winFiles[0].name}`);
@@ -48,28 +53,28 @@ test("choosePlatformAssets prefers unlabeled mainstream installers over ARM64-on
 
 test("isReadyToUse and resolveGetAction handle self-hosted+mobile, missing homepage, web-only, and neutral SSR", () => {
   // 1. Self-hosted services with companion mobile apps (Immich, DocuSeal) require a server first
-  const immich = getApp("immich-app", "immich")!;
+  const immich = getApp("zh", "immich-app", "immich")!;
   assert.equal(isReadyToUse(immich), false);
-  assert.equal(acquisitionLabel(immich), "需自架主機（有手機 App）");
-  const immichOnWin = resolveGetAction(immich, "windows");
+  assert.equal(acquisitionLabel("zh", immich), "需自架主機（有手機 App）");
+  const immichOnWin = resolveGetAction("zh", immich, "windows");
   assert.equal(immichOnWin.kind, "external");
   assert.equal(immichOnWin.label, "看架設與安裝說明");
 
   // 2. Neutral SSR state (device === null) never hardcodes a single OS binary into static HTML
-  const localSend = getApp("localsend", "localsend")!;
-  const ssrAction = resolveGetAction(localSend, null);
+  const localSend = getApp("zh", "localsend", "localsend")!;
+  const ssrAction = resolveGetAction("zh", localSend, null);
   assert.equal(ssrAction.kind, "choose-platform");
   assert.equal(ssrAction.label, "選擇系統下載");
 
   // 3. iPhone visitor on LocalSend (supports iOS via App Store, not GitHub asset)
-  const localSendIos = resolveGetAction(localSend, "ios");
+  const localSendIos = resolveGetAction("zh", localSend, "ios");
   assert.equal(localSendIos.kind, "external");
   assert.match(localSendIos.label, /官網.*iOS/);
 
   // 4. Web-only app with homepage === null (e.g. uBlock Origin) never says "沒有 Windows 版" or "前往官網"
   const ublock = allApps.find((a) => a.platforms.includes("web") && !a.platforms.includes("selfhosted") && !a.homepage);
   if (ublock) {
-    const winUblock = resolveGetAction(ublock, "windows");
+    const winUblock = resolveGetAction("zh", ublock, "windows");
     assert.equal(winUblock.kind, "external");
     assert.doesNotMatch(winUblock.label, /官網/);
   }
@@ -83,5 +88,34 @@ test("isReadyToUse and resolveGetAction handle self-hosted+mobile, missing homep
       !a.platforms.includes("selfhosted") &&
       a.assets.length > 0,
   )!;
-  assert.equal(resolveGetAction(windowsOnly, "ios").kind, "unsupported");
+  assert.equal(resolveGetAction("zh", windowsOnly, "ios").kind, "unsupported");
+});
+
+test("English actions and labels contain no Chinese text", () => {
+  const han = /\p{Script=Han}/u;
+  for (const app of getAllApps("en")) {
+    for (const device of [...DEVICE_IDS, null]) {
+      const action = resolveGetAction("en", app, device);
+      const text = action.kind === "unsupported" ? action.supportedText : action.label + action.note;
+      // Version names come from the projects themselves.
+      assert.doesNotMatch(text.replace(app.version ?? "", ""), han, app.id);
+    }
+    assert.doesNotMatch(acquisitionLabel("en", app), han, app.id);
+  }
+  for (const ranking of getRankings("en")) {
+    assert.doesNotMatch(ranking.title + ranking.description, han);
+    for (const app of ranking.apps) assert.doesNotMatch(ranking.value(app).replace(app.version ?? "", ""), han, app.id);
+  }
+  assert.equal(labels.en.stars(57848), "57.8k stars");
+  assert.equal(labels.zh.stars(57848), "5.8 萬星");
+});
+
+test("addresses map between the two languages", () => {
+  assert.equal(localePath("en", "/apps/"), "/apps/");
+  assert.equal(localePath("zh", "/apps/"), "/zh/apps/");
+  assert.equal(localePath("zh", "https://github.com/"), "https://github.com/");
+  assert.equal(barePath("/zh/"), "/");
+  assert.equal(barePath("/zh"), "/");
+  assert.equal(barePath("/zh/apps/zhihu/x/"), "/apps/zhihu/x/");
+  assert.equal(barePath("/zhihu/"), "/zhihu/");
 });

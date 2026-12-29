@@ -6,8 +6,8 @@ import { releaseLink } from "../scripts/assets";
 
 test("all published entries have consistent metadata and verified release URLs", () => {
   const dates: Record<string, string> = firstListed;
-  const tags = new Set(getTags().map((t) => t.id));
-  for (const app of getAllApps()) {
+  const tags = new Set(getTags("zh").map((t) => t.id));
+  for (const app of getAllApps("zh")) {
     assert.match(app.addedAt, /^\d{4}-\d{2}-\d{2}$/, app.id);
     assert.equal(dates[app.id], app.addedAt, app.id);
     assert.ok(app.language === null || app.language.length > 0, app.id);
@@ -46,8 +46,8 @@ test("all published entries have consistent metadata and verified release URLs",
 });
 
 test("language and tag filters count apps and omit unused values", () => {
-  const apps = getAllApps();
-  for (const list of [getTags(), getLanguages()]) {
+  const apps = getAllApps("en");
+  for (const list of [getTags("en"), getLanguages()]) {
     for (const [i, item] of list.entries()) {
       assert.ok(item.count > 0 && (!i || item.count <= list[i - 1].count));
       assert.equal(

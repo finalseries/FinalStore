@@ -1,18 +1,18 @@
-import Link from "next/link";
+import { Link } from "@/components/site/lang";
 import { ArrowLeftRightIcon, StarIcon } from "lucide-react";
 
 import productsData from "@/data/products.json";
 import { AppIcon } from "@/components/site/app-icon";
 import { FavoriteButton } from "@/components/site/favorite-button";
-import type { AppSummary } from "@/lib/catalog/types";
+import type { AppSummary, Lang } from "@/lib/catalog/types";
 import { isReadyToUse } from "@/lib/get-action";
-import { platformLabels, starsText } from "@/lib/labels";
+import { i18n } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
 const productNames = new Map(productsData.map((p) => [p.slug, p.name]));
 
 /** Looks like a button, used on hero/featured cards where the whole card is the link. */
-export function ViewPill({ className }: { className?: string }) {
+export function ViewPill({ lang, className }: { lang: Lang; className?: string }) {
   return (
     <span
       aria-hidden
@@ -21,25 +21,28 @@ export function ViewPill({ className }: { className?: string }) {
         className,
       )}
     >
-      查看
+      {i18n(lang).t("View", "查看")}
     </span>
   );
 }
 
 /** One app in a list. `note` replaces the default metadata line, for example with who recommended it. */
 export function AppRow({
+  lang,
   app,
   note,
   hideFavorite = false,
   hideReplaces = false,
 }: {
+  lang: Lang;
   app: AppSummary;
   note?: string;
   hideFavorite?: boolean;
   hideReplaces?: boolean;
 }) {
+  const { t, L } = i18n(lang);
   const firstReplace = !hideReplaces ? app.alternativeTo.map((slug) => productNames.get(slug)).find(Boolean) : null;
-  const shownPlatforms = app.platforms.slice(0, 3).map((p) => platformLabels[p]);
+  const shownPlatforms = app.platforms.slice(0, 3).map((p) => L.platform[p]);
   const extraPlatforms = app.platforms.length - shownPlatforms.length;
   const selfHostedOnly = !isReadyToUse(app);
 
@@ -78,14 +81,21 @@ export function AppRow({
             <span className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[13px] text-muted-foreground">
               <span className="inline-flex items-center gap-1 font-bold text-foreground/85 tabular-nums">
                 <StarIcon aria-hidden className="size-3.5 fill-amber-400 text-amber-500" />
-                {starsText(app.stars)}
+                {lang === "en" ? (
+                  <>
+                    {L.count(app.stars)}
+                    <span className="sr-only"> stars</span>
+                  </>
+                ) : (
+                  L.stars(app.stars)
+                )}
               </span>
               <span aria-hidden className="text-border">
                 ·
               </span>
               <span className="rounded-md bg-muted px-1.5 py-0.5 text-[12.5px] font-medium text-foreground/80 group-hover:bg-background">
                 {selfHostedOnly
-                  ? "需自架主機"
+                  ? t("Needs your own server", "需自架主機")
                   : `${shownPlatforms.join(" / ")}${extraPlatforms > 0 ? ` +${extraPlatforms}` : ""}`}
               </span>
             </span>
@@ -105,12 +115,20 @@ export function AppRow({
   );
 }
 
-export function AppGrid({ apps, note }: { apps: AppSummary[]; note?: (app: AppSummary) => string | undefined }) {
+export function AppGrid({
+  lang,
+  apps,
+  note,
+}: {
+  lang: Lang;
+  apps: AppSummary[];
+  note?: (app: AppSummary) => string | undefined;
+}) {
   return (
     <ul className="-mx-3 grid gap-x-6 gap-y-1 md:grid-cols-2 xl:grid-cols-3">
       {apps.map((app) => (
         <li key={app.id} className="min-w-0">
-          <AppRow app={app} note={note?.(app)} />
+          <AppRow lang={lang} app={app} note={note?.(app)} />
         </li>
       ))}
     </ul>

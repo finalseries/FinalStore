@@ -1,30 +1,51 @@
 import data from "../../data/catalog.json";
-import type { App, AppSummary, Catalog } from "./types";
+import type { App, AppSummary, CatalogData, Lang, SourceMention } from "./types";
 
-const catalog = data as Catalog;
-const byId = new Map(catalog.apps.map((app) => [app.id, app]));
-const summaries: AppSummary[] = catalog.apps.map((app) => ({
-  id: app.id,
-  owner: app.owner,
-  repo: app.repo,
-  name: app.name,
-  tagline: app.tagline,
-  icon: app.icon,
-  category: app.category,
-  platforms: app.platforms,
-  alternativeTo: app.alternativeTo,
-  stars: app.stars,
-  starsWeek: app.starsWeek,
-  license: app.license,
-  version: app.version,
-  updatedAt: app.updatedAt,
-  sources: app.sources,
-  addedAt: app.addedAt,
-  language: app.language,
-  tags: app.tags,
-  files: [...new Set(app.assets.map((a) => a.platform))],
-}));
-const cards = new Map(summaries.map((app) => [app.id, app]));
+const catalog = data as CatalogData;
+const han = /\p{Script=Han}/u;
+const issues = {
+  en: {
+    hellogithub: "HelloGitHub issue ",
+    ruanyifeng: "Ruan Yifeng's Weekly issue ",
+  },
+  zh: {
+    hellogithub: "HelloGitHub 第 ",
+    ruanyifeng: "阮一峰週刊第 ",
+  },
+};
+
+function localizeSource(lang: Lang, mention: SourceMention): SourceMention {
+  const { source, label } = mention;
+  if (source !== "hellogithub" && source !== "ruanyifeng") return mention;
+  const number = label.match(/\d+/)?.[0];
+  if (!number) throw Error("Missing issue number in " + label);
+  const title = issues[lang][source] + number + (lang === "zh" ? " 期" : "");
+  return { ...mention, label: title };
+}
+
+function summarize(app: App): AppSummary {
+  return {
+    id: app.id,
+    owner: app.owner,
+    repo: app.repo,
+    name: app.name,
+    tagline: app.tagline,
+    icon: app.icon,
+    category: app.category,
+    platforms: app.platforms,
+    alternativeTo: app.alternativeTo,
+    stars: app.stars,
+    starsWeek: app.starsWeek,
+    license: app.license,
+    version: app.version,
+    updatedAt: app.updatedAt,
+    sources: app.sources,
+    addedAt: app.addedAt,
+    language: app.language,
+    tags: app.tags,
+    files: [...new Set(app.assets.map((a) => a.platform))],
+  };
+}
 
 function frequencies(values: string[]) {
   const counts = new Map<string, number>();
@@ -32,39 +53,75 @@ function frequencies(values: string[]) {
   return counts;
 }
 
-export function getTags() {
-  const counts = frequencies(summaries.flatMap((app) => app.tags));
-  return catalog.tags
-    .map((tag) => ({ ...tag, count: counts.get(tag.id) ?? 0 }))
+function localize(lang: Lang) {
+  const english = lang === "en";
+  const apps: App[] = catalog.apps.map(({ nameEn, taglineEn, summaryEn, ...app }) => ({
+    ...app,
+    name: (english && nameEn) || app.name,
+    tagline: english ? taglineEn : app.tagline,
+    summary: english ? summaryEn : app.summary,
+    description: english && han.test(app.description) ? "" : app.description,
+    sources: app.sources.map((mention) => localizeSource(lang, mention)),
+    reading: english ? [] : app.reading,
+  }));
+  const products = catalog.products
+    .map(({ kindEn, ...product }) => ({
+      ...product,
+      kind: english ? kindEn : product.kind,
+      aliases: english
+        ? product.aliases.filter((alias) => !han.test(alias))
+        : product.aliases,
+    }))
+    .sort((a, b) => b.appIds.length - a.appIds.length);
+  const counts = frequencies(apps.flatMap((app) => app.tags));
+  const tags = catalog.tags
+    .map(({ id, label, labelEn }) => ({
+      id,
+      label: english ? labelEn : label,
+      count: counts.get(id) ?? 0,
+    }))
     .filter((tag) => tag.count > 0)
     .sort((a, b) => b.count - a.count || a.id.localeCompare(b.id, "en"));
+  const summaries = apps.map(summarize);
+  return {
+    apps,
+    products,
+    tags,
+    summaries,
+    byId: new Map(apps.map((app) => [app.id, app])),
+    cards: new Map(summaries.map((app) => [app.id, app])),
+  };
 }
 
+const views = { en: localize("en"), zh: localize("zh") };
+
+export const getTags = (lang: Lang) => [...views[lang].tags];
 export function getLanguages() {
   return Array.from(
     frequencies(
-      summaries.flatMap(({ language }) => (language ? [language] : [])),
+      catalog.apps.flatMap(({ language }) => (language ? [language] : [])),
     ),
     ([name, count]) => ({ name, count }),
   ).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "en"));
 }
 
 export const getCatalogDate = () => catalog.generatedAt;
-export const getAllApps = () => [...catalog.apps];
-export const getApp = (owner: string, repo: string) =>
-  byId.get((owner + "/" + repo).toLowerCase()) ?? null;
-export const getSummaries = () => [...summaries];
-export const getProducts = () =>
-  [...catalog.products].sort((a, b) => b.appIds.length - a.appIds.length);
-export const getProduct = (slug: string) =>
-  catalog.products.find((p) => p.slug === slug) ?? null;
-export const getAlternatives = (slug: string) =>
-  getProduct(slug)?.appIds.flatMap((id) => cards.get(id) ?? []) ?? [];
+export const getAllApps = (lang: Lang) => [...views[lang].apps];
+export const getApp = (lang: Lang, owner: string, repo: string) =>
+  views[lang].byId.get((owner + "/" + repo).toLowerCase()) ?? null;
+export const getSummaries = (lang: Lang) => [...views[lang].summaries];
+export const getProducts = (lang: Lang) => [...views[lang].products];
+export const getProduct = (lang: Lang, slug: string) =>
+  views[lang].products.find((p) => p.slug === slug) ?? null;
+export function getAlternatives(lang: Lang, slug: string) {
+  const { cards } = views[lang];
+  return getProduct(lang, slug)?.appIds.flatMap((id) => cards.get(id) ?? []) ?? [];
+}
 
-export function getRelated(app: App, limit = 6) {
+export function getRelated(lang: Lang, app: App, limit = 6) {
   const shared = (other: AppSummary) =>
     other.alternativeTo.some((slug) => app.alternativeTo.includes(slug));
-  return summaries
+  return views[lang].summaries
     .filter(
       (other) =>
         other.id !== app.id &&
@@ -83,18 +140,18 @@ function issue(app: AppSummary) {
   );
 }
 
-export const getRecentlyRecommended = (limit = 12) =>
-  summaries
+export const getRecentlyRecommended = (lang: Lang, limit = 12) =>
+  views[lang].summaries
     .filter(issue)
     .sort((a, b) => issue(b) - issue(a) || b.stars - a.stars)
     .slice(0, limit);
-export const getRecentlyUpdated = (limit = 12) =>
-  getSummaries()
+export const getRecentlyUpdated = (lang: Lang, limit = 12) =>
+  getSummaries(lang)
     .sort((a, b) => Date.parse(b.updatedAt) - Date.parse(a.updatedAt))
     .slice(0, limit);
 
-export function getRising(limit = 12) {
-  const measured = summaries.filter((app) => app.starsWeek !== null);
+export function getRising(lang: Lang, limit = 12) {
+  const measured = views[lang].summaries.filter((app) => app.starsWeek !== null);
   return measured.length
     ? measured.sort((a, b) => b.starsWeek! - a.starsWeek!).slice(0, limit)
     : null;

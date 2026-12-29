@@ -1,16 +1,15 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
 import { CheckIcon } from "lucide-react";
 
 import { AppIcon } from "@/components/site/app-icon";
 import { FavoriteButton } from "@/components/site/favorite-button";
+import { Link, useI18n } from "@/components/site/lang";
 import { buttonVariants } from "@/components/ui/button";
 import type { Asset, CategoryId, PlatformId, SourceId } from "@/lib/catalog/types";
 import { useDevice } from "@/lib/device";
 import { acquisitionLabel, worksOnDevice } from "@/lib/get-action";
-import { formatDate, platformLabels, sourceLabels, starsText } from "@/lib/labels";
 import { cn } from "@/lib/utils";
 
 export interface AlternativeCandidate {
@@ -31,45 +30,40 @@ export interface AlternativeCandidate {
 }
 
 function DeviceFitBadge({ platforms }: { platforms: PlatformId[] }) {
+  const { t, L } = useI18n();
   const device = useDevice();
   if (!device || !worksOnDevice({ platforms }, device)) return null;
   return (
     <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/14 px-2 py-0.5 text-[13px] font-bold text-emerald-700 dark:text-emerald-400">
       <CheckIcon aria-hidden className="size-3.5" />
-      {platformLabels[device]} 可用
+      {t(`Works on ${L.platform[device]}`, `${L.platform[device]} 可用`)}
     </span>
   );
 }
 
 function CandidateMeta({ app }: { app: AlternativeCandidate }) {
-  const how = acquisitionLabel(app);
-  const plats = app.platforms.map((p) => platformLabels[p]).join("、");
-  const rec = app.sources.length > 0 ? app.sources.map((s) => sourceLabels[s]).join("、") : null;
+  const { lang, t, L } = useI18n();
+  const how = acquisitionLabel(lang, app);
+  const plats = L.list(app.platforms.map((p) => L.platform[p]));
+  const rec = app.sources.length > 0 ? L.list(app.sources.map((s) => L.source[s])) : null;
+  // One run of text, so a dot never ends up alone on its own line.
+  const facts = [
+    plats,
+    rec && t(`Picked by ${rec}`, `${rec} 推薦`),
+    L.stars(app.stars).replace(" ", "\u00a0"),
+    app.stale && t(`Last updated ${L.date(app.updatedAt)}`, `上次更新：${L.date(app.updatedAt)}`),
+  ].filter(Boolean);
   return (
-    <p className="mt-2.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[14px] text-muted-foreground">
+    <p className="mt-2.5 text-[14px] leading-relaxed text-muted-foreground">
       <span className="font-bold text-foreground">{how}</span>
-      <span aria-hidden>·</span>
-      <span>{plats}</span>
-      {rec && (
-        <>
-          <span aria-hidden>·</span>
-          <span>{rec} 推薦</span>
-        </>
-      )}
-      <span aria-hidden>·</span>
-      <span className="tabular-nums">{starsText(app.stars)}</span>
-      {app.stale && (
-        <>
-          <span aria-hidden>·</span>
-          <span>上次更新：{formatDate(app.updatedAt)}</span>
-        </>
-      )}
+      {facts.map((fact) => `\u00a0\u00a0· ${fact}`)}
     </p>
   );
 }
 
 /** 1 candidate: spotlight card with full summary, optional screenshot, and direct CTA. */
 function SingleSpotlight({ app }: { app: AlternativeCandidate }) {
+  const { t } = useI18n();
   const [shotFailed, setShotFailed] = useState(false);
   return (
     <div className="page-x py-5">
@@ -98,7 +92,7 @@ function SingleSpotlight({ app }: { app: AlternativeCandidate }) {
               href={`/apps/${app.id}/`}
               className={cn(buttonVariants(), "h-12 rounded-xl px-6 text-[15px] font-bold")}
             >
-              查看介紹與下載
+              {t("Details and download", "查看介紹與下載")}
             </Link>
             <FavoriteButton id={app.id} name={app.name} className="bg-background hover:bg-accent" />
           </div>
@@ -109,7 +103,7 @@ function SingleSpotlight({ app }: { app: AlternativeCandidate }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={app.screenshot}
-              alt={`${app.name} 畫面`}
+              alt={t(`${app.name} screenshot`, `${app.name} 畫面`)}
               loading="lazy"
               referrerPolicy="no-referrer"
               onError={() => setShotFailed(true)}
@@ -124,6 +118,7 @@ function SingleSpotlight({ app }: { app: AlternativeCandidate }) {
 
 /** 2 candidates: side-by-side comparison cards. */
 function PairComparison({ apps }: { apps: AlternativeCandidate[] }) {
+  const { t } = useI18n();
   return (
     <div className="page-x py-5">
       <ul className="grid gap-5 md:grid-cols-2">
@@ -157,7 +152,7 @@ function PairComparison({ apps }: { apps: AlternativeCandidate[] }) {
                   href={`/apps/${app.id}/`}
                   className={cn(buttonVariants(), "h-11 rounded-xl px-5 text-[15px] font-bold")}
                 >
-                  查看與取得
+                  {t("Details and download", "查看與取得")}
                 </Link>
               </div>
             </div>
@@ -211,6 +206,7 @@ function CandidateRow({ app }: { app: AlternativeCandidate }) {
 }
 
 export function AlternativeCandidates({ apps }: { apps: AlternativeCandidate[] }) {
+  const { t, L } = useI18n();
   const device = useDevice();
   const [onlyMyDevice, setOnlyMyDevice] = useState(false);
 
@@ -238,7 +234,7 @@ export function AlternativeCandidates({ apps }: { apps: AlternativeCandidate[] }
               !onlyMyDevice ? "bg-primary text-primary-foreground" : "bg-muted text-foreground hover:bg-accent",
             )}
           >
-            全部（{apps.length}）
+            {t(`All (${apps.length})`, `全部（${apps.length}）`)}
           </button>
           <button
             type="button"
@@ -249,7 +245,10 @@ export function AlternativeCandidates({ apps }: { apps: AlternativeCandidate[] }
               onlyMyDevice ? "bg-primary text-primary-foreground" : "bg-muted text-foreground hover:bg-accent",
             )}
           >
-            只看 {platformLabels[device]} 可用（{matchingDeviceCount}）
+            {t(
+              `Works on ${L.platform[device]} (${matchingDeviceCount})`,
+              `只看 ${L.platform[device]} 可用（${matchingDeviceCount}）`,
+            )}
           </button>
         </div>
       )}
@@ -258,8 +257,13 @@ export function AlternativeCandidates({ apps }: { apps: AlternativeCandidate[] }
         <section>
           {hasBothGroups && (
             <div className="mb-1 pt-2">
-              <h2 className="text-xl font-extrabold">裝了或打開就能用</h2>
-              <p className="text-[15px] text-muted-foreground">可直接安裝在電腦、手機，或在瀏覽器開啟使用。</p>
+              <h2 className="text-xl font-extrabold">{t("Ready to use", "裝了或打開就能用")}</h2>
+              <p className="text-[15px] text-muted-foreground">
+                {t(
+                  "Install these on your computer or phone, or open them in a browser.",
+                  "可直接安裝在電腦、手機，或在瀏覽器開啟使用。",
+                )}
+              </p>
             </div>
           )}
           <ol className="divide-y">
@@ -274,9 +278,12 @@ export function AlternativeCandidates({ apps }: { apps: AlternativeCandidate[] }
         <section className={cn(ready.length > 0 && "mt-10")}>
           {hasBothGroups && (
             <div className="mb-1">
-              <h2 className="text-xl font-extrabold">要自己架在主機或 NAS 上</h2>
+              <h2 className="text-xl font-extrabold">{t("Needs your own server or NAS", "要自己架在主機或 NAS 上")}</h2>
               <p className="text-[15px] text-muted-foreground">
-                需要自有伺服器或 Docker 環境，適合想把資料完全留在家裡或公司內部的人。
+                {t(
+                  "You set these up yourself, usually with Docker. A good fit if you want to keep all data at home or inside your company.",
+                  "需要自有伺服器或 Docker 環境，適合想把資料完全留在家裡或公司內部的人。",
+                )}
               </p>
             </div>
           )}

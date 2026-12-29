@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { SearchIcon, XIcon } from "lucide-react";
 
+import { useI18n } from "@/components/site/lang";
 import { ProductCardView, type ProductCardData } from "@/components/site/product-card-view";
 import { Button } from "@/components/ui/button";
 import { InputGroup, InputGroupAddon, InputGroupInput } from "@/components/ui/input-group";
@@ -11,18 +12,40 @@ import type { Product } from "@/lib/catalog/types";
 import { cn } from "@/lib/utils";
 
 export function AlternativesBrowser({ items }: { items: ProductCardData[] }) {
+  const { lang, t } = useI18n();
   const [query, setQuery] = useState("");
   const [activeGroup, setActiveGroup] = useState<string | null>(null);
 
   const groups = useMemo(() => {
     const rules: [string, RegExp][] = [
-      ["筆記與文件", /筆記|文件|文書|PDF|大綱|白板|寫作/],
-      ["設計與修圖", /修圖|繪圖|設計|3D|CAD|向量|排版|字型|影像/],
-      ["影音與相簿", /影片|剪輯|音樂|相簿|播放|直播|錄影|音訊/],
-      ["雲端與備份", /雲端|同步|備份|網盤|硬碟|檔案|壓縮/],
-      ["密碼與安全", /密碼|驗證|VPN|防火牆|防毒|安全|隱私/],
-      ["遠端與通訊", /遠端|通訊|聊天|會議|郵件|信箱/],
-      ["AI 與開發", /AI|程式|編輯器|終端|資料庫|API|Git/],
+      [
+        t("Notes & documents", "筆記與文件"),
+        t(/\bnotes?|note-|document|office|writing|PDF|outlin|whiteboard|word process/i, /筆記|文件|文書|PDF|大綱|白板|寫作/),
+      ],
+      [
+        t("Design & photos", "設計與修圖"),
+        t(/photo edit|image edit|drawing|design|illustrat|\b3D\b|CAD|vector|layout|font|raw/i, /修圖|繪圖|設計|3D|CAD|向量|排版|字型|影像/),
+      ],
+      [
+        t("Video, music & albums", "影音與相簿"),
+        t(/video|music|photo (library|storage|album)|playe|playback|stream|record|audio/i, /影片|剪輯|音樂|相簿|播放|直播|錄影|音訊/),
+      ],
+      [
+        t("Cloud & backup", "雲端與備份"),
+        t(/cloud|sync|backup|storage|\bfiles?\b|compress|archiv|disk/i, /雲端|同步|備份|網盤|硬碟|檔案|壓縮/),
+      ],
+      [
+        t("Passwords & security", "密碼與安全"),
+        t(/password|authentica|two-factor|VPN|firewall|antivirus|security|privacy|encrypt/i, /密碼|驗證|VPN|防火牆|防毒|安全|隱私/),
+      ],
+      [
+        t("Remote access & chat", "遠端與通訊"),
+        t(/remote|messag|chat|meeting|video call|e-?mail|inbox/i, /遠端|通訊|聊天|會議|郵件|信箱/),
+      ],
+      [
+        t("AI & development", "AI 與開發"),
+        t(/\bAI\b|cod(e|ing)|developer|programm|terminal|database|\bAPI\b|\bGit\b|language model/i, /AI|程式|編輯器|終端|資料庫|API|Git/),
+      ],
     ];
     return rules
       .map(([label, rx]) => ({
@@ -31,7 +54,7 @@ export function AlternativesBrowser({ items }: { items: ProductCardData[] }) {
         rx,
       }))
       .filter((g) => g.count > 0);
-  }, [items]);
+  }, [items, t]);
 
   const filtered = useMemo(() => {
     const group = groups.find((g) => g.label === activeGroup);
@@ -58,15 +81,18 @@ export function AlternativesBrowser({ items }: { items: ProductCardData[] }) {
             </InputGroupAddon>
             <InputGroupInput
               type="search"
-              aria-label="搜尋付費或封閉軟體"
-              placeholder="搜尋付費軟體或用途（例如 Adobe、Notion、剪片、修圖、雲端相簿）…"
+              aria-label={t("Search paid or closed apps", "搜尋付費或封閉軟體")}
+              placeholder={t(
+                "Search an app or a task: Adobe, Notion, video editor…",
+                "搜尋付費軟體或用途（例如 Adobe、Notion、剪片、修圖、雲端相簿）…",
+              )}
               className="text-[15px]!"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
             />
           </InputGroup>
           <p aria-live="polite" className="text-[14px] font-bold text-muted-foreground tabular-nums">
-            顯示 {filtered.length} / {items.length} 款軟體
+            {t(`${filtered.length} of ${items.length} apps`, `顯示 ${filtered.length} / ${items.length} 款軟體`)}
           </p>
         </div>
 
@@ -82,7 +108,7 @@ export function AlternativesBrowser({ items }: { items: ProductCardData[] }) {
                 : "bg-background text-foreground ring-border/75 hover:bg-accent",
             )}
           >
-            全部 {items.length}
+            {t("All", "全部")} {items.length}
           </button>
           {groups.map((g) => {
             const active = activeGroup === g.label;
@@ -116,7 +142,7 @@ export function AlternativesBrowser({ items }: { items: ProductCardData[] }) {
               }}
             >
               <XIcon className="size-3.5" />
-              清除
+              {t("Clear", "清除")}
             </Button>
           )}
         </div>
@@ -124,8 +150,13 @@ export function AlternativesBrowser({ items }: { items: ProductCardData[] }) {
 
       {filtered.length === 0 ? (
         <div className="mt-6 rounded-2xl border px-6 py-12 text-center">
-          <p className="text-lg font-bold">找不到「{query || activeGroup}」對應的付費軟體</p>
-          <p className="mt-1 text-muted-foreground">試試輸入用途關鍵字（如「筆記」、「修圖」、「密碼」），或清除篩選條件。</p>
+          <p className="text-lg font-bold">{t(`Nothing found for “${query || activeGroup}”`, `找不到「${query || activeGroup}」對應的付費軟體`)}</p>
+          <p className="mt-1 text-muted-foreground">
+            {t(
+              "Try a task such as notes, photos or passwords, or clear the filters.",
+              "試試輸入用途關鍵字（如「筆記」、「修圖」、「密碼」），或清除篩選條件。",
+            )}
+          </p>
           <Button
             variant="secondary"
             className="mt-4 h-11 rounded-full px-5 font-bold"
@@ -134,14 +165,14 @@ export function AlternativesBrowser({ items }: { items: ProductCardData[] }) {
               setActiveGroup(null);
             }}
           >
-            顯示全部 {items.length} 款
+            {t(`Show all ${items.length}`, `顯示全部 ${items.length} 款`)}
           </Button>
         </div>
       ) : (
         <ul className="mt-6 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3 xl:grid-cols-4">
           {filtered.map((item) => (
             <li key={item.slug} className="min-w-0">
-              <ProductCardView item={item} />
+              <ProductCardView lang={lang} item={item} />
             </li>
           ))}
         </ul>

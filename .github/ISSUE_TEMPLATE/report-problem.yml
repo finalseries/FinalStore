@@ -1,18 +1,18 @@
-name: 回報問題
-description: 告訴我們哪款軟體的介紹、版本、下載連結或推薦來源需要修正。
-title: "回報問題｜"
+name: Report a problem (English)
+description: Tell us about an incorrect description, version, download link, or recommendation source.
+title: "Problem report | "
 body:
   - type: input
     id: app
     attributes:
-      label: 哪款軟體？
-      description: 請提供軟體名稱或 FinalStore 頁面網址。
+      label: Which app?
+      description: Enter the app name or the URL of its FinalStore page.
     validations:
       required: true
   - type: textarea
     id: problem
     attributes:
-      label: 哪裡有問題？
-      description: 請說明遇到的狀況和預期結果。若有可供查證的官方連結，也請一併提供。請勿張貼密碼、權杖或個人資料。
+      label: What went wrong?
+      description: Describe what happened and what you expected. Include an official link if you have one. Leave out passwords, access tokens, and personal information.
     validations:
       required: true

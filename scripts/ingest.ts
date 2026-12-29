@@ -5,7 +5,7 @@ import {
   rmSync,
   writeFileSync,
 } from "node:fs";
-import type { Catalog } from "../lib/catalog/types";
+import type { CatalogData } from "../lib/catalog/types";
 import {
   buildCatalog,
   productsSchema,
@@ -41,7 +41,7 @@ async function main() {
     ruanyifeng: read("data/ruanyifeng.json", {}),
   };
   const products = productsSchema.parse(read("data/products.json", null));
-  const previous = read<Catalog | undefined>("data/catalog.json", undefined);
+  const previous = read<CatalogData | undefined>("data/catalog.json", undefined);
   const aliases = read<Aliases>("data/aliases.json", {});
   const history = read<History>("data/stars.json", {});
   const [sources, facts] = await Promise.all([

@@ -1,5 +1,5 @@
-import type { AppSummary } from "@/lib/catalog/types";
-import { categoryLabels, platformLabels, starsText } from "@/lib/labels";
+import type { AppSummary, Lang } from "@/lib/catalog/types";
+import { i18n, localePath, plural } from "@/lib/i18n";
 
 const REPO_ID = /^[a-z0-9_.-]+\/[a-z0-9_.-]+$/i;
 
@@ -28,18 +28,23 @@ export function parseFavoritesParam(raw: string | null | undefined): string[] {
   return out;
 }
 
-export function buildFavoritesMarkdown(apps: readonly AppSummary[], siteOrigin: string): string {
+export function buildFavoritesMarkdown(lang: Lang, apps: readonly AppSummary[], siteOrigin: string): string {
+  const { t, L } = i18n(lang);
   const base = siteOrigin.replace(/\/$/, "");
+  const home = `${base}${localePath(lang, "/")}`;
   const lines: string[] = [
-    "# 我的開源軟體裝機清單",
+    t("# My open-source apps", "# 我的開源軟體裝機清單"),
     "",
-    `共收錄 ${apps.length} 套開源軟體，整理自 [FinalStore](${base}/)。`,
+    t(
+      `${plural(apps.length, "app")} from [FinalStore](${home}).`,
+      `共收錄 ${apps.length} 套開源軟體，整理自 [FinalStore](${home})。`,
+    ),
     "",
   ];
 
   const byCategory = new Map<string, AppSummary[]>();
   for (const app of apps) {
-    const label = categoryLabels[app.category] ?? app.category;
+    const label = L.category[app.category];
     const group = byCategory.get(label) ?? [];
     group.push(app);
     byCategory.set(label, group);
@@ -48,9 +53,12 @@ export function buildFavoritesMarkdown(apps: readonly AppSummary[], siteOrigin: 
   for (const [category, items] of byCategory) {
     lines.push(`## ${category}`, "");
     for (const app of items) {
-      const platforms = app.platforms.map((p) => platformLabels[p]).join("、");
+      const platforms = L.list(app.platforms.map((p) => L.platform[p]));
       lines.push(
-        `- **[${app.name}](${base}/apps/${app.id}/)** — ${app.tagline}（${platforms} · ${starsText(app.stars)}）`,
+        t(
+          `- **[${app.name}](${home}apps/${app.id}/)**: ${app.tagline} (${platforms} · ${L.stars(app.stars)})`,
+          `- **[${app.name}](${home}apps/${app.id}/)** — ${app.tagline}（${platforms} · ${L.stars(app.stars)}）`,
+        ),
       );
     }
     lines.push("");

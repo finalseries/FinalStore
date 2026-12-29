@@ -15,6 +15,8 @@
     ],
     "tagline": "從瀏覽器加入視訊會議並在會中私下傳訊",
     "summary": "Jitsi Meet 是支援主流瀏覽器的視訊會議平台。與會者能用聊天室討論或私訊，組織也能架設自己的會議服務。",
+    "taglineEn": "Join video meetings in a browser and send private messages",
+    "summaryEn": "Jitsi Meet runs video conferences in major web browsers. Participants can chat with the whole group or message someone privately. Organizations can also host their own meeting service.",
     "screenshots": [
       "https://raw.githubusercontent.com/jitsi/jitsi-meet/master/readme-img1.png"
     ],
@@ -34,6 +36,8 @@
     ],
     "tagline": "在瀏覽器裡和小組成員直接視訊通話",
     "summary": "MiroTalk P2P 是自架的視訊會議服務，利用 WebRTC 讓瀏覽器直接傳送影音。參與者之間採點對點連線，適合小型會議。",
+    "taglineEn": "Make direct video calls with a small group in your browser",
+    "summaryEn": "MiroTalk P2P is a self-hosted video meeting service. WebRTC sends audio and video directly between participants' browsers, making it best suited to small meetings.",
     "license": "AGPL-3.0",
     "icon": "https://raw.githubusercontent.com/miroslavpejic85/mirotalk/HEAD/public/images/mirotalk.png"
   },
@@ -51,6 +55,8 @@
     ],
     "tagline": "讓群組裡同時進行的討論依主題分開閱讀",
     "summary": "Zulip 是能按主題追蹤對話的團隊聊天室。每個頻道還能分成不同討論串，隔天回來時可以只讀自己關心的話題。",
+    "taglineEn": "Read busy team channels one topic at a time",
+    "summaryEn": "Zulip organizes group chats into channels and splits each channel into topics. When you return the next day, you can catch up on one conversation without scrolling through the others.",
     "icon": "https://raw.githubusercontent.com/zulip/zulip/HEAD/web/images/zulip-logo.svg"
   },
   {
@@ -67,6 +73,8 @@
     ],
     "tagline": "在自己的伺服器整合團隊對話和語音會議",
     "summary": "Mattermost 是自架協作平台，除了文字討論也支援通話和螢幕分享。這裡收錄開源核心，企業版功能另有授權。",
+    "taglineEn": "Host team messaging, calls, and screen sharing on your server",
+    "summaryEn": "Mattermost brings team conversations, voice calls, and screen sharing to a server you manage. This listing covers the open-source core. Enterprise features require a separate license.",
     "license": "AGPL-3.0",
     "screenshots": [
       "https://user-images.githubusercontent.com/7205829/136107976-7a894c9e-290a-490d-8501-e5fdbfc3785a.png"
@@ -87,6 +95,8 @@
     ],
     "tagline": "在自家伺服器建立可調整的團隊通訊平台",
     "summary": "Rocket.Chat 是可自行架設的團隊通訊平台，能把專案對話分到不同頻道，或用私訊個別聯絡。社群版可以自架，企業版目錄採用不同授權。",
+    "taglineEn": "Set up team channels and private messaging on your own server",
+    "summaryEn": "Rocket.Chat is a team messenger with channels for project discussions and direct messages for private conversations. You can host the Community Edition yourself. The code in the enterprise directory has a different license.",
     "license": "MIT",
     "icon": "https://raw.githubusercontent.com/rocketchat/rocket.chat/HEAD/apps/meteor/_public/images/logo/icon.svg"
   },
@@ -105,6 +115,8 @@
     ],
     "tagline": "從電腦或瀏覽器參與 Matrix 的群組對話",
     "summary": "Element 是 Matrix 的網頁和桌面聊天用戶端。要先有 Matrix 帳號和可用的伺服器，才能加入聊天室收發訊息。",
+    "taglineEn": "Take part in Matrix group chats from your computer",
+    "summaryEn": "Element is a web and desktop messenger for the Matrix network. You'll need a Matrix account and access to a server before you can join rooms and exchange messages.",
     "icon": "https://raw.githubusercontent.com/element-hq/element-web/HEAD/apps/desktop/build/icon.png"
   },
   {
@@ -121,6 +133,8 @@
     ],
     "tagline": "在電腦接續手機上的 Signal 訊息",
     "summary": "Signal Desktop 是電腦版即時通訊工具。需要先連結 Android 或 iOS 上的 Signal，之後就能用鍵盤回覆訊息。",
+    "taglineEn": "Continue Signal conversations on your computer",
+    "summaryEn": "Signal Desktop brings your Signal chats to Windows, macOS, and Linux. Link it to Signal on your Android phone or iPhone first, then reply from your computer's keyboard.",
     "icon": "https://raw.githubusercontent.com/signalapp/signal-desktop/HEAD/build/icons/png/256x256.png"
   },
   {
@@ -135,6 +149,8 @@
     ],
     "tagline": "在 Android 手機用網路收發私人訊息",
     "summary": "Signal Android 是專為 Android 手機設計的即時通訊軟體。可透過 Wi-Fi 或行動網路傳送端對端加密訊息、建立群組和進行視訊通話，對方也需要使用 Signal。",
+    "taglineEn": "Exchange encrypted messages and make video calls on Android",
+    "summaryEn": "Signal Android is a private messenger for Android phones. Send end-to-end encrypted messages, start group chats, and make video calls over Wi-Fi or mobile data. The people you contact also need Signal.",
     "icon": "https://raw.githubusercontent.com/signalapp/signal-android/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
@@ -149,6 +165,8 @@
     ],
     "tagline": "把多個信箱的郵件集中在手機收件匣",
     "summary": "Thunderbird for Android 是能在 Android 手機管理多個郵件帳號的收信軟體。可切換到統一收件匣，依序處理不同信箱收到的來信。",
+    "taglineEn": "Read messages from several email accounts in one Android inbox",
+    "summaryEn": "Thunderbird for Android manages multiple email accounts on your phone. Switch to the unified inbox to work through incoming messages without opening each account separately.",
     "icon": "https://raw.githubusercontent.com/thunderbird/thunderbird-android/HEAD/app-thunderbird/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
@@ -163,6 +181,8 @@
     ],
     "tagline": "在 Android 收發不同郵件服務的信件",
     "summary": "FairEmail 是支援 IMAP、POP3 和 SMTP 的 Android 郵件程式。郵件伺服器支援 IMAP IDLE 時，也能即時收到新信通知。",
+    "taglineEn": "Send and receive mail from different providers on Android",
+    "summaryEn": "FairEmail connects to email accounts on Android using IMAP, POP3, and SMTP. If your mail server supports IMAP IDLE, you can get alerts as soon as new messages arrive.",
     "icon": "https://raw.githubusercontent.com/m66b/fairemail/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
@@ -182,6 +202,8 @@
     ],
     "tagline": "用內建端對端加密的信箱跨裝置收發郵件",
     "summary": "Tuta Mail 是提供加密通訊的電子郵件服務。可從手機、桌面和網頁登入 Tuta 信箱，在不同裝置接續處理信件。",
+    "taglineEn": "Access encrypted email on your phone, desktop, and the web",
+    "summaryEn": "Tuta Mail is an email service with built-in end-to-end encryption. Sign in to your Tuta mailbox on different devices to continue a conversation, and encrypt contacts and calendar entries too.",
     "icon": "https://raw.githubusercontent.com/tutao/tutanota/HEAD/resources/desktop-icons/icon/512.png"
   },
   {
@@ -194,6 +216,8 @@
     "alternativeTo": [],
     "tagline": "搜尋通訊錄並按群組管理手機聯絡人",
     "summary": "Fossify Contacts 是 Android 通訊錄工具，可以選擇聯絡人頁面顯示哪些欄位。將家人或同事分組後，能依群組聯絡成員。",
+    "taglineEn": "Search your Android address book and group contacts",
+    "summaryEn": "Fossify Contacts is an ad-free Android address book. Choose which details appear on contact pages, mark favorites, and organize people into groups so you can reach family or coworkers together.",
     "icon": "https://raw.githubusercontent.com/FossifyOrg/Contacts/HEAD/graphics/icon.webp",
     "screenshots": [
       "https://raw.githubusercontent.com/fossifyorg/contacts/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
@@ -211,6 +235,8 @@
     "alternativeTo": [],
     "tagline": "換用能自訂介面主題的 Android 撥號程式",
     "summary": "Fossify Phone 是 Android 撥號程式，提供無廣告的通話介面。能從通話紀錄回撥、將常用聯絡人加入最愛，並調整撥號介面的主題。",
+    "taglineEn": "Customize your Android dialer and keep favorite numbers handy",
+    "summaryEn": "With Fossify Phone, you can make calls on Android from an ad-free dialer. Choose a theme, call someone back from your recent calls, and add frequent contacts to your favorites.",
     "icon": "https://raw.githubusercontent.com/FossifyOrg/Phone/HEAD/graphics/icon.webp",
     "screenshots": [
       "https://raw.githubusercontent.com/fossifyorg/phone/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
@@ -228,6 +254,8 @@
     "alternativeTo": [],
     "tagline": "在 Android 備份簡訊並封鎖不想收到的訊息",
     "summary": "Fossify Messages 是手機簡訊管理工具。能封鎖不需要的來訊，換機前也可以先把簡訊備份起來。",
+    "taglineEn": "Back up text messages and block unwanted senders on Android",
+    "summaryEn": "Fossify Messages handles SMS and MMS on Android without ads. Block texts you don't want and save a backup of your messages before switching phones.",
     "icon": "https://raw.githubusercontent.com/FossifyOrg/Messages/HEAD/graphics/icon.webp",
     "screenshots": [
       "https://raw.githubusercontent.com/fossifyorg/messages/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png",
@@ -251,6 +279,8 @@
     "alternativeTo": [],
     "tagline": "用一行指令把通知推播到手機",
     "summary": "ntfy 是能從指令稿發送通知的推播服務。讓手機訂閱一個主題，再在備份指令稿末尾加上發送指令，檔案備份完就能收到通知。可以使用官方服務，也能自架。",
+    "taglineEn": "Send a notification to your phone with one command",
+    "summaryEn": "The ntfy push notification service delivers alerts from scripts to your phone or desktop. Subscribe to a topic on your phone and add a command to the end of a backup script to hear when it finishes. Use the official service or host your own.",
     "icon": "https://raw.githubusercontent.com/binwiederhier/ntfy/HEAD/web/public/static/images/ntfy.png",
     "screenshots": [
       "https://raw.githubusercontent.com/binwiederhier/ntfy/HEAD/.github/images/screenshot-web-detail.png",
@@ -270,6 +300,8 @@
     ],
     "tagline": "管理訂閱名單並分批寄送電子報",
     "summary": "listmonk 是自架的電子報發送工具。可以把讀者分成不同名單，寄信時選擇要通知的對象。架設時需要 PostgreSQL 資料庫，發信還要接上郵件服務。",
+    "taglineEn": "Organize subscribers into lists and send newsletters in batches",
+    "summaryEn": "The self-hosted newsletter manager listmonk lets you choose which mailing lists get each message. You'll need a PostgreSQL database to run it and a mail service to deliver your newsletters.",
     "icon": "https://raw.githubusercontent.com/knadh/listmonk/HEAD/static/public/static/favicon.png",
     "screenshots": [
       "https://github.com/user-attachments/assets/689b5fbb-dd25-4956-a36f-e3226a65f9c4"
@@ -287,6 +319,8 @@
     ],
     "tagline": "類似 Reddit 的分散式討論社群",
     "summary": "Lemmy 是以分享連結和討論文章為主的社群論壇軟體。用一個站台的帳號就能訂閱其他互通站台的討論區，在文章下方留言或投票。",
+    "taglineEn": "Join discussions and vote on posts across independent forums",
+    "summaryEn": "Lemmy connects community forums where people share links and discuss posts. An account on one site lets you subscribe to communities on other connected sites, leave comments, and vote.",
     "icon": "https://raw.githubusercontent.com/LemmyNet/lemmy-ui/HEAD/src/assets/icons/favicon.svg"
   },
   {
@@ -302,6 +336,8 @@
     "alternativeTo": [],
     "tagline": "架設功能完整的社群論壇",
     "summary": "Discourse 是結合主題討論與即時聊天的論壇系統。成員可以在聊天室交換想法，也能另開主題讓之後加入的人接著討論。站長可以自行架站或選用官方代管。",
+    "taglineEn": "Run a community forum with live chat and ongoing discussions",
+    "summaryEn": "Discourse gives a community space for both quick chats and longer forum discussions. Start a topic so people who join later can read the conversation and contribute. Host the forum yourself or use the official hosting service.",
     "icon": "https://raw.githubusercontent.com/discourse/discourse/HEAD/public/images/default-apple-touch-icon.png",
     "screenshots": [
       "https://github.com/user-attachments/assets/abaaf30f-0cfb-4505-a530-6f8e5a43d24b"
@@ -319,6 +355,8 @@
     ],
     "tagline": "在自己的網站嵌入可分層回覆的留言區",
     "summary": "Remark42 是能嵌入部落格文章的自架留言系統。讀者可用電子郵件或社群帳號登入，站長也能開放匿名留言。從 Disqus 搬家時可以匯入舊留言。",
+    "taglineEn": "Add threaded comments to a blog and import replies from Disqus",
+    "summaryEn": "Remark42 is a self-hosted comment system you can embed in blog posts. Readers can sign in by email or with a social account, and you can allow anonymous comments. Bring existing discussions over from Disqus when you switch.",
     "icon": "https://raw.githubusercontent.com/umputun/remark42/HEAD/site/static/apple-touch-icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/umputun/remark42/HEAD/screenshots/comments.png"
@@ -339,6 +377,8 @@
     ],
     "tagline": "沒有廣告的照片分享社群",
     "summary": "Pixelfed 是以照片為主的社群平台。首頁會依發文時間排列追蹤對象的照片，想接觸新作品時再切換到探索頁。也能把自己的代表作整理成作品集。",
+    "taglineEn": "Share photos and follow photographers in an ad-free feed",
+    "summaryEn": "Pixelfed is a photo sharing network that shows pictures from people you follow in chronological order. Visit Explore to discover new work or collect your best shots in a portfolio.",
     "icon": "https://raw.githubusercontent.com/pixelfed/pixelfed/HEAD/public/img/pwa/icon-192.png"
   },
   {
@@ -351,6 +391,8 @@
     "alternativeTo": [],
     "tagline": "在自己的網站開設可擴充的論壇",
     "summary": "Flarum 是能裝在 PHP 網站空間的討論區軟體。版面會隨手機或電腦的螢幕大小調整，管理者可以依社群需要安裝擴充套件。",
+    "taglineEn": "Add a forum to your PHP site and customize it with extensions",
+    "summaryEn": "Flarum is forum software you can install on a web host that supports PHP. The layout adjusts to phones and computers, and administrators can add extensions to suit the community.",
     "useOrgIcon": true
   },
   {
@@ -368,6 +410,8 @@
     ],
     "tagline": "不受單一公司控制的社群平台",
     "summary": "Mastodon 是由多個獨立站台互相連接的社群平台。選一個站台註冊後，就能閱讀其他站台使用者的近況，也可在貼文附上照片或影片。",
+    "taglineEn": "Follow people across independently run social sites",
+    "summaryEn": "Mastodon is a social network made up of connected, independently run servers. Sign up on one server to follow updates from people on others and share photos or videos with your posts.",
     "icon": "https://raw.githubusercontent.com/mastodon/mastodon/HEAD/app/javascript/icons/apple-touch-icon-180x180.png"
   },
   {
@@ -388,6 +432,8 @@
     ],
     "tagline": "用語音頻道和朋友聊天並分享螢幕",
     "summary": "Fluxer 是給朋友和社群使用的即時通訊軟體。除了在文字頻道開討論串或發起投票，也可以加入語音頻道，把螢幕畫面和聲音一起分享給其他人。",
+    "taglineEn": "Join friends in a voice channel and share your screen with sound",
+    "summaryEn": "Fluxer brings text and voice chat to groups of friends and online communities. Start a thread or poll in a text channel, or join a voice channel to share both your screen and its audio.",
     "icon": "https://raw.githubusercontent.com/fluxerapp/fluxer/HEAD/fluxer_static/web/apple-touch-icon.png"
   },
   {
@@ -402,6 +448,8 @@
     ],
     "tagline": "替現有信箱架設網頁收信介面",
     "summary": "Roundcube Webmail 是用瀏覽器收發郵件的用戶端。需要先有支援 IMAP 的信箱，架好後就能在網頁上整理郵件資料夾、搜尋舊信和維護通訊錄。",
+    "taglineEn": "Give an existing mailbox a web interface",
+    "summaryEn": "Roundcube Webmail lets you host a browser-based email app for an existing IMAP mailbox. Once it's connected, you can send mail, organize folders, search old messages, and maintain an address book.",
     "icon": "https://raw.githubusercontent.com/roundcube/roundcubemail/HEAD/skins/elastic/images/logo.svg"
   },
   {
@@ -418,6 +466,8 @@
     "alternativeTo": [],
     "tagline": "用瀏覽器或桌面程式加入 Matrix 聊天室",
     "summary": "Cinny 是 Matrix 即時通訊網路的聊天用戶端。有 Matrix 帳號就能在官方網頁登入，常用自己的電腦也可以安裝桌面版。網頁版也可以自行架設。",
+    "taglineEn": "Join Matrix rooms in a browser or desktop app",
+    "summaryEn": "Cinny is a chat app for the Matrix messaging network. Sign in with a Matrix account on the official site, install the desktop app, or host your own copy of the web app.",
     "icon": "https://raw.githubusercontent.com/cinnyapp/cinny/HEAD/public/res/apple/apple-touch-icon-114x114.png",
     "screenshots": [
       "https://raw.githubusercontent.com/cinnyapp/cinny-site/HEAD/assets/preview2-light.png"
@@ -433,6 +483,8 @@
     "alternativeTo": [],
     "tagline": "把社群成員的提問和解答整理成知識庫",
     "summary": "Apache Answer 是用來架設問答社群的軟體。團隊可以把反覆遇到的問題和解法留在站上，供其他成員查閱，也能用外掛增加功能。",
+    "taglineEn": "Build a searchable collection of community questions and answers",
+    "summaryEn": "Apache Answer lets you host a question-and-answer site for your team or community. Save solutions to recurring problems where other members can find them, and add features through plugins.",
     "icon": null,
     "screenshots": [
       "https://raw.githubusercontent.com/apache/answer/HEAD/docs/img/screenshot.png"
@@ -451,6 +503,8 @@
     ],
     "tagline": "製作電子報訂閱表單並用現有信箱寄信",
     "summary": "Keila 是能建立訂閱表單和寄送電子報的工具。讀者不多時可以用自己的信箱寄送，名單變長後再接上 Amazon SES 或其他大量寄信服務。",
+    "taglineEn": "Build signup forms and send newsletters from your email account",
+    "summaryEn": "Keila helps you collect subscriptions and send newsletters. Start with your own mailbox for a small audience, then connect Amazon SES or another bulk email service as the list grows.",
     "icon": null
   },
   {
@@ -465,6 +519,8 @@
     ],
     "tagline": "替部落格加上能先審核再公開的留言區",
     "summary": "Isso 是用 SQLite 保存讀者回覆的自架留言系統。讀者可以用 Markdown 排版，在送出後的一段時間內修改留言。站長開啟審核後，待審的內容會先隱藏。",
+    "taglineEn": "Review blog comments before they go public",
+    "summaryEn": "Isso is a self-hosted comment system that stores replies in SQLite. Readers can format comments with Markdown and edit them for a limited time after posting. Turn on moderation to keep pending comments hidden until you approve them.",
     "useOrgIcon": true,
     "screenshots": [
       "https://user-images.githubusercontent.com/10212877/167268553-3f30b448-25ff-4850-afef-df2f2e599c93.png"
@@ -481,6 +537,8 @@
     "alternativeTo": [],
     "tagline": "在瀏覽器裡和同事即時分享螢幕",
     "summary": "Screego 是專門傳送螢幕畫面的工具。多人可以在同一個房間分享各自的畫面，適合一起檢查程式碼或比對操作步驟。需要語音討論時得另開通話。",
+    "taglineEn": "Share several screens at once in a browser",
+    "summaryEn": "Screego lets coworkers share their screens in the same online room. Compare the steps you're taking or review code together. For voice chat, you'll need a separate call.",
     "icon": "https://raw.githubusercontent.com/screego/server/HEAD/ui/src/logo.png"
   },
   {
@@ -494,6 +552,8 @@
     "alternativeTo": [],
     "tagline": "在同一個社群收集提案、投票和解答",
     "summary": "Talkyard 是把論壇、問答和即時聊天放在一起的社群軟體。成員可以為想要的功能投票，讓管理者按票數查看提案。遇到有明確解法的問題，發問者也能標出採用的答案。",
+    "taglineEn": "Vote on suggestions and mark accepted answers in a community forum",
+    "summaryEn": "Talkyard combines forums, questions and answers, and live chat. Members can vote for features so organizers can sort proposals by popularity. The person who asked a question can mark the answer that solved it.",
     "icon": null,
     "screenshots": [
       "https://user-images.githubusercontent.com/7477359/44306101-0041eb80-a388-11e8-92e8-b8d417c47139.jpg"
@@ -515,6 +575,8 @@
     ],
     "tagline": "不需要電話號碼和帳號的加密通訊",
     "summary": "SimpleX Chat 是不需要公開使用者名稱或電話號碼的即時通訊軟體。可以當面掃描對方手機上的 QR Code，也能把邀請連結傳給朋友，建立連線後開始聊天。",
+    "taglineEn": "Start encrypted chats without an account or phone number",
+    "summaryEn": "SimpleX Chat is an encrypted messenger that requires no phone number or public username. Scan a friend's QR code in person or send an invitation link to connect and start chatting.",
     "icon": "https://raw.githubusercontent.com/simplex-chat/simplex-chat/HEAD/website/src/img/icon.svg"
   },
   {
@@ -528,6 +590,8 @@
     "alternativeTo": [],
     "tagline": "架設能即時更新的討論區",
     "summary": "NodeBB 是保留傳統看板分區方式的論壇軟體。管理者可以按主題劃分看板和子分類，成員閱讀討論串時也能即時收到新回覆的通知。",
+    "taglineEn": "Organize a forum by topic and alert readers to new replies",
+    "summaryEn": "NodeBB is forum software with real-time updates. Administrators can divide the forum into categories and subcategories, and readers get notified of new replies while following a thread.",
     "icon": "https://raw.githubusercontent.com/NodeBB/NodeBB/HEAD/public/images/touch/192.png"
   },
   {
@@ -542,6 +606,8 @@
     ],
     "tagline": "能用表情符號回應的分散式社群平台",
     "summary": "Misskey 是可以自行架站的分散式社群平台。除了發文和追蹤其他站台的使用者，還能用站內的自訂表情符號回應貼文，讓社群有自己慣用的反應圖案。",
+    "taglineEn": "Run a social community with its own emoji reactions",
+    "summaryEn": "Misskey lets you host a social site that connects to others. Members can post, follow people on other servers, and react to posts using custom emoji from their own community.",
     "icon": "https://raw.githubusercontent.com/misskey-dev/misskey/HEAD/packages/backend/assets/apple-touch-icon.png"
   },
   {
@@ -554,6 +620,8 @@
     "alternativeTo": [],
     "tagline": "在自己的網站發短文並開放留言",
     "summary": "Ech0 是把短文、連結和影音依時間排列的自架微網誌。讀者可以透過 RSS 追蹤更新，站主則能決定是否開放留言。",
+    "taglineEn": "Publish short posts on your own site and turn comments on or off",
+    "summaryEn": "Ech0 is a self-hosted microblog that displays short posts, links, audio, and video in chronological order. Readers can follow updates via RSS, and you decide whether to allow comments.",
     "icon": "https://raw.githubusercontent.com/lin-snow/Ech0/HEAD/web/public/Ech0.png",
     "screenshots": [
       "https://raw.githubusercontent.com/lin-snow/Ech0/HEAD/docs/imgs/screenshot.png"
@@ -573,6 +641,8 @@
     ],
     "tagline": "和遠端夥伴分享畫面一起寫程式",
     "summary": "Hopp 是為結對程式設計打造的螢幕分享軟體。選取夥伴就能開始協作，不必每次傳會議連結。團隊可以自架後端，Windows 用戶端仍在早期測試階段。",
+    "taglineEn": "Share your screen with a remote coding partner",
+    "summaryEn": "Hopp is a screen sharing app for pair programming. Select a partner to start working together without sending a new meeting link each time. Teams can host the backend themselves, and the Windows client is still in early testing.",
     "icon": "https://raw.githubusercontent.com/gethopp/hopp/HEAD/tauri/src-tauri/icons/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/gethopp/hopp/HEAD/docs/src/assets/view.png"
@@ -588,6 +658,8 @@
     "alternativeTo": [],
     "tagline": "在手機上集中閱讀不同社群的貼文",
     "summary": "Fread 是整合多種社群來源的 Android 閱讀程式。能在同一個應用程式裡看 Mastodon、Bluesky 的貼文，也能加入平常追蹤的 RSS 網站。",
+    "taglineEn": "Read Mastodon, Bluesky, and RSS feeds in one Android app",
+    "summaryEn": "Fread is an Android reader for social posts and website updates. Browse Mastodon and Bluesky, then add RSS feeds from the sites you regularly follow.",
     "icon": "https://raw.githubusercontent.com/0xZhangKe/Fread/HEAD/app/src/main/ic_launcher-playstore.png",
     "screenshots": [
       "https://raw.githubusercontent.com/0xZhangKe/Fread/HEAD/screenshot/screenshot.jpg"
@@ -606,6 +678,8 @@
     "alternativeTo": [],
     "tagline": "匯入聊天紀錄，分析對話和互動習慣",
     "summary": "ChatLab 是在電腦上檢視和分析聊天紀錄的工具。匯入後能用圖表查看群組活動，也能接上 AI 模型，針對過去的對話內容提問。",
+    "taglineEn": "Explore past conversations and chart group chat activity",
+    "summaryEn": "ChatLab analyzes chat histories you import on your computer. View charts of group activity or connect an AI model to ask questions about earlier conversations.",
     "icon": "https://raw.githubusercontent.com/ChatLab/ChatLab/HEAD/apps/desktop/build/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/ChatLab/ChatLab/HEAD/public/images/intro_en.png"
@@ -623,6 +697,8 @@
     "alternativeTo": [],
     "tagline": "在終端機加入 IRC 頻道聊天",
     "summary": "WeeChat 是用鍵盤在終端機操作的聊天室用戶端。它把 IRC 等通訊功能做成可以分別載入的外掛，還能用指令稿調整操作方式。在 Windows 上需要透過 WSL 或 Cygwin 執行。",
+    "taglineEn": "Join IRC channels and control chats from the keyboard",
+    "summaryEn": "WeeChat is a terminal chat client with separate plugins for IRC and other messaging features. Load the plugins you use and customize controls with scripts. On Windows, you'll need WSL or Cygwin.",
     "icon": "https://raw.githubusercontent.com/weechat/weechat/HEAD/icons/256x256/weechat.png"
   },
   {
@@ -635,6 +711,8 @@
     "alternativeTo": [],
     "tagline": "定期封存多個信箱並搜尋舊郵件",
     "summary": "Mail-Archiver 是能按排程從多個帳號保存郵件的自架系統。查到一封舊信後可以連同附件一起預覽，也能只挑選需要的信件匯出，帶到其他郵件程式閱讀。",
+    "taglineEn": "Archive multiple mailboxes on a schedule and search old emails",
+    "summaryEn": "Mail-Archiver is a self-hosted web app that saves messages from several accounts on a schedule. Search the archive, preview an email with its attachments, and export selected messages to read in another mail app.",
     "homepage": "https://mail-archiver.org/",
     "icon": "https://raw.githubusercontent.com/s1t5/mail-archiver/HEAD/wwwroot/icons/icon-192x192.png",
     "screenshots": [
@@ -651,6 +729,8 @@
     "alternativeTo": [],
     "tagline": "在網站架設分區討論的傳統論壇",
     "summary": "phpBB 是用 PHP 架設的網路論壇系統。站長可以依主題開設多個討論區，再按會員群組決定誰能閱讀、發文或管理各區的文章。",
+    "taglineEn": "Set up discussion boards with separate access rules for each",
+    "summaryEn": "The phpBB forum system runs on PHP and organizes discussions into boards by subject. For each board, choose which member groups can read posts, write replies, or moderate discussions.",
     "useOrgIcon": true
   },
   {
@@ -665,6 +745,8 @@
     ],
     "tagline": "自架網頁信箱收發電子郵件",
     "summary": "SnappyMail 是從 RainLoop 社群版延伸而來的網頁郵件用戶端。架設時不必另外維護資料庫，連上既有的郵件服務後就能從瀏覽器收發信件。",
+    "taglineEn": "Host a webmail app without managing a separate database",
+    "summaryEn": "SnappyMail is a webmail client based on RainLoop Community Edition. Connect it to your existing mail service to send and receive email in a browser without setting up a separate database.",
     "icon": "https://raw.githubusercontent.com/the-djmaze/snappymail/HEAD/snappymail/v/0.0.0/static/apple-touch-icon.png"
   },
   {
@@ -677,6 +759,8 @@
     "alternativeTo": [],
     "tagline": "自架能與多個社群平台互通的社交網站",
     "summary": "Friendica 是能和其他獨立站台交流的社群網站軟體。除了和 Mastodon、Pixelfed 等平台的使用者互動，也可以把部落格和 RSS 訂閱內容收進同一條動態消息。",
+    "taglineEn": "Host a social site that connects to Mastodon and Pixelfed",
+    "summaryEn": "Friendica lets you run a social network that communicates with independently operated sites. Interact with people on Mastodon and Pixelfed and bring blog posts and RSS subscriptions into the same feed.",
     "icon": "https://raw.githubusercontent.com/friendica/friendica/HEAD/images/friendica.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/friendica/friendica/HEAD/images/screenshots/friendica-2023-12-frio-desktop.png",
@@ -695,6 +779,8 @@
     "alternativeTo": [],
     "tagline": "在 Cloudflare 架設群組聊天室",
     "summary": "EdgeChat 是部署在自己 Cloudflare 帳號下的團隊通訊工具。成員可以在群組或私訊裡傳文字、語音和檔案。若原本就在用 Telegram，也能把兩邊的群組串起來互傳訊息。",
+    "taglineEn": "Host a team chat on Cloudflare and link it to Telegram",
+    "summaryEn": "EdgeChat runs team messaging in your own Cloudflare account. Send text, voice messages, and files in groups or private chats. Link a group to Telegram to pass messages in both directions.",
     "icon": "https://raw.githubusercontent.com/aozorae/Edgechat/HEAD/frontend/public/icon-192.png",
     "screenshots": [
       "https://raw.githubusercontent.com/aozorae/Edgechat/HEAD/assets/previews/chat-home.png",
@@ -712,6 +798,8 @@
     "alternativeTo": [],
     "tagline": "在手機閱讀 Hacker News",
     "summary": "Hacki 是 Android 和 iOS 上的 Hacker News 閱讀器。遇到很長的留言串，可以在串內搜尋，也能直接跳回某則回覆所針對的上層留言。再次打開文章時會標出上次之後的新留言。",
+    "taglineEn": "Search long Hacker News threads and catch up on new replies",
+    "summaryEn": "Hacki is a Hacker News reader for Android and iOS. Search within a thread or jump from a reply to the comment it answers. Reopen a story to see which comments appeared since your last visit.",
     "icon": "https://raw.githubusercontent.com/Livinglist/Hacki/HEAD/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
     "screenshots": [
       "https://raw.githubusercontent.com/Livinglist/Hacki/HEAD/assets/new_screenshots/hacki_01.png",
@@ -733,6 +821,8 @@
     ],
     "tagline": "發表短文並自選動態消息的社群平台",
     "summary": "Bluesky 是能用手機或瀏覽器發文、追蹤作者和參與討論的社群平台。除了追蹤名單，也能訂閱其他人製作的動態消息來源，依照自己感興趣的主題切換閱讀內容。",
+    "taglineEn": "Post short updates and pick feeds for the topics you follow",
+    "summaryEn": "Bluesky is a social network for posting, following writers, and joining conversations on the web or your phone. Alongside posts from people you follow, you can subscribe to feeds others create and switch between them by topic.",
     "icon": "https://raw.githubusercontent.com/bluesky-social/social-app/HEAD/bskyweb/static/apple-touch-icon.png"
   },
   {
@@ -749,6 +839,8 @@
     ],
     "tagline": "自架能傳訊息和視訊通話的聊天室",
     "summary": "Databag 是能讓不同伺服器上的帳號互相聯絡的即時通訊軟體。訊息依照討論主題整理，同一群人可以分開談不同的事。若通話雙方無法直接連線，還要另外準備中繼伺服器。",
+    "taglineEn": "Host topic-based chats and make video calls across servers",
+    "summaryEn": "Databag is a self-hosted messenger that connects people on different servers. A group can keep separate conversations organized by topic. Calls need an additional relay server if the participants can't connect directly.",
     "icon": "https://raw.githubusercontent.com/balzack/databag/HEAD/doc/icon_v2.png",
     "screenshots": [
       "https://raw.githubusercontent.com/balzack/databag/HEAD/doc/mobile.png",
@@ -769,6 +861,8 @@
     ],
     "tagline": "在電腦整合多個信箱、行事曆和聯絡人",
     "summary": "Mailspring 是支援 Gmail、Outlook 和其他 IMAP 信箱的桌面郵件程式。可以在處理來信時查看行事曆和聯絡人，也能依照自己的工作習慣調整側邊欄和檢視方式。",
+    "taglineEn": "Check several inboxes, calendars, and contacts on your desktop",
+    "summaryEn": "Mailspring is a desktop email app for Gmail, Outlook, and other IMAP accounts. Check your calendar and contacts while answering mail, and adjust the sidebar and message views to suit how you work.",
     "icon": "https://raw.githubusercontent.com/Foundry376/Mailspring/HEAD/app/build/resources/linux/icons/256.png",
     "screenshots": [
       "https://raw.githubusercontent.com/Foundry376/Mailspring/HEAD/screenshots/mail.webp",
@@ -786,6 +880,8 @@
     "alternativeTo": [],
     "tagline": "用終端機連上文字聊天室",
     "summary": "Devzat 是能用 SSH 連線參加的聊天室。選好顯示名稱連上服務後，就能切換房間和其他人交談，也可以私訊個別成員。電腦有 SSH 用戶端就能加入。",
+    "taglineEn": "Chat in a terminal over SSH",
+    "summaryEn": "Devzat hosts text chat rooms you can join with an SSH client. Choose a display name, connect from your terminal, and switch between rooms or send private messages to individual members.",
     "icon": null,
     "screenshots": [
       "https://user-images.githubusercontent.com/38882631/115499526-a4d70280-a280-11eb-8723-817f54eccf3e.png"
@@ -806,6 +902,8 @@
     ],
     "tagline": "用電子郵件別名隱藏常用信箱",
     "summary": "SimpleLogin 是替電子郵件地址建立別名的轉寄服務。註冊不同網站時可以各用一個別名，來信仍會送進平常的信箱。某個地址開始收到垃圾信時，單獨停用它就好。",
+    "taglineEn": "Hide your usual email address behind an alias for each site",
+    "summaryEn": "SimpleLogin forwards email from aliases to your regular inbox. Use a different address for each site you join. If one starts getting spam, turn off just that alias.",
     "icon": "https://raw.githubusercontent.com/simple-login/app/HEAD/static/logo-without-text.svg"
   },
   {
@@ -823,6 +921,8 @@
     ],
     "tagline": "建立信箱別名並轉寄郵件給指定收件人",
     "summary": "addy.io 是能替不同電子郵件別名指定轉寄信箱的服務。可以替購物和工作各設一組地址，選擇要轉寄給誰。回覆轉寄信時也能沿用原本的別名。",
+    "taglineEn": "Create email aliases and choose where each one forwards mail",
+    "summaryEn": "The addy.io email forwarding service lets you use different addresses for shopping and work. Pick the recipients for each alias and use that same alias when replying to a forwarded message.",
     "icon": "https://raw.githubusercontent.com/anonaddy/anonaddy/HEAD/public/apple-touch-icon.png"
   },
   {
@@ -840,6 +940,8 @@
     "alternativeTo": [],
     "tagline": "閱讀不同 Nostr 社群的貼文動態",
     "summary": "Jumble 是用來瀏覽 Nostr 社群貼文的用戶端。貼文分散在不同的中繼站，使用者可以選擇想看的來源。社群自行架站時也能先替成員整理好幾組來源清單。",
+    "taglineEn": "Choose which Nostr communities appear in your feeds",
+    "summaryEn": "Jumble is a reader for posts on Nostr, a network where different servers called relays carry different posts. Choose the relays you want to read. Communities hosting Jumble can prepare lists of relays for members.",
     "icon": "https://raw.githubusercontent.com/CodyTseng/jumble/HEAD/public/apple-touch-icon.png"
   },
   {
@@ -854,6 +956,8 @@
     ],
     "tagline": "自架網頁郵件程式統一收發多個信箱",
     "summary": "Cypht 是把多個郵件帳號合併到同一個畫面的網頁用戶端。可以保留原來的信箱和資料夾，集中閱讀、回信和整理郵件。除了 IMAP，也支援 JMAP 和部分 Exchange 服務。",
+    "taglineEn": "Read and reply to mail from several accounts in one web inbox",
+    "summaryEn": "Cypht is a self-hosted webmail app that brings accounts together while keeping your existing mailboxes and folders. Read, reply to, and organize mail from IMAP, JMAP, and some Exchange services.",
     "homepage": "https://cypht.org/",
     "useOrgIcon": true,
     "screenshots": [
@@ -873,6 +977,8 @@
     ],
     "tagline": "在電腦上用加密訊息和通話與團隊協作",
     "summary": "Wire Desktop 是 Wire 團隊通訊服務的桌面用戶端。登入組織使用的 Wire 帳號，就能從電腦和同事交談、傳送檔案或加入通話。這個版本提供給 Windows 和 Mac 使用者。",
+    "taglineEn": "Send encrypted messages and join team calls on Windows or Mac",
+    "summaryEn": "Wire Desktop is the Windows and macOS app for the Wire team messaging service. Sign in with your organization's Wire account to chat with coworkers, send files, and join encrypted calls.",
     "useOrgIcon": true
   },
   {
@@ -886,6 +992,8 @@
     "alternativeTo": [],
     "tagline": "在手機瀏覽 V2EX 社群文章和回覆",
     "summary": "V2Fun 是為 V2EX 討論社群製作的第三方手機用戶端。可以直接在手機上閱讀主題和回覆，晚上使用時能切換到深色介面。",
+    "taglineEn": "Read V2EX discussions and replies on your phone",
+    "summaryEn": "V2Fun is a third-party mobile app for V2EX, a Chinese-language forum for developers, designers, and other creators. Browse topics and replies on Android or iPhone and switch to dark mode at night.",
     "icon": "https://raw.githubusercontent.com/liaoliao666/v2ex/HEAD/assets/icon.png"
   },
   {
@@ -904,6 +1012,8 @@
     ],
     "tagline": "建立社群聊天室與語音頻道",
     "summary": "Valour 是結合文字頻道、討論串和語音通話的社群平台。每個社群都能設置共筆百科，讓新成員查找規則。聊天視窗也能分割畫面，同時跟進多場討論。",
+    "taglineEn": "Run community chats, voice channels, and a shared wiki",
+    "summaryEn": "Valour brings text channels, discussion threads, and voice calls together for online communities. Set up a wiki so newcomers can find the rules, or split the chat window to follow several conversations at once.",
     "icon": "https://raw.githubusercontent.com/Valour-Software/Valour/HEAD/Valour/Client/wwwroot/icon-512.png"
   },
   {
@@ -917,6 +1027,8 @@
     "alternativeTo": [],
     "tagline": "用藍牙和附近的人離線聊天",
     "summary": "bitchat 是不必註冊帳號的近距離通訊軟體。沒有網路時，附近裝置能透過藍牙接力傳遞訊息。連上網路後也能透過 Nostr 和遠方的人交談。",
+    "taglineEn": "Chat with people nearby over Bluetooth without internet access",
+    "summaryEn": "The bitchat messaging app connects nearby devices without requiring an account. Offline, devices relay messages to one another over Bluetooth. With internet access, you can also reach people farther away through Nostr.",
     "icon": null
   },
   {
@@ -930,6 +1042,8 @@
     "alternativeTo": [],
     "tagline": "瀏覽 Mastodon 動態與發文",
     "summary": "Ice Cubes 是讓 iPhone、iPad 和 Mac 使用者瀏覽 Mastodon 的社群軟體。可以在首頁、本站和跨站動態之間切換，在大螢幕上也能從側邊欄選擇發文帳號。",
+    "taglineEn": "Browse Mastodon timelines and post from different accounts",
+    "summaryEn": "Ice Cubes brings Mastodon to iPhone, iPad, and Mac. Switch between your home, local, and federated timelines. On larger screens, pick the account to post from in the sidebar.",
     "icon": null,
     "screenshots": [
       "https://raw.githubusercontent.com/Dimillian/IceCubesApp/HEAD/Images/timeline.png",
@@ -947,6 +1061,8 @@
     "alternativeTo": [],
     "tagline": "用瀏覽器收發 IRC 聊天訊息",
     "summary": "The Lounge 是架在自己伺服器上的網頁版 IRC 聊天軟體。關掉瀏覽器後，伺服器仍會保持連線。回家換台電腦登入，就能從上次讀到的地方接著看。",
+    "taglineEn": "Keep IRC connected after you close the browser",
+    "summaryEn": "The Lounge runs an IRC chat client on your server. It stays connected when you close the browser, so you can sign in from a different computer and pick up where you left off.",
     "icon": "https://raw.githubusercontent.com/thelounge/thelounge/HEAD/client/public/img/logo-grey-bg-512x512px.png",
     "screenshots": [
       "https://raw.githubusercontent.com/thelounge/thelounge.github.io/HEAD/img/thelounge-screenshot.png"
@@ -963,6 +1079,8 @@
     "alternativeTo": [],
     "tagline": "進入同一個網頁房間通話和傳檔",
     "summary": "Weblink 是讓多台裝置在瀏覽器裡會合的通訊工具。進入同一個房間就能聊天、通話或交換檔案。若在 Windows 電腦安裝桌面程式並授權，還能用手機瀏覽器遠端操作。",
+    "taglineEn": "Talk, share your screen, and exchange files in a browser",
+    "summaryEn": "Weblink connects devices in a shared online room for text chat, voice and video calls, and file transfers. To control a Windows PC from your phone's browser, install the desktop app on the PC and grant it permission first.",
     "icon": "https://raw.githubusercontent.com/99percentpeople/weblink/HEAD/apps/desktop/src-tauri/icons/icon.png"
   }
 ]

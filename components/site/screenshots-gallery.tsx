@@ -3,11 +3,13 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronLeftIcon, ChevronRightIcon, Maximize2Icon } from "lucide-react";
 
+import { useI18n } from "@/components/site/lang";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { cn } from "@/lib/utils";
 
 export function ScreenshotsGallery({ name, screenshots }: { name: string; screenshots: string[] }) {
+  const { t } = useI18n();
   const [broken, setBroken] = useState<string[]>([]);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const stripRef = useRef<HTMLUListElement>(null);
@@ -48,21 +50,24 @@ export function ScreenshotsGallery({ name, screenshots }: { name: string; screen
   };
 
   return (
-    <section aria-label={`${name} 的畫面`} className="group/gallery relative">
-      <h2 className="sr-only">畫面</h2>
+    <section aria-label={t(`${name} screenshots`, `${name} 的畫面`)} className="group/gallery relative">
+      <h2 className="sr-only">{t("Screenshots", "畫面")}</h2>
       <ul ref={stripRef} className="flex snap-x gap-4 overflow-x-auto pb-3 [scrollbar-width:thin]">
         {usable.map((src, i) => (
           <li key={src} className={cn("relative", usable.length === 1 ? "min-w-0" : "shrink-0 snap-start")}>
             <button
               type="button"
               onClick={() => setLightboxIndex(i)}
-              aria-label={`放大檢視 ${name} 畫面 ${i + 1}（共 ${usable.length} 張）`}
+              aria-label={t(
+                `Enlarge ${name} screenshot ${i + 1} of ${usable.length}`,
+                `放大檢視 ${name} 畫面 ${i + 1}（共 ${usable.length} 張）`,
+              )}
               className="group/shot relative block cursor-zoom-in overflow-hidden rounded-2xl border border-border/70 bg-muted text-left outline-none focus-visible:ring-3 focus-visible:ring-ring"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={src}
-                alt={`${name} 畫面 ${i + 1}`}
+                alt={t(`${name} screenshot ${i + 1}`, `${name} 畫面 ${i + 1}`)}
                 loading="lazy"
                 referrerPolicy="no-referrer"
                 onError={() => setBroken((b) => [...b, src])}
@@ -76,7 +81,7 @@ export function ScreenshotsGallery({ name, screenshots }: { name: string; screen
               <span className="pointer-events-none absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-full bg-background/85 px-2.5 py-1 text-xs font-bold text-foreground shadow-sm ring-1 ring-border/70 backdrop-blur-xs transition-opacity sm:opacity-80 sm:group-hover/shot:opacity-100">
                 <Maximize2Icon aria-hidden className="size-3.5" />
                 <span>
-                  {usable.length > 1 ? `${i + 1} / ${usable.length}` : "放大檢視"}
+                  {usable.length > 1 ? `${i + 1} / ${usable.length}` : t("Enlarge", "放大檢視")}
                 </span>
               </span>
             </button>
@@ -90,7 +95,7 @@ export function ScreenshotsGallery({ name, screenshots }: { name: string; screen
             type="button"
             variant="secondary"
             size="icon"
-            aria-label="向左捲動截圖"
+            aria-label={t("Scroll screenshots left", "向左捲動截圖")}
             onClick={() => scrollStrip(-1)}
             className="pointer-events-auto size-10 rounded-full bg-background/90 opacity-0 shadow-md ring-1 ring-border backdrop-blur-xs transition-opacity group-hover/gallery:opacity-100 focus-visible:opacity-100"
           >
@@ -100,7 +105,7 @@ export function ScreenshotsGallery({ name, screenshots }: { name: string; screen
             type="button"
             variant="secondary"
             size="icon"
-            aria-label="向右捲動截圖"
+            aria-label={t("Scroll screenshots right", "向右捲動截圖")}
             onClick={() => scrollStrip(1)}
             className="pointer-events-auto size-10 rounded-full bg-background/90 opacity-0 shadow-md ring-1 ring-border backdrop-blur-xs transition-opacity group-hover/gallery:opacity-100 focus-visible:opacity-100"
           >
@@ -113,10 +118,10 @@ export function ScreenshotsGallery({ name, screenshots }: { name: string; screen
         <DialogContent className="max-w-[min(96vw,1200px)] gap-3 rounded-2xl bg-background/95 p-3 backdrop-blur-md sm:max-w-[min(94vw,1200px)] sm:p-5">
           <div className="flex items-center justify-between pr-9">
             <DialogTitle className="truncate text-base font-extrabold">
-              {name} — 畫面 {activeIdx + 1} / {usable.length}
+              {name} · {t("Screenshot", "畫面")} {activeIdx + 1} / {usable.length}
             </DialogTitle>
             <DialogDescription className="sr-only">
-              可按鍵盤左右方向鍵切換軟體截圖，按 Esc 關閉。
+              {t("Use the arrow keys to switch and Esc to close.", "可按鍵盤左右方向鍵切換軟體截圖，按 Esc 關閉。")}
             </DialogDescription>
           </div>
 
@@ -126,7 +131,7 @@ export function ScreenshotsGallery({ name, screenshots }: { name: string; screen
               <img
                 key={usable[activeIdx]}
                 src={usable[activeIdx]}
-                alt={`${name} 放大畫面 ${activeIdx + 1}`}
+                alt={t(`${name} screenshot ${activeIdx + 1}, enlarged`, `${name} 放大畫面 ${activeIdx + 1}`)}
                 referrerPolicy="no-referrer"
                 className="max-h-[76dvh] w-auto max-w-full rounded-lg object-contain"
               />
@@ -137,7 +142,7 @@ export function ScreenshotsGallery({ name, screenshots }: { name: string; screen
                   type="button"
                   variant="secondary"
                   size="icon"
-                  aria-label="上一張截圖"
+                  aria-label={t("Previous screenshot", "上一張截圖")}
                   onClick={() => move(-1)}
                   className="absolute top-1/2 left-2.5 size-10 -translate-y-1/2 rounded-full bg-background/90 shadow-md ring-1 ring-border"
                 >
@@ -147,7 +152,7 @@ export function ScreenshotsGallery({ name, screenshots }: { name: string; screen
                   type="button"
                   variant="secondary"
                   size="icon"
-                  aria-label="下一張截圖"
+                  aria-label={t("Next screenshot", "下一張截圖")}
                   onClick={() => move(1)}
                   className="absolute top-1/2 right-2.5 size-10 -translate-y-1/2 rounded-full bg-background/90 shadow-md ring-1 ring-border"
                 >
@@ -163,7 +168,7 @@ export function ScreenshotsGallery({ name, screenshots }: { name: string; screen
                 <button
                   key={s}
                   type="button"
-                  aria-label={`切換到第 ${idx + 1} 張`}
+                  aria-label={t(`Show screenshot ${idx + 1}`, `切換到第 ${idx + 1} 張`)}
                   aria-pressed={idx === activeIdx}
                   onClick={() => setLightboxIndex(idx)}
                   className={cn(

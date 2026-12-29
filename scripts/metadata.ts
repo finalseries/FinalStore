@@ -2,18 +2,19 @@ import { z } from "zod";
 import tagRows from "../data/tags.json";
 import guideRows from "../data/guides.json";
 import additions from "../data/tag-supplements.json";
-import type { Tag, Release } from "../lib/catalog/types";
+import type { TagData, Release } from "../lib/catalog/types";
 import type { Facts } from "./github";
 import { releaseLink } from "./assets";
 
 const tagIndex = new Map<string, string>();
 const slug = z.string().regex(/^[a-z0-9-]+$/);
-export const tags: Tag[] = tagRows.map(({ id, label, aliases }) => {
+const tagLabel = z.string().trim().min(1);
+export const tags: TagData[] = tagRows.map(({ id, label, labelEn, aliases }) => {
   for (const key of [id, ...aliases]) {
     if (tagIndex.has(key)) throw Error("Duplicate topic: " + key);
     tagIndex.set(slug.parse(key), id);
   }
-  return { id, label: z.string().trim().min(1).parse(label) };
+  return { id, label: tagLabel.parse(label), labelEn: tagLabel.parse(labelEn) };
 });
 
 const supplements: Record<string, string[]> = additions;

@@ -16,6 +16,8 @@
     ],
     "tagline": "從另一台裝置連回電腦操作遠端桌面",
     "summary": "RustDesk 是遠端桌面工具，能從另一台裝置操作電腦，協助家人處理設定問題。除了現成的連線服務，也能自行架設伺服器。",
+    "taglineEn": "Help someone change computer settings from another device",
+    "summaryEn": "RustDesk is a remote desktop app for viewing and controlling another computer, handy when a family member needs help with settings. Use the existing connection service or run your own server.",
     "screenshots": [
       "https://user-images.githubusercontent.com/71636191/171661982-430285f0-2e12-4b1d-9957-4a58e375304d.png"
     ],
@@ -37,6 +39,8 @@
     ],
     "tagline": "在分割窗格裡管理多組 SSH 和序列埠連線",
     "summary": "Tabby 是支援 SSH 和序列埠連線的終端機。管理多台主機時可分割窗格並排比對輸出，重新啟動後還能還原先前的分頁。",
+    "taglineEn": "View SSH and serial sessions side by side",
+    "summaryEn": "Tabby is a terminal for SSH and serial connections. Split the window into panes to compare output from several machines, then restore your tabs the next time you start the app.",
     "screenshots": [
       "https://raw.githubusercontent.com/eugeny/tabby/HEAD/docs/readme.png",
       "https://raw.githubusercontent.com/eugeny/tabby/HEAD/docs/readme-ssh.png",
@@ -57,6 +61,8 @@
     ],
     "tagline": "定期檢查服務回應並在儀表板顯示狀態",
     "summary": "Gatus 是帶有狀態頁的服務監測工具。可定時檢查網站、TCP 連線或 DNS 查詢，依回應時間和內容判斷服務是否正常。",
+    "taglineEn": "Check service responses on a schedule and publish their status",
+    "summaryEn": "Gatus monitors services and displays their health on a self-hosted status page. Schedule website, TCP, or DNS checks and use response times and content to decide when a service needs attention.",
     "screenshots": [
       "https://raw.githubusercontent.com/twin/gatus/HEAD/.github/assets/dashboard-conditions.jpg",
       "https://raw.githubusercontent.com/twin/gatus/HEAD/.github/assets/dashboard-dark.jpg"
@@ -75,6 +81,8 @@
     "alternativeTo": [],
     "tagline": "用一行命令暫時分享檔案或整個資料夾",
     "summary": "miniserve 是從命令列啟動的小型 HTTP 伺服器，指定路徑就能分享單一檔案或整個資料夾。其他裝置能透過瀏覽器取用，適合在可信任的區域網路短暫傳檔。",
+    "taglineEn": "Share a file or folder temporarily with one command",
+    "summaryEn": "For quick transfers on a trusted local network, miniserve starts a small HTTP server from the command line. Give it a file or directory path and other devices can access the contents in a browser.",
     "screenshots": [
       "https://raw.githubusercontent.com/svenstaro/miniserve/HEAD/screenshot.png"
     ],
@@ -90,6 +98,8 @@
     "alternativeTo": [],
     "tagline": "讓 Android 手機成為可連線的 VNC 主機",
     "summary": "droidVNC-NG 是讓其他裝置連線並操作手機畫面的 Android VNC 伺服器。使用 Android 系統提供的介面，無須取得 root 權限。",
+    "taglineEn": "Control your Android phone from another device on your network",
+    "summaryEn": "The droidVNC-NG server lets you view and control an Android phone over your local network with a VNC client. It uses Android's built-in features, so you don't need to root the phone.",
     "icon": "https://raw.githubusercontent.com/bk138/droidvnc-ng/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
@@ -102,6 +112,8 @@
     "alternativeTo": [],
     "tagline": "調整 Windows 上各程式的網路連線規則",
     "summary": "simplewall 是使用 Windows 篩選平台的網路連線管理工具。可按應用程式設定允許或封鎖的連線，並從紀錄查看哪些要求遭到攔截。",
+    "taglineEn": "Decide which Windows apps can connect to the network",
+    "summaryEn": "The simplewall utility manages network connections through the Windows Filtering Platform. Set rules to allow or block connections for each app and check the log to see which requests it blocked.",
     "screenshots": [
       "https://raw.githubusercontent.com/henrypp/simplewall/HEAD//images/simplewall.png?cache",
       "https://raw.githubusercontent.com/henrypp/simplewall/HEAD//images/simplewall_rules.png?cache2"
@@ -119,6 +131,8 @@
     "alternativeTo": [],
     "tagline": "從網頁遠端喚醒區域網路裡的電腦",
     "summary": "UpSnap 是可從網頁送出 Wake-on-LAN 訊號的裝置管理工具，能喚醒區域網路內支援這項功能的電腦。也能設定排程，在固定時間自動執行。",
+    "taglineEn": "Wake computers on your local network from a browser",
+    "summaryEn": "UpSnap is a self-hosted web app that sends Wake-on-LAN signals. You can wake a computer on demand or on a schedule, provided it supports Wake-on-LAN and is on your local network.",
     "screenshots": [
       "https://raw.githubusercontent.com/seriousm4x/upsnap/HEAD//assets/home-light.webp",
       "https://raw.githubusercontent.com/seriousm4x/upsnap/HEAD//assets/account-light.webp",
@@ -142,6 +156,8 @@
     ],
     "tagline": "連線到另一台電腦並直接操作遠端桌面",
     "summary": "TigerVNC 是包含伺服器和檢視器的遠端桌面軟體，讓程式在遠端主機執行並將畫面送回本機。需要在遠端準備好 VNC 服務，再從檢視器連線。",
+    "taglineEn": "Operate a remote desktop through a VNC viewer",
+    "summaryEn": "TigerVNC includes a server and a viewer for remote desktop access. Set up a VNC service on the remote computer first, then connect with the viewer. Programs run on the remote machine while you interact with them locally.",
     "icon": "https://raw.githubusercontent.com/tigervnc/tigervnc/HEAD/media/tigervnc.svg"
   },
   {
@@ -159,6 +175,8 @@
     ],
     "tagline": "透過 RDP 連回辦公室或家裡的電腦",
     "summary": "FreeRDP 是遠端桌面通訊協定的開源實作。目標電腦需提供 RDP 服務，連線後就能使用安裝在那台電腦上的軟體。",
+    "taglineEn": "Use apps on your home or office PC from another device",
+    "summaryEn": "FreeRDP provides open-source clients and a library for the Remote Desktop Protocol. The computer you want to reach must offer RDP access. Once connected, you can use the software installed there.",
     "icon": "https://raw.githubusercontent.com/freerdp/freerdp/HEAD/resources/FreeRDP_Icon_256px.png"
   },
   {
@@ -175,6 +193,8 @@
     ],
     "tagline": "從網頁集中管理和遠端操作多台電腦",
     "summary": "MeshCentral 是可自行架設的遠端裝置管理平台。替電腦安裝代理程式後，管理者可以從瀏覽器操作遠端桌面、開啟終端機或傳送檔案。",
+    "taglineEn": "Manage remote computers from a web dashboard",
+    "summaryEn": "MeshCentral is a self-hosted platform for managing computers remotely. Once you install an agent on each computer, you can open its desktop, use a terminal, or transfer files from your browser.",
     "icon": "https://raw.githubusercontent.com/meshcentral-org/meshcentral/HEAD/public/favicon-303x303.png"
   },
   {
@@ -189,6 +209,8 @@
     "alternativeTo": [],
     "tagline": "讓不同地點的電腦連進同一個私人網路",
     "summary": "Nebula 是跨平台虛擬網路工具，可以把分散各地的主機連接起來。需要替參與的電腦安裝並設定網路節點。",
+    "taglineEn": "Connect computers in different locations on a private network",
+    "summaryEn": "Nebula creates a virtual network that links computers across locations and operating systems. You'll need to install and configure Nebula on every machine that joins the network.",
     "icon": null
   },
   {
@@ -203,6 +225,8 @@
     ],
     "tagline": "在 iPhone 或 iPad 使用 Firefox 瀏覽網頁",
     "summary": "Firefox for iOS 是為 iPhone 和 iPad 設計的 Firefox 瀏覽器，可同步書籤和開啟中的分頁。這個專案也維護 Firefox Focus，兩款程式都能從 App Store 安裝。",
+    "taglineEn": "Browse on iPhone or iPad with your Firefox bookmarks and tabs",
+    "summaryEn": "Firefox for iOS is Mozilla's web browser for iPhone and iPad. It syncs bookmarks and open tabs across devices. The same project also maintains Firefox Focus, and both browsers are available in the App Store.",
     "icon": "https://raw.githubusercontent.com/mozilla-mobile/firefox-ios/HEAD/firefox-ios/Client/Assets/AppIcons.xcassets/AppIcon.appiconset/appstore.png"
   },
   {
@@ -221,6 +245,8 @@
     ],
     "tagline": "瀏覽網頁時按網站調整廣告和追蹤阻擋設定",
     "summary": "Brave Browser 是內建廣告和追蹤阻擋功能的跨平台網頁瀏覽器。這個儲存庫集中提供瀏覽器發行版、問題追蹤與使用文件，實際開發在另一個程式碼庫進行。",
+    "taglineEn": "Choose how to block ads and trackers on each site",
+    "summaryEn": "Brave Browser blocks ads and trackers as you browse on a computer or phone. Adjust the settings for each site you visit. The linked repository hosts releases, issue reports, and documentation, while the developers work on the code in a separate repository.",
     "useOrgIcon": true
   },
   {
@@ -237,6 +263,8 @@
     ],
     "tagline": "在側邊欄依工作區分類分頁，並排閱讀多個網頁",
     "summary": "Zen Browser 是以 Firefox 為基礎的桌面瀏覽器。可以把分頁按工作區分組，從側邊欄切換專案，或用分割檢視並排閱讀網頁。",
+    "taglineEn": "Group tabs by project and read pages side by side",
+    "summaryEn": "Based on Firefox, Zen Browser organizes desktop browsing into workspaces. Switch projects from the sidebar or open a split view to compare two pages without changing tabs.",
     "icon": "https://raw.githubusercontent.com/zen-browser/desktop/HEAD/configs/branding/release/logo128.png"
   },
   {
@@ -251,6 +279,8 @@
     ],
     "tagline": "用瀏覽器內建的過濾機制阻擋網頁廣告",
     "summary": "uBlock Origin Lite 是將過濾規則交給瀏覽器執行的輕量廣告阻擋擴充套件。過濾時無須常駐背景程序，支援 Chrome、Firefox、Edge 和 Safari。",
+    "taglineEn": "Block ads with your browser's built-in filtering tools",
+    "summaryEn": "uBlock Origin Lite is an extension that hands ad filtering rules to the browser. It works in Chrome, Firefox, Edge, and Safari without keeping a background process running to filter requests.",
     "icon": "https://raw.githubusercontent.com/ublockorigin/ubol-home/HEAD/firefox/img/icon_128.png"
   },
   {
@@ -265,6 +295,8 @@
     ],
     "tagline": "自行選擇過濾清單來阻擋廣告和追蹤內容",
     "summary": "uBlock Origin 是能調整規則的網頁內容過濾擴充套件。若預設規則擋到需要的內容，可以取消部分清單或替網站調整設定。",
+    "taglineEn": "Pick filter lists to block ads and trackers as you browse",
+    "summaryEn": "uBlock Origin is a browser extension that filters web content using rules you can change. If the defaults hide something you need, disable a filter list or adjust the settings for that site.",
     "icon": "https://raw.githubusercontent.com/gorhill/ublock/HEAD/src/img/ublock.svg"
   },
   {
@@ -279,6 +311,8 @@
     ],
     "tagline": "事先下載地圖，離線查路線和使用導航",
     "summary": "OsmAnd 是以 OpenStreetMap 為基礎的手機地圖工具。出發前先準備所在地區的圖資，在連線不穩時仍可查閱地圖和規劃路線。",
+    "taglineEn": "Download regional maps and plan routes without a signal",
+    "summaryEn": "With the OsmAnd navigation app, you can save OpenStreetMap data for an area before you leave. Browse the map, plan a route, and follow directions on your phone even when coverage is spotty.",
     "license": "GPL-3.0",
     "icon": "https://raw.githubusercontent.com/osmandapp/osmand/HEAD/OsmAnd/res/mipmap-xxxhdpi/icon.png"
   },
@@ -295,6 +329,8 @@
     ],
     "tagline": "離線查看健行步道、單車路線和行車導航",
     "summary": "Organic Maps 是能在沒有網路時使用已下載圖資的 GPS 導航工具，地圖資料來自 OpenStreetMap。步行、騎車或開車都能使用，介面沒有廣告。",
+    "taglineEn": "Follow hiking trails, bike routes, and driving directions offline",
+    "summaryEn": "Organic Maps is an ad-free GPS navigation app for Android and iPhone. Download maps based on OpenStreetMap data before a trip and use them to find your way on foot, by bike, or by car without a signal.",
     "license": "Apache-2.0",
     "icon": "https://raw.githubusercontent.com/organicmaps/organicmaps/HEAD/android/libs/branding/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
@@ -311,6 +347,8 @@
     ],
     "tagline": "替短網址設定密碼和到期時間",
     "summary": "Kutt 是能使用自訂網域的縮網址服務。分享有期限的活動資訊時，可以指定連結何時失效，之後再回來看點閱統計。",
+    "taglineEn": "Create short links with passwords and expiration dates",
+    "summaryEn": "Kutt is a URL shortener you can host on your own domain. Protect a link with a password, set it to expire after an event, and check back later to see how many clicks it received.",
     "icon": "https://raw.githubusercontent.com/thedevs-network/kutt/HEAD/static/images/favicon-196x196.png",
     "screenshots": [
       "https://github.com/user-attachments/assets/b74fab78-5e80-4f57-8425-f0cc73e9c68d",
@@ -328,6 +366,8 @@
     "alternativeTo": [],
     "tagline": "一次查詢多個搜尋引擎的結果",
     "summary": "SearXNG 是將多個搜尋引擎的結果合併顯示的網路搜尋工具。可以直接選用公開站台，也能自己架設，決定要向哪些來源查詢。",
+    "taglineEn": "Search several engines at once and see the results together",
+    "summaryEn": "A search with SearXNG brings together results from multiple search engines and databases. Use a public site or host your own and decide which sources to query.",
     "icon": "https://raw.githubusercontent.com/searxng/searxng/HEAD/searx/static/themes/simple/img/favicon.png"
   },
   {
@@ -340,6 +380,8 @@
     "alternativeTo": [],
     "tagline": "定時測量家中網速並查看長期變化",
     "summary": "MySpeed 是能排程執行的自架網路測速工具。選好測速服務和間隔後，就能從統計圖比較不同時段的網速與延遲，找出連線常變慢的時間。",
+    "taglineEn": "Find out when your internet connection tends to slow down",
+    "summaryEn": "Run MySpeed on your own server to test your internet speed on a schedule. Choose a testing service and an interval, then compare speed and latency charts across different times of day.",
     "icon": "https://raw.githubusercontent.com/gnmyt/MySpeed/HEAD/web/public/assets/img/logo.png"
   },
   {
@@ -352,6 +394,8 @@
     "alternativeTo": [],
     "tagline": "從網頁設定自架服務的網域和憑證",
     "summary": "Nginx Proxy Manager 是以圖形介面管理反向代理的工具。家裡有幾個網站時，可以把各個網域指向對應的服務，並在同一個後台申請 Let's Encrypt 憑證。",
+    "taglineEn": "Point domain names at your services and request certificates",
+    "summaryEn": "Nginx Proxy Manager gives you a web interface for managing a reverse proxy on your server. Route each domain to the right service and request Let's Encrypt certificates from the same dashboard.",
     "icon": "https://raw.githubusercontent.com/NginxProxyManager/nginx-proxy-manager/HEAD/frontend/public/images/logo-256.png"
   },
   {
@@ -366,6 +410,8 @@
     ],
     "tagline": "網站連不上時接收通知並公布狀態",
     "summary": "Uptime Kuma 是自行架設的網站可用性監測工具。除了接收服務中斷通知，還能為不同網站各建一個狀態頁，讓訪客自行查看連線情形。",
+    "taglineEn": "Get outage alerts and publish a status page for each site",
+    "summaryEn": "Uptime Kuma is a self-hosted monitor that alerts you when a website goes down. Give each site its own public status page so visitors can check whether the service is available.",
     "icon": "https://raw.githubusercontent.com/louislam/uptime-kuma/HEAD/public/icon.png",
     "screenshots": [
       "https://user-images.githubusercontent.com/1336778/212262296-e6205815-ad62-488c-83ec-a5b0d0689f7c.jpg"
@@ -382,6 +428,8 @@
     "alternativeTo": [],
     "tagline": "查詢對外 IP 並測試網路連線",
     "summary": "MyIP 是可直接從網頁使用的網路檢測工具。它會向多個來源查詢目前的對外 IP，也能測量網速、查看不同網站能否連上。",
+    "taglineEn": "Check your public IP address and test your connection",
+    "summaryEn": "MyIP runs network checks in your browser and shows the public IP address that several different services see. You can also measure your internet speed and check whether specific websites are reachable.",
     "icon": "https://raw.githubusercontent.com/jason5ng32/MyIP/HEAD/public/logos/logo.svg"
   },
   {
@@ -396,6 +444,8 @@
     ],
     "tagline": "替家裡多台裝置一起過濾廣告網域",
     "summary": "AdGuard Home 是在家用網路裡過濾廣告和追蹤網域的 DNS 伺服器。把裝置的網域查詢交給它處理，連無法安裝瀏覽器擴充套件的智慧電視也能套用相同規則。",
+    "taglineEn": "Block ad and tracking domains across your home network",
+    "summaryEn": "Run AdGuard Home as a DNS server to filter requests for ad and tracking domains. Devices that use it for DNS lookups share the same rules, including smart TVs that can't run browser extensions.",
     "icon": "https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/HEAD/client_v2/public/assets/apple-touch-icon.png"
   },
   {
@@ -408,6 +458,8 @@
     "alternativeTo": [],
     "tagline": "和朋友遠端共用同一個瀏覽器",
     "summary": "Neko 是在 Docker 容器裡執行的遠端瀏覽器。參與者各自從網頁連進來，就能一起看影片或操作同一個網頁，適合線上示範。",
+    "taglineEn": "Share a browser session with friends for videos or demos",
+    "summaryEn": "Neko runs a shared web browser in a Docker container on your server. Everyone joins from their own browser to watch the same video or take turns using a page during a demonstration.",
     "icon": "https://raw.githubusercontent.com/m1k1o/neko/HEAD/client/public/apple-touch-icon.png"
   },
   {
@@ -421,6 +473,8 @@
     "alternativeTo": [],
     "tagline": "列出電腦上各程式占用的連接埠",
     "summary": "somo 是在 Linux 和 macOS 終端機查看網路連線的工具。表格會列出程式名稱、連接埠和連線狀態，可以依埠號篩選，也能按欄位排序。",
+    "taglineEn": "See which programs are using each network port",
+    "summaryEn": "The somo terminal utility lists network connections on Linux and macOS. View program names, ports, and connection states in a table, then filter by port number or sort by column.",
     "icon": null,
     "screenshots": [
       "https://raw.githubusercontent.com/theopfr/somo/HEAD/images/somo-example.png",
@@ -439,6 +493,8 @@
     ],
     "tagline": "用自己的網域經營短網址服務",
     "summary": "YOURLS 是以 PHP 架設的縮網址工具。短連結和點閱紀錄都留在自己的伺服器上，除了內建統計，也能安裝外掛擴充功能。",
+    "taglineEn": "Run a short link service on your own domain",
+    "summaryEn": "YOURLS is a PHP URL shortener that keeps links and click records on your own server. View the built-in traffic statistics or install plug-ins to add features.",
     "useOrgIcon": true
   },
   {
@@ -453,6 +509,8 @@
     "alternativeTo": [],
     "tagline": "即時查看電腦的網路流量和連線去向",
     "summary": "Sniffnet 是用圖表呈現電腦網路流量的桌面工具。選定要觀察的網路介面後，可以看出流量何時增加，再依條件篩選連線，查看正在交換資料的網域。",
+    "taglineEn": "See where your computer sends data as traffic changes",
+    "summaryEn": "Sniffnet charts your computer's network traffic in real time. Choose a network interface to watch for spikes, then filter the connections to see which domains are exchanging data with your computer.",
     "icon": "https://raw.githubusercontent.com/GyulyVGC/sniffnet/HEAD/resources/logos/raw/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/GyulyVGC/sniffnet/HEAD/resources/repository/pages/overview.png",
@@ -470,6 +528,8 @@
     "alternativeTo": [],
     "tagline": "用網頁管理家中網路的網域查詢",
     "summary": "Technitium DNS Server 是可以自行架設的 DNS 伺服器。除了替家中裝置查詢網站位址，也能在網頁後台管理自己的網域紀錄，或套用廣告網域封鎖清單。",
+    "taglineEn": "Manage DNS lookups for your home network in a browser",
+    "summaryEn": "Run Technitium DNS Server on your own hardware to look up website addresses for devices at home. Its web console also lets you manage your own domain records and apply lists of ad domains to block.",
     "icon": null
   },
   {
@@ -483,6 +543,8 @@
     "alternativeTo": [],
     "tagline": "在電腦上替不同瀏覽器封鎖廣告網域",
     "summary": "Maza 是透過修改系統 hosts 檔來攔截廣告網域的命令列工具。設定會影響整台電腦，使用前宜先備份原檔。若要一併比對所有子網域，還需搭配本機 DNS 服務。",
+    "taglineEn": "Block ad domains across browsers on a Mac or Linux computer",
+    "summaryEn": "Maza is a command-line ad blocker that edits your system's hosts file. Back up the original first because the changes affect the whole computer. To block all subdomains as well, you'll also need a local DNS service.",
     "icon": null
   },
   {
@@ -503,6 +565,8 @@
     ],
     "tagline": "在同一個介面連線主機和傳送檔案",
     "summary": "electerm 是整合 SSH 終端機、檔案傳輸和遠端桌面的連線工具。管理不同主機時，可以把常用連線存成書籤，透過 WebDAV 等服務在裝置間同步。",
+    "taglineEn": "Connect to remote computers and transfer files in one app",
+    "summaryEn": "An SSH terminal, file transfer tools, and remote desktops share one interface in electerm. Bookmark hosts you use often and sync those connections across devices through a service such as WebDAV.",
     "icon": "https://raw.githubusercontent.com/electerm/electerm-resource/HEAD/build-res/linux/512x512.png"
   },
   {
@@ -521,6 +585,8 @@
     ],
     "tagline": "從手機或電腦查看主機狀態並遠端登入",
     "summary": "ServerBox 是把多台伺服器的狀態圖表和遠端連線放在一起的管理工具。看到某台主機的負載異常時，可以直接開啟 SSH 終端機檢查，也能透過跳板主機連線。",
+    "taglineEn": "Check server load and open an SSH session from a phone or PC",
+    "summaryEn": "In ServerBox, you can monitor several servers and manage remote connections from one app. If a chart shows unusually high load, open an SSH terminal to investigate. You can also connect through a jump host.",
     "icon": "https://raw.githubusercontent.com/lollipopkit/ServerBox/HEAD/assets/app_icon.png"
   },
   {
@@ -534,6 +600,8 @@
     "alternativeTo": [],
     "tagline": "用手機或平板遙控 Mac 視窗",
     "summary": "Sill 是把 Mac 畫面傳到 iPhone 或 iPad 操作的工具。可以只顯示一個視窗，用觸控或 Apple Pencil 操作，也能接上 USB 線傳送畫面。",
+    "taglineEn": "Control a Mac window by touch or Apple Pencil",
+    "summaryEn": "Sill streams your Mac's screen or a single window to an iPhone or iPad. Use touch controls or an Apple Pencil on a compatible iPad to interact with the app. You can also send the picture over USB.",
     "icon": "https://raw.githubusercontent.com/Saffsanity/sill/HEAD/site/icon.svg"
   },
   {
@@ -546,6 +614,8 @@
     "alternativeTo": [],
     "tagline": "定時測試家中網速並記錄變化",
     "summary": "Speedtest Tracker 是可架在家用主機或 NAS 的定時測速工具。除了上傳和下載速度，還會記下延遲的波動和封包遺失率，數值超出設定範圍時能寄信通知。",
+    "taglineEn": "Schedule internet speed tests and get email alerts",
+    "summaryEn": "Speedtest Tracker monitors your internet connection from a home server or network storage device. It logs upload and download speeds, variations in delay, and packet loss. Set limits to get an email when results fall outside them.",
     "icon": "https://raw.githubusercontent.com/alexjustesen/speedtest-tracker/HEAD/public/img/speedtest-tracker-icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/alexjustesen/speedtest-tracker/HEAD/.github/screenshots/dashboard.png"
@@ -561,6 +631,8 @@
     "alternativeTo": [],
     "tagline": "比較家裡各處的無線訊號和頻道擁擠程度",
     "summary": "WiFiAnalyzer 是用 Android 手機檢查 Wi-Fi 訊號的工具。可以邊走邊看訊號強度隨時間變化，再對照頻道評分，找出附近較少人使用的頻道。",
+    "taglineEn": "Compare Wi-Fi strength and channel congestion around your home",
+    "summaryEn": "Use WiFiAnalyzer on an Android phone to see how signal strength changes as you walk from room to room. The app also rates nearby Wi-Fi channels to help you find a less crowded one.",
     "icon": "https://raw.githubusercontent.com/VREMSoftwareDevelopment/WiFiAnalyzer/HEAD/images/icon.png"
   },
   {
@@ -575,6 +647,8 @@
     "alternativeTo": [],
     "tagline": "在世界地圖查看電腦連線的去向",
     "summary": "TapMap 是把電腦對外連線畫在互動地圖上的桌面工具。可以依應用程式查看連線紀錄，或從每日報表回顧活動。地圖上的位置是依 IP 位址推算的。",
+    "taglineEn": "Plot your apps' internet connections on a world map",
+    "summaryEn": "TapMap displays your computer's outgoing connections on an interactive map as they happen. Browse the history by app or review a daily report. Locations on the map are estimates based on IP addresses.",
     "icon": "https://raw.githubusercontent.com/olalie/tapmap/HEAD/src/tapmap/assets/icons/tapmap-256.png",
     "screenshots": [
       "https://raw.githubusercontent.com/olalie/tapmap/HEAD/docs/images/menu_and_insights.png",
@@ -596,6 +670,8 @@
     ],
     "tagline": "用鍵盤開啟連結和切換網頁分頁",
     "summary": "qutebrowser 是把大部分操作交給鍵盤的桌面瀏覽器。按下小寫 f 鍵，頁面上可點選的連結旁就會出現字母提示，依序輸入便能開啟目標。",
+    "taglineEn": "Open links and switch browser tabs using the keyboard",
+    "summaryEn": "The desktop browser qutebrowser puts most controls on the keyboard. Press lowercase f to display letter hints beside links, then type the letters next to the one you want to open.",
     "icon": "https://raw.githubusercontent.com/qutebrowser/qutebrowser/HEAD/qutebrowser/icons/qutebrowser.svg"
   },
   {
@@ -608,6 +684,8 @@
     "alternativeTo": [],
     "tagline": "替家中裝置挑選回應較快的網站位址",
     "summary": "SmartDNS 是可架在家用路由器或樹莓派上的 DNS 服務。它會向多個來源查詢同一個網域，再比較各個候選位址的連線速度，將較快的結果傳回裝置。",
+    "taglineEn": "Find a faster address for the sites you visit at home",
+    "summaryEn": "SmartDNS is a local DNS server you can run on a home router or Raspberry Pi. It asks several sources for a site's IP addresses, compares connection speeds, and returns a faster option to your device.",
     "icon": null,
     "screenshots": [
       "https://raw.githubusercontent.com/smartdns/smartdns/HEAD/doc/smartdns-webui.png"
@@ -623,6 +701,8 @@
     "alternativeTo": [],
     "tagline": "讓 Linux 桌面接受遠端桌面連線",
     "summary": "xrdp 是讓其他裝置以 RDP 協定登入 Linux 圖形桌面的伺服器。裝在要被連線的電腦上之後，就能從 Windows 內建的遠端桌面程式登入，並在兩端複製貼上文字。",
+    "taglineEn": "Sign in to a Linux desktop from Windows Remote Desktop",
+    "summaryEn": "The xrdp server accepts Remote Desktop Protocol connections on Linux. Install it on the Linux computer, then use the built-in Windows client to log in and copy and paste text between the two desktops.",
     "homepage": "https://www.xrdp.org/",
     "icon": null
   },
@@ -636,6 +716,8 @@
     "alternativeTo": [],
     "tagline": "在手機狀態列看網速並追蹤行動數據用量",
     "summary": "Traffic Light 是在 Android 上追蹤網路用量的工具。除了用狀態列和小工具看即時流量，還能對照資費方案查看歷史用量。多張 SIM 卡的追蹤功能需要完整版和 Shizuku。",
+    "taglineEn": "Watch network speed and track mobile data against your plan",
+    "summaryEn": "Traffic Light is an Android data usage monitor that shows live network speeds in the status bar or a widget. See how past usage compares with your plan's allowance. Tracking multiple SIM cards requires the full version and Shizuku.",
     "icon": "https://raw.githubusercontent.com/leekleak/traffic-light/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/leekleak/traffic-light/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot01.png",
@@ -654,6 +736,8 @@
     ],
     "tagline": "用快捷鍵搜尋並開啟常用的遠端連線",
     "summary": "1Remote 是集中管理 Windows 遠端連線的啟動器。按下 Alt + M 就能叫出搜尋框，開啟存好的遠端桌面、SSH 或 VNC 連線。分頁也能拖成獨立視窗，分放到不同螢幕。",
+    "taglineEn": "Find and launch saved remote connections from the keyboard",
+    "summaryEn": "1Remote is a Windows launcher for Remote Desktop, SSH, and VNC sessions. Press Alt+M to search your saved connections. Drag a tab into its own window to view sessions on separate monitors.",
     "icon": "https://raw.githubusercontent.com/1Remote/1Remote/HEAD/Ui/Resources/Image/Logo/logo256.png",
     "screenshots": [
       "https://raw.githubusercontent.com/1Remote/PRemoteM/Doc/DocPic/Runner/vnc_runners.jpg"
@@ -669,6 +753,8 @@
     "alternativeTo": [],
     "tagline": "用瀏覽器連回 Linux 圖形桌面",
     "summary": "KasmVNC 是將 Linux 桌面或應用程式提供給瀏覽器操作的遠端桌面伺服器。連線端不必另裝程式，但既有的傳統 VNC 檢視器也無法用來連線。",
+    "taglineEn": "Use a remote Linux desktop in your browser",
+    "summaryEn": "With the KasmVNC server, you can access a Linux desktop or individual apps through a browser. The device you connect from needs no extra software. Traditional VNC viewers can't connect to this server.",
     "homepage": "https://www.kasmvnc.com/",
     "icon": null
   },
@@ -684,6 +770,8 @@
     "alternativeTo": [],
     "tagline": "從系統匣切換不同的 hosts 設定",
     "summary": "SwitchHosts 是將多份主機名稱和 IP 位址對照表分組管理的工具。在測試網站和正式網站之間切換時，可以直接選擇要套用的清單，也能讓遠端清單定期更新。",
+    "taglineEn": "Switch between hosts files from the system tray",
+    "summaryEn": "SwitchHosts organizes lists that match hostnames to IP addresses. Select a list to switch between test and production sites, or set remote lists to refresh on a schedule.",
     "icon": "https://raw.githubusercontent.com/oldj/SwitchHosts/HEAD/src-tauri/icons/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/oldj/SwitchHosts/HEAD/screenshots/switchhosts-light.png"
@@ -707,6 +795,8 @@
     ],
     "tagline": "從手機或瀏覽器遠端操作多台電腦",
     "summary": "CrossDesk 是能把多台電腦的畫面排在一起的遠端桌面工具。從手機或瀏覽器就能連回電腦，在同一個區域網路內也可以直接輸入主機位址連線。",
+    "taglineEn": "View several remote desktops together from a phone or browser",
+    "summaryEn": "CrossDesk is a remote desktop app that can display several computers side by side. Connect from a phone or browser, or enter a computer's address directly when you're on the same local network.",
     "icon": "https://raw.githubusercontent.com/kunkundi/crossdesk/HEAD/apps/desktop/resources/linux/crossdesk_512x512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/kunkundi/crossdesk/HEAD/docs/images/desktop-main-en.png",
@@ -728,6 +818,8 @@
     ],
     "tagline": "從瀏覽過的網頁內文找回分頁",
     "summary": "Min 是能搜尋瀏覽過的網頁全文的瀏覽器。只記得文章裡的一句話，也有機會把原來的頁面找回來。不同工作的分頁可以分組，閱讀時還能自動切換成閱讀模式。",
+    "taglineEn": "Find a page again by searching for a phrase you remember",
+    "summaryEn": "The Min browser searches the full text of pages you've visited, so a line from an article can help you find it again. Group tabs by task or have Min switch to reader mode automatically.",
     "icon": "https://raw.githubusercontent.com/minbrowser/min/HEAD/icons/icon256.png",
     "screenshots": [
       "https://user-images.githubusercontent.com/10314059/53312382-67ca7d80-387a-11e9-9ccc-88ac592c9b1c.png"
@@ -743,6 +835,8 @@
     "alternativeTo": [],
     "tagline": "讓 Linux 電腦開熱點分享網路",
     "summary": "Linux WiFi Hotspot 是用圖形介面開設無線網路熱點的工具。無線網卡支援時，可以一邊連上 Wi-Fi，一邊把網路分享給其他裝置，訪客掃描 QR Code 就能加入。",
+    "taglineEn": "Share your Linux computer's connection with a Wi-Fi QR code",
+    "summaryEn": "Use Linux WiFi Hotspot to create a wireless hotspot that guests can join by scanning a QR code. If your wireless adapter supports it, you can stay connected to Wi-Fi and share that connection through the same adapter.",
     "icon": "https://raw.githubusercontent.com/lakinduakash/linux-wifi-hotspot/HEAD/src/desktop/icons/hotspot%40512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/lakinduakash/linux-wifi-hotspot/HEAD/docs/sc4.png"
@@ -759,6 +853,8 @@
     "alternativeTo": [],
     "tagline": "在蘋果裝置設定加密 DNS",
     "summary": "DNSecure 是幫 iPhone、iPad 和 Mac 設定網域名稱查詢服務的工具。可以選用透過 HTTPS 或 TLS 傳送查詢的伺服器，再到系統設定啟用。",
+    "taglineEn": "Set up encrypted DNS on an iPhone, iPad, or Mac",
+    "summaryEn": "DNSecure helps you configure how your Apple device looks up domain names. Choose a DNS server that handles queries over HTTPS or TLS, then enable it in your device's settings.",
     "homepage": "https://apps.apple.com/us/app/dnsecure/id1533413232",
     "icon": null
   }

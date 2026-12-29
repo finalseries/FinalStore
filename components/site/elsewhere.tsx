@@ -1,12 +1,13 @@
 import { ExternalLinkIcon } from "lucide-react";
 
+import type { Lang } from "@/lib/catalog/types";
 import { elsewhere } from "@/lib/site";
 
 /** Other places to find software. */
-export function Elsewhere() {
+export function Elsewhere({ lang }: { lang: Lang }) {
   return (
     <ul className="grid gap-2 sm:grid-cols-2 sm:gap-3 lg:grid-cols-4">
-      {elsewhere.map((s) => (
+      {elsewhere[lang].map((s) => (
         <li key={s.url}>
           <a
             href={s.url}

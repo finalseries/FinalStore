@@ -1,0 +1,18 @@
+name: 回報問題（繁體中文）
+description: 告訴我們哪款軟體的介紹、版本、下載連結或推薦來源需要修正。
+title: "回報問題｜"
+body:
+  - type: input
+    id: app
+    attributes:
+      label: 哪款軟體？
+      description: 請提供軟體名稱或 FinalStore 頁面網址。
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 哪裡有問題？
+      description: 請說明遇到的狀況和預期結果。若有可供查證的官方連結，也請一併提供。請勿張貼密碼、權杖或個人資料。
+    validations:
+      required: true

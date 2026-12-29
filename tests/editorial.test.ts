@@ -3,6 +3,28 @@ import assert from "node:assert/strict";
 import { readCurated } from "../scripts/curated";
 const curated = readCurated();
 
+test("English summaries identify the app in the first sentence", () => {
+  const normalize = (s: string) => s.toLowerCase().replace(/[\s!-]/g, "");
+  for (const { repo, name, nameEn, summaryEn } of curated) {
+    assert.doesNotMatch(summaryEn, /\p{Script=Han}/u, repo);
+    assert.ok(summaryEn.length >= 110 && summaryEn.length <= 360, repo);
+    const first = summaryEn.split(/[.!?](?=\s|$)/, 1)[0];
+    const expected = nameEn ?? name;
+    assert.ok(normalize(first).includes(normalize(expected)), repo + " " + first);
+  }
+});
+
+test("English taglines are short, distinct lines without final punctuation", () => {
+  const seen = new Map<string, string>();
+  for (const { repo, taglineEn } of curated) {
+    assert.doesNotMatch(taglineEn, /[\p{Script=Han}\r\n]|\p{P}$/u, repo);
+    assert.ok(taglineEn.length >= 12 && taglineEn.length <= 70, repo);
+    const key = taglineEn.toLowerCase();
+    assert.ok(!seen.has(key), repo + " repeats " + seen.get(key));
+    seen.set(key, repo);
+  }
+});
+
 test("each summary identifies the app in its first sentence", () => {
   for (const { repo, name, summary } of curated) {
     assert.ok(summary.split(/[。！？]/, 1)[0].includes(name), repo);

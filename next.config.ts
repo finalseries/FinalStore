@@ -9,6 +9,8 @@ const nextConfig: NextConfig = {
   output: "export",
   trailingSlash: true,
   images: { unoptimized: true },
+  // Two root layouts, one per language, leave no single layout for a plain not-found page.
+  experimental: { globalNotFound: true },
   turbopack: {
     rules: {
       "*.css": {

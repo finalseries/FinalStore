@@ -14,6 +14,8 @@
     ],
     "tagline": "在畫面上直接輸入音符並排版列印樂譜",
     "summary": "MuseScore Studio 是樂譜編輯和排版軟體。能在五線譜上輸入音符、播放剛寫好的段落，並在列印前檢查每一行的排版。",
+    "taglineEn": "Enter notes on a staff and lay out sheet music for printing",
+    "summaryEn": "MuseScore Studio is a music notation editor for writing and arranging scores. Enter notes directly on the staff, play back a passage you've written, and check the spacing of each line before printing.",
     "license": "GPL-3.0",
     "icon": "https://raw.githubusercontent.com/musescore/musescore/HEAD/share/icons/AppIcon/MS4_AppIcon_128x128.png"
   },
@@ -30,6 +32,8 @@
     "alternativeTo": [],
     "tagline": "把物理單位直接寫進算式並換算結果",
     "summary": "Numbat 是能辨識物理單位的命令列計算機。把公里和小時寫進算式，就能把結果換算成每秒幾公尺，也可自行定義新單位。",
+    "taglineEn": "Include physical units in calculations and convert the results",
+    "summaryEn": "Numbat is a command-line calculator that understands physical units. Divide a distance in kilometers by a time in hours and ask for the speed in meters per second. You can also define your own units.",
     "screenshots": [
       "https://raw.githubusercontent.com/sharkdp/numbat/HEAD/assets/numbat-interactive.png"
     ],
@@ -49,6 +53,8 @@
     ],
     "tagline": "蒐集研究文獻並整理論文的引用資料",
     "summary": "JabRef 是管理 BibTeX 和 BibLaTeX 書目的文獻工具。可用 DOI 查回論文資料，將 PDF 附到書目記錄，撰稿時再插入引用。",
+    "taglineEn": "Collect research papers and organize citations as you write",
+    "summaryEn": "JabRef manages BibTeX and BibLaTeX bibliographies on your desktop. Look up a paper by its DOI, attach the PDF to the record, and insert a citation when you refer to it in a draft.",
     "screenshots": [
       "https://raw.githubusercontent.com/jabref/jabref/HEAD/docs/images/jabref-mainscreen.png"
     ],
@@ -66,6 +72,8 @@
     "alternativeTo": [],
     "tagline": "整理電子書、轉換格式並傳到閱讀器",
     "summary": "calibre 是電子書管理工具，能抓取書籍資料和編修內容。遇到閱讀器無法開啟的格式，可以先轉檔再傳到裝置。",
+    "taglineEn": "Organize ebooks, convert formats, and send books to your ereader",
+    "summaryEn": "The calibre ebook manager can fetch book details and edit a book's contents. If your ereader can't open a file, convert it to a compatible format before sending it to the device.",
     "icon": "https://raw.githubusercontent.com/kovidgoyal/calibre/HEAD/imgsrc/calibre.svg"
   },
   {
@@ -79,6 +87,8 @@
     "alternativeTo": [],
     "tagline": "在電子紙閱讀器讀文件並查看註腳和字典",
     "summary": "KOReader 是為電子紙裝置設計的文件閱讀器，閱讀時能開啟註腳或查字典。可用於部分 Kindle 和 Kobo 機型，也支援 Android 和 Linux。",
+    "taglineEn": "Look up words and check footnotes as you read on an e-ink screen",
+    "summaryEn": "KOReader is a document reader designed for e-ink devices, with support for PDF, EPUB, DjVu, and other formats. Open a footnote or consult a dictionary as you read. It runs on select Kindle and Kobo models as well as Android and Linux.",
     "screenshots": [
       "https://raw.githubusercontent.com/koreader/koreader-artwork/master/koreader-menu-thumbnail.png",
       "https://raw.githubusercontent.com/koreader/koreader-artwork/master/koreader-footnotes-thumbnail.png",
@@ -101,6 +111,8 @@
     "alternativeTo": [],
     "tagline": "換裝置看電子書時接續上次的進度和註記",
     "summary": "Readest 是可讀取 EPUB、PDF 和漫畫檔的跨平台閱讀器。同步書檔時也能一起帶走書籤、閱讀進度和筆記。",
+    "taglineEn": "Pick up an ebook on another device with your notes in place",
+    "summaryEn": "Readest is an ebook reader for computers, mobile devices, and the web. Open EPUBs, PDFs, and comic books, then sync your bookmarks, reading position, and notes along with the files when you switch devices.",
     "screenshots": [
       "https://raw.githubusercontent.com/readest/readest/HEAD/data/screenshots/tts_speak_aloud.png",
       "https://raw.githubusercontent.com/readest/readest/HEAD/data/screenshots/annotations.png",
@@ -124,6 +136,8 @@
     "alternativeTo": [],
     "tagline": "集中閱讀 EPUB、PDF 和多種電子書檔案",
     "summary": "Koodo Reader 是能開啟 EPUB、PDF 和部分 Kindle 格式的電子書閱讀器。手邊有 MOBI 或 AZW 檔案時，需要先確認沒有數位版權管理限制。",
+    "taglineEn": "Read EPUB, PDF, and Kindle files in a single library",
+    "summaryEn": "Koodo Reader is an ebook manager and reader that supports EPUB, PDF, and some Kindle formats. Before opening MOBI or AZW files, check that they're free of digital rights management (DRM) restrictions.",
     "icon": "https://raw.githubusercontent.com/koodo-reader/koodo-reader/HEAD/assets/icons/256x256.png"
   },
   {
@@ -136,6 +150,8 @@
     "alternativeTo": [],
     "tagline": "在 Linux 閱讀電子書並直接查閱註腳",
     "summary": "Foliate 是以 GTK 開發的 Linux 電子書閱讀器，能在書頁上加入註解。碰到陌生名詞時能查維基百科，也能用彈出視窗查看註腳。",
+    "taglineEn": "Read ebooks on Linux and open footnotes in place",
+    "summaryEn": "Foliate is a Linux ebook reader that lets you annotate pages as you read. Open footnotes in a pop-up or look up an unfamiliar term on Wikipedia.",
     "screenshots": [
       "https://raw.githubusercontent.com/johnfactotum/foliate/HEAD/data/screenshots/screenshot.png",
       "https://raw.githubusercontent.com/johnfactotum/foliate/HEAD/data/screenshots/dark.png",
@@ -158,6 +174,8 @@
     ],
     "tagline": "把研究資料整理成書目並在寫作時引用",
     "summary": "Zotero 是研究文獻管理工具，可收集來源、分類整理並產生引用。和其他人共同研究時，也能分享整理好的資料。",
+    "taglineEn": "Organize research sources and cite them as you write",
+    "summaryEn": "Zotero is a reference manager for collecting, organizing, and annotating research sources. Generate citations and bibliographies from your collection or share it with collaborators on a research project.",
     "license": "AGPL-3.0",
     "icon": "https://raw.githubusercontent.com/zotero/zotero/HEAD/app/linux/icons/icon128.png"
   },
@@ -175,6 +193,8 @@
     ],
     "tagline": "依間隔重複的方式安排每天要複習的卡片",
     "summary": "Anki 是桌面記憶卡程式，將同一份教材分散到多次複習。這個儲存庫提供電腦版，手機版另有專案。",
+    "taglineEn": "Space out daily flashcard reviews on your computer",
+    "summaryEn": "Anki is a desktop flashcard program that schedules repeated reviews of the same material over time. This project covers the computer version, with separate projects for the mobile apps.",
     "license": "AGPL-3.0-or-later",
     "icon": "https://raw.githubusercontent.com/ankitects/anki/HEAD/docs/_static/favicon.svg"
   },
@@ -190,6 +210,8 @@
     ],
     "tagline": "在 Android 上複習記憶卡並查看學習統計",
     "summary": "AnkiDroid 是使用間隔重複法安排複習的 Android 記憶卡工具。作答時可以在白板演算，結束後從統計和小工具查看進度。",
+    "taglineEn": "Review flashcards and track study progress on Android",
+    "summaryEn": "AnkiDroid is an Android flashcard app that schedules reviews using spaced repetition. Work out an answer on the built-in whiteboard, then check your progress in the study statistics or a home screen widget.",
     "icon": "https://raw.githubusercontent.com/ankidroid/anki-android/HEAD/AnkiDroid/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
@@ -206,6 +228,8 @@
     ],
     "tagline": "在遠距課堂分享投影片並直接畫上白板註記",
     "summary": "BigBlueButton 是能讓師生即時分享聲音、視訊和簡報的線上教室。講解時可以在投影片上標示重點，需要先有可連線的教室伺服器。",
+    "taglineEn": "Share slides and draw on them during an online class",
+    "summaryEn": "BigBlueButton is a virtual classroom where teachers and students share live audio, video, and presentations. Use the whiteboard tools to mark key points directly on a slide. You'll need access to a BigBlueButton server to join or run a class.",
     "useOrgIcon": true
   },
   {
@@ -220,6 +244,8 @@
     "alternativeTo": [],
     "tagline": "在電腦模擬夜空，預習今晚能看到的星象",
     "summary": "Stellarium 是桌面天文館，能模擬肉眼觀察到的天空。也可以切換成望遠鏡視角，在出門觀星前熟悉天體的位置。",
+    "taglineEn": "Preview tonight's sky before heading out to stargaze",
+    "summaryEn": "Stellarium turns your desktop into a planetarium that simulates the sky in real time. See what you can spot with the naked eye, then switch to a telescope view to get familiar with an object's surroundings.",
     "license": "GPL-2.0",
     "icon": "https://raw.githubusercontent.com/stellarium/stellarium/HEAD/data/icons/128x128/stellarium.png"
   },
@@ -235,6 +261,8 @@
     "alternativeTo": [],
     "tagline": "從地球出發，在三維太空裡觀察天體",
     "summary": "Celestia 是即時太空模擬程式。可以拖曳視角繞著地球觀察，或拉遠距離找出月球和背景星空的相對位置。",
+    "taglineEn": "Explore space in 3D from Earth and beyond",
+    "summaryEn": "Celestia simulates space in real time. Drag to orbit Earth from different angles, then zoom out to see where the Moon sits against the stars.",
     "license": "GPL-2.0",
     "icon": "https://raw.githubusercontent.com/celestiaproject/celestia/HEAD/celestia-logo.png"
   },
@@ -252,6 +280,8 @@
     ],
     "tagline": "把地理資料疊在地圖上分析並製作專題地圖",
     "summary": "QGIS 是桌面地理資訊系統，能將向量圖層疊在衛星影像上。可以依欄位設定分級顏色，排入圖例、比例尺和標題後再匯出地圖。",
+    "taglineEn": "Layer geographic data over satellite images and create maps",
+    "summaryEn": "QGIS is a desktop geographic information system for analyzing data and making maps. Place a vector layer over satellite imagery and assign a color to each range of values in your data. Add a legend, scale bar, and title before exporting the map.",
     "icon": "https://raw.githubusercontent.com/qgis/qgis/HEAD/linux/icons/qgis-icon128x128.png"
   },
   {
@@ -268,6 +298,8 @@
     ],
     "tagline": "用圖形介面對資料做傳統和貝氏統計分析",
     "summary": "JASP 是不必先寫程式就能操作的統計軟體。支援頻率學派與貝氏方法，適合在同一份資料上對照不同分析方式。",
+    "taglineEn": "Compare frequentist and Bayesian analyses without writing code",
+    "summaryEn": "JASP is a graphical statistics program that supports both frequentist and Bayesian methods. Run different analyses on the same dataset and compare the results without programming.",
     "icon": "https://raw.githubusercontent.com/jasp-stats/jasp-desktop/HEAD/Tools/windows/msix/Assets/Square44x44Logo.targetsize-256.png"
   },
   {
@@ -284,6 +316,8 @@
     ],
     "tagline": "在試算表整理研究資料後直接進行統計分析",
     "summary": "jamovi 是將資料表和分析結果並排顯示的統計軟體。介面參考 SPSS 的使用習慣，也能提供對應的 R 語法。",
+    "taglineEn": "Run statistical analyses alongside your spreadsheet",
+    "summaryEn": "With jamovi, you can organize research data in a spreadsheet and see statistical results beside it. The interface follows familiar SPSS conventions and can show the corresponding R code for an analysis.",
     "license": "AGPL-3.0",
     "icon": "https://raw.githubusercontent.com/jamovi/jamovi/HEAD/platform/app-icon.svg"
   },
@@ -298,6 +332,8 @@
     "alternativeTo": [],
     "tagline": "在互動式筆記本裡整合程式、計算結果和說明",
     "summary": "JupyterLab 是以 Jupyter Notebook 為基礎的運算環境。能在瀏覽器裡逐段執行程式並保留結果，需要連線至本機或遠端啟動的服務。",
+    "taglineEn": "Combine code, results, and explanations in an interactive notebook",
+    "summaryEn": "JupyterLab is a browser-based workspace built around Jupyter notebooks. Run code one section at a time and keep the output beside your notes. You'll need to connect to a Jupyter server running locally or remotely.",
     "icon": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/HEAD/jupyterlab.svg"
   },
   {
@@ -313,6 +349,8 @@
     "alternativeTo": [],
     "tagline": "對照原文和譯文閱讀電子書",
     "summary": "Anx Reader 是可以並排顯示原文與譯文的電子書閱讀器。讀到一半換裝置，可用 WebDAV 同步書籍、筆記和進度，讀完還能按章節整理畫線內容。",
+    "taglineEn": "Read an ebook alongside its translation",
+    "summaryEn": "Anx Reader displays the original text of an ebook and its translation side by side. Sync books, notes, and reading progress across devices with WebDAV, then review your highlights by chapter.",
     "icon": "https://raw.githubusercontent.com/Anxcye/anx-reader/HEAD/android/app/src/main/ic_launcher-playstore.png",
     "screenshots": [
       "https://raw.githubusercontent.com/Anxcye/anx-reader/HEAD/docs/images/wide1.png",
@@ -330,6 +368,8 @@
     "alternativeTo": [],
     "tagline": "把家裡的漫畫和電子書架成線上書庫",
     "summary": "Kavita 是能與家人分享漫畫、小說和 PDF 的閱讀伺服器。瀏覽器裡就能翻頁或連續捲動閱讀，也能替不同帳號指定可以打開的書庫。",
+    "taglineEn": "Share a home library of comics and ebooks with your family",
+    "summaryEn": "Kavita is a self-hosted reading server for comics, novels, and PDFs. Choose which libraries each account can open and let readers turn pages or scroll continuously in a browser.",
     "homepage": "https://www.kavitareader.com/",
     "icon": "https://raw.githubusercontent.com/Kareadita/Kavita/HEAD/UI/Web/src/assets/icons/apple-touch-icon.png"
   },
@@ -343,12 +383,15 @@
     "alternativeTo": [],
     "tagline": "和研究夥伴在瀏覽器共編 LaTeX 論文",
     "summary": "Overleaf Community Edition 是可自行架設的線上 LaTeX 編輯器。多人能同時修改論文原稿，對照旁邊的 PDF 預覽檢查排版。社群版適合彼此信任的成員共用。",
+    "taglineEn": "Write LaTeX papers together and preview the PDF as you edit",
+    "summaryEn": "Overleaf Community Edition is a self-hosted LaTeX editor that runs in a browser. Coauthors can edit a paper at the same time and check the layout in a PDF preview beside the source. Use the Community Edition only with people you trust.",
     "homepage": "https://www.overleaf.com/",
     "icon": "https://raw.githubusercontent.com/overleaf/overleaf/HEAD/services/web/public/apple-touch-icon.png"
   },
   {
     "repo": "hefengbao/jingmo",
     "name": "京墨",
+    "nameEn": "Jingmo",
     "category": "education",
     "platforms": [
       "android"
@@ -356,6 +399,8 @@
     "alternativeTo": [],
     "tagline": "在手機查閱古典詩文、成語和節氣",
     "summary": "京墨是收錄古典文學和民俗資料的 Android 閱讀工具。除了查字詞與詩文名句，還能翻閱歇後語、繞口令和傳統色彩等主題。資料取自網路，正式引用前宜再核對原典。",
+    "taglineEn": "Explore classical Chinese poetry, idioms, and seasonal traditions",
+    "summaryEn": "Jingmo is an Android reference app for Chinese literature and folklore. Look up characters and famous verses or browse tongue twisters, traditional colors, and the 24 solar terms of the Chinese calendar. The material comes from online sources, so check the original texts before citing it.",
     "icon": "https://raw.githubusercontent.com/hefengbao/jingmo/HEAD/app/src/main/ic_launcher-playstore.png"
   },
   {
@@ -369,6 +414,8 @@
     "alternativeTo": [],
     "tagline": "模擬虛擬生物在不同環境中的演化",
     "summary": "ALIEN 是在顯示卡上運算的人工生命模擬器。你可以在模擬進行中改變物理條件，觀察虛擬生物如何移動和繁衍。執行時需要相容的 NVIDIA 或 AMD 顯示卡，Linux 使用者還得從原始碼編譯。",
+    "taglineEn": "Watch virtual creatures evolve as you change their environment",
+    "summaryEn": "ALIEN is an artificial life simulator where you can change physical conditions as creatures move and reproduce. The desktop version requires a compatible NVIDIA GPU, and Linux users must build it from source. The experimental browser version has been tested on NVIDIA and AMD graphics cards.",
     "icon": "https://raw.githubusercontent.com/chrxh/alien/HEAD/resources/images/alien.ico",
     "screenshots": [
       "https://github.com/user-attachments/assets/d176b670-7e22-4cbe-b478-51c886017093",
@@ -388,6 +435,8 @@
     "alternativeTo": [],
     "tagline": "匯入字典檔，離線查詢多本字典",
     "summary": "Ciyue 是在電腦和 Android 裝置上查閱本機字典的工具。備妥 MDX、StarDict 或 ZIM 等字典檔後，可以一次比對多本釋義，也能從內文搜尋例句。",
+    "taglineEn": "Look up a word in several offline dictionaries at once",
+    "summaryEn": "Ciyue is a dictionary reader for desktop computers and Android devices. Import your own dictionary files in formats such as MDX, StarDict, or ZIM to compare definitions and search entries for example sentences.",
     "icon": "https://raw.githubusercontent.com/mumu-lhl/Ciyue/HEAD/assets/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/mumu-lhl/Ciyue/HEAD/metadata/en-US/images/phoneScreenshots/2.png",
@@ -407,6 +456,8 @@
     "alternativeTo": [],
     "tagline": "讓電腦朗讀電子書，跟著文字同步閱讀",
     "summary": "OpenReader 是能朗讀 EPUB、PDF 和 Word 文件的閱讀器。播放時可跟著畫面上的文字讀，桌面版還能用本機語音把文件製成有聲書，無須另架伺服器。",
+    "taglineEn": "Listen to documents and follow along with highlighted text",
+    "summaryEn": "OpenReader reads EPUB, PDF, and Word documents aloud and highlights the words as it goes. The desktop app can also use local voices to turn a document into an audiobook without a separate server.",
     "icon": "https://raw.githubusercontent.com/richardr1126/openreader/HEAD/src/app/icon.png"
   },
   {
@@ -419,6 +470,8 @@
     "alternativeTo": [],
     "tagline": "架設能自動匯入和轉檔的電子書庫",
     "summary": "Calibre-Web Automated 是能用瀏覽器管理和閱讀電子書的自架服務。把新書放進指定資料夾，它便會收進書庫，還能依照預先設定的規則轉成閱讀器適用的格式。",
+    "taglineEn": "Host an ebook library that imports and converts new books",
+    "summaryEn": "Calibre-Web Automated is a self-hosted service for managing and reading ebooks in a browser. Drop a new book into a designated folder and the service adds it to your library, applying your conversion rules to match your ereader's format.",
     "icon": "https://raw.githubusercontent.com/crocodilestick/Calibre-Web-Automated/HEAD/cps/static/icon.png"
   },
   {
@@ -433,6 +486,8 @@
     "alternativeTo": [],
     "tagline": "把漫畫轉成適合電子紙閱讀器的尺寸和格式",
     "summary": "Kindle Comic Converter 是為 Kindle、Kobo 等電子紙裝置整理漫畫的轉檔工具。選好機型後，可將一整本 PDF 或一批圖片重新排成適合螢幕大小的書頁，再輸出 EPUB 或 KEPUB。",
+    "taglineEn": "Resize and convert comics for your Kindle or Kobo",
+    "summaryEn": "Kindle Comic Converter prepares comics and manga for e-ink readers. Choose your device model to fit the pages of a PDF or a batch of images to its screen, then export the book as EPUB or KEPUB.",
     "icon": "https://raw.githubusercontent.com/ciromattia/kcc/HEAD/icons/comic2ebook.png",
     "screenshots": [
       "https://raw.githubusercontent.com/ciromattia/kcc/HEAD/images/thumbnail.jpeg"
@@ -451,6 +506,8 @@
     "alternativeTo": [],
     "tagline": "看影片學英文，逐句重播和查單字",
     "summary": "DashPlayer 是為英語聽力練習設計的影片播放器。可以先隱藏字幕試聽，聽不清楚時再按句重播，或把游標移到生字上查意思。",
+    "taglineEn": "Practice English listening by replaying videos sentence by sentence",
+    "summaryEn": "DashPlayer is a video player for English learners. Hide the subtitles on your first listen, replay a sentence you didn't catch, or hover over an unfamiliar word to see what it means.",
     "icon": "https://raw.githubusercontent.com/solidSpoon/DashPlayer/HEAD/assets/icons/icon.png"
   },
   {
@@ -465,6 +522,8 @@
     "alternativeTo": [],
     "tagline": "畫出數位邏輯電路並模擬訊號變化",
     "summary": "Logisim-evolution 是學習數位電路設計的模擬軟體。接好邏輯閘和導線後，可以改變輸入值觀察輸出，再從時序圖追蹤不同訊號何時發生變化。",
+    "taglineEn": "Draw digital logic circuits and simulate signal changes",
+    "summaryEn": "Logisim-evolution is a simulator for learning digital circuit design. Connect logic gates with wires, change the inputs to see how the outputs respond, and use a timing diagram to track when each signal changes.",
     "icon": "https://raw.githubusercontent.com/logisim-evolution/logisim-evolution/HEAD/snap/gui/logisim-icon-128.png",
     "screenshots": [
       "https://raw.githubusercontent.com/logisim-evolution/logisim-evolution/HEAD/docs/img/logisim-evolution-01.png",
@@ -483,6 +542,8 @@
     "alternativeTo": [],
     "tagline": "用 AI 翻譯整本書並統一人名和術語",
     "summary": "Wenyi 是為小說和長篇著作設計的翻譯軟體。翻譯後面的章節時，模型能參照全書大綱、章節摘要和近期譯文，減少前後用詞不一致的情況。開始前要先設定模型連線。",
+    "taglineEn": "Translate a book with AI and keep names and terms consistent",
+    "summaryEn": "Wenyi is a translation app for novels and other long works. As it translates later chapters, the model can consult the book outline, chapter summaries, and recent translations to keep wording consistent. You'll need to connect a model before you start.",
     "icon": "https://raw.githubusercontent.com/BigDawnGhost/wenyi/HEAD/apps/desktop/icons/icon.ico"
   },
   {
@@ -495,6 +556,8 @@
     "alternativeTo": [],
     "tagline": "在 iPhone 查閱維基百科，離線讀條目",
     "summary": "Wikipedia 是維基百科的官方 iOS 閱讀程式。規劃旅行或準備報告時，可以把相關條目分別存進閱讀清單，沒有網路也能拿出來查閱。",
+    "taglineEn": "Save Wikipedia articles in reading lists for offline use on iPhone",
+    "summaryEn": "Wikipedia's official iOS app lets you look up encyclopedia articles and keep them for offline reading. Make separate lists for a trip and a research project so you can find the right articles even without a connection.",
     "icon": "https://raw.githubusercontent.com/wikimedia/wikipedia-ios/HEAD/Wikipedia/wikipedia-app-icon.icon/Assets/w.svg"
   },
   {
@@ -507,6 +570,8 @@
     "alternativeTo": [],
     "tagline": "在 Android 離線翻譯文字、語音和圖片",
     "summary": "Translator 是把語言模型放在手機上的翻譯程式。出國前先下載語言包，抵達後即使沒有網路，也能翻譯拍下的告示或聽到的句子。",
+    "taglineEn": "Translate text, speech, and photos offline on Android",
+    "summaryEn": "Translator is an Android app that runs language models on your phone. Download language packs before a trip so you can translate a photo of a sign or a sentence you hear even without an internet connection.",
     "icon": "https://raw.githubusercontent.com/DavidVentura/offline-translator/HEAD/fastlane/metadata/android/en-US/images/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/DavidVentura/offline-translator/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/03_transliteration.png",
@@ -524,6 +589,8 @@
     "alternativeTo": [],
     "tagline": "架設讓多台裝置查閱的離線百科網站",
     "summary": "Kiwix Tools 是整理和搜尋離線資料的命令列工具組。先準備好百科全書等內容的 ZIM 檔，就能在區域網路開放查閱，其他裝置用瀏覽器即可閱讀。",
+    "taglineEn": "Serve an offline encyclopedia to devices on your local network",
+    "summaryEn": "Kiwix Tools is a set of command-line utilities for managing and searching offline content. First get a ZIM archive of an encyclopedia or another collection, then serve it over your local network so other devices can read it in a browser.",
     "useOrgIcon": true
   },
   {
@@ -538,6 +605,8 @@
     "alternativeTo": [],
     "tagline": "在電腦管理與 calibre 相容的電子書庫",
     "summary": "Citadel 是整理電子書檔案與書目資料的桌面工具。編修後的書庫仍能由 calibre 讀取，點開書籍時則會交給電腦上預設的閱讀程式。",
+    "taglineEn": "Organize an ebook collection that calibre can still read",
+    "summaryEn": "Citadel is a desktop manager for ebook files and catalog details. Your library stays compatible with calibre after edits, and opening a book launches your computer's default reading app.",
     "icon": "https://raw.githubusercontent.com/everydaythingssoftware/citadel/HEAD/src-tauri/icons/icon.png"
   },
   {
@@ -554,6 +623,8 @@
     ],
     "tagline": "在簡報中插入即時投票、問答和測驗",
     "summary": "Claper 是把既有投影片變成互動教材的工具。老師能在特定頁面加入問題，學生用手機掃描 QR Code 或輸入活動代碼就能作答。",
+    "taglineEn": "Add live polls, Q&A, and quizzes to existing slides",
+    "summaryEn": "Claper turns a slide deck into an interactive lesson. Place a question on a particular slide and let students answer from their phones by scanning a QR code or entering the event code.",
     "useOrgIcon": true
   },
   {
@@ -566,6 +637,8 @@
     "alternativeTo": [],
     "tagline": "架設漫畫和電子書庫，按系列整理閱讀",
     "summary": "Komga 是能管理漫畫、雜誌和電子書的自架閱讀伺服器。整理好系列和冊次後，可用手機瀏覽器打開書頁，也能搭配 Kobo 閱讀器或 KOReader 同步。",
+    "taglineEn": "Host comics and ebooks and organize them by series and volume",
+    "summaryEn": "Komga is a self-hosted server for comics, magazines, and ebooks. Arrange volumes by series, then read in your phone's browser or sync with a Kobo ereader or KOReader.",
     "icon": "https://raw.githubusercontent.com/gotson/komga/HEAD/next-ui/public/android-chrome-512x512.png"
   },
   {
@@ -586,6 +659,8 @@
     ],
     "tagline": "在互動地圖上檢視和分析地理資料",
     "summary": "GeoLibre 是能在瀏覽器或電腦上處理地理資料的工具。可以把同一份資料放進左右連動的地圖，比較不同的顯示方式。網頁版能在裝置上完成地形分析，檔案不用上傳。",
+    "taglineEn": "Compare geographic data on linked maps and analyze terrain",
+    "summaryEn": "GeoLibre is a mapping tool for exploring geographic data in a browser or desktop app. Put two linked maps side by side to compare different views of the same data. The web version can analyze terrain on your device without uploading the files.",
     "icon": "https://raw.githubusercontent.com/opengeos/GeoLibre/HEAD/apps/geolibre-desktop/public/apple-touch-icon.png"
   },
   {
@@ -599,6 +674,8 @@
     "alternativeTo": [],
     "tagline": "自架電子書庫並同步閱讀進度",
     "summary": "Tome 是能和 KOReader 閱讀器搭配使用的電子書管理系統。裝上專用外掛後，在閱讀器讀到一半的書可以從瀏覽器接著看，還能查看每次閱讀花了多久、讀了幾頁。配套的 iPhone 閱讀器仍在測試。",
+    "taglineEn": "Host an ebook library and sync your place with KOReader",
+    "summaryEn": "Tome is a self-hosted ebook library that tracks reading time and page counts for each session. Install the KOReader plugin to start a book on your ereader and pick up on the same page in a browser. The companion iPhone reader is still in testing.",
     "icon": "https://raw.githubusercontent.com/bndct-devops/tome/HEAD/website/public/favicon-192.png",
     "screenshots": [
       "https://raw.githubusercontent.com/bndct-devops/tome/HEAD/docs/screenshots/home.png",
@@ -616,6 +693,8 @@
     "alternativeTo": [],
     "tagline": "整理數位典藏，策劃線上展覽",
     "summary": "Omeka Classic 是用來建立數位典藏網站的自架出版系統。可以替老照片、書信和影音逐件填寫作者、日期和來源，再把選出的藏品配上解說，編成一場線上展覽。",
+    "taglineEn": "Catalog a digital collection and curate online exhibitions",
+    "summaryEn": "Omeka Classic is a self-hosted publishing platform for digital archives. Record the creator, date, and source of each photograph, letter, or recording, then pair selected items with commentary to build an online exhibition.",
     "homepage": "https://omeka.org/classic/",
     "useOrgIcon": true
   },
@@ -632,12 +711,15 @@
     "alternativeTo": [],
     "tagline": "逐步觀察處理器如何執行指令",
     "summary": "Ripes 是用來學習 RISC-V 處理器架構的模擬器。寫好組合語言後，逐步執行就能看見資料在電路裡怎麼走，還能改變快取設定來比較效能。網頁版仍屬實驗性質。",
+    "taglineEn": "Watch a RISC-V processor execute instructions step by step",
+    "summaryEn": "Ripes combines an assembly editor with a visual RISC-V processor simulator. Step through code to see data move through the circuit, then change the cache settings to compare performance. The web version is experimental.",
     "homepage": "https://ripes.dk/",
     "icon": "https://raw.githubusercontent.com/mortbopet/Ripes/HEAD/appdir/usr/share/icons/hicolor/256x256/apps/Ripes.png"
   },
   {
     "repo": "ShiGuangSchedule/shiguangschedule",
     "name": "拾光課程表",
+    "nameEn": "ShiGuangSchedule",
     "category": "education",
     "platforms": [
       "windows",
@@ -648,6 +730,8 @@
     "alternativeTo": [],
     "tagline": "匯入學校課表並查看每日課程",
     "summary": "拾光課程表是給學生安排上課時間的電子課表。支援的學校可直接從教務系統匯入課程，再按日或按週查看。遇到臨時調課，長按課程就能調整。",
+    "taglineEn": "Import your school timetable and check classes by day or week",
+    "summaryEn": "ShiGuangSchedule is a class schedule app for students. At supported schools, you can import courses directly from the school's registration system. View a day or week at a time and long-press a class to adjust it when plans change.",
     "icon": "https://raw.githubusercontent.com/ShiGuangSchedule/shiguangschedule/HEAD/desktopApp/icons/ic_launcher.png",
     "screenshots": [
       "https://raw.githubusercontent.com/ShiGuangSchedule/shiguangschedule/HEAD/picture/Screenshot_1.png",
@@ -667,6 +751,8 @@
     "alternativeTo": [],
     "tagline": "在教室螢幕顯示課表和上下課提醒",
     "summary": "ClassIsland 是為教室大螢幕設計的課表看板。師生看一眼就知道下一堂要上什麼課、離打鐘還有多久，老師也可以設定上課前要出現的提醒。",
+    "taglineEn": "Show the class schedule and a countdown to the bell",
+    "summaryEn": "ClassIsland is a schedule board for large classroom screens. Teachers and students can see the next class and how long until the bell rings. Teachers can also set reminders to appear before class.",
     "icon": "https://raw.githubusercontent.com/ClassIsland/ClassIsland/HEAD/ClassIsland.Packaging/Images/Square44x44Logo.targetsize-256.png"
   },
   {
@@ -683,6 +769,8 @@
     ],
     "tagline": "複製外文段落就能對照翻譯",
     "summary": "CopyTranslator 是讀外文文件時用的剪貼簿翻譯工具。從 PDF 複製一整段論文後，它會整理因排版多出的換行，再把原文和譯文排在一起。",
+    "taglineEn": "Copy a passage to see a translation beside the original",
+    "summaryEn": "CopyTranslator watches your clipboard for text to translate as you read. Copy a paragraph from a research PDF and the app removes stray line breaks from the page layout before displaying both languages together.",
     "icon": "https://raw.githubusercontent.com/CopyTranslator/CopyTranslator/HEAD/docs/.vuepress/public/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/CopyTranslator/CopyTranslator/HEAD/assets/entoch.png",
@@ -692,6 +780,7 @@
   {
     "repo": "ciddwd/overlay-translator",
     "name": "屏譯",
+    "nameEn": "Screen Translator",
     "category": "education",
     "platforms": [
       "android"
@@ -699,6 +788,8 @@
     "alternativeTo": [],
     "tagline": "在手機畫面上直接翻譯漫畫和影片",
     "summary": "屏譯是能在其他 Android 應用程式上顯示譯文的翻譯工具。看漫畫時可把翻譯疊在對白旁邊，播放影片時則能從聲音產生雙語字幕。後者需要 Android 10 以上，而且播放器得允許擷取聲音。",
+    "taglineEn": "Translate comics and add bilingual video subtitles on Android",
+    "summaryEn": "Screen Translator overlays translations on other Android apps so you can read them beside the dialogue in a comic. It can also generate bilingual subtitles from speech in a video. That feature requires Android 10 or later and a player that allows audio capture.",
     "icon": null,
     "screenshots": [
       "https://raw.githubusercontent.com/ciddwd/overlay-translator/HEAD/docs/screenshots/home-capture-service.png",
@@ -717,6 +808,8 @@
     "alternativeTo": [],
     "tagline": "看影片查日文字幕並製作單字卡",
     "summary": "Memento 是為日文學習者設計的影片播放器。它能辨認字幕裡的詞形變化，搭配匯入的 Yomichan 辭典查字。連上 AnkiConnect 後，查到的詞還能直接做成 Anki 卡片。",
+    "taglineEn": "Look up words in Japanese subtitles and turn them into flashcards",
+    "summaryEn": "Memento is a video player for studying Japanese. It recognizes inflected words in subtitles and looks them up in Yomichan dictionaries you import. With AnkiConnect set up, you can add the words directly to Anki as flashcards.",
     "icon": "https://raw.githubusercontent.com/ripose-jp/Memento/HEAD/res/memento.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/ripose-jp/Memento/HEAD/example.png"
@@ -734,11 +827,14 @@
     "alternativeTo": [],
     "tagline": "用鋼琴或電腦鍵盤練和弦與音階",
     "summary": "Piano Trainer 是用來練習鋼琴和弦與音階的桌面軟體。接上 MIDI 鍵盤就能照題目彈奏，手邊沒有琴時也能用電腦鍵盤作答。",
+    "taglineEn": "Practice piano chords and scales with a MIDI or computer keyboard",
+    "summaryEn": "Piano Trainer is a desktop practice app for learning piano chords and scales. Play the notes it asks for on a connected MIDI keyboard or use your computer keyboard when you don't have a piano nearby.",
     "icon": "https://raw.githubusercontent.com/ZaneH/piano-trainer/HEAD/src-tauri/icons/icon.png"
   },
   {
     "repo": "tangshimin/MuJing",
     "name": "幕境",
+    "nameEn": "MuJing",
     "category": "education",
     "platforms": [
       "windows",
@@ -747,6 +843,8 @@
     "alternativeTo": [],
     "tagline": "從影片字幕挑出英文生字練聽寫",
     "summary": "幕境是讓你用自己喜歡的影片和文章學英文的工具。從字幕整理出想學的單字後，複習時能重播它出現的片段，聽原句練習拼字。",
+    "taglineEn": "Practice English dictation with clips from your favorite videos",
+    "summaryEn": "MuJing helps you study English vocabulary from videos and articles you choose. Pick words from the subtitles, then replay the clips where they appear to practice spelling each word as you hear it in context.",
     "icon": "https://raw.githubusercontent.com/tangshimin/MuJing/HEAD/src/main/resources/logo/logo.png"
   },
   {
@@ -759,6 +857,8 @@
     "alternativeTo": [],
     "tagline": "讓孩子離線和 AI 練習英語對話",
     "summary": "HiKid 是給兒童練英語口說的 Mac 應用程式。孩子對著麥克風說話，就能和 AI 聊天、聽故事或玩單字遊戲。語音辨識和對話都在電腦上處理，準備好模型後可以離線使用。",
+    "taglineEn": "Help kids practice spoken English offline with AI on a Mac",
+    "summaryEn": "HiKid is a Mac app where children practice speaking and listening to English. They can speak into the microphone to chat with AI, hear stories, or play word games. Once you've set up the models, speech recognition and conversation work offline on the Mac.",
     "icon": "https://raw.githubusercontent.com/xiaochong/hi-kid/HEAD/resources/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/xiaochong/hi-kid/HEAD/resources/preview1.png",
@@ -776,6 +876,8 @@
     "alternativeTo": [],
     "tagline": "翻譯學術 PDF 並保留公式與排版",
     "summary": "PDFMathTranslate 是為科學論文設計的 PDF 翻譯工具。它會辨認內文和數學公式，翻譯文字時盡量保留圖表與段落位置，還能輸出方便核對的雙語文件。",
+    "taglineEn": "Translate research PDFs while keeping equations and page layouts",
+    "summaryEn": "PDFMathTranslate distinguishes text from formulas when translating scientific papers. It aims to keep figures and paragraphs in place and can produce a bilingual PDF so you can check the translation against the original.",
     "useOrgIcon": true
   },
   {
@@ -788,6 +890,8 @@
     "alternativeTo": [],
     "tagline": "看影片配雙語字幕練外語聽力",
     "summary": "LLPlayer 是著重外語學習的 Windows 影片播放器。沒有字幕時可以用語音辨識產生字幕，再把譯文和原文一起顯示。碰到陌生單字，直接在字幕上就能查詢。",
+    "taglineEn": "Practice listening with bilingual subtitles on Windows",
+    "summaryEn": "LLPlayer is a Windows video player for language learners. If a video lacks subtitles, generate them with speech recognition and display the translation alongside the original. Look up unfamiliar words directly in the subtitles.",
     "icon": "https://raw.githubusercontent.com/umlx5h/LLPlayer/HEAD/LLPlayer.png",
     "screenshots": [
       "https://raw.githubusercontent.com/umlx5h/LLPlayer/HEAD/LLPlayer-screenshot.jpg"
@@ -805,6 +909,8 @@
     "alternativeTo": [],
     "tagline": "閱讀課本和論文並查閱文獻引用",
     "summary": "Sioyek 是針對教科書和研究論文設計的 PDF 閱讀器。讀到引用編號時，可以在原頁旁邊預覽參考文獻，查完就能接著讀，省去來回翻頁的工夫。",
+    "taglineEn": "Preview citations without losing your place in a PDF",
+    "summaryEn": "Sioyek is a PDF reader designed for textbooks and research papers. When you come across a citation number, preview the reference beside the current page and keep reading without flipping back and forth.",
     "icon": "https://raw.githubusercontent.com/ahrm/sioyek/HEAD/android/res/drawable-xxxhdpi/icon.png"
   },
   {
@@ -821,6 +927,8 @@
     ],
     "tagline": "瀏覽外文網頁時逐段對照翻譯",
     "summary": "FluentRead 是在瀏覽器裡閱讀外文的雙語翻譯擴充套件。可以讓整頁的譯文跟著原文排列，也能只翻譯滑鼠指到的一段，替常看的網站分別設定顯示方式。",
+    "taglineEn": "Read web pages with a translation beside each paragraph",
+    "summaryEn": "FluentRead is a browser extension for bilingual reading. Display translations alongside the original text throughout a page, or translate just the paragraph under your pointer. You can choose a different layout for each site.",
     "icon": "https://raw.githubusercontent.com/FluentRead/FluentRead/HEAD/assets/brand/icon-512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/FluentRead/FluentRead/HEAD/docs/public/screenshots/en/readme-hero-en.png"
@@ -837,6 +945,8 @@
     "alternativeTo": [],
     "tagline": "邊練英文打字邊記單字拼法",
     "summary": "Qwerty Learner 是把英文單字練習做成打字測驗的網站。選好詞庫後，跟著發音把單字逐個敲出來，打錯的字會收進錯題本，方便集中複習。",
+    "taglineEn": "Practice typing and spelling English words at the same time",
+    "summaryEn": "Qwerty Learner turns English vocabulary practice into a typing test in your browser. Choose a word list, listen to each pronunciation, and type what you hear. Words you miss go into a separate list for review.",
     "icon": "https://raw.githubusercontent.com/RealKai42/qwerty-learner/HEAD/src-tauri/icons/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/RealKai42/qwerty-learner/HEAD/docs/Screenshot.png",
@@ -854,6 +964,8 @@
     "alternativeTo": [],
     "tagline": "練習英文聽寫和整篇文章默寫",
     "summary": "TypeWords 是能練單字也能練文章的英文學習網站。同一份材料可以先照著打，再換成聽寫或憑記憶拼出來。選用智慧模式時，系統會依記憶曲線安排複習。",
+    "taglineEn": "Practice English dictation and type whole passages from memory",
+    "summaryEn": "TypeWords is a website for practicing English with individual words or full passages. Copy the text first, then try the same material as dictation or type it from memory. An optional smart mode schedules reviews based on how memory fades over time.",
     "icon": null,
     "screenshots": [
       "https://raw.githubusercontent.com/zyronon/TypeWords/HEAD/public/imgs/words.png",
@@ -871,6 +983,8 @@
     "alternativeTo": [],
     "tagline": "用 AI 把學習主題做成互動課程",
     "summary": "OpenMAIC 是能依照主題或教材產生互動課堂的 AI 學習平台。上課時可以向虛擬老師提問，和模擬同學一起討論，還能透過隨堂測驗檢查自己學會了多少。",
+    "taglineEn": "Turn a topic or study material into an interactive AI lesson",
+    "summaryEn": "OpenMAIC is an AI learning platform that builds a virtual class around a subject or materials you provide. Ask the virtual teacher questions, join a discussion with simulated classmates, and check your understanding with short quizzes.",
     "homepage": "https://open.maic.chat/",
     "icon": null,
     "screenshots": [
@@ -887,6 +1001,8 @@
     "alternativeTo": [],
     "tagline": "用插畫和英美發音記雅思單字",
     "summary": "Word Atlas 是以插畫呈現雅思詞彙的學習網站。每張字卡都能切換英式和美式發音，複習時間會依熟悉程度調整。打開星圖，還能從星星的亮度看出哪些主題需要多練習。",
+    "taglineEn": "Learn IELTS vocabulary with illustrated flashcards and audio",
+    "summaryEn": "Word Atlas is a vocabulary website for students preparing for the IELTS exam. Switch between British and American pronunciation and review each word on a schedule that adapts to how well you know it. A star map uses brightness to show which topics need practice.",
     "icon": "https://raw.githubusercontent.com/designfuchen/word-atlas/HEAD/public/icon-512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/designfuchen/word-atlas/HEAD/docs/assets/atlas-desktop.jpg",
@@ -904,6 +1020,8 @@
     "alternativeTo": [],
     "tagline": "查化學元素性質並旋轉原子模型",
     "summary": "Future Style Periodic Table 是一張可互動的化學元素週期表。點選元素就能查電子組態、同位素和化合價，也能拖曳旋轉立體原子模型。切到熱圖則可比較不同元素的性質。",
+    "taglineEn": "Compare chemical elements and rotate 3D models of atoms",
+    "summaryEn": "Future Style Periodic Table is an interactive guide to the chemical elements. Select an element to check its electron configuration, isotopes, and valences, or drag to rotate its atomic model. Switch to a heat map to compare properties across elements.",
     "icon": null,
     "screenshots": [
       "https://raw.githubusercontent.com/SeanWong17/Future-Style-Periodic-Table/HEAD/images/overview.png",
@@ -921,6 +1039,8 @@
     "alternativeTo": [],
     "tagline": "架設線上教室並編寫教材和測驗",
     "summary": "LearnHouse 是讓老師自行架設課程網站的教學平台。編輯講義時能在段落間插入影片、數學公式和記憶卡，再加上小考讓學生邊讀邊練習。",
+    "taglineEn": "Host an online classroom and build lessons with quizzes",
+    "summaryEn": "LearnHouse lets teachers run a course website on their own server. Place videos, math formulas, and flashcards between paragraphs of a lesson, then add short quizzes so students can practice as they read.",
     "icon": "https://raw.githubusercontent.com/learnhouse/learnhouse/HEAD/docs/public/favicons/android-chrome-512x512.png"
   }
 ]

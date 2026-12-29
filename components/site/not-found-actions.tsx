@@ -1,8 +1,8 @@
 "use client";
 
-import Link from "next/link";
 import { SearchIcon, ShuffleIcon } from "lucide-react";
 
+import { Link } from "@/components/site/lang";
 import { useOpenSearch } from "@/components/site/search";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -14,7 +14,7 @@ export function NotFoundActions() {
       <div className="flex flex-wrap items-center gap-3">
         <Button className="h-12 rounded-full px-6 text-base font-bold" onClick={() => openSearch()}>
           <SearchIcon aria-hidden className="size-4.5" />
-          搜尋開源軟體
+          Search apps
         </Button>
         <Link
           href="/explore/"
@@ -24,28 +24,38 @@ export function NotFoundActions() {
           )}
         >
           <ShuffleIcon aria-hidden className="size-4.5" />
-          隨機探索一套
+          Surprise me
         </Link>
         <Link
           href="/apps/"
           className={cn(buttonVariants({ variant: "outline" }), "h-12 rounded-full px-6 text-base font-bold")}
         >
-          看全部軟體
+          All apps
         </Link>
       </div>
 
       <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
-        <span>常去頁面：</span>
+        <span>Popular pages:</span>
         <Link href="/alternatives/" className="rounded-full bg-muted px-3 py-1 font-semibold text-foreground hover:bg-accent">
-          找付費軟體替代品
+          Alternatives
         </Link>
         <Link href="/rank/" className="rounded-full bg-muted px-3 py-1 font-semibold text-foreground hover:bg-accent">
-          熱門排行榜
+          Rankings
         </Link>
         <Link href="/self-hosted/" className="rounded-full bg-muted px-3 py-1 font-semibold text-foreground hover:bg-accent">
-          自架服務
+          Self-hosted
         </Link>
       </div>
+
+      <p lang="zh-Hant-TW" className="text-muted-foreground">
+        找不到這個頁面。
+        <a
+          href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/zh/`}
+          className="ml-1 font-semibold text-primary underline underline-offset-4"
+        >
+          回中文首頁
+        </a>
+      </p>
     </div>
   );
 }

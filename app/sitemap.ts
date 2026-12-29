@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAllApps, getProducts } from "@/lib/catalog";
+import { LANGS } from "@/lib/catalog/types";
+import { htmlLang, localePath } from "@/lib/i18n";
 import { getRankings } from "@/lib/rank";
 import { site } from "@/lib/site";
 
@@ -15,9 +17,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/tags/",
     "/submit/",
     "/about/",
-    ...getRankings().map((ranking) => "/rank/" + ranking.id + "/"),
-    ...getAllApps().map((app) => "/apps/" + app.id + "/"),
-    ...getProducts().map((product) => "/alternatives/" + product.slug + "/"),
+    ...getRankings("en").map((ranking) => "/rank/" + ranking.id + "/"),
+    ...getAllApps("en").map((app) => "/apps/" + app.id + "/"),
+    ...getProducts("en").map((product) => "/alternatives/" + product.slug + "/"),
   ];
-  return paths.map((path) => ({ url: site.url + path }));
+  return paths.flatMap((path) => {
+    const languages = Object.fromEntries(LANGS.map((lang) => [htmlLang[lang], site.url + localePath(lang, path)]));
+    return LANGS.map((lang) => ({ url: site.url + localePath(lang, path), alternates: { languages } }));
+  });
 }

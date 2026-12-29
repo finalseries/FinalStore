@@ -3,6 +3,8 @@
 import { useSyncExternalStore } from "react";
 import { toast } from "sonner";
 
+import type { I18n } from "@/lib/i18n";
+
 const KEY = "finalstore:favorites";
 const none: string[] = [];
 let cache: { raw: string | null; ids: string[] } = { raw: null, ids: none };
@@ -81,18 +83,18 @@ export function toggleFavorite(id: string) {
 }
 
 /** Toggles favorite and offers an immediate undo toast on removal. */
-export function toggleFavoriteWithToast(id: string, name: string) {
+export function toggleFavoriteWithToast(id: string, name: string, t: I18n["t"]) {
   const previous = read();
   const added = toggleFavorite(id);
   if (added) {
-    toast.success(`已收藏 ${name}`);
+    toast.success(t(`Saved ${name}`, `已收藏 ${name}`));
   } else {
-    toast(`已從收藏移除 ${name}`, {
+    toast(t(`Removed ${name}`, `已從收藏移除 ${name}`), {
       action: {
-        label: "復原",
+        label: t("Undo", "復原"),
         onClick: () => {
           write(previous);
-          toast.success(`已復原 ${name}`);
+          toast.success(t(`${name} is back`, `已復原 ${name}`));
         },
       },
     });

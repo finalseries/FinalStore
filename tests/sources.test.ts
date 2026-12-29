@@ -1,5 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { getAllApps, getRecentlyRecommended } from "../lib/catalog";
 import {
   parseAwesome,
   parseHello,
@@ -9,6 +10,34 @@ import {
   parseOpen,
   mentions,
 } from "../scripts/sources";
+
+test("source labels keep the issue number and ranking in both languages", () => {
+  const english = getAllApps("en");
+  const chinese = getAllApps("zh");
+  for (const [i, app] of english.entries()) {
+    for (const [j, { source, label, url }] of app.sources.entries()) {
+      const zh = chinese[i].sources[j];
+      assert.equal(zh.url, url);
+      assert.equal(zh.source, source);
+      if (source === "hellogithub") {
+        const issue = Number(url.match(/HelloGitHub(\d+)\.md$/)?.[1]);
+        assert.ok(issue, url);
+        assert.equal(label, "HelloGitHub issue " + issue);
+        assert.equal(zh.label, "HelloGitHub 第 " + issue + " 期");
+      } else if (source === "ruanyifeng") {
+        const issue = Number(url.match(/issue-(\d+)\.md$/)?.[1]);
+        assert.ok(issue, url);
+        assert.equal(label, "Ruan Yifeng's Weekly issue " + issue);
+        assert.equal(zh.label, "阮一峰週刊第 " + issue + " 期");
+      } else {
+        assert.equal(zh.label, label);
+      }
+    }
+  }
+  const ranked = getRecentlyRecommended("en").map((app) => app.id);
+  assert.ok(ranked.length);
+  assert.deepEqual(ranked, getRecentlyRecommended("zh").map((app) => app.id));
+});
 
 test("weekly accepts numbered project links only in dedicated sections", () => {
   const body = [

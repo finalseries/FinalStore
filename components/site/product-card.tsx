@@ -1,11 +1,11 @@
 import { ProductCardView, type ProductCardData } from "@/components/site/product-card-view";
 import { getAlternatives } from "@/lib/catalog";
-import type { Product } from "@/lib/catalog/types";
+import type { Lang, Product } from "@/lib/catalog/types";
 
 export { ProductCardView, type ProductCardData };
 
-export function toProductCardData(product: Product): ProductCardData {
-  const apps = getAlternatives(product.slug);
+export function toProductCardData(lang: Lang, product: Product): ProductCardData {
+  const apps = getAlternatives(lang, product.slug);
   return {
     slug: product.slug,
     name: product.name,
@@ -21,17 +21,12 @@ export function toProductCardData(product: Product): ProductCardData {
   };
 }
 
-/** A product people already use, with the icons of what can replace it. */
-export function ProductCard({ product }: { product: Product }) {
-  return <ProductCardView item={toProductCardData(product)} />;
-}
-
-export function ProductGrid({ products }: { products: Product[] }) {
+export function ProductGrid({ lang, products }: { lang: Lang; products: Product[] }) {
   return (
     <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3 xl:grid-cols-4">
       {products.map((p) => (
         <li key={p.slug} className="min-w-0">
-          <ProductCard product={p} />
+          <ProductCardView lang={lang} item={toProductCardData(lang, p)} />
         </li>
       ))}
     </ul>

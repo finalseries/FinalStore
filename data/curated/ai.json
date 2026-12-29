@@ -11,6 +11,8 @@
     "alternativeTo": [],
     "tagline": "依照電腦的記憶體和顯示卡挑選本機模型",
     "summary": "llmfit 是評估電腦能執行哪些語言模型的命令列工具。它會讀取處理器、記憶體和顯示卡規格，下載前就能比較不同模型的資源需求。",
+    "taglineEn": "Find language models your computer can run",
+    "summaryEn": "The llmfit command-line tool checks your processor, memory, and graphics card. Compare the hardware requirements of hundreds of language models before you download one.",
     "screenshots": [
       "https://raw.githubusercontent.com/alexsjones/llmfit/HEAD/assets/cluster-plan-several.png"
     ],
@@ -30,6 +32,8 @@
     ],
     "tagline": "在自己的電腦下載和執行開放模型",
     "summary": "Ollama 是桌面模型執行工具，可下載語言模型，在本機對話或供其他程式呼叫。也能選雲端模型，使用前要分清運算位置。",
+    "taglineEn": "Download models for local chats and apps",
+    "summaryEn": "Ollama runs language models on your computer. Chat with a model directly or connect it to another app. Ollama also offers cloud models, so check where your chosen model runs before sending a prompt.",
     "icon": "https://raw.githubusercontent.com/ollama/ollama/HEAD/docs/logo.svg"
   },
   {
@@ -47,6 +51,8 @@
     ],
     "tagline": "下載語言模型後直接在電腦上對話",
     "summary": "Jan 是能在個人電腦執行語言模型的聊天軟體。選擇本機模式時，先下載模型，之後可以離線提問。",
+    "taglineEn": "Download a language model and chat offline",
+    "summaryEn": "Jan brings AI chat to your desktop. Choose local mode and download a model first, then ask questions even when your computer is offline.",
     "license": "Apache-2.0",
     "icon": "https://raw.githubusercontent.com/janhq/jan/HEAD/web-app/public/images/jan-logo.png"
   },
@@ -65,6 +71,8 @@
     ],
     "tagline": "讓筆電離線回答問題，無須申請 API 金鑰",
     "summary": "GPT4All 是能在個人電腦上執行大型語言模型的桌面聊天工具。支援部分 DeepSeek R1 蒸餾模型，回答問題時無須呼叫遠端 API。",
+    "taglineEn": "Ask questions offline on your laptop without an API key",
+    "summaryEn": "GPT4All is a desktop chat app that runs language models on your computer. It supports several smaller models derived from DeepSeek R1 and can answer questions without contacting a remote service.",
     "icon": "https://raw.githubusercontent.com/nomic-ai/gpt4all/HEAD/gpt4all-chat/icons/gpt4all.svg"
   },
   {
@@ -79,6 +87,8 @@
     "alternativeTo": [],
     "tagline": "讓自己的應用程式在本機執行語言模型",
     "summary": "llama.cpp 是以 C 和 C++ 開發的推論工具，可在本機載入語言或多模態模型。想先試效果，可以開啟內建聊天介面，再決定如何整合。",
+    "taglineEn": "Run language models locally in your own apps",
+    "summaryEn": "Written in C and C++, llama.cpp runs language and multimodal models on your computer. Try a model in the built-in chat interface before integrating it into an app.",
     "screenshots": [
       "https://github.com/user-attachments/assets/88726b48-1713-48aa-a525-95a02e78afc4",
       "https://github.com/user-attachments/assets/b402f972-2e32-4def-8771-8d849f08cf2e"
@@ -99,6 +109,8 @@
     ],
     "tagline": "在同一個工作區切換模型、對話和查閱知識庫",
     "summary": "Cherry Studio 是能接上多種模型的桌面 AI 工具。可以在對話中使用知識庫，也能替代理程式安排定期工作。",
+    "taglineEn": "Consult a knowledge base as you chat with different AI models",
+    "summaryEn": "Cherry Studio is a desktop workspace for AI conversations and automated tasks. Connect several models, draw on a knowledge base in a chat, or schedule an AI agent to repeat a task.",
     "screenshots": [
       "https://raw.githubusercontent.com/cherryhq/cherry-studio/HEAD/.github/images/readme/provider-light-en.webp",
       "https://raw.githubusercontent.com/cherryhq/cherry-studio/HEAD/.github/images/readme/agent-light-en.webp",
@@ -119,6 +131,8 @@
     "alternativeTo": [],
     "tagline": "用同一個桌面視窗操作不同的 AI 聊天服務",
     "summary": "Chatbox Community Edition 是支援 ChatGPT、Claude 等模型的桌面聊天用戶端。這裡收錄社群版，仍需另行連接要使用的模型服務。",
+    "taglineEn": "Chat with Claude and ChatGPT in one desktop window",
+    "summaryEn": "Chatbox Community Edition brings conversations with different AI models into a single desktop app. Before you start, connect it to each model service you want to use.",
     "screenshots": [
       "https://raw.githubusercontent.com/chatboxai/chatbox/HEAD/doc/statics/snapshot_light.png",
       "https://raw.githubusercontent.com/chatboxai/chatbox/HEAD/doc/statics/snapshot_dark.png"
@@ -141,6 +155,8 @@
     ],
     "tagline": "匯入自己的文件，讓 AI 依照內容回答問題",
     "summary": "AnythingLLM 是能匯入文件供模型查詢的 AI 工作區，問答時可以按主題指定參考資料。個人可以裝桌面版，多人共用則可自行部署。",
+    "taglineEn": "Choose which documents an AI consults for each topic",
+    "summaryEn": "AnythingLLM is an AI workspace where you can ask questions about documents you import. Group reference materials by topic so each conversation draws on the right files. Install the desktop app for personal use or host a shared workspace for a team.",
     "icon": "https://raw.githubusercontent.com/mintplex-labs/anything-llm/HEAD/frontend/public/favicon.png"
   },
   {
@@ -155,6 +171,8 @@
     "alternativeTo": [],
     "tagline": "把多種語言的錄音辨識成逐字稿",
     "summary": "Whisper 是語音辨識模型，可以辨別語言、轉錄語音或翻成英文。這個專案提供模型和程式工具，使用前需要準備執行環境。",
+    "taglineEn": "Transcribe recordings in many languages or translate into English",
+    "summaryEn": "Whisper is a speech recognition model that can identify the language in a recording, transcribe it, or translate speech into English. The project supplies models and programming tools. You'll need to set up the software to run them.",
     "icon": null
   },
   {
@@ -171,6 +189,8 @@
     "alternativeTo": [],
     "tagline": "讓電腦或行動裝置在本機把語音轉成文字",
     "summary": "whisper.cpp 是以 C 和 C++ 執行 Whisper 模型的本機語音辨識工具。針對 Apple 晶片另有加速支援，使用時要先取得模型檔。",
+    "taglineEn": "Transcribe speech on a computer or mobile device",
+    "summaryEn": "The C and C++ library whisper.cpp runs OpenAI's Whisper speech recognition model on your device. It supports hardware acceleration on Apple silicon. You'll need to download a model file first.",
     "icon": null
   },
   {
@@ -187,6 +207,8 @@
     ],
     "tagline": "在自己的電腦產生圖片並分層修改構圖",
     "summary": "InvokeAI 是能用開放模型產生圖像或影片的創作軟體。除了圖層畫布，還有節點編輯器可以安排處理步驟，運算由本機負責。",
+    "taglineEn": "Generate images on your computer and edit them in layers",
+    "summaryEn": "InvokeAI runs open models on your computer to create images and videos. Arrange a scene on a layered canvas or link steps in a node editor to control how the software processes an image.",
     "screenshots": [
       "https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/workflows.webp",
       "https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/find.webp"
@@ -207,6 +229,8 @@
     ],
     "tagline": "把 AI 繪圖步驟接成可以重複使用的流程",
     "summary": "ComfyUI 是節點式的 AI 創作工具。把模型和處理步驟連起來後，可以單獨調整某個環節的參數，比較前後差異。",
+    "taglineEn": "Connect the steps of an AI image workflow and reuse it",
+    "summaryEn": "ComfyUI gives you a visual editor for generating images with AI. Connect blocks that represent models and processing steps, then adjust a single block to see how it changes the picture.",
     "screenshots": [
       "https://github.com/user-attachments/assets/59232d56-277e-4144-9a77-9fc972925874"
     ],
@@ -226,6 +250,8 @@
     ],
     "tagline": "輸入文字描述或參考圖片來產生新圖",
     "summary": "Stable Diffusion Web UI 是用瀏覽器操作 Stable Diffusion 的圖片生成工具，可輸入文字或提供參考圖。自行安裝時仍需準備 Python 等執行環境。",
+    "taglineEn": "Create images from a description or a reference picture",
+    "summaryEn": "Stable Diffusion Web UI gives you browser controls for generating images with Stable Diffusion. Start with a text prompt or supply an image to guide the result. A local installation requires Python and other supporting software.",
     "screenshots": [
       "https://raw.githubusercontent.com/automatic1111/stable-diffusion-webui/HEAD/screenshot.png"
     ],
@@ -244,6 +270,8 @@
     ],
     "tagline": "架設能共用專案指示和參考檔案的 AI 聊天室",
     "summary": "LibreChat 是可自行部署的 AI 對話介面，需連接模型服務。分享專案後成員能共用檔案與指示，個人對話則要另行分享。",
+    "taglineEn": "Share project files and AI instructions with a team",
+    "summaryEn": "LibreChat gives teams a self-hosted chat interface that you connect to an AI model service. Everyone on a shared project can use its files and instructions. Individual chats stay private unless you share them separately.",
     "icon": "https://raw.githubusercontent.com/librechat-ai/librechat/HEAD/client/public/assets/icon-192x192.png"
   },
   {
@@ -261,6 +289,8 @@
     ],
     "tagline": "在自己電腦上執行對話、繪圖和語音模型",
     "summary": "LocalAI 是在個人電腦或伺服器上執行 AI 模型的工具。透過內建介面就能聊天或產生圖片，沒有獨立顯示卡也能執行部分模型。Windows 桌面版仍在測試。",
+    "taglineEn": "Run chat, image, and speech models on your computer or server",
+    "summaryEn": "LocalAI runs AI models on your own hardware, with a built-in interface for chatting and creating images. Some models work without a dedicated graphics card. The Windows desktop app is still in testing.",
     "icon": "https://raw.githubusercontent.com/mudler/LocalAI/HEAD/website/static/img/brand/android-chrome-512x512.png"
   },
   {
@@ -277,6 +307,8 @@
     "alternativeTo": [],
     "tagline": "從常用的通訊軟體交辦工作給 AI",
     "summary": "OpenClaw 是在自己電腦上運作的 AI 助理。連上 Telegram 或 Discord 後，就能在聊天室交辦工作。若選用雲端模型，提問內容仍會傳給該服務商。",
+    "taglineEn": "Give an AI assistant tasks from Telegram or Discord",
+    "summaryEn": "OpenClaw runs a personal AI assistant on your computer. Connect Telegram or Discord to give it instructions in a chat. If you choose a cloud model, the provider still receives your prompts.",
     "icon": "https://raw.githubusercontent.com/openclaw/openclaw/HEAD/apps/linux/src-tauri/icons/icon.png"
   },
   {
@@ -293,6 +325,8 @@
     ],
     "tagline": "在電腦上錄下會議並整理成摘要",
     "summary": "Meetily 是能把會議錄音轉成逐字稿和摘要的桌面助理。轉錄可在本機完成，摘要則能選用透過 Ollama 執行的模型，或交給雲端服務處理。",
+    "taglineEn": "Record meetings and turn them into transcripts and summaries",
+    "summaryEn": "Meetily is a desktop meeting assistant that can transcribe audio locally and label speakers. For summaries, run a model on your computer through Ollama or choose a cloud service.",
     "icon": "https://raw.githubusercontent.com/Zackriya-Solutions/meetily/HEAD/frontend/public/icon_128x128.png",
     "screenshots": [
       "https://raw.githubusercontent.com/Zackriya-Solutions/meetily/HEAD/docs/home.png",
@@ -309,6 +343,8 @@
     "alternativeTo": [],
     "tagline": "讓 AI 同時查找私人文件和網頁資料",
     "summary": "Khoj 是可自行架設的個人資料查詢助理。把筆記、PDF 和 Word 文件加入索引後，提問時就能一併搜尋網路資料。使用前要接上本機模型或雲端模型服務。",
+    "taglineEn": "Search your own files and the web at the same time",
+    "summaryEn": "Khoj is a personal research assistant you can host yourself. Add notes, PDFs, and Word documents to its index so it can search them alongside the web. Connect a local model or a cloud AI service before you start.",
     "icon": "https://raw.githubusercontent.com/khoj-ai/khoj/HEAD/src/interface/web/public/assets/icons/khoj_lantern_512x512.png"
   },
   {
@@ -323,6 +359,8 @@
     ],
     "tagline": "搜尋網頁或論文，整理附有出處的回答",
     "summary": "Vane 是需要自行架設的 AI 搜尋工具。提問時能把範圍限定在學術論文、討論區或指定網站，再沿著回答中的引用連結核對原文。",
+    "taglineEn": "Search papers, forums, or websites and check the sources",
+    "summaryEn": "Vane is an AI search engine you host yourself. Limit a question to academic papers, forum discussions, or sites you choose, then follow the citations in the answer to read the original sources.",
     "icon": "https://raw.githubusercontent.com/ItzCrazyKns/Vane/HEAD/public/icon.png"
   },
   {
@@ -342,6 +380,8 @@
     ],
     "tagline": "用同一個介面和不同 AI 模型聊天",
     "summary": "NextChat 是能切換多家模型服務的聊天軟體。可以把翻譯或校稿時常用的指示做成範本，下次開新對話時直接套用。自行架設時需設定模型服務的 API 金鑰。",
+    "taglineEn": "Switch AI models and reuse prompts across chats",
+    "summaryEn": "NextChat brings several AI providers into one chat app. Save your usual translation or proofreading instructions as a template for new conversations. To host NextChat yourself, supply an API key from your model provider.",
     "icon": "https://raw.githubusercontent.com/ChatGPTNextWeb/NextChat/HEAD/src-tauri/icons/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/ChatGPTNextWeb/NextChat/HEAD/docs/images/settings.png",
@@ -363,6 +403,8 @@
     "alternativeTo": [],
     "tagline": "在本機把文字製成旁白或把錄音轉成文字",
     "summary": "VoiceStudio 是結合語音合成和錄音轉寫的製作工具。下載需要的模型後，可在裝置上離線處理語音，製作有聲書時還能把多段文字排入佇列依序朗讀。",
+    "taglineEn": "Narrate text and transcribe recordings offline",
+    "summaryEn": "VoiceStudio turns scripts into speech and recordings into text. For an audiobook, queue up passages in the order you want them read. Download the models you need first to work offline.",
     "icon": "https://raw.githubusercontent.com/debpalash/VoiceStudio/HEAD/electron/build/icons/icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/debpalash/VoiceStudio/HEAD/docs/media/electron/voice-cloning.webp",
@@ -384,6 +426,8 @@
     "alternativeTo": [],
     "tagline": "和能開口回話的桌面虛擬角色聊天",
     "summary": "AIRI 是能用語音交談的虛擬夥伴軟體。可以載入 Live2D 或 VRM 角色，選擇對話模型和語音合成服務，讓角色用指定的聲音回話。",
+    "taglineEn": "Talk to a virtual character and choose how it sounds",
+    "summaryEn": "AIRI is a virtual companion you can talk to in real time. Load a Live2D or VRM character, then pick a chat model and a speech service to give the character a voice.",
     "icon": "https://raw.githubusercontent.com/moeru-ai/airi/HEAD/packages/stage-ui/public/favicon.svg"
   },
   {
@@ -398,6 +442,8 @@
     ],
     "tagline": "讓 AI 搜尋多個來源並撰寫附出處的報告",
     "summary": "Local Deep Research 是能自行架設的資料研究助理。你可以指定搜尋引擎和語言模型，讓它針對問題搜尋資料，再從報告中的引文查回來源。",
+    "taglineEn": "Research a question across sources and get a report with citations",
+    "summaryEn": "Local Deep Research searches multiple sources and writes a report on a question you ask. You can host it yourself and choose the language model and search engines it uses. Follow citations back to papers, web pages, or your own documents.",
     "icon": "https://raw.githubusercontent.com/LearningCircuit/local-deep-research/HEAD/src/local_deep_research/web/static/favicon.png"
   },
   {
@@ -412,6 +458,8 @@
     "alternativeTo": [],
     "tagline": "從使用中的視窗叫出 AI 解讀畫面",
     "summary": "Everywhere 是能參考目前視窗內容的桌面 AI 助理。遇到看不懂的畫面或段落時，可以就地選取內容提問，也能指定本機檔案讓它查找資料。",
+    "taglineEn": "Ask AI to explain what's on your screen",
+    "summaryEn": "Everywhere is a desktop AI assistant that can see the contents of your active window. Select a confusing passage and ask about it without switching apps, or point the assistant to local files for more information.",
     "icon": "https://raw.githubusercontent.com/Sylinko/Everywhere/HEAD/img/Everywhere.png",
     "screenshots": [
       "https://github.com/user-attachments/assets/e14ee25d-0225-4633-ad60-e53c433d40d0",
@@ -430,6 +478,8 @@
     "alternativeTo": [],
     "tagline": "在電腦用 AI 製作配音和音樂",
     "summary": "yovoice 是在本機合成語音和製作音樂的桌面工具。要試聽廣播劇腳本，可以匯入文字或字幕，逐句指定角色和說話情緒，再產生各段配音。",
+    "taglineEn": "Produce voice tracks and music offline",
+    "summaryEn": "The yovoice desktop studio generates speech and music on your computer. To hear a script performed, import the text or subtitles and choose a character and tone of voice for each line.",
     "icon": "https://raw.githubusercontent.com/leemysw/yovoice/HEAD/desktop/linux/resources/yovoice.png"
   },
   {
@@ -444,6 +494,8 @@
     "alternativeTo": [],
     "tagline": "讓多個 AI 助理分工整理報告",
     "summary": "Eigent 是能把研究工作分派給多個 AI 助理的桌面軟體。撰寫報告時，可以讓一個助理查資料、另一個分析數據，最後再彙整結果。自行部署時也能接上電腦裡的模型。",
+    "taglineEn": "Split research for a report among several AI assistants",
+    "summaryEn": "The Eigent desktop app coordinates a team of AI assistants. One can look up sources while another analyzes data, and you can combine their findings in a report. A self-hosted setup can use models on your computer.",
     "icon": "https://raw.githubusercontent.com/eigent-ai/eigent/HEAD/build/icon.png"
   },
   {
@@ -461,6 +513,8 @@
     ],
     "tagline": "用自選的 AI 模型查閱本機文件",
     "summary": "SurfSense 是用來查找、整理和編修私人文件的 AI 工具。文件索引留在自己的硬碟上，可以選用本機模型離線工作，也能把問題交給遠端模型處理。",
+    "taglineEn": "Search and edit private documents with a model you choose",
+    "summaryEn": "SurfSense helps you find, organize, and edit documents with AI. The search index stays on your drive. Choose a local model to work offline or send questions to a remote model.",
     "icon": "https://raw.githubusercontent.com/MODSetter/SurfSense/HEAD/surfsense_local/electron/build/icons/packaged/icon.png"
   },
   {
@@ -475,6 +529,8 @@
     ],
     "tagline": "在 Mac 離線聽寫並標記會議發言者",
     "summary": "FluidVoice 是在 Mac 上把口述內容和會議錄音轉成文字的工具。平常可以對著麥克風輸入文字，開會時則能分辨不同發言者，無須另外邀請錄音機器人加入。",
+    "taglineEn": "Dictate offline and see who said what in a meeting",
+    "summaryEn": "FluidVoice turns speech into text on your Mac. On Apple silicon Macs running macOS 15 or later, it can also record meetings and label each speaker in the transcript without a bot joining the call.",
     "icon": "https://raw.githubusercontent.com/altic-dev/FluidVoice/HEAD/Sources/Fluid/Assets.xcassets/BrandIcon.imageset/brand-icon%402x.png"
   },
   {
@@ -488,6 +544,8 @@
     "alternativeTo": [],
     "tagline": "按住快捷鍵說話，在游標處輸入文字",
     "summary": "Amical 是在 Windows 和 Mac 上用語音打字的工具。下載模型後就能離線聽寫，若聽寫內容有誤，可以從歷史紀錄重播錄音或重新辨識。",
+    "taglineEn": "Hold down a hotkey to dictate at the cursor",
+    "summaryEn": "With Amical, you can dictate text on Windows or macOS. Download a speech model to work offline. If a word comes out wrong, replay the recording from your history or have Amical transcribe it again.",
     "icon": "https://raw.githubusercontent.com/amicalhq/amical/HEAD/apps/desktop/assets/icon-256x256.png"
   },
   {
@@ -500,6 +558,8 @@
     "alternativeTo": [],
     "tagline": "把 Android 鍵盤換成離線英文聽寫",
     "summary": "Transcribro 是在 Android 裝置上辨識英文的語音鍵盤。除了切換鍵盤直接說話，也能將它設為系統的語音辨識服務，供支援這項設定的應用程式使用。",
+    "taglineEn": "Dictate English offline with an Android voice keyboard",
+    "summaryEn": "Transcribro turns English speech into text on your Android device. Switch to its keyboard to dictate, or set it as the system speech recognition service for apps that support that setting.",
     "icon": "https://raw.githubusercontent.com/soupslurpr/Transcribro/HEAD/app/src/main/ic_launcher-accrescent.png",
     "screenshots": [
       "https://raw.githubusercontent.com/soupslurpr/Transcribro/HEAD/Screenshot_20250214-223133.png"
@@ -515,6 +575,8 @@
     "alternativeTo": [],
     "tagline": "在 Linux 桌面以語音輸入文字",
     "summary": "Vocalinux 是能將口述內容送進使用中視窗的 Linux 聽寫工具。它支援 X11 和 Wayland 桌面，下載模型後可依照電腦效能選用不同的離線辨識引擎。",
+    "taglineEn": "Dictate into the active window on a Linux desktop",
+    "summaryEn": "Vocalinux types what you say into Linux apps on X11 and Wayland. Choose an offline speech engine that suits your hardware, such as Whisper or Vosk, and download its model before dictating.",
     "icon": "https://raw.githubusercontent.com/VocaHQ/vocalinux/HEAD/snap/gui/vocalinux.png",
     "screenshots": [
       "https://raw.githubusercontent.com/VocaHQ/vocalinux/HEAD/web/public/screenshots/settings-speech-engine.png"
@@ -530,6 +592,8 @@
     "alternativeTo": [],
     "tagline": "按住大寫鎖定鍵說話，放開就輸入",
     "summary": "CapsWriter-Offline 是在 Windows 上離線辨識語音的輸入工具。另行下載辨識模型後，按住 Caps Lock 說話，放開就會輸入文字。把影片拖到程式上也能產生字幕檔。",
+    "taglineEn": "Hold Caps Lock to dictate and release it to type",
+    "summaryEn": "CapsWriter-Offline is an offline dictation app for Windows. Once you download a speech model separately, hold Caps Lock as you speak and release it to insert the text. You can also drop a video onto the app to create a subtitle file.",
     "icon": null,
     "screenshots": [
       "https://raw.githubusercontent.com/HaujetZhao/CapsWriter-Offline/HEAD/assets/demo.png"
@@ -546,6 +610,8 @@
     "alternativeTo": [],
     "tagline": "在 iPhone 上離線與語言模型對話",
     "summary": "fullmoon 是直接在 Apple 裝置上執行語言模型的聊天軟體。下載模型後，即使手機沒有網路也能提問，聊天紀錄也留在裝置裡。",
+    "taglineEn": "Chat with a language model offline on your iPhone",
+    "summaryEn": "The fullmoon chat app runs language models directly on Apple devices. Once you download a model, you can ask questions without a connection and keep your chat history on the device.",
     "icon": null
   },
   {
@@ -560,6 +626,8 @@
     ],
     "tagline": "架設能引述資料來源的 AI 筆記本",
     "summary": "Open Notebook 是需要自行架設的 AI 研究筆記本。提問後可以循著回答裡的引文回頭核對資料，也能把研究內容製成多人對談的 Podcast。可透過 Ollama 在自己的電腦上處理提問，或選用雲端模型。",
+    "taglineEn": "Check AI answers against your sources or make a research podcast",
+    "summaryEn": "Open Notebook is an AI research notebook you host yourself. Follow citations to verify an answer or turn your research into a podcast with several speakers. Use Ollama to answer questions locally or choose a cloud model.",
     "icon": "https://raw.githubusercontent.com/lfnovo/open-notebook/HEAD/frontend/public/logo.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/lfnovo/open-notebook/HEAD/docs/assets/asset_list.png"
@@ -578,6 +646,8 @@
     "alternativeTo": [],
     "tagline": "從大綱生成簡報並用文字修改投影片",
     "summary": "Banana Slides 是用 AI 產生簡報的工具。從題目或大綱開始，先產生各頁內容，再用文字描述想改的地方，最後匯出成 PPTX 或 PDF。自行部署時須設定文字和圖片生成服務。",
+    "taglineEn": "Turn an outline into slides and describe edits in plain English",
+    "summaryEn": "Banana Slides uses AI to draft a presentation from a topic or outline. Tell it what to change on each slide, then export a PPTX or PDF. If you host it yourself, you need to set up both text and image generation services.",
     "icon": "https://raw.githubusercontent.com/Anionex/banana-slides/HEAD/desktop/resources/icon.png"
   }
 ]
