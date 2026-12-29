@@ -1,7 +1,12 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { buildCatalog, type Curated } from "../scripts/catalog";
-import { fetchFacts, type Facts } from "../scripts/github";
+import { buildCatalog, curatedSchema, type Curated } from "../scripts/catalog";
+import {
+  fetchFacts,
+  HttpError,
+  withRetry,
+  type Facts,
+} from "../scripts/github";
 import { topicTags, releaseHistory } from "../scripts/metadata";
 
 const now = "2026-11-30T12:00:00Z";
@@ -45,6 +50,113 @@ function input() {
   };
 }
 
+test("curated media checks exact hosts, paths, video IDs and terminal text", () => {
+  const valid = (fields: Partial<Curated>) =>
+    curatedSchema.safeParse([
+      { ...fixture(0), homepage: "https://app.test/", ...fields },
+    ]).success;
+  const attachment = "https://github.com/user-attachments/assets/abc";
+  for (const url of [
+    attachment,
+    "https://github.com/a/b/raw/main/app.png",
+    "https://github.com/a/b/assets/1/file",
+    "https://raw.githubusercontent.com/a/b/main/app.png",
+    "https://user-images.githubusercontent.com/a/b.png",
+    "https://dl.flathub.org/app.png",
+    "https://is1-ssl.mzstatic.com/app.png",
+    "https://f-droid.org/repo/app.png",
+    "https://app.test/app.png",
+    "https://cdn.app.test/app.png",
+  ])
+    assert.ok(valid({ screenshots: [url] }), url);
+  for (const url of [
+    "http://app.test/a",
+    "https://fakeapp.test/a",
+    "https://app.test.evil.test/a",
+    "https://user@app.test/a",
+    "https://repository-images.githubusercontent.com/a",
+    "https://private-user-images.githubusercontent.com/a",
+    "https://github.com/a/b/blob/main/a",
+    "https://github.com/user-attachments/b",
+    "https://f-droid.org/foo",
+    "https://mzstatic.com/foo",
+  ])
+    assert.ok(!valid({ screenshots: [url] }), url);
+  assert.ok(!valid({ screenshots: [attachment, attachment] }));
+  assert.ok(
+    !valid({ screenshots: [1, 2, 3, 4, 5].map((i) => attachment + i) }),
+  );
+  const watch = "https://www.youtube.com/watch?v=ab_CDef-123";
+  for (const video of [
+    attachment,
+    watch,
+    "https://app.test/example.mov",
+    "https://github.com/a/b/raw/main/a.webm",
+    "https://github.com/a/b/assets/1/file-id",
+    "https://raw.githubusercontent.com/a/b/main/x.mp4?x=1",
+  ])
+    assert.ok(valid({ video }), video);
+  for (const video of [
+    watch + "d",
+    watch.slice(0, -1),
+    watch + "&t=3",
+    watch.replace("www.", ""),
+    "https://app.test/a.avi",
+    "https://app.test/a?x=.mp4",
+    "https://elsewhere.test/a.mp4",
+    "https://github.com/a/b/raw/main/a",
+  ])
+    assert.ok(!valid({ video }), video);
+  assert.ok(valid({ demo: "https://external.test/live" }));
+  for (const demo of [
+    "https://github.com/a/b",
+    "http://app.test/",
+    "https://u:p@app.test/",
+  ])
+    assert.ok(!valid({ demo }), demo);
+  assert.ok(
+    valid({
+      example: {
+        command: "查".repeat(200),
+        output: "\n".repeat(13) + "字".repeat(1187),
+      },
+    }),
+  );
+  for (const command of ["", "a\nb", "a\tb", "a\u2028b", "x".repeat(201)])
+    assert.ok(!valid({ example: { command } }));
+  for (const output of [
+    "\n".repeat(14),
+    "a\rb",
+    "\u001b[32m",
+    "\u007f",
+    "x".repeat(1201),
+  ])
+    assert.ok(!valid({ example: { command: "tool", output } }));
+});
+
+test("ingest refreshes reviewed media even on cached records and omits absent fields", () => {
+  const data = input();
+  const media = {
+    screenshots: ["https://dl.flathub.org/screen.png"],
+    video: "https://github.com/user-attachments/assets/video",
+    demo: "https://demo.test/",
+    example: { command: "tool", output: "OK" },
+  };
+  const original = data.curated[0];
+  data.curated[0] = { ...original, ...media };
+  const { catalog: previous } = buildCatalog(data);
+  const [first, second] = previous.apps;
+  assert.deepEqual(first, { ...first, ...media });
+  data.facts.delete(original.repo);
+  data.curated[0] = original;
+  const { catalog } = buildCatalog({ ...data, previous });
+  for (const app of [second, catalog.apps[0]]) {
+    assert.deepEqual(app.screenshots, []);
+    for (const key of ["demo", "video", "example"]) assert.ok(!(key in app));
+  }
+  assert.equal(first.video, media.video);
+});
+
 test("ingest keeps both languages for apps, products and tags", () => {
   const data = input();
   const app = data.curated[0];
@@ -61,11 +173,14 @@ test("ingest keeps both languages for apps, products and tags", () => {
     assert.equal(catalog.apps[0][key], app[key]);
   }
   assert.deepEqual(catalog.products, [{ ...product, appIds: [app.repo] }]);
-  assert.deepEqual(catalog.tags.find((t) => t.id === "note-taking"), {
-    id: "note-taking",
-    label: "筆記",
-    labelEn: "Note-taking",
-  });
+  assert.deepEqual(
+    catalog.tags.find((t) => t.id === "note-taking"),
+    {
+      id: "note-taking",
+      label: "筆記",
+      labelEn: "Note-taking",
+    },
+  );
 });
 
 test("topics become at most six tags, with synonyms collapsed and generic topics ignored", () => {
@@ -255,6 +370,47 @@ test("a partial GraphQL error cannot replace a good release with null", async ()
     errors: [{ type: "TIMEOUT", path: ["r0", "latestRelease"] }],
   }));
   assert.deepEqual([...result.keys()], ["c/d"]);
+});
+
+test("a rate limit waits as long as GitHub asks, a refusal does not repeat", async () => {
+  const run = async (errors: Error[], budget?: number) => {
+    const waits: number[] = [];
+    let calls = 0;
+    const send = withRetry(
+      async () => {
+        calls++;
+        const error = errors.shift();
+        if (error) throw error;
+        return { data: { r0: facts("a/b") } };
+      },
+      async (seconds) => void waits.push(seconds),
+      budget,
+    );
+    const result = await fetchFacts(["a/b"], send);
+    return { found: result.size, calls, waits };
+  };
+  const limit = () => new HttpError(403);
+  assert.deepEqual(await run([limit(), new HttpError(429, 7)]), {
+    found: 1,
+    calls: 3,
+    waits: [60, 7],
+  });
+  assert.deepEqual(await run([Error("timeout"), new HttpError(502)]), {
+    found: 1,
+    calls: 3,
+    waits: [5, 10],
+  });
+  assert.deepEqual(await run([new HttpError(401)]), {
+    found: 0,
+    calls: 1,
+    waits: [],
+  });
+  assert.equal((await run([1, 2, 3, 4].map(limit))).calls, 4);
+  assert.deepEqual(await run([limit(), limit()], 90), {
+    found: 0,
+    calls: 2,
+    waits: [60],
+  });
 });
 
 test("paginate long releases and reject a truncated asset list", async () => {

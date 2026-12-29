@@ -105,7 +105,14 @@ export interface App extends AppSummary {
   homepage: string | null;
   repoUrl: string;
   topics: string[];
+  /** Pictures of the real app, published by its authors. At most four. */
   screenshots: string[];
+  /** One official video: a file the browser can play, or https://www.youtube.com/watch?v=ID. */
+  video?: string;
+  /** Official public demo that opens without installing anything. */
+  demo?: string;
+  /** For command-line tools: a command and, if shown, its output, copied from the project. */
+  example?: { command: string; output?: string };
   release: Release | null;
   /** Up to ten published releases, newest first, including the latest one. */
   history: Release[];

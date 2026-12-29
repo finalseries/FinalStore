@@ -5,6 +5,7 @@ import { LANGS } from "../lib/catalog/types";
 import products from "../data/products.json";
 import tags from "../data/tags.json";
 import { https, releaseLink } from "../scripts/assets";
+import { mediaSchema } from "../scripts/catalog";
 
 test("committed catalog has valid links, IDs, products and download choices", () => {
   const apps = getAllApps("en");
@@ -20,6 +21,7 @@ test("committed catalog has valid links, IDs, products and download choices", ()
       "https://github.com/" + app.owner + "/" + app.repo,
     );
     assert.ok(app.license && app.license !== "NOASSERTION", app.id);
+    assert.ok(mediaSchema.safeParse(app).success, app.id + " has invalid media");
     for (const slug of app.alternativeTo) {
       assert.ok(products.get(slug)?.appIds.includes(app.id), app.id);
     }

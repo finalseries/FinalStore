@@ -40,7 +40,12 @@
     "summary": "ShareX 是 Windows 螢幕擷取工具，能錄製指定區域並輸出 GIF。回報程式問題時，可以在截圖上標出出錯的位置，再自動上傳並複製連結。",
     "taglineEn": "Record a GIF or share an annotated screenshot on Windows",
     "summaryEn": "ShareX captures still images and records selected areas of your Windows screen as GIFs. When reporting a bug, mark the problem on a screenshot and have ShareX upload it and copy the link automatically.",
-    "icon": "https://raw.githubusercontent.com/sharex/sharex/HEAD/ShareX.HelpersLib/Resources/ShareX_Logo.png"
+    "icon": "https://raw.githubusercontent.com/sharex/sharex/HEAD/ShareX.HelpersLib/Resources/ShareX_Logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ShareX/ShareX/HEAD/docs/verification/assets/2026-10-04-agent-j-kde/h15/main-no-host.png",
+      "https://raw.githubusercontent.com/ShareX/ShareX/HEAD/docs/verification/assets/2026-10-04-agent-j-kde/editor-cut-paste.png",
+      "https://raw.githubusercontent.com/ShareX/ShareX/HEAD/docs/verification/assets/2026-10-04-agent-j-kde/later-flows/color-edited-window.png"
+    ]
   },
   {
     "repo": "flameshot-org/flameshot",
@@ -58,7 +63,13 @@
     "summary": "Flameshot 是能在擷取畫面時加註解的截圖工具。框選範圍後就可加上箭頭或文字，完成的圖片可存到本機或上傳到 Imgur。",
     "taglineEn": "Add arrows and notes as you take a screenshot",
     "summaryEn": "Flameshot is a screenshot tool that lets you annotate a capture as soon as you select an area. Point out a detail with an arrow or add text, then save the image locally or upload it to Imgur.",
-    "icon": "https://raw.githubusercontent.com/flameshot-org/flameshot/HEAD/data/img/hicolor/128x128/apps/flameshot.png"
+    "icon": "https://raw.githubusercontent.com/flameshot-org/flameshot/HEAD/data/img/hicolor/128x128/apps/flameshot.png",
+    "screenshots": [
+      "https://flameshot.org/img/flameshot-hero.jpg",
+      "https://raw.githubusercontent.com/flameshot-org/flameshot/master/data/img/preview/animatedUsage.gif",
+      "https://raw.githubusercontent.com/flameshot-org/flameshot/HEAD/docs/images/config_interface.png"
+    ],
+    "homepage": "https://flameshot.org/"
   },
   {
     "repo": "greenshot/greenshot",
@@ -74,7 +85,13 @@
     "summary": "Greenshot 是 Windows 截圖工具，能擷取整個桌面、單一視窗或指定區域。內建編輯器可以反白重點，也能遮住姓名和帳號再分享。",
     "taglineEn": "Capture a window and hide personal details before sharing",
     "summaryEn": "The Greenshot screenshot tool captures the whole Windows desktop, one window, or an area you select. Use the built-in editor to highlight important details and cover up names or account information.",
-    "icon": "https://raw.githubusercontent.com/greenshot/greenshot/HEAD/src/Greenshot/icons/applicationIcon/Greenshot.svg"
+    "icon": "https://raw.githubusercontent.com/greenshot/greenshot/HEAD/src/Greenshot/icons/applicationIcon/Greenshot.svg",
+    "screenshots": [
+      "https://getgreenshot.org/assets/screenshots/06-editor-highlighting-text.png",
+      "https://getgreenshot.org/assets/screenshots/03-selecting-capture-region.png",
+      "https://getgreenshot.org/assets/screenshots/02-context-menu.png"
+    ],
+    "homepage": "https://getgreenshot.org/"
   },
   {
     "repo": "mg-chao/snow-shot",
@@ -92,7 +109,11 @@
     "taglineEn": "Capture a scrolling page and pin the screenshot above other windows",
     "summaryEn": "Snow Shot takes screenshots and records your screen on Windows and macOS. Capture a long web page as one image, add notes, and pin it above other windows for reference.",
     "license": "GPL-3.0-or-later",
-    "icon": "https://raw.githubusercontent.com/mg-chao/snow-shot/HEAD/snow_shot/resources/app-icon.svg"
+    "icon": "https://raw.githubusercontent.com/mg-chao/snow-shot/HEAD/snow_shot/resources/app-icon.svg",
+    "screenshots": [
+      "https://snowshot.top/images/en/main.webp"
+    ],
+    "homepage": "https://snowshot.top/"
   },
   {
     "repo": "karakeep-app/karakeep",
@@ -112,7 +133,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/karakeep-app/karakeep/HEAD/screenshots/homepage.png"
     ],
-    "icon": "https://raw.githubusercontent.com/karakeep-app/karakeep/HEAD/apps/web/public/icons/logo-128.png"
+    "icon": "https://raw.githubusercontent.com/karakeep-app/karakeep/HEAD/apps/web/public/icons/logo-128.png",
+    "demo": "https://try.karakeep.com/"
   },
   {
     "repo": "stranslate/stranslate",
@@ -126,7 +148,12 @@
     "summary": "STranslate 是 Windows 桌面翻譯工具。遇到不能選取文字的圖片或視窗，可先框選畫面，以 OCR 辨識文字再翻譯。",
     "taglineEn": "Translate text in images and windows on your PC",
     "summaryEn": "STranslate is a desktop translator for Windows that can read text from your screen. Draw a box around words you can't select and it recognizes the text before translating it.",
-    "icon": "https://raw.githubusercontent.com/stranslate/stranslate/HEAD/images/favicon.svg"
+    "icon": "https://raw.githubusercontent.com/stranslate/stranslate/HEAD/images/favicon.svg",
+    "screenshots": [
+      "https://stranslate.zggsong.com/media/hero-translation.webp",
+      "https://stranslate.zggsong.com/media/ocr-preview.webp"
+    ],
+    "homepage": "https://stranslate.zggsong.com/"
   },
   {
     "repo": "friesi23/mhabit",
@@ -170,7 +197,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/iib0011/omni-tools/HEAD/docs-images/img.png"
     ],
-    "icon": "https://raw.githubusercontent.com/iib0011/omni-tools/HEAD/public/favicon.svg"
+    "icon": "https://raw.githubusercontent.com/iib0011/omni-tools/HEAD/public/favicon.svg",
+    "demo": "https://omnitools.app/"
   },
   {
     "repo": "heyputer/puter",
@@ -185,7 +213,10 @@
     "summary": "Puter 是能自行架設的網頁桌面環境。在瀏覽器開啟檔案管理員就能整理雲端文件，再用桌面上的應用程式開啟和編輯檔案。",
     "taglineEn": "Open a cloud desktop in your browser and edit files there",
     "summaryEn": "Puter gives you a browser-based desktop you can host yourself. Organize cloud documents in the file manager, then open and edit them with apps on the desktop.",
-    "icon": "https://raw.githubusercontent.com/heyputer/puter/HEAD/src/docs/src/assets/favicon/android-icon-192x192.png"
+    "icon": "https://raw.githubusercontent.com/heyputer/puter/HEAD/src/docs/src/assets/favicon/android-icon-192x192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/HeyPuter/puter/HEAD/src/gui/src/images/screenshot.png"
+    ]
   },
   {
     "repo": "automattic/harper",
@@ -201,7 +232,13 @@
     "summary": "Harper 是可在本機執行的英文文法檢查工具。搭配編輯器外掛，能在寫作時標出拼字錯誤與重複用字，無須把草稿送到遠端服務。",
     "taglineEn": "Catch English grammar and spelling mistakes offline",
     "summaryEn": "The Harper grammar checker runs locally as you write in English. An editor plug-in flags issues such as misspellings and repeated words without sending your draft to a remote service.",
-    "icon": "https://raw.githubusercontent.com/automattic/harper/HEAD/harper-desktop/src-tauri/icons/128x128.png"
+    "icon": "https://raw.githubusercontent.com/automattic/harper/HEAD/harper-desktop/src-tauri/icons/128x128.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Automattic/harper/HEAD/harper-desktop/screenshot.png",
+      "https://raw.githubusercontent.com/Automattic/harper/HEAD/docs/images/harper_wp_playground_screenshot.png",
+      "https://raw.githubusercontent.com/Automattic/harper/HEAD/docs/images/obsidian_screenshot.webp"
+    ],
+    "demo": "https://writewithharper.com/"
   },
   {
     "repo": "pdfcrafttool/pdfcraft",
@@ -281,7 +318,13 @@
     "summary": "Super Productivity 是結合任務清單和計時功能的離線日程工具。先安排今天的工作，結束後就能對照各項任務實際花了多久。",
     "taglineEn": "Plan your day and track the time each task takes",
     "summaryEn": "Super Productivity pairs an offline daily planner with a time tracker. Put today's tasks on a list, then review how much time you actually spent on each one.",
-    "icon": "https://raw.githubusercontent.com/super-productivity/super-productivity/HEAD/build/icon.iconset/icon_128x128.png"
+    "icon": "https://raw.githubusercontent.com/super-productivity/super-productivity/HEAD/build/icon.iconset/icon_128x128.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/super-productivity/super-productivity/HEAD/docs/wiki/assets/1.01-First-Steps-task-details-1.png",
+      "https://raw.githubusercontent.com/super-productivity/super-productivity/HEAD/docs/wiki/assets/1.01c-First-Steps_Additional-Resources-app-help.png",
+      "https://raw.githubusercontent.com/super-productivity/super-productivity/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png"
+    ],
+    "video": "https://www.youtube.com/watch?v=_mvMXWLsL-8"
   },
   {
     "repo": "ActivityWatch/activitywatch",
@@ -299,7 +342,12 @@
     "summary": "ActivityWatch 是記錄電腦使用時間的活動追蹤工具。它會區分正在使用的視窗和離開座位的時間，搭配瀏覽器擴充功能還能查看各網站的使用時數。",
     "taglineEn": "See how you divide your computer time among apps and websites",
     "summaryEn": "ActivityWatch automatically tracks time spent in the active window and keeps idle time separate. Add the browser extension to see how much of your day goes to each website.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://activitywatch.net/img/screenshots/v0.14.0/activity-day-full.png",
+      "https://activitywatch.net/img/screenshots/v0.14.0/timeline.png"
+    ],
+    "homepage": "https://activitywatch.net/"
   },
   {
     "repo": "espanso/espanso",
@@ -317,7 +365,10 @@
     "summary": "Espanso 是跨平台文字展開工具。把經常重複輸入的句子設成縮寫，打出對應代號時自動替換成全文。",
     "taglineEn": "Expand short codes into frequently used replies",
     "summaryEn": "Espanso is a text expander for Windows, macOS, and Linux. Give a common reply a short code, then type that code to insert the full message.",
-    "icon": "https://raw.githubusercontent.com/espanso/espanso/HEAD/espanso/src/res/linux/espanso.png"
+    "icon": "https://raw.githubusercontent.com/espanso/espanso/HEAD/espanso/src/res/linux/espanso.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/espanso/espanso/HEAD/images/example-2025.gif"
+    ]
   },
   {
     "repo": "hluk/CopyQ",
@@ -335,7 +386,11 @@
     "summary": "CopyQ 是會保留複製紀錄的剪貼簿管理員，能將文字和圖片收進自訂分頁。除了改字後再貼上，也能用指令稿處理重複操作。",
     "taglineEn": "Sort clipboard history into tabs and edit text before pasting",
     "summaryEn": "The CopyQ clipboard manager remembers text and images you've copied and stores them in custom tabs. Revise a snippet before pasting it or use scripts to handle repeated edits.",
-    "icon": "https://raw.githubusercontent.com/hluk/copyq/HEAD/src/images/icon_128x128.png"
+    "icon": "https://raw.githubusercontent.com/hluk/copyq/HEAD/src/images/icon_128x128.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/github/hluk.copyq.desktop/5379de9c9ea85c29c81e621ab5b6c7b5/screenshots/image-1_orig.png",
+      "https://raw.githubusercontent.com/hluk/CopyQ/HEAD/docs/images/image-editor.png"
+    ]
   },
   {
     "repo": "p0deje/Maccy",
@@ -351,7 +406,10 @@
     "summary": "Maccy 是 Mac 剪貼簿管理工具，可用關鍵字找回先前複製的項目再貼上。需要 macOS Sonoma 14 或更新版本。",
     "taglineEn": "Find and paste text you copied earlier on your Mac",
     "summaryEn": "Maccy keeps a searchable history of your Mac clipboard. Type a keyword to find an earlier entry and paste it again. Maccy requires macOS 14 Sonoma or later.",
-    "icon": "https://raw.githubusercontent.com/p0deje/maccy/HEAD/Maccy/Assets.xcassets/AppIcon.appiconset/AppIcon%20(Big%20Sur)-128w.png"
+    "icon": "https://raw.githubusercontent.com/p0deje/maccy/HEAD/Maccy/Assets.xcassets/AppIcon.appiconset/AppIcon%20(Big%20Sur)-128w.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/47/96/b147962c-a405-9415-7553-7dd9182a3a6f/03-Search.png/800x500bb.jpg"
+    ]
   },
   {
     "repo": "LibreOffice/core",
@@ -369,7 +427,14 @@
     "summary": "LibreOffice 是整合 Writer 文書處理、Calc 試算表和 Impress 簡報等工具的辦公套件。這個儲存庫提供原始碼，想直接安裝可從專案官網取得發行版。",
     "taglineEn": "Edit documents, spreadsheets, and presentations on your desktop",
     "summaryEn": "LibreOffice is a desktop office suite with Writer for documents, Calc for spreadsheets, and Impress for presentations. The repository contains the source code. For a ready-to-install copy, download a release from the LibreOffice website.",
-    "icon": "https://raw.githubusercontent.com/libreoffice/core/HEAD/android/app/res/mipmap-xxxhdpi/ic_launcher.png"
+    "icon": "https://raw.githubusercontent.com/libreoffice/core/HEAD/android/app/res/mipmap-xxxhdpi/ic_launcher.png",
+    "screenshots": [
+      "https://www.libreoffice.org/media/screenshot_writer_hero.png",
+      "https://www.libreoffice.org/media/screenshot_calc.png",
+      "https://www.libreoffice.org/media/screenshot_impress.png",
+      "https://www.libreoffice.org/media/screenshot_base.png"
+    ],
+    "homepage": "https://www.libreoffice.org/"
   },
   {
     "repo": "ONLYOFFICE/DesktopEditors",
@@ -409,7 +474,13 @@
     "summary": "Apache OpenOffice 是延續 OpenOffice.org 專案的辦公套件。可用 Writer 編寫報告、在 Calc 整理數據，再用 Impress 製作投影片，文件可存成開放文件格式。",
     "taglineEn": "Create documents, spreadsheets, and slides in OpenDocument format",
     "summaryEn": "Apache OpenOffice is an office suite that continues the OpenOffice.org project. Draft reports in Writer, organize data in Calc, and build presentations in Impress. You can save all three in OpenDocument format.",
-    "icon": "https://raw.githubusercontent.com/apache/openoffice/HEAD/main/odk/docs/images/ooo-main-app_32.png"
+    "icon": "https://raw.githubusercontent.com/apache/openoffice/HEAD/main/odk/docs/images/ooo-main-app_32.png",
+    "screenshots": [
+      "https://www.openoffice.org/product/pix/writer-big.png",
+      "https://www.openoffice.org/product/pix/calc-big.png",
+      "https://www.openoffice.org/product/pix/impress-big.png"
+    ],
+    "homepage": "https://www.openoffice.org/"
   },
   {
     "repo": "KDE/calligra",
@@ -425,7 +496,13 @@
     "summary": "Calligra 是 KDE 的辦公套件，Words、Sheets 和 Stage 分別處理文件、試算表和簡報。套件依賴 KDE Frameworks，但無須使用 Plasma 桌面。",
     "taglineEn": "Write reports, build spreadsheets, and make slides on Linux",
     "summaryEn": "KDE's Calligra office suite includes Words for documents, Sheets for spreadsheets, and Stage for presentations. It requires KDE Frameworks and works with or without the Plasma desktop.",
-    "icon": "https://raw.githubusercontent.com/kde/calligra/HEAD/logo.png"
+    "icon": "https://raw.githubusercontent.com/kde/calligra/HEAD/logo.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/kde/calligra/f47e6a0b39baf6b16a7ba92b44daecbd/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/org/kde/calligra/f47e6a0b39baf6b16a7ba92b44daecbd/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/org/kde/calligra/f47e6a0b39baf6b16a7ba92b44daecbd/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/org/kde/calligra/f47e6a0b39baf6b16a7ba92b44daecbd/screenshots/image-4_orig.png"
+    ]
   },
   {
     "repo": "CryptPad/cryptpad",
@@ -487,7 +564,12 @@
     "taglineEn": "Sign PDFs, redact text, and make scanned pages searchable",
     "summaryEn": "Stirling PDF is a PDF toolkit you can install on your desktop or host on a server. Its open-source core includes tools to merge, split, and compress files, redact text, and recognize words on scanned pages.",
     "license": "MIT",
-    "icon": "https://raw.githubusercontent.com/stirling-tools/stirling-pdf/HEAD/frontend/src-tauri/icons/linux/app-128.png"
+    "icon": "https://raw.githubusercontent.com/stirling-tools/stirling-pdf/HEAD/frontend/src-tauri/icons/linux/app-128.png",
+    "screenshots": [
+      "https://stirling.com/images/home/hero-app-screenshot.png",
+      "https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/HEAD/docs/images/home.png"
+    ],
+    "homepage": "https://stirling.com/"
   },
   {
     "repo": "pdfarranger/pdfarranger",
@@ -527,7 +609,13 @@
     "summary": "PDFsam Basic 是能分割、合併和旋轉頁面的桌面 PDF 工具。分開掃描文件正反面時，可以用交錯合併還原閱讀順序。",
     "taglineEn": "Extract PDF pages or interleave two scans in reading order",
     "summaryEn": "PDFsam Basic is a desktop tool for splitting, merging, and rotating PDFs. If you scanned the fronts and backs of pages separately, alternate pages from the two files to put them back in reading order.",
-    "icon": "https://raw.githubusercontent.com/torakiki/pdfsam/HEAD/pdfsam-basic/src/deb/icon.svg"
+    "icon": "https://raw.githubusercontent.com/torakiki/pdfsam/HEAD/pdfsam-basic/src/deb/icon.svg",
+    "screenshots": [
+      "https://pdfsam.org/imgs/home.png",
+      "https://raw.githubusercontent.com/torakiki/pdfsam/HEAD/pdfsam-docs/graphics/pdfsam-merge.gif",
+      "https://pdfsam.org/imgs/merge-home.webp"
+    ],
+    "homepage": "https://pdfsam.org/"
   },
   {
     "repo": "JakubMelka/PDF4QT",
@@ -544,7 +632,12 @@
     "summary": "PDF4QT 是包含文件檢視器與獨立頁面整理工具的 PDF 套件。Windows 與 Linux 使用者也能用隨附的命令列程式處理 PDF。",
     "taglineEn": "Read PDFs and rearrange their pages on Windows and Linux",
     "summaryEn": "PDF4QT includes a desktop PDF viewer and a separate app for organizing pages. The suite also comes with command-line tools for processing PDFs on Windows and Linux.",
-    "icon": "https://raw.githubusercontent.com/jakubmelka/pdf4qt/HEAD/Desktop/128x128/io.github.JakubMelka.Pdf4qt.png"
+    "icon": "https://raw.githubusercontent.com/jakubmelka/pdf4qt/HEAD/Desktop/128x128/io.github.JakubMelka.Pdf4qt.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/io/github/JakubMelka.Pdf4qt/c68475cb0347539b92311150fbef286b/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/io/github/JakubMelka.Pdf4qt/c68475cb0347539b92311150fbef286b/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/io/github/JakubMelka.Pdf4qt/c68475cb0347539b92311150fbef286b/screenshots/image-7_orig.png"
+    ]
   },
   {
     "repo": "toeverything/AFFiNE",
@@ -564,7 +657,14 @@
     "taglineEn": "Switch between writing in a document and sketching on a whiteboard",
     "summaryEn": "AFFiNE is a writing and planning workspace that stores data locally by default. Organize ideas as text or draw freely on a whiteboard in the same workspace. Separate licenses cover parts of the backend and native code.",
     "license": "MIT",
-    "icon": "https://raw.githubusercontent.com/toeverything/affine/HEAD/packages/frontend/core/public/favicon-192.png"
+    "icon": "https://raw.githubusercontent.com/toeverything/affine/HEAD/packages/frontend/core/public/favicon-192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/toeverything/AFFiNE/HEAD/packages/frontend/core/public/imgs/screenshot2.png",
+      "https://raw.githubusercontent.com/toeverything/AFFiNE/HEAD/packages/frontend/core/public/imgs/screenshot1.png",
+      "https://raw.githubusercontent.com/toeverything/AFFiNE/HEAD/blocksuite/docs-site/images/affine-demo.jpg",
+      "https://raw.githubusercontent.com/toeverything/AFFiNE/HEAD/packages/frontend/core/public/imgs/screenshot3.png"
+    ],
+    "demo": "https://app.affine.pro/"
   },
   {
     "repo": "adam-p/markdown-here",
@@ -578,7 +678,11 @@
     "summary": "Markdown Here 是可將 Markdown 草稿轉成排版郵件的瀏覽器與 Thunderbird 擴充套件。信中有程式碼時，也能標示不同語法。",
     "taglineEn": "Write email in Markdown and format it before sending",
     "summaryEn": "The Markdown Here extension turns a Markdown draft into a formatted email in your browser or Thunderbird. It can also highlight code syntax when you include a snippet in a message.",
-    "icon": "https://raw.githubusercontent.com/adam-p/markdown-here/HEAD/src/common/images/icon128.png"
+    "icon": "https://raw.githubusercontent.com/adam-p/markdown-here/HEAD/src/common/images/icon128.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/adam-p/markdown-here/HEAD/store-assets/markdown-here-image1.gimp.png",
+      "https://raw.githubusercontent.com/adam-p/markdown-here/master/store-assets/markdown-here-chrome-options-1.gimp.png"
+    ]
   },
   {
     "repo": "AutoHotkey/AutoHotkey",
@@ -652,7 +756,12 @@
     "summary": "ksnip 是跨平台截圖工具，能在擷取的畫面上加上標示。滑鼠游標可作為獨立註記移動或移除，方便製作操作示意圖。",
     "taglineEn": "Mark up screenshots and move the pointer after capture",
     "summaryEn": "Take and annotate screenshots on Windows, macOS, or Linux with ksnip. Capture the pointer as a separate annotation so you can move it over the button you want to highlight or remove it entirely.",
-    "icon": "https://raw.githubusercontent.com/ksnip/ksnip/HEAD/icons/ksnip.svg"
+    "icon": "https://raw.githubusercontent.com/ksnip/ksnip/HEAD/icons/ksnip.svg",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/ksnip/ksnip/272bf9a5a14220152429c1b678585726/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/org/ksnip/ksnip/272bf9a5a14220152429c1b678585726/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/org/ksnip/ksnip/272bf9a5a14220152429c1b678585726/screenshots/image-3_orig.png"
+    ]
   },
   {
     "repo": "LibreTranslate/LibreTranslate",
@@ -672,7 +781,8 @@
     "useOrgIcon": true,
     "screenshots": [
       "https://github.com/user-attachments/assets/457696b5-dbff-40ab-a18e-7bfb152c5121"
-    ]
+    ],
+    "demo": "https://libretranslate.com/"
   },
   {
     "repo": "suitenumerique/docs",
@@ -711,7 +821,8 @@
     "icon": "https://raw.githubusercontent.com/sissbruecker/linkding/HEAD/bookmarks/static/logo-512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/sissbruecker/linkding/HEAD/docs/public/linkding-screenshot.png"
-    ]
+    ],
+    "demo": "https://demo.linkding.link/"
   },
   {
     "repo": "dgtlmoon/changedetection.io",
@@ -752,7 +863,11 @@
     "summary": "wallabag 是把網頁存起來稍後閱讀的服務。它會抽出文章正文，讓你換到手機接著讀時少受彈出視窗干擾。可以自行安裝伺服器，也有官方代管方案。",
     "taglineEn": "Save web articles to read later on your phone",
     "summaryEn": "With wallabag, you can save a web page and read the article later with fewer pop-ups. It extracts the main text for reading on your phone. Run your own server or use the project's hosted service.",
-    "icon": "https://raw.githubusercontent.com/wallabag/wallabag/HEAD/web/img/appicon/apple-touch-icon-144.png"
+    "icon": "https://raw.githubusercontent.com/wallabag/wallabag/HEAD/web/img/appicon/apple-touch-icon-144.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/wallabag/wallabag/HEAD/.github/images/screenshot.png",
+      "https://raw.githubusercontent.com/wallabag/wallabag/HEAD/doc/static/img/user/ios_main_app.en.png"
+    ]
   },
   {
     "repo": "heyform/heyform",
@@ -795,7 +910,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/linkwarden/linkwarden/HEAD/assets/linkwarden-hero.png",
       "https://raw.githubusercontent.com/linkwarden/linkwarden/HEAD/assets/mobile_apps.png"
-    ]
+    ],
+    "demo": "https://demo.linkwarden.app/"
   },
   {
     "repo": "colanode/colanode",
@@ -834,7 +950,8 @@
     "icon": "https://raw.githubusercontent.com/FreshRSS/FreshRSS/HEAD/p/themes/icons/favicon-256.png",
     "screenshots": [
       "https://raw.githubusercontent.com/FreshRSS/FreshRSS/HEAD/docs/img/FreshRSS-screenshot.png"
-    ]
+    ],
+    "demo": "https://demo.freshrss.org/"
   },
   {
     "repo": "languagetool-org/languagetool",
@@ -854,7 +971,8 @@
     "summary": "LanguageTool 是能校對英文、德文、法文等多種語言的寫作工具。除了拼錯的字，也會標出部分用字和文法問題。可在官網貼上文字檢查，或自行架設校對服務。",
     "taglineEn": "Check spelling and grammar in more than 25 languages",
     "summaryEn": "LanguageTool proofreads text in English, German, French, and many other languages. It flags misspellings, grammar mistakes, and some word choice issues. Paste text into the website or host your own proofreading service.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "demo": "https://languagetool.org/"
   },
   {
     "repo": "fastrepl/anarlog",
@@ -872,7 +990,11 @@
     "summary": "anarlog 是能在電腦上轉錄會議內容的記事工具。它直接擷取裝置音訊，無須邀請錄音機器人加入會議。筆記存在本機，即時轉錄則有機型限制。",
     "taglineEn": "Transcribe meetings from computer audio without a bot on the call",
     "summaryEn": "The anarlog meeting notebook captures audio directly from your device and saves notes locally. Live transcription on the device requires a supported Mac with Apple silicon. Windows and Linux builds are in beta.",
-    "icon": "https://raw.githubusercontent.com/fastrepl/anarlog/HEAD/apps/web/public/icon-512x512.png"
+    "icon": "https://raw.githubusercontent.com/fastrepl/anarlog/HEAD/apps/web/public/icon-512x512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/fastrepl/anarlog/HEAD/.agents/skills/release-visuals/pilot/images/home.png",
+      "https://raw.githubusercontent.com/fastrepl/anarlog/HEAD/assets/readme/anarlog-2.0-demo.gif"
+    ]
   },
   {
     "repo": "miniflux/v2",
@@ -889,7 +1011,11 @@
     "summary": "Miniflux 是支援 RSS、Atom 和 JSON Feed 的網頁閱讀器。開啟文章時會清除網址中的追蹤參數，碰到只提供摘要的網站，還能嘗試抓取全文。自行架設需準備 PostgreSQL 資料庫。",
     "taglineEn": "Read feeds and strip tracking parameters from article links",
     "summaryEn": "Miniflux is a web reader for RSS, Atom, and JSON Feed. It removes tracking parameters when you open a link and can try to fetch the full article when a feed only includes a summary. Hosting it yourself requires a PostgreSQL database.",
-    "icon": "https://raw.githubusercontent.com/miniflux/v2/HEAD/internal/ui/static/bin/icon-120.png"
+    "icon": "https://raw.githubusercontent.com/miniflux/v2/HEAD/internal/ui/static/bin/icon-120.png",
+    "screenshots": [
+      "https://miniflux.app/images/overview.png"
+    ],
+    "homepage": "https://miniflux.app/"
   },
   {
     "repo": "RSS-Bridge/rss-bridge",
@@ -929,7 +1055,15 @@
     "summary": "Vikunja 是可供個人和團隊共用的任務管理工具。平日照清單逐項處理，安排長期計畫時可把同一批任務切換成甘特圖，查看各項工作的時間安排。",
     "taglineEn": "Plan the same tasks in lists, boards, and Gantt charts",
     "summaryEn": "Vikunja helps individuals and teams manage tasks in several views. Work through a daily list, move items across a board, or switch to a Gantt chart to see how work fits into a longer schedule.",
-    "icon": "https://raw.githubusercontent.com/go-vikunja/vikunja/HEAD/desktop/icon.png"
+    "icon": "https://raw.githubusercontent.com/go-vikunja/vikunja/HEAD/desktop/icon.png",
+    "screenshots": [
+      "https://vikunja.io/_astro/02-task-list.D6f42-ar_HMDTc.avif",
+      "https://vikunja.io/_astro/03-task-gantt.D9vRLjwN_Z1xi2M6.avif",
+      "https://vikunja.io/_astro/04-task-table.DosFprr4_ZNm7lk.avif",
+      "https://dl.flathub.org/media/io/vikunja/Vikunja/177c174f3828b3861f897335418564d6/screenshots/image-2_orig.png"
+    ],
+    "demo": "https://try.vikunja.io/login",
+    "homepage": "https://vikunja.io/"
   },
   {
     "repo": "lukevella/rallly",
@@ -949,7 +1083,8 @@
     "icon": "https://raw.githubusercontent.com/lukevella/rallly/HEAD/assets/images/app-icon.svg",
     "screenshots": [
       "https://raw.githubusercontent.com/lukevella/rallly/HEAD/assets/images/screenshot.png"
-    ]
+    ],
+    "demo": "https://app.rallly.co/"
   },
   {
     "repo": "daya0576/beaverhabits",
@@ -967,7 +1102,12 @@
     "summary": "Beaver Habit Tracker 是讓你記下哪些日子做過某件事的習慣追蹤工具。開始記錄前不用先訂每週次數，iPhone 和 iPad 版也能離線使用。",
     "taglineEn": "Track days you practiced a habit without setting a weekly goal",
     "summaryEn": "Beaver Habit Tracker is a self-hosted log for marking the days you did something and reviewing patterns over time. Start without choosing a weekly target. The iPhone and iPad app also works offline.",
-    "icon": "https://raw.githubusercontent.com/daya0576/beaverhabits/HEAD/statics/images/apple-touch-icon.png"
+    "icon": "https://raw.githubusercontent.com/daya0576/beaverhabits/HEAD/statics/images/apple-touch-icon.png",
+    "screenshots": [
+      "https://github.com/daya0576/beaverhabits/assets/6239652/0418fa41-8985-46ef-b623-333b62b2f92e",
+      "https://github.com/daya0576/beaverhabits/assets/6239652/c0ce98cf-5a44-4bbc-8cd3-c7afb20af671"
+    ],
+    "demo": "https://beaverhabits.com/demo"
   },
   {
     "repo": "huginn/huginn",
@@ -1001,7 +1141,10 @@
     "summary": "PicGo 是替寫作者上傳圖片的桌面工具。把截圖貼進上傳視窗，傳送完畢後，剪貼簿裡就會換成圖片網址或可直接貼進文章的 Markdown 語法。",
     "taglineEn": "Upload an image and copy its link as Markdown",
     "summaryEn": "PicGo is a desktop image uploader for writers. Paste a screenshot into the upload window and PicGo replaces it on your clipboard with a URL or a Markdown link ready for your article.",
-    "icon": "https://raw.githubusercontent.com/Molunerfinn/PicGo/HEAD/public/squareLogo.png"
+    "icon": "https://raw.githubusercontent.com/Molunerfinn/PicGo/HEAD/public/squareLogo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Molunerfinn/PicGo/dev/assets/picgo-v3.gif"
+    ]
   },
   {
     "repo": "glanceapp/glance",
@@ -1019,7 +1162,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/glanceapp/glance/HEAD/docs/images/readme-main-image.png",
       "https://raw.githubusercontent.com/glanceapp/glance/HEAD/docs/images/mobile-preview.png"
-    ]
+    ],
+    "demo": "https://glance.demo.simafri.com/home"
   },
   {
     "repo": "jarun/buku",
@@ -1036,7 +1180,11 @@
     "summary": "buku 是在終端機裡操作的書籤管理程式。可以匯入瀏覽器收藏的網址，再用關鍵字和標籤找回需要的頁面。偏好用滑鼠操作時，還能另外啟動網頁介面。",
     "taglineEn": "Search bookmarks from multiple browsers in your terminal",
     "summaryEn": "With the command-line bookmark manager buku, you can import links from your browsers and find them by keyword or tag. You can also start a web interface if you prefer to browse with a mouse.",
-    "icon": null
+    "icon": null,
+    "example": {
+      "command": "buku -a https://ddg.gg search engine, privacy -c Search engine with perks",
+      "output": "336. DuckDuckGo\n> https://ddg.gg\n+ Alternative search engine with perks\n# privacy,search engine"
+    }
   },
   {
     "repo": "cjpais/Handy",
@@ -1052,7 +1200,12 @@
     "summary": "Handy 是可以離線使用的桌面語音輸入工具。游標停在郵件或聊天視窗的輸入欄時，按快捷鍵說話，辨識好的文字就會填到原處。",
     "taglineEn": "Press a shortcut and dictate into the app you're using",
     "summaryEn": "Handy is an offline dictation app for Windows, macOS, and Linux. Place the cursor in an email or chat box, press a keyboard shortcut, and speak to insert the transcript right there.",
-    "icon": "https://raw.githubusercontent.com/cjpais/Handy/HEAD/src-tauri/icons/icon.png"
+    "icon": "https://raw.githubusercontent.com/cjpais/Handy/HEAD/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/cjpais/Handy/HEAD/public/release-notes/0.9.0/overlay.png",
+      "https://raw.githubusercontent.com/cjpais/Handy/HEAD/public/release-notes/0.10.0/model-picker.png",
+      "https://raw.githubusercontent.com/cjpais/Handy/HEAD/public/release-notes/0.10.0/transcribe-file.png"
+    ]
   },
   {
     "repo": "0x2E/fusion",
@@ -1072,7 +1225,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/0x2E/fusion/HEAD/assets/article_list_light.png",
       "https://raw.githubusercontent.com/0x2E/fusion/HEAD/assets/article_detail_light.png"
-    ]
+    ],
+    "demo": "https://fusion-rss-demo.fly.dev/"
   },
   {
     "repo": "go-shiori/shiori",
@@ -1114,7 +1268,9 @@
     "icon": "https://raw.githubusercontent.com/denho/faved/HEAD/frontend/public/favicons/icon-192x192.png",
     "screenshots": [
       "https://github.com/user-attachments/assets/24b08a59-61dd-48a4-a954-d58375fb3c57"
-    ]
+    ],
+    "video": "https://github.com/user-attachments/assets/0ecbf26a-9ed8-49d9-a5ce-33d471c06fdf",
+    "demo": "https://demo.faved.to/"
   },
   {
     "repo": "mulaRahul/keyviz",
@@ -1174,7 +1330,8 @@
     "icon": "https://raw.githubusercontent.com/asciimoo/nogon/HEAD/webui/app/static/logo.png",
     "screenshots": [
       "https://raw.githubusercontent.com/asciimoo/nogon/HEAD/webui/website/src/lib/assets/screenshot.png"
-    ]
+    ],
+    "demo": "https://demo.nogon.eu/"
   },
   {
     "repo": "tisfeng/Easydict",
@@ -1251,7 +1408,12 @@
     "summary": "水杉輸入法是支援中文和日文的 Windows 輸入工具。中文可選全拼、雙拼或五筆，偶爾要插入日文時，能暫時切換到日文模式再接著打中文。",
     "taglineEn": "Type in Chinese and Japanese on Windows",
     "summaryEn": "Metasequoia IME for Windows is a Chinese and Japanese input tool. Choose full pinyin, double pinyin, or Wubi for Chinese, then switch temporarily to Japanese to type a phrase in kana.",
-    "icon": "https://raw.githubusercontent.com/metasequoiaime/msime-windows/HEAD/server/assets/settings/msime.png"
+    "icon": "https://raw.githubusercontent.com/metasequoiaime/msime-windows/HEAD/server/assets/settings/msime.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/metasequoiaime/msime-windows/HEAD/docs/images/settings-light.png",
+      "https://raw.githubusercontent.com/metasequoiaime/msime-windows/HEAD/docs/images/candidate-window-2.png",
+      "https://raw.githubusercontent.com/metasequoiaime/msime-windows/HEAD/server/assets/settings/handwriting_board_light.png"
+    ]
   },
   {
     "repo": "CrossPaste/crosspaste-desktop",
@@ -1269,7 +1431,11 @@
     "summary": "CrossPaste 是讓裝置直接同步剪貼簿內容的工具。配對後不用另架伺服器，就能在另一台裝置貼上圖片、檔案或帶有格式的文字。桌面版還能在本機辨識圖片裡的字。",
     "taglineEn": "Copy on one device and paste on another over your local network",
     "summaryEn": "CrossPaste syncs clipboards directly between paired devices on the same network. Paste images, files, or formatted text across devices without setting up a server. The desktop app can also read text from images locally.",
-    "icon": "https://raw.githubusercontent.com/CrossPaste/crosspaste-desktop/HEAD/assets/icons/app/crosspaste.png"
+    "icon": "https://raw.githubusercontent.com/CrossPaste/crosspaste-desktop/HEAD/assets/icons/app/crosspaste.png",
+    "screenshots": [
+      "https://crosspaste.com/media/hero-shelf-poster-en.webp"
+    ],
+    "homepage": "https://crosspaste.com/"
   },
   {
     "repo": "Jinjinov/OpenHabitTracker",
@@ -1291,7 +1457,14 @@
     "summary": "OpenHabitTracker 是結合習慣追蹤、筆記和待辦清單的工具。可以替閱讀或運動設定預計時間並開啟計時器，資料留在裝置上，需要同步時再連到自架伺服器。",
     "taglineEn": "Time daily habits and keep notes alongside your to-do list",
     "summaryEn": "OpenHabitTracker combines a habit tracker with notes and to-do lists. Set aside time for reading or exercise, then start the timer. Your data stays on your device unless you connect to a self-hosted server to sync it.",
-    "icon": "https://raw.githubusercontent.com/Jinjinov/OpenHabitTracker/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+    "icon": "https://raw.githubusercontent.com/Jinjinov/OpenHabitTracker/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Jinjinov/OpenHabitTracker/HEAD/fastlane/screenshots/en-US/desktop-10-home.png",
+      "https://raw.githubusercontent.com/Jinjinov/OpenHabitTracker/HEAD/fastlane/screenshots/en-US/desktop-02-habit-detail.png",
+      "https://raw.githubusercontent.com/Jinjinov/OpenHabitTracker/HEAD/fastlane/screenshots/en-US/desktop-04-task-detail.png",
+      "https://raw.githubusercontent.com/Jinjinov/OpenHabitTracker/HEAD/fastlane/screenshots/en-US/desktop-06-note-detail.png"
+    ],
+    "demo": "https://pwa.openhabittracker.net/"
   },
   {
     "repo": "huanfeng/WindInput",
@@ -1309,7 +1482,11 @@
     "summary": "清風輸入法是可自訂輸入方案的中文輸入工具。可在設定畫面調整模糊音和拼音糾錯，也能把常用短語設成開啟網站或啟動程式的指令。",
     "taglineEn": "Type Chinese with pinyin or Wubi and set up phrase shortcuts",
     "summaryEn": "WindInput is a customizable Chinese input method that supports pinyin and Wubi. Adjust how it handles similar sounds and spelling mistakes, or turn a familiar phrase into a command that opens a website or starts an app.",
-    "icon": "https://raw.githubusercontent.com/huanfeng/WindInput/HEAD/assets/logo.png"
+    "icon": "https://raw.githubusercontent.com/huanfeng/WindInput/HEAD/assets/logo.png",
+    "screenshots": [
+      "https://windinput.com/_next/static/media/screenshot-candidates.1v763h_fo8byi.png"
+    ],
+    "homepage": "https://windinput.com/"
   },
   {
     "repo": "evroon/bracket",
@@ -1328,7 +1505,8 @@
       "https://raw.githubusercontent.com/evroon/bracket/HEAD/docs/content/img/bracket-screenshot-design.png",
       "https://raw.githubusercontent.com/evroon/bracket/HEAD/docs/content/img/builder_preview.png",
       "https://raw.githubusercontent.com/evroon/bracket/HEAD/docs/content/img/standings_preview.png"
-    ]
+    ],
+    "demo": "https://www.bracketapp.nl/demo"
   },
   {
     "repo": "zbuzhi/diff-excel",
@@ -1424,7 +1602,10 @@
     "summary": "WeMD 是為微信公眾號製作文章版面的編輯器。選好主題後可以預覽深色模式下的效果，統一中英文間距與標點，再把排好的內容複製到發布頁面。",
     "taglineEn": "Format WeChat articles in Markdown",
     "summaryEn": "WeMD is a Markdown editor for WeChat Official Accounts, the publishing platform in China's WeChat app. Choose a theme, preview dark mode, and standardize spacing and punctuation in mixed Chinese and English text before copying it to the publishing page.",
-    "icon": "https://raw.githubusercontent.com/tenngoxars/WeMD/HEAD/apps/desktop/src-tauri/icons/icon.png"
+    "icon": "https://raw.githubusercontent.com/tenngoxars/WeMD/HEAD/apps/desktop/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/tenngoxars/WeMD/HEAD/.github/assets/screenshot-light.webp"
+    ]
   },
   {
     "repo": "oodzchen/rime-desktop",
@@ -1479,7 +1660,10 @@
     "summary": "Keeper.sh 是串接 Google 日曆、Outlook 和 iCloud 等服務的行事曆同步工具。把私人行程同步到公司帳號時，可以只保留時段，另取標題並隱去地點和說明。",
     "taglineEn": "Sync work and personal calendars while hiding event details",
     "summaryEn": "Keeper.sh syncs events across Google Calendar, Outlook, iCloud, and other calendar services. When copying a personal event to work, you can keep the time slot, change the title, and leave out the location and description.",
-    "icon": "https://raw.githubusercontent.com/ridafkih/keeper.sh/HEAD/plugins/cursor-plugin/assets/logo.png"
+    "icon": "https://raw.githubusercontent.com/ridafkih/keeper.sh/HEAD/plugins/cursor-plugin/assets/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ridafkih/keeper.sh/HEAD/applications/web/public/product/dashboard-light.png"
+    ]
   },
   {
     "repo": "b310-digital/teammapper",
@@ -1496,7 +1680,11 @@
     "summary": "TeamMapper 是多人可以同時編輯的網頁心智圖工具。每個分支都能加圖片、顏色和參考連結，分享時可按對象選擇只供檢視或開放修改。",
     "taglineEn": "Draw mind maps together and choose who can edit them",
     "summaryEn": "TeamMapper lets several people edit a mind map at once in a browser. Add images, colors, and reference links to each branch, then give collaborators editing rights or view-only access.",
-    "icon": "https://raw.githubusercontent.com/b310-digital/teammapper/HEAD/teammapper-frontend/src/assets/icons/icon-128x128.png"
+    "icon": "https://raw.githubusercontent.com/b310-digital/teammapper/HEAD/teammapper-frontend/src/assets/icons/icon-128x128.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/b310-digital/teammapper/HEAD/docs/teammapper-screenshot.png",
+      "https://raw.githubusercontent.com/b310-digital/teammapper/HEAD/docs/teammapper-trailer.gif?raw=true"
+    ]
   },
   {
     "repo": "vladelaina/Catime",
@@ -1510,7 +1698,8 @@
     "summary": "Catime 是能在桌面顯示透明計時器的 Windows 工具。工作時可以用番茄鐘區分專注和休息時段，臨時需要倒數也能用快捷鍵操作。",
     "taglineEn": "Keep a countdown or Pomodoro timer on your Windows desktop",
     "summaryEn": "Catime puts a transparent timer on your Windows desktop. Use a keyboard shortcut to start a quick countdown or set up alternating work and break periods with the Pomodoro timer.",
-    "icon": "https://raw.githubusercontent.com/vladelaina/Catime/HEAD/Images/catime.png"
+    "icon": "https://raw.githubusercontent.com/vladelaina/Catime/HEAD/Images/catime.png",
+    "video": "https://github.com/user-attachments/assets/a59a85af-c522-4081-9a84-e0d3a71be236"
   },
   {
     "repo": "Gridea-Pro/gridea-pro",
@@ -1621,7 +1810,10 @@
     "summary": "Pomotroid 是可自訂每輪長度的桌面番茄鐘。除了決定工作多久、每隔幾輪安排一次長休息，也能在熱度圖上回顧過去一年哪些日子完成的專注時段最多。",
     "taglineEn": "Time focus sessions and see your busiest days of the year",
     "summaryEn": "Pomotroid brings the Pomodoro timer to your desktop. Choose how long to work and how often to take a long break. A heat map shows which days you finished the most sessions over the past year.",
-    "icon": "https://raw.githubusercontent.com/Splode/pomotroid/HEAD/src-tauri/icons/icon.png"
+    "icon": "https://raw.githubusercontent.com/Splode/pomotroid/HEAD/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Splode/pomotroid/HEAD/.github/images/pomotroid-screens.png"
+    ]
   },
   {
     "repo": "RICHQAQ/PasteMD",
@@ -1636,7 +1828,12 @@
     "summary": "PasteMD 是替 Word、WPS 和 Excel 轉換剪貼簿格式的工具。複製 AI 回答或 Markdown 文件後，用快捷鍵就能把公式貼進報告，或讓表格內容分別落在試算表的儲存格裡。",
     "taglineEn": "Paste Markdown formulas and tables into Word and Excel",
     "summaryEn": "PasteMD converts content on your clipboard for Word, WPS Office, and Excel. Copy Markdown or an AI response, then use a keyboard shortcut to insert a formula into a report or paste a table into individual spreadsheet cells.",
-    "icon": null
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/RICHQAQ/PasteMD/HEAD/docs/gif/demo.gif",
+      "https://raw.githubusercontent.com/RICHQAQ/PasteMD/HEAD/docs/gif/demo-excel.gif",
+      "https://raw.githubusercontent.com/RICHQAQ/PasteMD/HEAD/docs/gif/demo-chage_format.gif"
+    ]
   },
   {
     "repo": "Macro-Deck-App/Macro-Deck",
@@ -1652,7 +1849,11 @@
     "summary": "Macro Deck 是在電腦上設計遙控面板的工具。可以替直播、簡報等場合各做一套按鈕和滑桿，再從手機切換操作，控制電腦上的程式或媒體播放。",
     "taglineEn": "Control your computer from a phone or tablet",
     "summaryEn": "Macro Deck turns a phone or tablet into a remote control for desktop apps and media playback. Design buttons and sliders on your computer, then switch between panels for live streams and presentations on your phone.",
-    "icon": "https://raw.githubusercontent.com/Macro-Deck-App/Macro-Deck/HEAD/docs/src/assets/ui/icon.png"
+    "icon": "https://raw.githubusercontent.com/Macro-Deck-App/Macro-Deck/HEAD/docs/src/assets/ui/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Macro-Deck-App/Macro-Deck/HEAD/.github/images/deck.webp",
+      "https://raw.githubusercontent.com/Macro-Deck-App/Macro-Deck/HEAD/docs/src/assets/guide/widget-editor-mic.png"
+    ]
   },
   {
     "repo": "sabrogden/Ditto",
@@ -1666,7 +1867,10 @@
     "summary": "Ditto 是替 Windows 留下複製紀錄的剪貼簿管理員。先後複製幾段文字、圖片和網頁內容後，可以再叫出清單，挑選較早複製的項目貼到游標所在處。",
     "taglineEn": "Paste older Windows clipboard items again",
     "summaryEn": "Ditto saves a history of the text, images, and web content you copy in Windows. Open the list and pick an earlier item to paste it wherever your cursor is.",
-    "icon": "https://raw.githubusercontent.com/sabrogden/Ditto/HEAD/res/Ditto2.ico"
+    "icon": "https://raw.githubusercontent.com/sabrogden/Ditto/HEAD/res/Ditto2.ico",
+    "screenshots": [
+      "https://raw.githubusercontent.com/sabrogden/Ditto/HEAD/ditto.gif"
+    ]
   },
   {
     "repo": "curbox-app/curbox-android",
@@ -1680,7 +1884,14 @@
     "summary": "Curbox 是幫助減少手機使用時間的 Android 工具。想保留社群軟體的其他功能時，可以只擋下短影音。使用時間統計留在手機裡，也不需要註冊帳號。",
     "taglineEn": "Limit apps and websites or block just the short videos",
     "summaryEn": "On Android, Curbox helps you cut screen time by blocking sites, apps, or just the short video feeds in social apps. Usage statistics stay on your phone, and you don't need an account.",
-    "icon": "https://raw.githubusercontent.com/curbox-app/curbox-android/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+    "icon": "https://raw.githubusercontent.com/curbox-app/curbox-android/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://curbox.app/screens/phone-apps-and-websites-600.webp",
+      "https://curbox.app/screens/phone-screen-time-600.webp",
+      "https://curbox.app/screens/phone-unlock-tasks-600.webp",
+      "https://curbox.app/screens/phone-focus-mode-600.webp"
+    ],
+    "homepage": "https://curbox.app/"
   },
   {
     "repo": "TheJoeFin/Text-Grab",
@@ -1716,7 +1927,12 @@
     "summary": "Oleafly 是支援 LaTeX、Typst 和 Markdown 的學術寫作工具。可以在桌面編寫論文並預覽排版，研究團隊要同時修改同一份文件則可自行架設協作伺服器。",
     "taglineEn": "Write and preview research papers in LaTeX, Typst, or Markdown",
     "summaryEn": "Oleafly is an academic writing editor with a live preview of your paper's layout. Write on your desktop or set up a collaboration server so several researchers can edit the same document at once.",
-    "icon": "https://raw.githubusercontent.com/Oleafly/Oleafly/HEAD/src-tauri/icons/icon.png"
+    "icon": "https://raw.githubusercontent.com/Oleafly/Oleafly/HEAD/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Oleafly/Oleafly/HEAD/docs/assets/readme/source-and-pdf.png",
+      "https://raw.githubusercontent.com/Oleafly/Oleafly/HEAD/docs/assets/readme/project-library.png",
+      "https://raw.githubusercontent.com/Oleafly/Oleafly/HEAD/docs/assets/readme/visual-editor.png"
+    ]
   },
   {
     "repo": "DamascenoRafael/reminders-menubar",
@@ -1784,7 +2000,11 @@
     "summary": "OpenCalc 是可切換科學模式的 Android 計算機。橫拿或直拿手機都能操作，想核對先前算過的數字時也能翻查歷史紀錄。",
     "taglineEn": "Run scientific calculations on Android and check past results",
     "summaryEn": "OpenCalc is an Android calculator with a scientific mode. Use it with your phone upright or sideways and review the calculation history to double-check an earlier result.",
-    "icon": "https://raw.githubusercontent.com/clementwzk/OpenCalc/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+    "icon": "https://raw.githubusercontent.com/clementwzk/OpenCalc/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/clementwzk/OpenCalc/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/Light%20Theme%201.png",
+      "https://raw.githubusercontent.com/clementwzk/OpenCalc/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/Dark%20Theme%202.png"
+    ]
   },
   {
     "repo": "FreeterApp/Freeter",
@@ -1800,7 +2020,11 @@
     "summary": "Freeter 是依工作流程整理桌面資源的工具。可以把同一個專案用到的網頁放進面板，為不同客戶分別登入同一服務的不同帳號，再用快捷鍵叫出工作區。",
     "taglineEn": "Group websites and tools by project in one desktop window",
     "summaryEn": "Freeter is a desktop organizer that puts project websites and tools in panels you can call up with a shortcut. Stay signed in to separate accounts for different clients, even when they use the same service.",
-    "icon": "https://raw.githubusercontent.com/FreeterApp/Freeter/HEAD/resources/linux/freeter-icons/512x512.png"
+    "icon": "https://raw.githubusercontent.com/FreeterApp/Freeter/HEAD/resources/linux/freeter-icons/512x512.png",
+    "screenshots": [
+      "https://freeter.io/img/DHBJr0Jkad-1351.webp"
+    ],
+    "homepage": "https://freeter.io/"
   },
   {
     "repo": "LOG1997/log-lottery",
@@ -1856,7 +2080,11 @@
     "summary": "NetNewsWire 是供 Mac、iPhone 和 iPad 使用的 RSS 閱讀器。把新聞網站和部落格的訂閱網址加進去，就能集中閱讀新文章，也支援 Atom 和 JSON Feed。",
     "taglineEn": "Follow blogs and news sites on Mac, iPhone, and iPad",
     "summaryEn": "NetNewsWire collects new articles from the sites you follow in one RSS reader. Add a blog or news site's feed address to start reading. It also supports Atom and JSON Feed.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://netnewswire.com/images/NNW7-Light.png"
+    ],
+    "homepage": "https://netnewswire.com/"
   },
   {
     "repo": "GetPublii/Publii",
@@ -1872,7 +2100,14 @@
     "summary": "Publii 是安裝在桌面的網站內容管理工具。寫文章、修改版面時可以全程離線，完成後再把產生的靜態網頁上傳到主機。",
     "taglineEn": "Build a static website offline and publish it from your desktop",
     "summaryEn": "Publii is a desktop app for creating and managing static websites. Write articles and revise the layout offline, then upload the generated pages to your web host when you're ready.",
-    "icon": "https://raw.githubusercontent.com/GetPublii/Publii/HEAD/build/icon.png"
+    "icon": "https://raw.githubusercontent.com/GetPublii/Publii/HEAD/build/icon.png",
+    "screenshots": [
+      "https://getpublii.com/assets/images/publii-cms.webp",
+      "https://dl.flathub.org/media/net/tidycustoms/Publii/bd8418d60574dc12f8fdb3cbddb1143f/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/net/tidycustoms/Publii/bd8418d60574dc12f8fdb3cbddb1143f/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/net/tidycustoms/Publii/bd8418d60574dc12f8fdb3cbddb1143f/screenshots/image-4_orig.png"
+    ],
+    "homepage": "https://getpublii.com/"
   },
   {
     "repo": "wordpress-mobile/WordPress-iOS",
@@ -1887,7 +2122,11 @@
     "taglineEn": "Write and publish posts from your iPhone",
     "summaryEn": "WordPress for iOS is the official mobile app for managing a WordPress site. Connect your existing site to draft posts, insert photos, and publish from your iPhone.",
     "homepage": "https://wordpress.org/mobile/",
-    "icon": "https://raw.githubusercontent.com/wordpress-mobile/WordPress-iOS/HEAD/WordPress/Resources/AppImages.xcassets/Prologue/SplashPrologue/splashLogo.imageset/splashLogoLight@3x.png"
+    "icon": "https://raw.githubusercontent.com/wordpress-mobile/WordPress-iOS/HEAD/WordPress/Resources/AppImages.xcassets/Prologue/SplashPrologue/splashLogo.imageset/splashLogoLight@3x.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/cb/1f/cfcb1fcc-bb66-4a00-a6a9-c8fb6a1bef40/097bf2a7-36ea-43d1-8fdb-a56cbedba242_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029-1-PostEditor.png/552x414bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/2f/3e/262f3e18-12c8-bd36-db85-733e76d23861/9ef1efe0-1ae4-47a3-94e0-92412cdc4b1b_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029-2-Reader.png/552x414bb.png"
+    ]
   },
   {
     "repo": "Brkgng/ScrollSnap",
@@ -1915,7 +2154,12 @@
     "summary": "Goodtime 是讓 Android 使用者自行掌握工作節奏的計時器。除了常見的番茄鐘，也能從零開始往上計時，依照持續專注的長度累積休息時間，等手上的事告一段落再休息。",
     "taglineEn": "Earn break time as you focus and take it when you're ready",
     "summaryEn": "Goodtime is an Android timer with fixed Pomodoro sessions and an option to count up from zero. In count-up mode, the longer you focus, the more break time you build up for a natural stopping point.",
-    "icon": "https://raw.githubusercontent.com/adrcotfas/goodtime/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+    "icon": "https://raw.githubusercontent.com/adrcotfas/goodtime/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/adrcotfas/goodtime/HEAD/fastlane/metadata/android/en-US/images/sevenInchScreenshots/1_en-US.png",
+      "https://raw.githubusercontent.com/adrcotfas/goodtime/HEAD/fastlane/metadata/android/en-US/images/sevenInchScreenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/adrcotfas/goodtime/HEAD/fastlane/metadata/android/en-US/images/sevenInchScreenshots/3_en-US.png"
+    ]
   },
   {
     "repo": "microsoft/calculator",
@@ -1947,7 +2191,11 @@
     "summary": "Off Day 是能分辨工作日與休假的 iPhone 行事曆工具。可以套用假日範本，再手動標出補班或排休日，讓「捷徑」依照當天狀態決定是否開啟鬧鐘。",
     "taglineEn": "Set iPhone alarms around holidays and extra workdays",
     "summaryEn": "Off Day is an iPhone calendar that tells workdays from days off. Apply a holiday schedule, mark extra shifts or days off by hand, and use Shortcuts to turn alarms on or off based on that day's schedule.",
-    "icon": "https://raw.githubusercontent.com/zizicici/Off-Day/HEAD/zzz.png"
+    "icon": "https://raw.githubusercontent.com/zizicici/Off-Day/HEAD/zzz.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/9c/e6/5f9ce6e0-82c3-f0b6-7677-38f44e95acf4/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2025-09-17_at_23.55.50.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/19/3b/27193bdd-8873-9ac8-7126-988d88b90ff9/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2025-09-17_at_23.55.55.png/320x480bb.jpg"
+    ]
   },
   {
     "repo": "crazydan-studio/kuaizi-ime",
@@ -1966,7 +2214,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/crazydan-studio/kuaizi-ime/HEAD/docs/image/kuaizi_ime_pinyin_slipping_input.png",
       "https://raw.githubusercontent.com/crazydan-studio/kuaizi-ime/HEAD/docs/image/kuaizi_ime_has_many_emojis.png"
-    ]
+    ],
+    "video": "https://github.com/crazydan-studio/kuaizi-ime/assets/1321315/eb2f74f9-f64e-4d02-ad80-98e3ecb9d61b"
   },
   {
     "repo": "sfsam/Itsycal",
@@ -1981,7 +2230,10 @@
     "taglineEn": "See the month and your events in the Mac menu bar",
     "summaryEn": "Itsycal puts a small monthly calendar in your Mac's menu bar. You can view, add, and delete events there. To change an existing event, open the Calendar app.",
     "homepage": "https://www.mowglii.com/itsycal/",
-    "icon": "https://raw.githubusercontent.com/sfsam/Itsycal/HEAD/Itsycal/AppIcon.icon/Assets/AppIcon512@2x.png"
+    "icon": "https://raw.githubusercontent.com/sfsam/Itsycal/HEAD/Itsycal/AppIcon.icon/Assets/AppIcon512@2x.png",
+    "screenshots": [
+      "https://www.mowglii.com/itsycal/itsycalbanner2@2x.png?v=1797058829"
+    ]
   },
   {
     "repo": "ether/etherpad",
@@ -1997,7 +2249,11 @@
     "summary": "Etherpad 是能架在自己伺服器上的協作文字編輯器。每位作者打的字會以不同顏色標示，拖動時間軸還能回看一段文字歷經哪些修改。",
     "taglineEn": "Write together in real time and replay the edits",
     "summaryEn": "Host the Etherpad text editor on your server to work on a document with others. A different color marks each author's contributions, and you can drag the timeline to see how a passage evolved.",
-    "icon": "https://raw.githubusercontent.com/ether/etherpad/HEAD/doc/public/favicon.ico"
+    "icon": "https://raw.githubusercontent.com/ether/etherpad/HEAD/doc/public/favicon.ico",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ether/etherpad/HEAD/doc/public/etherpad_demo.gif",
+      "https://raw.githubusercontent.com/ether/etherpad/HEAD/doc/public/etherpad_skin_variants.gif"
+    ]
   },
   {
     "repo": "pipipi-pikachu/PPTist",
@@ -2013,7 +2269,8 @@
     "summary": "PPTist 是可以直接開啟 PowerPoint 簡報的網頁編輯器。能套用範本、修改文字和圖片，再存回 PPTX，或把投影片逐張匯出成圖片。複雜動畫匯入後可能有落差。",
     "taglineEn": "Edit PowerPoint slides in a browser and export them as PPTX",
     "summaryEn": "PPTist is a web presentation editor that opens PowerPoint files. Apply a template, change text and pictures, then save a PPTX file or export each slide as an image. Complex animations may look different after import.",
-    "icon": "https://raw.githubusercontent.com/pipipi-pikachu/PPTist/HEAD/public/logo.png"
+    "icon": "https://raw.githubusercontent.com/pipipi-pikachu/PPTist/HEAD/public/logo.png",
+    "demo": "https://pipipi-pikachu.github.io/PPTist/"
   },
   {
     "repo": "reactive-resume/reactive-resume",
@@ -2028,7 +2285,10 @@
     "summary": "Reactive Resume 是邊寫邊預覽排版的履歷製作工具。可以匯入舊履歷繼續修改，投遞時下載 PDF 或 Word 檔，也能分享公開連結。想自行保管求職資料的人可以自架服務。",
     "taglineEn": "Build a resume, write cover letters, and track job applications",
     "summaryEn": "Reactive Resume is an online resume builder that previews the layout as you write. Import an old resume and share your edits as a PDF, a Word document, or a public link. You can also host the service on your own server.",
-    "icon": "https://raw.githubusercontent.com/reactive-resume/reactive-resume/HEAD/apps/mobile/assets/icon.png"
+    "icon": "https://raw.githubusercontent.com/reactive-resume/reactive-resume/HEAD/apps/mobile/assets/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/reactive-resume/reactive-resume/HEAD/apps/web/public/screenshots/web/2-resume-dashboard.webp"
+    ]
   },
   {
     "repo": "newsnext/newsnow",
@@ -2043,7 +2303,12 @@
     "summary": "NewsNow 是把多個來源的熱門消息排在一起的新聞彙整工具。可以在同一頁比較各站正在討論的話題，自行架設時還能加入想追蹤的消息來源。",
     "taglineEn": "Compare trending stories across news sites",
     "summaryEn": "NewsNow brings popular headlines and topics from several sites onto one page. See which stories different sites are covering, or host your own copy to add more sources.",
-    "icon": "https://raw.githubusercontent.com/newsnext/newsnow/HEAD/public/apple-touch-icon.png"
+    "icon": "https://raw.githubusercontent.com/newsnext/newsnow/HEAD/public/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/newsnext/newsnow/HEAD/screenshots/preview-1.png",
+      "https://raw.githubusercontent.com/newsnext/newsnow/HEAD/screenshots/preview-2.png"
+    ],
+    "demo": "https://newsnow.busiyi.world/"
   },
   {
     "repo": "alam00000/bentopdf",
@@ -2061,7 +2326,8 @@
     "summary": "BentoPDF 是直接在瀏覽器裡處理文件的 PDF 工具箱。可以合併多份文件、依書籤拆開長篇報告，處理時檔案留在自己的裝置上，也能把整套工具架在內部網路。",
     "taglineEn": "Merge, split, and edit PDFs without uploading them",
     "summaryEn": "BentoPDF processes documents in your browser so files stay on your device. Combine several PDFs or split a long report at its bookmarks. You can also host the tools on an internal network.",
-    "icon": "https://raw.githubusercontent.com/alam00000/bentopdf/HEAD/public/images/favicon.png"
+    "icon": "https://raw.githubusercontent.com/alam00000/bentopdf/HEAD/public/images/favicon.png",
+    "demo": "https://bentopdf.com/"
   },
   {
     "repo": "scribeocr/scribeocr",
@@ -2075,7 +2341,8 @@
     "summary": "Scribe OCR 是在網頁上處理掃描文件的文字辨識工具。除了替掃描檔加上可搜尋的文字層，也能載入其他軟體辨識過的結果，對照原圖訂正錯字。",
     "taglineEn": "Make scans searchable and proofread the text against the original",
     "summaryEn": "Scribe OCR is a web app that recognizes text in scanned documents and adds a searchable text layer. You can also import results from another OCR tool and correct mistakes while looking at the original image.",
-    "icon": null
+    "icon": null,
+    "demo": "https://scribeocr.com/"
   },
   {
     "repo": "24eme/signaturepdf",
@@ -2090,7 +2357,14 @@
     "summary": "Signature PDF 是能讓多人在同一份 PDF 上簽名的網頁工具。送出文件前還可以重新排列、旋轉或抽出頁面，處理內部文件時也可自行架設服務。",
     "taglineEn": "Sign a PDF online or invite others to sign the same copy",
     "summaryEn": "Signature PDF lets several people sign one document in a browser. Rearrange, rotate, or extract pages before sending the file out for signatures. You can host the service yourself for internal paperwork.",
-    "icon": "https://raw.githubusercontent.com/24eme/signaturepdf/HEAD/public/favicon.png"
+    "icon": "https://raw.githubusercontent.com/24eme/signaturepdf/HEAD/public/favicon.png",
+    "screenshots": [
+      "https://github.com/24eme/signaturepdf/assets/71143205/4deeb6fb-caa9-4365-895e-d22177a6ec3b",
+      "https://github.com/24eme/signaturepdf/assets/71143205/a008d765-3a74-4ab4-b2bc-4af6c81575fe",
+      "https://github.com/24eme/signaturepdf/assets/71143205/1f195bae-4af3-4d7b-9e31-3acd7552c2eb",
+      "https://github.com/24eme/signaturepdf/assets/71143205/c3e8b8d2-3f94-45a3-a8fd-143077443337"
+    ],
+    "demo": "https://pdf.24eme.fr/"
   },
   {
     "repo": "lowercasename/gathio",
@@ -2106,7 +2380,12 @@
     "taglineEn": "Send event invitations by link without creating an account",
     "summaryEn": "Gathio creates a shareable event page with the time and location of your gathering. Send guests one link and keep a separate link for edits. The official site automatically deletes the page some time after the event ends.",
     "homepage": "https://gath.io/",
-    "icon": "https://raw.githubusercontent.com/lowercasename/gathio/HEAD/public/apple-touch-icon.png"
+    "icon": "https://raw.githubusercontent.com/lowercasename/gathio/HEAD/public/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lowercasename/gathio/HEAD/public/images/example-event.png",
+      "https://raw.githubusercontent.com/lowercasename/gathio/HEAD/docs/using-gathio/images/approve-attendees-host-interface.png"
+    ],
+    "demo": "https://gath.io/"
   },
   {
     "repo": "keycastr/keycastr",
@@ -2120,7 +2399,10 @@
     "summary": "KeyCastr 是能把 Mac 鍵盤操作顯示在螢幕上的工具。教學時可選擇只顯示組合鍵，也能加上滑鼠點擊提示。若開啟全部按鍵顯示，輸入私密資料前記得先暫停。",
     "taglineEn": "Show keyboard shortcuts on screen during a Mac demo",
     "summaryEn": "KeyCastr displays your keystrokes on your Mac's screen. For a tutorial, you can show just key combinations and highlight mouse clicks. If you show every keystroke, pause KeyCastr before typing anything private.",
-    "icon": "https://raw.githubusercontent.com/keycastr/keycastr/HEAD/keycastr/KeyCastr-512.png"
+    "icon": "https://raw.githubusercontent.com/keycastr/keycastr/HEAD/keycastr/KeyCastr-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/keycastr/keycastr/HEAD/assets/reposition.gif"
+    ]
   },
   {
     "repo": "leon-kfd/Dashboard",

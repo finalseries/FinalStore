@@ -19,7 +19,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/immich-app/immich/HEAD/design/immich-screenshots.png"
     ],
-    "icon": "https://raw.githubusercontent.com/immich-app/immich/HEAD/design/immich-logo.svg"
+    "icon": "https://raw.githubusercontent.com/immich-app/immich/HEAD/design/immich-logo.svg",
+    "demo": "https://demo.immich.app/"
   },
   {
     "repo": "simonoppowa/opennutritracker",
@@ -102,7 +103,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/librephotos/librephotos/HEAD/apps/docs/static/img/shots/timeline-light.webp"
     ],
-    "icon": "https://raw.githubusercontent.com/librephotos/librephotos/HEAD/apps/desktop/src-tauri/icons/128x128.png"
+    "icon": "https://raw.githubusercontent.com/librephotos/librephotos/HEAD/apps/desktop/src-tauri/icons/128x128.png",
+    "demo": "https://demo.librephotos.app/"
   },
   {
     "repo": "photoview/photoview",
@@ -122,7 +124,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/photoview/photoview/HEAD/screenshots/timeline.png"
     ],
-    "icon": "https://raw.githubusercontent.com/photoview/photoview/HEAD/ui/public/photoview-logo.svg"
+    "icon": "https://raw.githubusercontent.com/photoview/photoview/HEAD/ui/public/photoview-logo.svg",
+    "demo": "https://photoview.demo.simafri.com/"
   },
   {
     "repo": "piwigo/piwigo",
@@ -180,7 +183,14 @@
     "summary": "Lychee 是能裝在自有伺服器或網站空間的相片管理工具。可上傳、整理和分享照片，部分進階功能另有贊助版本。",
     "taglineEn": "Organize and share photo albums on your own website",
     "summaryEn": "Lychee turns your server or web hosting space into a photo gallery. Upload pictures, organize them into albums, and share them with others. Some advanced features require the Supporter Edition.",
-    "icon": "https://raw.githubusercontent.com/lycheeorg/lychee/HEAD/public/img/logo4.svg"
+    "icon": "https://raw.githubusercontent.com/lycheeorg/lychee/HEAD/public/img/logo4.svg",
+    "screenshots": [
+      "https://lycheeorg.dev/_astro/showcase.CO5l7HRi_Z1fEPrv.webp",
+      "https://lycheeorg.dev/img/home/sub-album.webp",
+      "https://lycheeorg.dev/img/home/gallery.webp"
+    ],
+    "demo": "https://demo.lycheeorg.dev/",
+    "homepage": "https://lycheeorg.dev/"
   },
   {
     "repo": "home-assistant/core",
@@ -195,7 +205,13 @@
     "summary": "Home Assistant 是以本機控制為主的家庭自動化系統。先在家中主機接入感測器與燈具，再設定觸發條件，例如日落後有人進門才開燈。",
     "taglineEn": "Automate smart home devices from a computer at home",
     "summaryEn": "Home Assistant connects lights, sensors, and other smart devices to a local home automation system. Set conditions for each action, such as turning on the lights when someone comes in after sunset.",
-    "icon": "https://raw.githubusercontent.com/home-assistant/core/HEAD/tests/components/image_upload/logo.png"
+    "icon": "https://raw.githubusercontent.com/home-assistant/core/HEAD/tests/components/image_upload/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/home-assistant/core/dev/.github/assets/screenshot-states.png",
+      "https://www.home-assistant.io/images/frontpage/hero_screenshot.png"
+    ],
+    "demo": "https://home-assistant.io/demo/",
+    "homepage": "https://www.home-assistant.io/"
   },
   {
     "repo": "domoticz/domoticz",
@@ -210,7 +226,11 @@
     "summary": "Domoticz 是家庭自動化系統，可監看感測器讀數及控制燈具與開關。除了桌上型電腦，也能使用 Raspberry Pi 當作控制主機。",
     "taglineEn": "Control lights and check home sensor readings",
     "summaryEn": "Domoticz turns a desktop computer or Raspberry Pi into a home automation hub. Monitor temperature readings and operate lights and switches through the same system.",
-    "icon": "https://raw.githubusercontent.com/domoticz/domoticz/HEAD/www/images/logo192.png"
+    "icon": "https://raw.githubusercontent.com/domoticz/domoticz/HEAD/www/images/logo192.png",
+    "screenshots": [
+      "https://www.domoticz.com/images/slider-img1.jpg"
+    ],
+    "homepage": "https://www.domoticz.com/"
   },
   {
     "repo": "Koenkk/zigbee2mqtt",
@@ -224,7 +244,12 @@
     "summary": "Zigbee2MQTT 是讓 Zigbee 裝置透過 MQTT 收發訊息的橋接服務，能回報感測器讀數或接收開關指令。需要準備相容的 Zigbee 介面和 MQTT 服務。",
     "taglineEn": "Connect Zigbee devices from different brands to one home system",
     "summaryEn": "Zigbee2MQTT links Zigbee devices to home automation software over MQTT. It passes along sensor readings and sends commands to switches. You'll need a compatible Zigbee adapter and an MQTT broker.",
-    "icon": "https://raw.githubusercontent.com/koenkk/zigbee2mqtt/HEAD/images/logo.png"
+    "icon": "https://raw.githubusercontent.com/koenkk/zigbee2mqtt/HEAD/images/logo.png",
+    "screenshots": [
+      "https://www.zigbee2mqtt.io/assets/windfront-icRXXMP-.png",
+      "https://www.zigbee2mqtt.io/assets/frontend-CHKpCrWe.png"
+    ],
+    "homepage": "https://www.zigbee2mqtt.io/"
   },
   {
     "repo": "Mealie-recipes/mealie",
@@ -241,7 +266,14 @@
     "summary": "Mealie 是自架的家庭食譜管理工具，能從料理網頁抓取食材和做法。也能手動加入家傳食譜，接著安排餐點與採買清單。",
     "taglineEn": "Import recipes from links and plan a week of meals",
     "summaryEn": "Mealie is a self-hosted family recipe box and meal planner. Paste a recipe link to import ingredients and directions or type in a family favorite. Use the recipes to plan meals and make a shopping list.",
-    "icon": "https://raw.githubusercontent.com/mealie-recipes/mealie/HEAD/dev/favicon.png"
+    "icon": "https://raw.githubusercontent.com/mealie-recipes/mealie/HEAD/dev/favicon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mealie-recipes/mealie/HEAD/frontend/public/screenshots/home-wide.png",
+      "https://raw.githubusercontent.com/mealie-recipes/mealie/HEAD/frontend/public/screenshots/recipe-wide.png",
+      "https://raw.githubusercontent.com/mealie-recipes/mealie/HEAD/frontend/public/screenshots/parser-wide.png",
+      "https://raw.githubusercontent.com/mealie-recipes/mealie/HEAD/frontend/public/screenshots/home-narrow.png"
+    ],
+    "demo": "https://demo.mealie.io/"
   },
   {
     "repo": "Grocy/grocy",
@@ -262,7 +294,9 @@
       "https://raw.githubusercontent.com/grocy/grocy/master/.github/publication_assets/stock.png",
       "https://raw.githubusercontent.com/grocy/grocy/master/.github/publication_assets/chores.png"
     ],
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "video": "https://www.youtube.com/watch?v=veezFX4X1JU",
+    "demo": "https://demo.grocy.info/"
   },
   {
     "repo": "FossifyOrg/Gallery",
@@ -340,7 +374,8 @@
       "https://raw.githubusercontent.com/HoshinoSuzumi/chronoframe/HEAD/docs/images/screenshot1.png",
       "https://raw.githubusercontent.com/HoshinoSuzumi/chronoframe/HEAD/docs/images/screenshot2.png",
       "https://raw.githubusercontent.com/HoshinoSuzumi/chronoframe/HEAD/docs/images/screenshot3.png"
-    ]
+    ],
+    "demo": "https://lens.bh8.ga/"
   },
   {
     "repo": "blakeblackshear/frigate",
@@ -354,7 +389,12 @@
     "summary": "Frigate 是在本機分析網路攝影機畫面的錄影系統。它會先找出畫面中有動靜的區域，再針對那些地方辨識物件。可與 Home Assistant 整合，官方建議搭配顯示卡或 AI 加速器。",
     "taglineEn": "Identify objects in camera footage on your home server",
     "summaryEn": "Frigate records network camera footage locally and identifies objects in parts of the frame where it detects motion. It works with Home Assistant. The developers recommend a graphics card or an AI accelerator.",
-    "icon": "https://raw.githubusercontent.com/blakeblackshear/frigate/HEAD/web/images/branding/favicon.svg"
+    "icon": "https://raw.githubusercontent.com/blakeblackshear/frigate/HEAD/web/images/branding/favicon.svg",
+    "screenshots": [
+      "https://github.com/blakeblackshear/frigate/assets/569905/5e713cb9-9db5-41dc-947a-6937c3bc376e",
+      "https://github.com/blakeblackshear/frigate/assets/569905/d7885fc3-bfe6-452f-b7d0-d957cb3e31f5",
+      "https://github.com/blakeblackshear/frigate/assets/569905/d6788a15-0eeb-4427-a8d4-80b93cae3d74"
+    ]
   },
   {
     "repo": "open-wanderer/wanderer",
@@ -387,7 +427,12 @@
     "summary": "TREK 是能讓旅伴一起編排行程的自架旅行規劃工具。大家可以同步在地圖上調整路線，把訂房資訊和共同支出放在同一趟旅行裡。手機版需要連到一台 TREK 伺服器。",
     "taglineEn": "Plan routes with travel companions and split trip costs",
     "summaryEn": "TREK is a self-hosted trip planner where everyone can edit a route together on a map. Keep reservations and shared expenses with the itinerary. The mobile app requires a connection to a TREK server.",
-    "icon": "https://raw.githubusercontent.com/liketrek/TREK/HEAD/client/fastlane/metadata/android/en-US/images/icon.png"
+    "icon": "https://raw.githubusercontent.com/liketrek/TREK/HEAD/client/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/liketrek/TREK/HEAD/wiki/assets/Dashboard.png",
+      "https://raw.githubusercontent.com/liketrek/TREK/HEAD/wiki/assets/Addons-Overview.png"
+    ],
+    "demo": "https://demo.liketrek.com/"
   },
   {
     "repo": "teslamate-org/teslamate",
@@ -424,7 +469,8 @@
     "icon": "https://raw.githubusercontent.com/evcc-io/evcc/HEAD/assets/public/meta/apple-touch-icon.png",
     "screenshots": [
       "https://raw.githubusercontent.com/evcc-io/evcc/HEAD/assets/github/screenshot.webp"
-    ]
+    ],
+    "demo": "https://demo.evcc.io/"
   },
   {
     "repo": "GladysAssistant/Gladys",
@@ -441,7 +487,8 @@
     "icon": "https://raw.githubusercontent.com/GladysAssistant/Gladys/HEAD/front/src/assets/icons/favicon-96x96.png",
     "screenshots": [
       "https://raw.githubusercontent.com/GladysAssistant/Gladys/HEAD/.github/images/gladys-dashboard-en.webp"
-    ]
+    ],
+    "demo": "https://demo.gladysassistant.com/dashboard"
   },
   {
     "repo": "Veirt/weathr",
@@ -457,7 +504,10 @@
     "summary": "weathr 是把即時天氣資料畫成文字動畫的終端機程式。它可以自動判斷所在地，依照當地時間切換日夜，遇到下雨、下雪或雷雨時也會換上相應的畫面。",
     "taglineEn": "Watch local weather unfold in a text animation",
     "summaryEn": "The weathr terminal app draws animated scenes from current weather data. It can detect your location, switch between day and night on local time, and show rain, snow, or thunderstorms as conditions change.",
-    "icon": null
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/Veirt/weathr/HEAD/docs/thunderstorm-night.gif"
+    ]
   },
   {
     "repo": "Freika/dawarich",
@@ -509,7 +559,8 @@
     "summary": "DVinyl 是記錄家中實體收藏的自架工具。用相機掃描條碼，就能從對應的資料庫查找封面和作品資訊。除了書和唱片，也能自己新增收藏類別。",
     "taglineEn": "Scan barcodes to catalog records, books, and games",
     "summaryEn": "DVinyl is a self-hosted catalog for physical collections. Scan a barcode with your camera to look up cover art and item details in a matching database. Add custom categories for anything else you collect.",
-    "icon": "https://raw.githubusercontent.com/Kyonew/DVinyl/HEAD/public/ressources/logo.png"
+    "icon": "https://raw.githubusercontent.com/Kyonew/DVinyl/HEAD/public/ressources/logo.png",
+    "demo": "https://demo.kyonew.me/"
   },
   {
     "repo": "SmilyOrg/photofield",
@@ -527,7 +578,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/SmilyOrg/photofield/HEAD/docs/assets/layouts.png",
       "https://raw.githubusercontent.com/SmilyOrg/photofield/HEAD/docs/assets/semantic-search.jpg"
-    ]
+    ],
+    "demo": "https://demo.photofield.dev/"
   },
   {
     "repo": "damongolding/immich-kiosk",
@@ -541,7 +593,12 @@
     "summary": "Immich Kiosk 是透過瀏覽器輪播 Immich 照片的第三方工具。連上既有的 Immich 伺服器後，可以指定相簿、人物或日期範圍，讓閒置平板展示家人的照片。",
     "taglineEn": "Turn a spare tablet into a photo frame for Immich albums",
     "summaryEn": "Immich Kiosk is a third-party slideshow tool that displays photos in a browser. Connect it to an existing Immich server and choose which albums, people, or date ranges should appear on the screen.",
-    "icon": "https://raw.githubusercontent.com/damongolding/immich-kiosk/HEAD/frontend/public/assets/images/android-chrome-512x512.png"
+    "icon": "https://raw.githubusercontent.com/damongolding/immich-kiosk/HEAD/frontend/public/assets/images/android-chrome-512x512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/damongolding/immich-kiosk/HEAD/assets/preview.jpeg",
+      "https://raw.githubusercontent.com/damongolding/immich-kiosk/HEAD/assets/demo_2.jpg"
+    ],
+    "demo": "https://demo.immichkiosk.app/"
   },
   {
     "repo": "cmintey/wishlist",
@@ -598,7 +655,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/sysadminsmedia/homebox/HEAD/.github/screenshots/2.png",
       "https://raw.githubusercontent.com/sysadminsmedia/homebox/HEAD/.github/screenshots/3.png"
-    ]
+    ],
+    "demo": "https://demo.homebox.software/"
   },
   {
     "repo": "ZoneMinder/zoneminder",
@@ -614,7 +672,11 @@
     "taglineEn": "Monitor and record several cameras on a Linux computer",
     "summaryEn": "ZoneMinder is a Linux video surveillance system that brings multiple camera feeds into one place. Watch and record network cameras alongside supported USB cameras and video capture cards.",
     "homepage": "https://www.zoneminder.com/",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/ZoneMinder/zoneminder/HEAD/docs/userguide/images/viewevents-main.png",
+      "https://raw.githubusercontent.com/ZoneMinder/zoneminder/HEAD/docs/userguide/options/images/Options_Users_Example.png"
+    ]
   },
   {
     "repo": "arnegiacomo/fugleramme",
@@ -633,7 +695,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/arnegiacomo/fugleramme/HEAD/docs/assets/few.png",
       "https://raw.githubusercontent.com/arnegiacomo/fugleramme/HEAD/docs/assets/many.png"
-    ]
+    ],
+    "demo": "https://fugleramme.arnegiacomo.dev/"
   },
   {
     "repo": "Donkie/Spoolman",
@@ -704,7 +767,12 @@
     "summary": "Dreeve 是能整合多個運動平台資料的自架分析工具。匯入 Garmin、Strava 或 GPX 紀錄後，可以用熱區圖查看最常走的路線，也能統計每雙跑鞋或每輛單車累積的里程。",
     "taglineEn": "Map your favorite routes and track mileage on shoes and bikes",
     "summaryEn": "Dreeve brings Garmin, Strava, and GPX activity records into a self-hosted fitness dashboard. See the routes you use most on a heat map and check the distance you've covered with each bike or pair of running shoes.",
-    "icon": "https://raw.githubusercontent.com/dreeveapp/dreeve/HEAD/public/assets/images/manifest/icon-192.png"
+    "icon": "https://raw.githubusercontent.com/dreeveapp/dreeve/HEAD/public/assets/images/manifest/icon-192.png",
+    "screenshots": [
+      "https://dreeve.app/assets/dashboard.webp"
+    ],
+    "demo": "https://demo.dreeve.app/",
+    "homepage": "https://dreeve.app/"
   },
   {
     "repo": "CatimaLoyalty/Android",
@@ -718,7 +786,13 @@
     "summary": "Catima 是 Android 手機上用來存放會員卡的電子卡夾。可以收錄商店會員卡上的一維條碼或 QR Code，結帳時叫出對應的卡片給店員掃描，沒有網路也能使用。",
     "taglineEn": "Keep loyalty card barcodes on your phone for offline use",
     "summaryEn": "Catima is a digital wallet for store and rewards cards on Android. Save a card's barcode or QR code and bring it up at checkout for the cashier to scan, even without a connection.",
-    "icon": "https://raw.githubusercontent.com/CatimaLoyalty/Android/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+    "icon": "https://raw.githubusercontent.com/CatimaLoyalty/Android/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/CatimaLoyalty/Android/main/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot-01.png",
+      "https://raw.githubusercontent.com/CatimaLoyalty/Android/main/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot-04.png",
+      "https://raw.githubusercontent.com/CatimaLoyalty/Android/main/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot-02.png",
+      "https://raw.githubusercontent.com/CatimaLoyalty/Android/main/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot-03.png"
+    ]
   },
   {
     "repo": "danielbrendel/hortusfox-web",
@@ -757,7 +831,8 @@
       "https://raw.githubusercontent.com/cooklang/cookcli/HEAD/docs/screenshots/recipe-list.png",
       "https://raw.githubusercontent.com/cooklang/cookcli/HEAD/docs/screenshots/recipe-detail.png",
       "https://raw.githubusercontent.com/cooklang/cookcli/HEAD/docs/screenshots/shopping-list.png"
-    ]
+    ],
+    "demo": "https://demo.cooklang.org/"
   },
   {
     "repo": "fisharebest/webtrees",
@@ -773,7 +848,8 @@
     "summary": "webtrees 是可自行架設的家族歷史資料庫。家人可以透過網頁補上親屬關係和家族往事，已有的族譜也能利用通用的 GEDCOM 檔案格式在桌面軟體和網站之間搬移。",
     "taglineEn": "Build a family tree online with relatives",
     "summaryEn": "The webtrees genealogy site lets you host your own family history database. Relatives can add relationships and stories in a browser, and GEDCOM files let you move an existing tree between the site and desktop software.",
-    "icon": "https://raw.githubusercontent.com/fisharebest/webtrees/HEAD/apple-touch-icon.png"
+    "icon": "https://raw.githubusercontent.com/fisharebest/webtrees/HEAD/apple-touch-icon.png",
+    "demo": "https://dev.webtrees.net/demo-dev"
   },
   {
     "repo": "solectrus/solectrus",
@@ -787,7 +863,13 @@
     "summary": "SOLECTRUS 是可架在 Raspberry Pi 或 Linux 主機上的太陽能儀表板。它會把發電和用電資料放在一起，除了看當下產生多少電，還能估算電費和節省的金額。",
     "taglineEn": "Track solar generation and estimate savings on electricity",
     "summaryEn": "SOLECTRUS is a home solar dashboard you can run on a Raspberry Pi or Linux computer. Compare current output with household consumption and see estimates of your electricity bill and savings.",
-    "icon": "https://raw.githubusercontent.com/solectrus/solectrus/HEAD/public/manifest-icon-192.png"
+    "icon": "https://raw.githubusercontent.com/solectrus/solectrus/HEAD/public/manifest-icon-192.png",
+    "screenshots": [
+      "https://solectrus.de/_astro/aktuell.C4vSncHk_1fqRQ0.webp",
+      "https://solectrus.de/_astro/prognose.DoRZzu_g_2hhmMI.webp",
+      "https://solectrus.de/_astro/strombilanz-diagramm.szOq2reA_1QIv4m.webp"
+    ],
+    "homepage": "https://solectrus.de/"
   },
   {
     "repo": "johanohly/AirTrail",
@@ -805,7 +887,8 @@
     "icon": "https://raw.githubusercontent.com/johanohly/AirTrail/HEAD/static/icon-192.png",
     "screenshots": [
       "https://raw.githubusercontent.com/johanohly/AirTrail/HEAD/static/showcase/toggle.png"
-    ]
+    ],
+    "demo": "https://demo.airtrail.johan.ohly.dk/"
   },
   {
     "repo": "weewx/weewx",
@@ -821,7 +904,12 @@
     "taglineEn": "Turn home weather station readings into charts and reports",
     "summaryEn": "WeeWX collects observations from a compatible weather station. It can graph the readings automatically, prepare monthly and annual reports, and publish the results on your website.",
     "homepage": "https://www.weewx.com/",
-    "icon": null
+    "icon": null,
+    "screenshots": [
+      "https://www.weewx.com/screenshots/hoodriver.png",
+      "https://www.weewx.com/screenshots/ingolstadt_de.png",
+      "https://www.weewx.com/screenshots/claydons.png"
+    ]
   },
   {
     "repo": "aunefyren/poenskelisten",
@@ -912,7 +1000,8 @@
     "summary": "OpenStreetMap 是由各地參與者共同維護的線上地圖。可以在網站上查閱街道和地點，登入後也能補上附近缺少的道路資訊，或上傳 GPS 軌跡作為繪圖參考。",
     "taglineEn": "Explore a world map and fill in missing streets near you",
     "summaryEn": "OpenStreetMap is an online map maintained by contributors around the world. Look up streets and places, then sign in to add missing roads in your neighborhood or upload GPS tracks as a reference for other mappers.",
-    "icon": "https://raw.githubusercontent.com/openstreetmap/openstreetmap-website/HEAD/app/assets/favicons/apple-touch-icon.png"
+    "icon": "https://raw.githubusercontent.com/openstreetmap/openstreetmap-website/HEAD/app/assets/favicons/apple-touch-icon.png",
+    "demo": "https://www.openstreetmap.org/"
   },
   {
     "repo": "endurain-project/endurain",
@@ -928,7 +1017,12 @@
     "summary": "Endurain 是讓運動者自行保管訓練資料的追蹤服務。能從 Strava 或 Garmin Connect 帶入活動，也能直接讀取運動裝置記錄的 FIT 檔案，把不同來源的訓練集中查看。",
     "taglineEn": "Collect workouts from a watch and fitness apps on your server",
     "summaryEn": "Endurain is a self-hosted training log for activities from multiple sources. Import workouts from Strava or Garmin Connect, or open FIT files recorded by your watch to review everything together.",
-    "icon": "https://raw.githubusercontent.com/endurain-project/endurain/HEAD/frontend/public/apple-touch-icon.png"
+    "icon": "https://raw.githubusercontent.com/endurain-project/endurain/HEAD/frontend/public/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/endurain-project/endurain/HEAD/docs/assets/gallery/screenshot_activity_page_2.png",
+      "https://raw.githubusercontent.com/endurain-project/endurain/HEAD/docs/assets/gallery/screenshot_gears_page.png"
+    ],
+    "demo": "https://demo.endurain.com/"
   },
   {
     "repo": "wavelog/wavelog",
@@ -942,7 +1036,14 @@
     "summary": "Wavelog 是給業餘無線電愛好者用的自架通聯紀錄簿。每次和其他電台取得聯繫後，可以從瀏覽器登錄這次通聯，再到地圖查看曾經聯絡過的電台分布。",
     "taglineEn": "Log amateur radio contacts and map the stations you reach",
     "summaryEn": "Wavelog is a self-hosted logbook for amateur radio operators. Enter each contact in your browser and open the map to see where the stations you've reached are located.",
-    "icon": "https://raw.githubusercontent.com/wavelog/wavelog/HEAD/assets/icons/android/android-launchericon-192-192.png"
+    "icon": "https://raw.githubusercontent.com/wavelog/wavelog/HEAD/assets/icons/android/android-launchericon-192-192.png",
+    "screenshots": [
+      "https://www.wavelog.org/_astro/advanced_cluster.CLgIESYE_2fyYN1.webp",
+      "https://www.wavelog.org/_astro/statistics_bands.BuV226eO_Z1dUfro.webp",
+      "https://www.wavelog.org/_astro/cq_award_table.3EvMPB94_ZBsDlp.webp"
+    ],
+    "demo": "https://demo.wavelog.org/",
+    "homepage": "https://www.wavelog.org/"
   },
   {
     "repo": "wger-project/wger",
@@ -962,7 +1063,13 @@
     "summary": "wger 是結合健身課表和飲食日誌的運動管理工具。安排動作和組數時，可以設定往後如何增加訓練重量。也能記錄吃過的食物、身體圍度和照片，比較不同階段的變化。",
     "taglineEn": "Plan strength workouts and track food, weight, and measurements",
     "summaryEn": "The wger fitness journal combines strength training plans with a food diary. Choose exercises, plan your sets, and decide when to lift heavier weights. Compare body measurements, weight, and progress photos over time.",
-    "icon": "https://raw.githubusercontent.com/wger-project/wger/HEAD/wger/core/static/images/logos/logo-512.png"
+    "icon": "https://raw.githubusercontent.com/wger-project/wger/HEAD/wger/core/static/images/logos/logo-512.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/de/wger/flutter/efc8ae8c699b66a8465daa883f850743/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/de/wger/flutter/efc8ae8c699b66a8465daa883f850743/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/de/wger/flutter/efc8ae8c699b66a8465daa883f850743/screenshots/image-4_orig.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/55/66/e7556661-448e-cb18-5ebb-d172fbbe14ee/0_APP_IPHONE_55_0.png/392x696bb.png"
+    ]
   },
   {
     "repo": "l4rm4nd/VoucherVault",
@@ -1021,7 +1128,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/babybuddy/babybuddy/HEAD/screenshot.png",
       "https://raw.githubusercontent.com/babybuddy/babybuddy/HEAD/screenshot_mobile.png"
-    ]
+    ],
+    "demo": "https://demo.baby-buddy.net/"
   },
   {
     "repo": "OctoPrint/OctoPrint",
@@ -1035,7 +1143,12 @@
     "summary": "OctoPrint 是用瀏覽器操作家用 3D 印表機的控制軟體。可以從溫度曲線檢查噴頭和熱床狀態，預覽每一層的列印路徑。接上網路攝影機後還能直接查看成品印到哪裡。",
     "taglineEn": "Watch a 3D print take shape from your browser",
     "summaryEn": "OctoPrint puts your 3D printer's controls in a web browser. Check nozzle and bed temperatures on a graph, preview the path of each layer, or connect a webcam to watch the print in progress.",
-    "icon": "https://raw.githubusercontent.com/OctoPrint/OctoPrint/HEAD/src/octoprint/static/img/apple-touch-icon-144x144.png"
+    "icon": "https://raw.githubusercontent.com/OctoPrint/OctoPrint/HEAD/src/octoprint/static/img/apple-touch-icon-144x144.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/OctoPrint/OctoPrint/HEAD/docs/images/template-plugin-types-main.png",
+      "https://raw.githubusercontent.com/OctoPrint/OctoPrint/HEAD/docs/images/bundledplugins-gcodeviewer-example.png",
+      "https://raw.githubusercontent.com/OctoPrint/OctoPrint/HEAD/docs/images/bundledplugins-customcontrolmanager-settings.png"
+    ]
   },
   {
     "repo": "benjaminjonard/koillection",
@@ -1087,7 +1200,14 @@
     "summary": "openGym 是一款能離線使用的重訓日誌。排課表時可以看動作示範，練習時再逐組記下重量和次數。手機版可單獨使用，想在電腦上接著整理紀錄也能自架伺服器同步。",
     "taglineEn": "Plan strength workouts and log each set offline",
     "summaryEn": "With openGym, you can watch exercise demonstrations while planning a routine and log weights and reps as you train. The workout journal works on your phone alone. To sync your records to a computer, you can run your own server.",
-    "icon": "https://raw.githubusercontent.com/DuarteSantos8/openGym/HEAD/frontend/public/icon-512.png"
+    "icon": "https://raw.githubusercontent.com/DuarteSantos8/openGym/HEAD/frontend/public/icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/DuarteSantos8/openGym/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/08-home.png",
+      "https://raw.githubusercontent.com/DuarteSantos8/openGym/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/01-workout.png",
+      "https://raw.githubusercontent.com/DuarteSantos8/openGym/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/02-library.png",
+      "https://raw.githubusercontent.com/DuarteSantos8/openGym/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/03-progress.png"
+    ],
+    "demo": "https://opengym.ch/demo/"
   },
   {
     "repo": "markusfisch/BinaryEye",
@@ -1179,7 +1299,10 @@
     "summary": "Ambie 是 Windows 上的環境音播放器。可以把雨聲、浪聲等聲音混在一起，分別調整音量，搭配專注計時器安排一段不受打擾的工作時間。",
     "taglineEn": "Mix rain and ocean sounds for a timed focus session",
     "summaryEn": "Ambie plays ambient sounds and white noise on Windows. Set the volume of rain and waves independently to create your own mix, then start the focus timer for a block of work.",
-    "icon": "https://raw.githubusercontent.com/jenius-apps/ambie/HEAD/src/AmbientSounds.Uwp/Assets/Square44x44Logo.altform-unplated_targetsize-256.png"
+    "icon": "https://raw.githubusercontent.com/jenius-apps/ambie/HEAD/src/AmbientSounds.Uwp/Assets/Square44x44Logo.altform-unplated_targetsize-256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/jenius-apps/ambie/HEAD/images/ambie_hero_v3.png"
+    ]
   },
   {
     "repo": "lifedever/health-tick-release",
@@ -1236,7 +1359,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/SeanWong17/building-sunlight-simulator/HEAD/examples/vis.png",
       "https://raw.githubusercontent.com/SeanWong17/building-sunlight-simulator/HEAD/examples/editor.png"
-    ]
+    ],
+    "demo": "https://seanwong17.github.io/building-sunlight-simulator/"
   },
   {
     "repo": "hargata/lubelog",
@@ -1250,7 +1374,10 @@
     "summary": "LubeLogger 是架在自己伺服器上的車輛保養日誌。把每次加油的里程和油量記下來，就能追蹤油耗變化，查保養紀錄時也不用再翻找紙本收據。",
     "taglineEn": "Keep a service history and track your car's fuel economy",
     "summaryEn": "LubeLogger is a vehicle maintenance log you run on your own server. Record mileage and fuel at each fill-up to see how fuel economy changes, and look up past service without digging through receipts.",
-    "icon": "https://raw.githubusercontent.com/hargata/lubelog/HEAD/wwwroot/defaults/lubelogger_icon_192.png"
+    "icon": "https://raw.githubusercontent.com/hargata/lubelog/HEAD/wwwroot/defaults/lubelogger_icon_192.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hargata/lubelog/HEAD/docs/dashboard.webp"
+    ]
   },
   {
     "repo": "seanmorley15/AdventureLog",
@@ -1269,7 +1396,8 @@
       "https://raw.githubusercontent.com/seanmorley15/AdventureLog/HEAD/brand/screenshots/map-light.webp",
       "https://raw.githubusercontent.com/seanmorley15/AdventureLog/HEAD/brand/screenshots/locations-light.webp",
       "https://raw.githubusercontent.com/seanmorley15/AdventureLog/HEAD/brand/screenshots/trip-light.webp"
-    ]
+    ],
+    "demo": "https://demo.adventurelog.app/"
   },
   {
     "repo": "spliit-app/spliit",
@@ -1286,6 +1414,10 @@
     "summary": "Spliit 是適合團體旅行和室友共用的分帳工具。每筆費用都能指定參加的人，也能依不同金額分攤。結算時會列出每人應收或應付的差額，還款後再登記就好。",
     "taglineEn": "Split shared expenses and see who owes whom",
     "summaryEn": "Spliit keeps a running tally of expenses for roommates or group trips. Choose who shares each bill and assign different amounts if needed. When it's time to settle up, check each person's balance and record repayments.",
-    "icon": "https://raw.githubusercontent.com/spliit-app/spliit/HEAD/public/logo/256x256.png"
+    "icon": "https://raw.githubusercontent.com/spliit-app/spliit/HEAD/public/logo/256x256.png",
+    "screenshots": [
+      "https://spliit.app/_next/image?url=%2F_next%2Fstatic%2Fimmutable%2Fmedia%2F04-balances.1i648bq3m00wi.png&w=3840&q=75"
+    ],
+    "homepage": "https://spliit.app/"
   }
 ]

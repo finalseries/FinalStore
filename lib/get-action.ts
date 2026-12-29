@@ -173,7 +173,7 @@ export function resolveGetAction(
         kind: "external",
         url: officialUrl,
         label: t(
-          `Get the ${L.platform[device]} version from ${officialPlace}`,
+          `Get it for ${L.platform[device]}`,
           `前往${officialPlace}取得 ${L.platform[device]} 版`,
         ),
         note:

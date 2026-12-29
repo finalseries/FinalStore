@@ -61,7 +61,8 @@
       "https://raw.githubusercontent.com/subhra74/xdm/HEAD/screenshots/main-window.webp",
       "https://raw.githubusercontent.com/subhra74/xdm/HEAD/screenshots/new-download.webp"
     ],
-    "icon": "https://raw.githubusercontent.com/subhra74/xdm/HEAD/browser-extension/chrome-extension/icon128.png"
+    "icon": "https://raw.githubusercontent.com/subhra74/xdm/HEAD/browser-extension/chrome-extension/icon128.png",
+    "video": "https://www.youtube.com/watch?v=WS0WH1BZ9xo"
   },
   {
     "repo": "qBittorrent/qBittorrent",
@@ -80,7 +81,12 @@
     "taglineEn": "Manage multiple BitTorrent transfers on your desktop",
     "summaryEn": "qBittorrent is a desktop BitTorrent client with a Qt interface for managing several transfers at once. The project signs both the executables and the source code archives it releases.",
     "license": "GPL-2.0-or-later",
-    "icon": "https://raw.githubusercontent.com/qbittorrent/qbittorrent/HEAD/dist/unix/menuicons/128x128/apps/qbittorrent.png"
+    "icon": "https://raw.githubusercontent.com/qbittorrent/qbittorrent/HEAD/dist/unix/menuicons/128x128/apps/qbittorrent.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/qbittorrent/qBittorrent/3ed08a7471574dfd108de8792736f4c9/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/org/qbittorrent/qBittorrent/3ed08a7471574dfd108de8792736f4c9/screenshots/image-4_orig.png",
+      "https://dl.flathub.org/media/org/qbittorrent/qBittorrent/3ed08a7471574dfd108de8792736f4c9/screenshots/image-3_orig.png"
+    ]
   },
   {
     "repo": "icloud-photos-downloader/icloud_photos_downloader",
@@ -96,7 +102,10 @@
     "summary": "iCloud Photos Downloader 是從命令列下載 iCloud 相片圖庫的工具。可以在筆電或 NAS 上執行，將雲端照片整批存到自己的硬碟。",
     "taglineEn": "Download your iCloud photos in bulk to a local drive",
     "summaryEn": "iCloud Photos Downloader is a command-line tool for copying photos from your iCloud library. Run it on a laptop or a network storage device to save a local copy of your collection.",
-    "icon": null
+    "icon": null,
+    "example": {
+      "command": "icloudpd --directory /data --username my@email.address --watch-with-interval 3600"
+    }
   },
   {
     "repo": "komi-store/komi-store",
@@ -113,7 +122,11 @@
     "summary": "Komi Store 是一款從 GitHub、Codeberg 等網站找軟體的應用程式商店。它會從開發者上傳的檔案裡挑出適合你裝置的安裝檔，省去辨認處理器架構和檔案格式的工夫。",
     "taglineEn": "Find the right installer for open-source apps on your device",
     "summaryEn": "Komi Store is an app store for software releases on GitHub, Codeberg, and Forgejo. It picks the right installer from the developer's files so you don't have to sort through processor types and file formats yourself.",
-    "icon": "https://raw.githubusercontent.com/komi-store/komi-store/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+    "icon": "https://raw.githubusercontent.com/komi-store/komi-store/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/komi-store/komi-store/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/home.png",
+      "https://raw.githubusercontent.com/komi-store/komi-store/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/details.png"
+    ]
   },
   {
     "repo": "amir1376/ab-download-manager",
@@ -158,7 +171,10 @@
     "summary": "FluxDown 是能同時處理網頁連結、FTP 檔案和 BT 種子的下載工具。下載大檔時會依各段的進度重新分配工作。也能讓家裡的 NAS 負責下載，從瀏覽器管理任務。",
     "taglineEn": "Manage web, FTP, and BitTorrent downloads from a browser or app",
     "summaryEn": "FluxDown is a download manager that splits large files into parts and shifts work to the parts that still need to finish. You can also leave downloads running on a home network storage device and manage them in a browser.",
-    "icon": "https://raw.githubusercontent.com/zerx-lab/FluxDown/HEAD/assets/logo/macos/app_icon_512.png"
+    "icon": "https://raw.githubusercontent.com/zerx-lab/FluxDown/HEAD/assets/logo/macos/app_icon_512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/zerx-lab/FluxDown/HEAD/website-v2/public/docs/web-ui/main.en.webp"
+    ]
   },
   {
     "repo": "milanvarady/Applite",

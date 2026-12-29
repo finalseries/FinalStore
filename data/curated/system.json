@@ -11,7 +11,10 @@
     "summary": "PowerToys 是一組 Windows 桌面工具。用 FancyZones 把視窗排進自訂區域，用 PowerRename 批次改檔名，或用色彩選擇器擷取螢幕上的色碼。",
     "taglineEn": "Arrange windows, rename files in batches, and pick screen colors",
     "summaryEn": "Microsoft PowerToys is a collection of Windows desktop utilities. Snap windows into custom layouts with FancyZones, rename groups of files with PowerRename, or sample an on-screen color with Color Picker.",
-    "icon": "https://raw.githubusercontent.com/microsoft/powertoys/HEAD/doc/images/icons/PowerToys%20icon/PNG/PowerToysAppList.targetsize-256.png"
+    "icon": "https://raw.githubusercontent.com/microsoft/powertoys/HEAD/doc/images/icons/PowerToys%20icon/PNG/PowerToysAppList.targetsize-256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/microsoft/PowerToys/HEAD/doc/images/overview/Original/Light%20Switch.png"
+    ]
   },
   {
     "repo": "thaw-app/thaw",
@@ -30,7 +33,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/thaw-app/thaw/HEAD/docs/images/readme-hero-light.jpeg"
     ],
-    "icon": "https://raw.githubusercontent.com/thaw-app/thaw/HEAD/Thaw/Resources/Assets.xcassets/ThawGlyph.imageset/ThawGlyph.svg"
+    "icon": "https://raw.githubusercontent.com/thaw-app/thaw/HEAD/Thaw/Resources/Assets.xcassets/ThawGlyph.imageset/ThawGlyph.svg",
+    "demo": "https://www.getthaw.app/#try"
   },
   {
     "repo": "bleachbit/bleachbit",
@@ -47,7 +51,10 @@
     "summary": "BleachBit 是釋放磁碟空間的系統清理工具。可以先預覽各個瀏覽器的快取、Cookie 和歷史紀錄會占多少空間，再選擇要刪除的項目。",
     "taglineEn": "Preview browser data and choose what to clear",
     "summaryEn": "BleachBit frees up disk space on Windows and Linux. Check how much space each browser's cache, cookies, and history take up before choosing which items to delete.",
-    "icon": "https://raw.githubusercontent.com/bleachbit/bleachbit/HEAD/bleachbit.svg"
+    "icon": "https://raw.githubusercontent.com/bleachbit/bleachbit/HEAD/bleachbit.svg",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/bleachbit/BleachBit/caaa3f2146b6ba579084bf75ff674ffb/screenshots/image-1_orig.png"
+    ]
   },
   {
     "repo": "lostindark/driverstoreexplorer",
@@ -119,7 +126,11 @@
     "summary": "WinDirStat 是用矩形樹狀圖呈現檔案大小的 Windows 磁碟空間分析工具。也能掃描網路分享位置與透過 MTP 連接的裝置。",
     "taglineEn": "See which files and folders take up the most space on Windows",
     "summaryEn": "WinDirStat maps disk usage on Windows with rectangles sized to match each file. You can also scan shared network folders and devices connected through MTP.",
-    "icon": "https://raw.githubusercontent.com/windirstat/windirstat/HEAD/windirstat/logos/logo_256px.png"
+    "icon": "https://raw.githubusercontent.com/windirstat/windirstat/HEAD/windirstat/logos/logo_256px.png",
+    "screenshots": [
+      "https://windirstat.net/images/windirstat.jpg"
+    ],
+    "homepage": "https://windirstat.net/"
   },
   {
     "repo": "microsoft/winget-cli",
@@ -133,7 +144,10 @@
     "summary": "WinGet 是 Windows 套件管理工具，能查詢可用軟體並從命令列安裝。預設來源包括 Microsoft Store 和社群維護的套件清單。",
     "taglineEn": "Find and install Windows software from the command line",
     "summaryEn": "WinGet is the Windows package manager for searching and installing software. Its default sources include the Microsoft Store and a community-maintained package catalog.",
-    "icon": null
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/microsoft/winget-cli/HEAD/.github/images/WingetInstall.gif"
+    ]
   },
   {
     "repo": "PowerShell/PowerShell",
@@ -149,7 +163,10 @@
     "summary": "PowerShell 是跨平台命令列環境與指令稿語言。管線能直接傳遞物件，例如列出執行中的程式後，依記憶體用量排序並匯出報表。",
     "taglineEn": "Automate routine computer administration with scripts",
     "summaryEn": "PowerShell combines a cross-platform command shell with a scripting language. Its pipelines pass objects between commands, so you can list running processes, sort them by memory use, and export a report.",
-    "icon": "https://raw.githubusercontent.com/powershell/powershell/HEAD/assets/StoreLogo.png"
+    "icon": "https://raw.githubusercontent.com/powershell/powershell/HEAD/assets/StoreLogo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/PowerShell/PowerShell-Docs/HEAD/reference/docs-conceptual/learn/shell/media/tab-completion/tab-menu-complete.gif"
+    ]
   },
   {
     "repo": "Flow-Launcher/Flow.Launcher",
@@ -166,7 +183,13 @@
     "summary": "Flow Launcher 是能用鍵盤叫出的快速搜尋工具。除了啟動桌面程式，還能透過社群外掛擴充搜尋來源。",
     "taglineEn": "Search Windows files, apps, and bookmarks from the keyboard",
     "summaryEn": "Flow Launcher is a Windows search box and app launcher you can open with a keyboard shortcut. Find files, launch programs, or install community plugins to search more sources.",
-    "icon": "https://raw.githubusercontent.com/flow-launcher/flow.launcher/HEAD/Artworks/Logo/logo128.png"
+    "icon": "https://raw.githubusercontent.com/flow-launcher/flow.launcher/HEAD/Artworks/Logo/logo128.png",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/6903107/207167068-2196d2a3-2caa-4856-958b-a780fbda95c6.gif",
+      "https://user-images.githubusercontent.com/6903107/145018796-658b7c24-a34f-46b6-98d4-cf4f636d8b60.png",
+      "https://user-images.githubusercontent.com/6903107/207143428-e6406306-4f1e-4c24-917d-d2a333d5dc2b.png",
+      "https://user-images.githubusercontent.com/6903107/207140658-52c1bea6-5b14-4db8-ae35-acc65e6bda85.png"
+    ]
   },
   {
     "repo": "Wox-launcher/Wox",
@@ -191,7 +214,8 @@
       "https://raw.githubusercontent.com/wox-launcher/wox/HEAD/screenshots/interactive_shell.webp",
       "https://raw.githubusercontent.com/wox-launcher/wox/HEAD/screenshots/readme-clipboard.webp"
     ],
-    "icon": "https://raw.githubusercontent.com/wox-launcher/wox/HEAD/www/docs/public/favicon-192x192.png"
+    "icon": "https://raw.githubusercontent.com/wox-launcher/wox/HEAD/www/docs/public/favicon-192x192.png",
+    "video": "https://github.com/user-attachments/assets/15ad1370-bbc0-4f96-8729-56fcc769c41c"
   },
   {
     "repo": "dremin/RetroBar",
@@ -224,7 +248,11 @@
     "summary": "Lively Wallpaper 是 Windows 動態桌布工具。可以把影片、動畫或網頁設成桌面背景，在全螢幕執行遊戲時暫停播放。",
     "taglineEn": "Set a video, animation, or web page as your Windows wallpaper",
     "summaryEn": "Lively Wallpaper brings moving backgrounds to the Windows desktop. Choose a video, animation, or web page and pause playback when you play a game in full screen.",
-    "icon": "https://raw.githubusercontent.com/lively-community/lively/HEAD/assets/icons/icon-lively-300.png"
+    "icon": "https://raw.githubusercontent.com/lively-community/lively/HEAD/assets/icons/icon-lively-300.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lively-community/lively/HEAD/resources/main_preview.gif",
+      "https://raw.githubusercontent.com/lively-community/lively/HEAD/assets/screenshots/fluid.png"
+    ]
   },
   {
     "repo": "TranslucentTB/TranslucentTB",
@@ -268,7 +296,13 @@
     "summary": "System Informer 是系統監測與除錯工具，可查看執行中程式占用的資源。需要 Windows 10 或更新的系統。",
     "taglineEn": "See how much of your PC's resources each program uses",
     "summaryEn": "System Informer helps you monitor resource usage and debug software on Windows. You can inspect each running program individually. It requires Windows 10 or later.",
-    "icon": "https://raw.githubusercontent.com/winsiderss/systeminformer/HEAD/SystemInformer/resources/systeminformer.png"
+    "icon": "https://raw.githubusercontent.com/winsiderss/systeminformer/HEAD/SystemInformer/resources/systeminformer.png",
+    "screenshots": [
+      "https://systeminformer.io/include/screenshots/main_window.png",
+      "https://systeminformer.io/include/screenshots/sysinfo_trim.png",
+      "https://systeminformer.io/include/screenshots/disk_graph.png"
+    ],
+    "homepage": "https://systeminformer.io/"
   },
   {
     "repo": "hiyohiyo/CrystalDiskInfo",
@@ -301,7 +335,8 @@
       "https://raw.githubusercontent.com/OliveTin/OliveTin/HEAD/var/marketing/screenshots/dashboard.png",
       "https://raw.githubusercontent.com/OliveTin/OliveTin/HEAD/var/marketing/screenshots/argument-form.png",
       "https://raw.githubusercontent.com/OliveTin/OliveTin/HEAD/var/marketing/screenshots/logs.png"
-    ]
+    ],
+    "video": "https://www.youtube.com/watch?v=UBgOfNrzId4"
   },
   {
     "repo": "KrishKrosh/TrackWeight",
@@ -315,7 +350,8 @@
     "summary": "TrackWeight 是利用 MacBook 軌跡板壓力感測器估算重量的小工具。需要支援力度觸控的機型，量測時手指得一直輕觸板面，按壓力道也會影響讀值。",
     "taglineEn": "Estimate an object's weight with a MacBook trackpad",
     "summaryEn": "TrackWeight estimates weight using the pressure sensors in a MacBook trackpad with Force Touch. Keep a finger lightly touching the trackpad throughout the measurement, since how hard you press affects the reading.",
-    "icon": "https://raw.githubusercontent.com/KrishKrosh/TrackWeight/HEAD/TrackWeight/Assets.xcassets/AppIcon.appiconset/icon_256x256.png"
+    "icon": "https://raw.githubusercontent.com/KrishKrosh/TrackWeight/HEAD/TrackWeight/Assets.xcassets/AppIcon.appiconset/icon_256x256.png",
+    "video": "https://github.com/user-attachments/assets/7eaf9e0b-3dec-4829-b868-f54a8fd53a84"
   },
   {
     "repo": "wzh4869/AppPorts",
@@ -531,7 +567,8 @@
     "summary": "Winlator 是讓 Android 手機和平板執行部分 Windows 軟體的相容工具。它結合 Wine 和處理器指令轉譯技術，實際能否運作取決於程式和裝置，有些軟體還需另外調整執行環境。",
     "taglineEn": "Run compatible Windows programs on Android",
     "summaryEn": "Winlator runs some Windows programs on Android phones and tablets using Wine and tools that translate processor instructions. Compatibility depends on both the program and your device, and some apps need extra setup.",
-    "icon": "https://raw.githubusercontent.com/brunodev85/winlator-app/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+    "icon": "https://raw.githubusercontent.com/brunodev85/winlator-app/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "video": "https://www.youtube.com/watch?v=ETYDgKz4jBQ"
   },
   {
     "repo": "IceWhaleTech/CasaOS",
@@ -600,7 +637,12 @@
     "summary": "Stats 是常駐 Mac 選單列的系統監測工具。可以按需要開啟處理器、記憶體或網路流量等顯示項目，關掉不常看的感測器模組也能減少耗電。",
     "taglineEn": "Track system activity in your Mac menu bar",
     "summaryEn": "Stats puts a system monitor in the macOS menu bar. Choose which readings to show, such as CPU load, memory use, or network traffic. Turning off sensor modules you rarely check can save battery life.",
-    "icon": null
+    "icon": null,
+    "screenshots": [
+      "https://mac-stats.com/img/modules/cpu.webp?v=479dd9f",
+      "https://mac-stats.com/img/Stats-dark-mobile.webp?v=479dd9f"
+    ],
+    "homepage": "https://mac-stats.com/"
   },
   {
     "repo": "Ray-lea/Argus",
@@ -652,7 +694,10 @@
     "taglineEn": "Keep the pointer aligned across screens of different resolutions",
     "summaryEn": "Little Big Mouse adjusts where the pointer lands when it crosses between displays. Match the layout to the physical positions of a 4K and a Full HD screen, for example. Linux support is still experimental.",
     "homepage": "https://littlebigmouse.mgth.fr/",
-    "icon": "https://raw.githubusercontent.com/mgth/LittleBigMouse/HEAD/LittleBigMouse.Ui/LittleBigMouse.Ui.Avalonia/Assets/Icon/lbm_logo.svg"
+    "icon": "https://raw.githubusercontent.com/mgth/LittleBigMouse/HEAD/LittleBigMouse.Ui/LittleBigMouse.Ui.Avalonia/Assets/Icon/lbm_logo.svg",
+    "screenshots": [
+      "https://littlebigmouse.mgth.fr/_astro/lbm-layout.1euWLErY_Z1q2R5m.webp"
+    ]
   },
   {
     "repo": "oinkvm/oink",
@@ -757,7 +802,10 @@
     "summary": "86Box 是重現早期 IBM PC 和相容機硬體的模擬器。可以選擇當年的處理器和各種擴充卡，組出一台虛擬電腦，再安裝 DOS 或早期 Windows 來執行舊程式。",
     "taglineEn": "Run vintage software on an emulated PC",
     "summaryEn": "86Box emulates the hardware of early IBM PCs and compatible computers. Pick a processor and expansion cards from the era, then install DOS or an early version of Windows to run older programs.",
-    "icon": "https://raw.githubusercontent.com/86Box/86Box/HEAD/src/unix/assets/256x256/net.86box.86Box.png"
+    "icon": "https://raw.githubusercontent.com/86Box/86Box/HEAD/src/unix/assets/256x256/net.86box.86Box.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/86Box/86Box/HEAD/src/unix/assets/screenshots/86Box.png"
+    ]
   },
   {
     "repo": "runjuu/InputSourcePro",
@@ -824,7 +872,11 @@
     "summary": "WallpaperMachine 是給 Apple 晶片 Mac 使用的動態桌布播放器。可以匯入自己的影片和圖片，替各個螢幕安排不同的播放清單。從 Steam 工作坊下載桌布需要擁有 Wallpaper Engine。",
     "taglineEn": "Play a different wallpaper playlist on each Mac display",
     "summaryEn": "WallpaperMachine plays animated backgrounds on Macs with Apple silicon running macOS 15 or later. Import your own videos and images and make separate playlists for each screen. You must own Wallpaper Engine to download wallpapers from the Steam Workshop.",
-    "icon": "https://raw.githubusercontent.com/MMFoundation/WallpaperMachine/HEAD/App/Resources/Assets.xcassets/AppIconDay.imageset/day.png"
+    "icon": "https://raw.githubusercontent.com/MMFoundation/WallpaperMachine/HEAD/App/Resources/Assets.xcassets/AppIconDay.imageset/day.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/9526d41a-4764-4df9-a678-22d75982a7fd"
+    ],
+    "demo": "https://www.wallpapermachine.app/#app"
   },
   {
     "repo": "gechr/WhichSpace",
@@ -852,7 +904,12 @@
     "summary": "Olauncher 是以文字清單取代圖示的 Android 主畫面啟動器。長按名稱就能更換首頁上的程式，其他應用程式則往上滑再搜尋，適合想減少桌面干擾的人。",
     "taglineEn": "Keep just a list of favorite apps on your Android home screen",
     "summaryEn": "Olauncher replaces Android home screen icons with a short list of app names. Press and hold a name to change which app appears there, or swipe up to search for everything else.",
-    "icon": "https://raw.githubusercontent.com/tanujnotes/Olauncher/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+    "icon": "https://raw.githubusercontent.com/tanujnotes/Olauncher/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/tanujnotes/Olauncher/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/01.jpg",
+      "https://raw.githubusercontent.com/tanujnotes/Olauncher/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/03.jpg",
+      "https://raw.githubusercontent.com/tanujnotes/Olauncher/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/05.jpg"
+    ]
   },
   {
     "repo": "pqrs-org/Karabiner-Elements",
@@ -866,7 +923,12 @@
     "summary": "Karabiner-Elements 是自訂 Mac 鍵盤按鍵功能的工具。可以只替某一把外接鍵盤調換按鍵，也能設定組合鍵，讓同一個按鍵在不同應用程式裡執行不同動作。",
     "taglineEn": "Remap each Mac keyboard separately",
     "summaryEn": "Karabiner-Elements changes how keys and key combinations work on macOS. Swap two keys on just one external keyboard or make the same key perform different actions depending on the app.",
-    "icon": "https://raw.githubusercontent.com/pqrs-org/Karabiner-Elements/HEAD/files/icons/v13/KarabinerElements/KarabinerElements.icon/Assets/icon_512x512%402x.png"
+    "icon": "https://raw.githubusercontent.com/pqrs-org/Karabiner-Elements/HEAD/files/icons/v13/KarabinerElements/KarabinerElements.icon/Assets/icon_512x512%402x.png",
+    "screenshots": [
+      "https://karabiner-elements.pqrs.org/docs/manual/configuration/configure-simple-modifications/images/karabiner-elements-simple-modifications@2x.png",
+      "https://karabiner-elements.pqrs.org/docs/manual/configuration/configure-simple-modifications/images/karabiner-elements-eventviewer-name@2x.png"
+    ],
+    "homepage": "https://karabiner-elements.pqrs.org/"
   },
   {
     "repo": "henrypp/memreduct",
@@ -897,7 +959,12 @@
     "summary": "AltSnap 是改變 Windows 視窗拖曳方式的小工具。按住 Alt 後，在視窗內容區就能用滑鼠移動視窗或改變大小，遇到標題列跑出螢幕的情況也派得上用場。",
     "taglineEn": "Hold Alt to move or resize a window from anywhere inside it",
     "summaryEn": "AltSnap is a Windows utility for moving and resizing apps with the mouse. Hold Alt and drag inside a window to bring it back into view even if its title bar is off screen.",
-    "icon": "https://raw.githubusercontent.com/RamonUnch/AltSnap/HEAD/media/AltSnap-128.png"
+    "icon": "https://raw.githubusercontent.com/RamonUnch/AltSnap/HEAD/media/AltSnap-128.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/RamonUnch/AltSnap/HEAD/HelpImages/GeneralDiag.png",
+      "https://raw.githubusercontent.com/RamonUnch/AltSnap/HEAD/HelpImages/MouseDiag.png",
+      "https://raw.githubusercontent.com/RamonUnch/AltSnap/HEAD/HelpImages/KeyboardDiag.png"
+    ]
   },
   {
     "repo": "didriksg/Crisp",
@@ -913,7 +980,11 @@
     "summary": "Crisp 是從 Mac 選單列管理外接顯示器的工具。覺得文字太小時，可以細調高解析度縮放比例，再把常用的螢幕配置存成預設組合。",
     "taglineEn": "Fine-tune text size and sharpness on external Mac displays",
     "summaryEn": "Crisp puts external display controls in your Mac's menu bar. Adjust high-resolution scaling to make small text easier to read and save your favorite monitor setups as presets.",
-    "icon": "https://raw.githubusercontent.com/didriksg/Crisp/HEAD/Crisp/Assets.xcassets/AppIcon.appiconset/icon_512.png"
+    "icon": "https://raw.githubusercontent.com/didriksg/Crisp/HEAD/Crisp/Assets.xcassets/AppIcon.appiconset/icon_512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/didriksg/Crisp/HEAD/docs/demo-darkmode.gif",
+      "https://raw.githubusercontent.com/didriksg/Crisp/HEAD/docs/demo-tour.gif"
+    ]
   },
   {
     "repo": "MoFeng2223/BrimDeck",
@@ -945,7 +1016,11 @@
     "summary": "Aerial for Windows 是輪播空拍、海底和太空影片的螢幕保護程式。可以選擇喜歡的片段並下載供離線播放，也能加入自己的影片，在畫面上疊加時間和日期。",
     "taglineEn": "Play aerial, underwater, and space videos as a Windows screen saver",
     "summaryEn": "Aerial for Windows is a video screen saver that cycles through scenes from the air, underwater, and in space. Download favorites for offline playback, add your own clips, or display the time and date over the video.",
-    "icon": "https://raw.githubusercontent.com/AerialWindows/Aerial/HEAD/images/icon/icon%20v2.png"
+    "icon": "https://raw.githubusercontent.com/AerialWindows/Aerial/HEAD/images/icon/icon%20v2.png",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/25063853/224231865-f8716c9a-ff9a-4c2b-bf18-21dc1bd4d504.png",
+      "https://raw.githubusercontent.com/AerialWindows/Aerial/HEAD/images/aerial-windows-laptop.png"
+    ]
   },
   {
     "repo": "newmarcel/KeepingYouAwake",
@@ -1005,7 +1080,13 @@
     "summary": "Key Mapper 是改變 Android 實體按鍵用途的工具。可以把開啟程式、點按畫面和控制播放串成一組動作，交給手機按鍵或遊戲手把觸發，也能自己加上螢幕按鈕。",
     "taglineEn": "Assign action sequences to Android buttons and game controllers",
     "summaryEn": "Key Mapper changes what physical buttons do on Android. Use a volume key or controller button to launch an app, tap the screen, and control playback in sequence. You can also add your own on-screen buttons.",
-    "icon": "https://raw.githubusercontent.com/keymapperorg/KeyMapper/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+    "icon": "https://raw.githubusercontent.com/keymapperorg/KeyMapper/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/keymapperorg/KeyMapper/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/keymapperorg/KeyMapper/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/keymapperorg/KeyMapper/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
+      "https://raw.githubusercontent.com/keymapperorg/KeyMapper/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/6.png"
+    ]
   },
   {
     "repo": "byrencheema/airstats",
@@ -1019,7 +1100,12 @@
     "summary": "AirStats 是能在 Mac 桌面和選單列顯示系統狀態的工具。把小工具留在桌面，就能邊工作邊看處理器和記憶體負載，想看詳細的程序資訊再展開面板。",
     "taglineEn": "Watch CPU and memory use from your Mac desktop",
     "summaryEn": "AirStats is a system monitor for the Mac desktop and menu bar. Keep a widget visible to see CPU and memory use as you work, then expand the panel for details on individual processes.",
-    "icon": "https://raw.githubusercontent.com/byrencheema/airstats/HEAD/Sources/AirStatUI/Resources/Logo.png"
+    "icon": "https://raw.githubusercontent.com/byrencheema/airstats/HEAD/Sources/AirStatUI/Resources/Logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/byrencheema/airstats/HEAD/docs/panel-light.png",
+      "https://airstats.app/assets/desktop-widget-dark.png"
+    ],
+    "homepage": "https://airstats.app/"
   },
   {
     "repo": "pdone/FreeControl",
@@ -1117,7 +1203,13 @@
     "summary": "OpenDisplay 是讓另一台裝置延伸電腦桌面的工具。可以把視窗拖到平板上，讓主螢幕留給手邊的工作。手機和平板用來接收畫面，Windows 的傳送和接收功能仍在測試。",
     "taglineEn": "Extend your desktop onto a spare tablet or laptop",
     "summaryEn": "OpenDisplay turns another device into an extra monitor for your Mac or Linux computer. Drag windows onto it to free up your main screen. Phones and tablets can only receive the display, and Windows support for both sending and receiving is still in testing.",
-    "icon": "https://raw.githubusercontent.com/peetzweg/opendisplay/HEAD/public/logo.png"
+    "icon": "https://raw.githubusercontent.com/peetzweg/opendisplay/HEAD/public/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/peetzweg/opendisplay/HEAD/windows/sender/docs/images/window.png",
+      "https://raw.githubusercontent.com/peetzweg/opendisplay/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/peetzweg/opendisplay/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png"
+    ],
+    "video": "https://www.youtube.com/watch?v=wyEUkMgH3zw"
   },
   {
     "repo": "etchdroid/etchdroid",
@@ -1157,7 +1249,8 @@
       "https://raw.githubusercontent.com/Devolutions/UniGetUI/HEAD/media/UniGetUI_1.png",
       "https://raw.githubusercontent.com/Devolutions/UniGetUI/HEAD/media/UniGetUI_2.png",
       "https://raw.githubusercontent.com/Devolutions/UniGetUI/HEAD/media/UniGetUI_3.png"
-    ]
+    ],
+    "video": "https://www.youtube.com/watch?v=ggNKNlwQ9o4"
   },
   {
     "repo": "f-droid/fdroidclient",
@@ -1171,7 +1264,13 @@
     "summary": "F-Droid 是讓 Android 使用者瀏覽自由及開源軟體的應用程式商店。可以直接從軟體庫下載和安裝程式，之後再回到同一個地方查看有哪些更新。",
     "taglineEn": "Discover, install, and update open-source Android apps",
     "summaryEn": "F-Droid is an Android app store for free and open-source software. Browse the catalog, install apps directly, and return to see which ones have updates available.",
-    "icon": "https://raw.githubusercontent.com/f-droid/fdroidclient/HEAD/src/full/fastlane/metadata/android/en-US/images/icon.png"
+    "icon": "https://raw.githubusercontent.com/f-droid/fdroidclient/HEAD/src/full/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/f-droid/fdroidclient/HEAD/src/full/fastlane/metadata/android/en-US/images/phoneScreenshots/01-latest.png",
+      "https://raw.githubusercontent.com/f-droid/fdroidclient/HEAD/src/full/fastlane/metadata/android/en-US/images/phoneScreenshots/02-categories.png",
+      "https://raw.githubusercontent.com/f-droid/fdroidclient/HEAD/src/full/fastlane/metadata/android/en-US/images/phoneScreenshots/11-app-details.png",
+      "https://raw.githubusercontent.com/f-droid/fdroidclient/HEAD/src/full/fastlane/metadata/android/en-US/images/phoneScreenshots/10-search.png"
+    ]
   },
   {
     "repo": "librepods-org/librepods",
@@ -1186,7 +1285,12 @@
     "summary": "LibrePods 是讓 Android 手機和 Linux 電腦管理 AirPods 的工具。連線後能查看電量、切換降噪模式，也能偵測耳機是否戴在耳朵上。",
     "taglineEn": "Check AirPods battery levels and change noise cancellation modes",
     "summaryEn": "LibrePods brings AirPods controls to Android phones and Linux computers. Once connected, you can check battery levels, switch noise cancellation modes, and see whether the earbuds are in your ears.",
-    "icon": "https://raw.githubusercontent.com/librepods-org/librepods/HEAD/linux/assets/librepods.svg"
+    "icon": "https://raw.githubusercontent.com/librepods-org/librepods/HEAD/linux/assets/librepods.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/librepods-org/librepods/HEAD/android/imgs/settings-1.png",
+      "https://raw.githubusercontent.com/librepods-org/librepods/HEAD/android/imgs/settings-2.png",
+      "https://raw.githubusercontent.com/librepods-org/librepods/HEAD/linux/imgs/main-app.png"
+    ]
   },
   {
     "repo": "pavlobu/deskreen",
@@ -1233,7 +1337,10 @@
     "summary": "ZeroLaunch-rs 是能容忍拼字錯誤的 Windows 啟動器。叫出搜尋框打程式名稱時，就算漏字或把兩個字母打反，也會列出名稱相近的項目。",
     "taglineEn": "Launch Windows apps even if you mistype their names",
     "summaryEn": "ZeroLaunch-rs is a keyboard-driven Windows app launcher that tolerates typos. If you miss a letter or type two in the wrong order, the search box still shows close matches.",
-    "icon": "https://raw.githubusercontent.com/ghost-him/ZeroLaunch-rs/HEAD/src-tauri/icons/icon.png"
+    "icon": "https://raw.githubusercontent.com/ghost-him/ZeroLaunch-rs/HEAD/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ghost-him/ZeroLaunch-rs/HEAD/assets/readme/demo.webp"
+    ]
   },
   {
     "repo": "fanchenio/DawnLauncher",
@@ -1375,7 +1482,13 @@
     "taglineEn": "Switch Windows themes at sunrise and sunset",
     "summaryEn": "Auto Dark Mode schedules light and dark themes in Windows. Change your wallpaper with the theme at local sunrise and sunset, or delay the switch while gaming. To keep one theme, disable the schedule and choose it in Windows Settings.",
     "homepage": "https://autodarkmode.app/",
-    "icon": "https://raw.githubusercontent.com/AutoDarkMode/Windows-Auto-Night-Mode/HEAD/AutoDarkModeApp/Assets/AutoDarkModeIcon.ico"
+    "icon": "https://raw.githubusercontent.com/AutoDarkMode/Windows-Auto-Night-Mode/HEAD/AutoDarkModeApp/Assets/AutoDarkModeIcon.ico",
+    "screenshots": [
+      "https://raw.githubusercontent.com/AutoDarkMode/Windows-Auto-Night-Mode/HEAD/.github/assets/screenshot_systemareas.png",
+      "https://autodarkmode.app/assets/screenshot-personalization-light.png",
+      "https://autodarkmode.app/assets/screenshot-conditions-dark.png",
+      "https://autodarkmode.app/assets/screenshot-hotkeys-light.png"
+    ]
   },
   {
     "repo": "TheBoredTeam/boring.notch",
@@ -1389,7 +1502,10 @@
     "summary": "Boring Notch 是把 MacBook 螢幕瀏海變成操作面板的工具。除了切歌和查看行事曆，還能把檔案拖到螢幕頂端暫放，再用 AirDrop 傳給附近的人。",
     "taglineEn": "Control music and set files aside at your MacBook's notch",
     "summaryEn": "Boring Notch turns the area around your MacBook's camera notch into a control panel. Skip a track, check your calendar, or drag files to the top of the screen to hold them there until you send them with AirDrop.",
-    "icon": "https://raw.githubusercontent.com/TheBoredTeam/boring.notch/HEAD/boringNotch/Assets.xcassets/logo2.imageset/BoringNotch%20icon.png"
+    "icon": "https://raw.githubusercontent.com/TheBoredTeam/boring.notch/HEAD/boringNotch/Assets.xcassets/logo2.imageset/BoringNotch%20icon.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/2d5f69c1-6e7b-4bc2-a6f1-bb9e27cf88a8"
+    ]
   },
   {
     "repo": "ventoy/Ventoy",
@@ -1404,7 +1520,11 @@
     "summary": "Ventoy 是能放進多份系統映像檔的開機隨身碟製作工具。首次安裝通常會清除隨身碟裡的資料，請先備份。之後只要複製新的 ISO 檔進去，開機時就能從選單挑選要用的系統。",
     "taglineEn": "Boot several operating systems from one USB drive",
     "summaryEn": "Ventoy creates a bootable USB drive that holds multiple operating system images. Back up the drive first because the initial installation usually erases it. After that, copy ISO files onto the drive and choose one from a menu at startup.",
-    "icon": "https://raw.githubusercontent.com/ventoy/Ventoy/HEAD/ICON/logo_512.png"
+    "icon": "https://raw.githubusercontent.com/ventoy/Ventoy/HEAD/ICON/logo_512.png",
+    "screenshots": [
+      "https://www.ventoy.net/static/img/screen/screen_uefi_en.png"
+    ],
+    "homepage": "https://www.ventoy.net/"
   },
   {
     "repo": "glzr-io/glazewm",
@@ -1471,7 +1591,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/tldev/dorso/HEAD/assets/dorso_onboarding.png",
       "https://raw.githubusercontent.com/tldev/dorso/HEAD/assets/dorso_settings.png"
-    ]
+    ],
+    "video": "https://github.com/user-attachments/assets/de02c78b-c6c4-4ddc-9650-320e7267921a"
   },
   {
     "repo": "actuallymentor/battery",
@@ -1507,7 +1628,8 @@
       "https://raw.githubusercontent.com/mactools-app/MacTools/HEAD/docs/assets/screenshots/readme/dashboard-en-dark.png",
       "https://raw.githubusercontent.com/mactools-app/MacTools/HEAD/docs/assets/screenshots/readme/controls-en-dark.png",
       "https://raw.githubusercontent.com/mactools-app/MacTools/HEAD/docs/assets/screenshots/readme/components-en-dark.png"
-    ]
+    ],
+    "video": "https://github.com/user-attachments/assets/7ddba190-de41-4200-8c31-751f9cfb4a2e"
   },
   {
     "repo": "lwouis/alt-tab-macos",
@@ -1521,7 +1643,10 @@
     "summary": "AltTab 是逐一預覽與切換視窗的 Mac 工具。同一個程式開了好幾份文件時，每個視窗都能分開預覽，按住快捷鍵便能直接選中要看的那一份。",
     "taglineEn": "Preview individual Mac windows and switch straight to one",
     "summaryEn": "AltTab is a Mac window switcher that shows a separate preview for every window. When several documents are open in the same app, hold the shortcut and pick the one you want.",
-    "icon": "https://raw.githubusercontent.com/lwouis/alt-tab-macos/HEAD/resources/icons/app/app.png"
+    "icon": "https://raw.githubusercontent.com/lwouis/alt-tab-macos/HEAD/resources/icons/app/app.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lwouis/alt-tab-macos/HEAD/docs/frontpage.jpg"
+    ]
   },
   {
     "repo": "lihaoyun6/AirBattery",
@@ -1552,7 +1677,12 @@
     "summary": "AnyDrag 是讓 Mac 使用者按住輔助鍵就能移動視窗的工具。視窗標題列跑到螢幕外時，從內容區也能拖回來，使用觸控板還可以改用三指拖移。",
     "taglineEn": "Drag a Mac window from anywhere inside it",
     "summaryEn": "AnyDrag lets you hold a modifier key and drag a Mac window by its contents. Pull a window back into view even when its title bar is off screen, or use a three-finger drag on a trackpad.",
-    "icon": "https://raw.githubusercontent.com/XueshiQiao/AnyDrag/HEAD/docs/assets/icon.png"
+    "icon": "https://raw.githubusercontent.com/XueshiQiao/AnyDrag/HEAD/docs/assets/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/XueshiQiao/AnyDrag/HEAD/screenshots/AnyDrag-drag-en.jpg",
+      "https://raw.githubusercontent.com/XueshiQiao/AnyDrag/HEAD/screenshots/AnyDrag-middle-mouse-en.jpg"
+    ],
+    "video": "https://github.com/user-attachments/assets/82b18801-0f96-4e9d-b05a-ac7cdd18d490"
   },
   {
     "repo": "nikitabobko/AeroSpace",
@@ -1566,7 +1696,8 @@
     "summary": "AeroSpace 是採用平鋪方式排列 Mac 視窗的管理器。它有獨立於 macOS 桌面的虛擬工作區，切換時不必等動畫播完。按鍵和配置都能寫在純文字設定檔裡。",
     "taglineEn": "Tile windows across Mac workspaces with the keyboard",
     "summaryEn": "AeroSpace is a tiling window manager with virtual workspaces separate from macOS desktops. Switch between them without waiting for animations and customize shortcuts and layouts in a plain text file.",
-    "icon": "https://raw.githubusercontent.com/nikitabobko/AeroSpace/HEAD/resources/Assets.xcassets/AppIcon.appiconset/icon.png"
+    "icon": "https://raw.githubusercontent.com/nikitabobko/AeroSpace/HEAD/resources/Assets.xcassets/AppIcon.appiconset/icon.png",
+    "video": "https://www.youtube.com/watch?v=UOl7ErqWbrk"
   },
   {
     "repo": "TomBadash/Mouser",
@@ -1600,7 +1731,8 @@
     "summary": "Loop 是用圓形選單調整 Mac 視窗位置和大小的工具。按住指定按鍵叫出選單，朝想放置視窗的方向選取，就能讓它占滿半邊螢幕或移到另一台顯示器。",
     "taglineEn": "Position Mac windows with a circular menu",
     "summaryEn": "Loop moves and resizes Mac windows with a radial menu. Hold your chosen key and point in a direction to fill half the screen or send the window to another display.",
-    "icon": "https://raw.githubusercontent.com/mrkai77/Loop/HEAD/Loop/Assets.xcassets/App%20Icons/AppIcon-Holo-Rendered.imageset/appicon_512.png"
+    "icon": "https://raw.githubusercontent.com/mrkai77/Loop/HEAD/Loop/Assets.xcassets/App%20Icons/AppIcon-Holo-Rendered.imageset/appicon_512.png",
+    "video": "https://github.com/user-attachments/assets/a1e28631-091d-4abe-8f6e-bbb3f1399e84"
   },
   {
     "repo": "emoacht/Monitorian",
@@ -1618,7 +1750,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/emoacht/Monitorian/HEAD/Images/Screenshot_main.png",
       "https://raw.githubusercontent.com/emoacht/Monitorian/HEAD/Images/Screenshot_range.png"
-    ]
+    ],
+    "video": "https://user-images.githubusercontent.com/7205690/210137118-66cfdd6e-9847-41b3-a836-d1ff8cf73f3d.mp4"
   },
   {
     "repo": "mausimus/ShaderGlass",
@@ -1636,7 +1769,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/mausimus/ShaderGlass/HEAD/images/screen1.png",
       "https://raw.githubusercontent.com/mausimus/ShaderGlass/HEAD/images/screen4.png"
-    ]
+    ],
+    "video": "https://www.youtube.com/watch?v=gWOcucS9_mg"
   },
   {
     "repo": "swiftbar/SwiftBar",
@@ -1650,7 +1784,10 @@
     "summary": "SwiftBar 是讓 Mac 選單列顯示指令稿輸出的工具。可以安裝現有外掛，也能自己寫一小段程式，把想定期查看的資訊做成會更新的選單項目。",
     "taglineEn": "Display script output in the Mac menu bar",
     "summaryEn": "SwiftBar turns the output of a script into a Mac menu bar item that updates regularly. Install an existing plugin or write a short script to display information you check often.",
-    "icon": "https://raw.githubusercontent.com/swiftbar/SwiftBar/HEAD/Resources/logo.png"
+    "icon": "https://raw.githubusercontent.com/swiftbar/SwiftBar/HEAD/Resources/logo.png",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/222100/110520713-d5058000-80dc-11eb-9b15-baa09cb445bf.png"
+    ]
   },
   {
     "repo": "RoversX/LaunchNext",
@@ -1686,7 +1823,8 @@
     "screenshots": [
       "https://github.com/user-attachments/assets/630c1095-d2df-4288-a21a-893f41e687f2",
       "https://github.com/user-attachments/assets/93404797-990d-44d8-947b-ae21871dacb2"
-    ]
+    ],
+    "video": "https://github.com/user-attachments/assets/09c574c5-512f-47b5-b644-feac0e1de4b0"
   },
   {
     "repo": "Nigh/I-wanna-clean-keyboard",
@@ -1731,7 +1869,11 @@
     "summary": "Hyprland 是在 Linux 上管理 Wayland 桌面的視窗合成器。不同工作區可以採用不同的排列方式，像是讓編輯器和終端機平鋪，另留一區擺放自由移動的視窗。",
     "taglineEn": "Give each Linux workspace its own window layout",
     "summaryEn": "Hyprland is a Wayland compositor that automatically arranges windows on Linux. Tile an editor and terminal in one workspace and leave windows free to move around in another.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/hyprwm/Hyprland/HEAD/assets/prev3.png",
+      "https://raw.githubusercontent.com/hyprwm/Hyprland/HEAD/assets/prev2.png"
+    ]
   },
   {
     "repo": "diegobruegger-prog/cablepeek",
@@ -1798,7 +1940,13 @@
     "summary": "Bottles 是在 Linux 上管理 Windows 軟體執行環境的圖形工具。可以替遊戲和工作軟體各建一個獨立環境，分別安裝相依元件，避免調整一個程式時影響另一個。",
     "taglineEn": "Give each Windows app its own Wine environment on Linux",
     "summaryEn": "Bottles provides a graphical way to run Windows software and games on Linux. Create separate Wine environments and install the components each app needs so changes to one don't affect the others.",
-    "icon": "https://raw.githubusercontent.com/bottlesdevs/Bottles/HEAD/data/icons/hicolor/scalable/apps/com.usebottles.bottles.svg"
+    "icon": "https://raw.githubusercontent.com/bottlesdevs/Bottles/HEAD/data/icons/hicolor/scalable/apps/com.usebottles.bottles.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/bottlesdevs/Bottles/HEAD/data/screenshots/1.png",
+      "https://raw.githubusercontent.com/bottlesdevs/Bottles/HEAD/data/screenshots/2.png",
+      "https://raw.githubusercontent.com/bottlesdevs/Bottles/HEAD/data/screenshots/3.png",
+      "https://raw.githubusercontent.com/bottlesdevs/Bottles/HEAD/data/screenshots/4.png"
+    ]
   },
   {
     "repo": "unchihugo/FluentFlyout",
@@ -1812,6 +1960,10 @@
     "summary": "FluentFlyout 是在 Windows 桌面顯示媒體控制和按鍵狀態的工具。切歌時能看見封面、曲名和演出者，按下大寫鎖定鍵時也會浮出提示，顯示位置可自行調整。",
     "taglineEn": "Skip tracks and check Caps Lock in floating Windows panels",
     "summaryEn": "FluentFlyout adds floating media controls and key indicators to Windows 11. See album art, the song title, and the artist when you change tracks, or get a notice when you press Caps Lock. You can choose where the panels appear.",
-    "icon": "https://raw.githubusercontent.com/unchihugo/FluentFlyout/HEAD/FluentFlyoutMSIX/Images/FluentFlyout.scale-400.png"
+    "icon": "https://raw.githubusercontent.com/unchihugo/FluentFlyout/HEAD/FluentFlyoutMSIX/Images/FluentFlyout.scale-400.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/unchihugo/FluentFlyout/HEAD/FluentFlyoutWPF/Resources/FluentFlyoutVolumeDemo.png"
+    ],
+    "video": "https://github.com/user-attachments/assets/bfc7666f-1d59-4cbf-8d15-3855671cb147"
   }
 ]

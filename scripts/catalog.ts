@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { youtubeId } from "../lib/media";
 import {
   CATEGORY_IDS,
   PLATFORM_IDS,
@@ -14,44 +15,129 @@ const nonempty = z.string().trim().min(1);
 const slug = z.string().regex(/^[a-z0-9-]+$/);
 const licenses =
   /^(?:MIT|ISC|Apache-2\.0|BSD-[23]-Clause|(?:A|L)?GPL-[23]\.[01](?:-or-later|-only)?|MPL-2\.0|EPL-2\.0|Unlicense|Zlib|Artistic-2\.0|AGPL-3\.0|GPL-2\.0 OR GPL-3\.0|BSL-1\.0|EUPL-1\.2|OSL-3\.0)$/;
+
+const mediaUrl = z.string().refine((value) => !!https(value), "Expected HTTPS");
+
+function allowedMedia(value: string, home: string | null, video: boolean) {
+  const link = https(value);
+  if (!link) return false;
+  const { hostname, pathname } = new URL(link);
+  const githubFile =
+    hostname === "raw.githubusercontent.com" ||
+    hostname === "user-images.githubusercontent.com";
+  if (!githubFile && hostname.endsWith(".githubusercontent.com")) return false;
+  if (
+    hostname === "github.com" &&
+    /^\/user-attachments\/assets\/.+/.test(pathname)
+  )
+    return true;
+  if (video) {
+    // GitHub's older upload links have no file extension.
+    if (
+      hostname === "github.com" &&
+      /^\/[\w-]+\/[\w.-]+\/assets\/\d+\/[\w-]+$/.test(pathname)
+    )
+      return true;
+    return (
+      youtubeId(value) !== null ||
+      ((githubFile || hostname === "github.com" || hostname === home) &&
+        /\.(mp4|webm|mov)$/i.test(pathname))
+    );
+  }
+  if (hostname === "github.com")
+    return /^\/[\w-]+\/[\w.-]+\/(?:raw|assets)\/.+/.test(pathname);
+  if (hostname === "f-droid.org") return /^\/repo\/.+/.test(pathname);
+  return (
+    githubFile ||
+    hostname === "dl.flathub.org" ||
+    hostname.endsWith(".mzstatic.com") ||
+    (!!home && (hostname === home || hostname.endsWith("." + home)))
+  );
+}
+
+export const mediaSchema = z
+  .object({
+    homepage: mediaUrl.nullish(),
+    screenshots: z
+      .array(mediaUrl)
+      .max(4)
+      .refine(
+        (urls) => new Set(urls).size === urls.length,
+        "Duplicate screenshot",
+      )
+      .optional(),
+    video: mediaUrl.optional(),
+    demo: mediaUrl
+      .refine((value) => {
+        const url = https(value);
+        return url && !/(^|\.)github\.com\.?$/.test(new URL(url).hostname);
+      }, "Use a demo outside github.com")
+      .optional(),
+    example: z
+      .object({
+        command: z
+          .string()
+          .min(1)
+          .max(200)
+          .regex(/^[^\p{Cc}\p{Zl}\p{Zp}]+$/u),
+        output: z
+          .string()
+          .max(1200)
+          .refine(
+            (value) =>
+              value.split("\n").length <= 14 &&
+              !/[\p{Cc}\p{Zl}\p{Zp}]/u.test(value.replaceAll("\n", "")),
+          )
+          .optional(),
+      })
+      .optional(),
+  })
+  .superRefine((app, ctx) => {
+    const home = https(app.homepage ?? null);
+    const host = home && new URL(home).hostname;
+    app.screenshots?.forEach((url, i) => {
+      if (!allowedMedia(url, host, false))
+        ctx.addIssue({
+          code: "custom",
+          path: ["screenshots", i],
+          message: "Invalid screenshot host or path",
+        });
+    });
+    if (app.video && !allowedMedia(app.video, host, true))
+      ctx.addIssue({
+        code: "custom",
+        path: ["video"],
+        message: "Invalid video URL",
+      });
+  });
+
 export const curatedSchema = z
   .array(
-    z.object({
-      repo: z.string().regex(repoPattern),
-      name: nonempty,
-      nameEn: nonempty.optional(),
-      category: z.enum(CATEGORY_IDS),
-      platforms: z.array(z.enum(PLATFORM_IDS)).min(1),
-      alternativeTo: z.array(slug),
-      tagline: nonempty,
-      summary: nonempty,
-      taglineEn: nonempty,
-      summaryEn: nonempty,
-      license: z.string().regex(licenses).optional(),
-      homepage: z
-        .url()
-        .regex(/^https:\/\//)
-        .optional(),
-      icon: z
-        .url()
-        .regex(/^https:\/\/raw\.githubusercontent\.com\//)
-        .nullable()
-        .optional(),
-      useOrgIcon: z.literal(true).optional(),
-      screenshots: z
-        .array(
-          z
-            .url()
-            .regex(
-              /^https:\/\/(?:(?:raw|user-images)\.githubusercontent\.com\/|github\.com\/user-attachments\/assets\/)/,
-            ),
-        )
-        .max(4)
-        .optional(),
-    }).refine((app) => app.nameEn || !/\p{Script=Han}/u.test(app.name), {
-      message: "Add nameEn: the name is written in Chinese",
-      path: ["nameEn"],
-    }),
+    mediaSchema
+      .safeExtend({
+        repo: z.string().regex(repoPattern),
+        name: nonempty,
+        nameEn: nonempty.optional(),
+        category: z.enum(CATEGORY_IDS),
+        platforms: z.array(z.enum(PLATFORM_IDS)).min(1),
+        alternativeTo: z.array(slug),
+        tagline: nonempty,
+        summary: nonempty,
+        taglineEn: nonempty,
+        summaryEn: nonempty,
+        license: z.string().regex(licenses).optional(),
+        homepage: mediaUrl.optional(),
+        icon: z
+          .url()
+          .regex(/^https:\/\/raw\.githubusercontent\.com\//)
+          .nullable()
+          .optional(),
+        useOrgIcon: z.literal(true).optional(),
+      })
+      .refine((app) => app.nameEn || !/\p{Script=Han}/u.test(app.name), {
+        message: "Add nameEn: the name is written in Chinese",
+        path: ["nameEn"],
+      }),
   )
   .min(1);
 export const productsSchema = z.array(
@@ -66,6 +152,16 @@ export const productsSchema = z.array(
 export type Curated = z.infer<typeof curatedSchema>[number];
 export type History = Record<string, Record<string, number>>;
 export type Aliases = Record<string, string>;
+
+export function setMedia(app: AppData, entry: Curated) {
+  app.screenshots = entry.screenshots ?? [];
+  if (entry.video) app.video = entry.video;
+  else delete app.video;
+  if (entry.demo) app.demo = entry.demo;
+  else delete app.demo;
+  if (entry.example) app.example = entry.example;
+  else delete app.example;
+}
 
 const unique = <T>(values: T[]) => [...new Set(values)];
 const day = (date: string, days = 0) =>
@@ -134,7 +230,7 @@ function makeApp(
     tags: topicTags(topics, ids),
     reading: readingFor(ids),
     history: releaseHistory(f, id, release),
-    screenshots: c.screenshots ?? [],
+    screenshots: [],
     release,
     assets: classifyAssets(r?.releaseAssets.nodes ?? [], id).filter(
       (asset) => asset.format !== "apk" || c.platforms.includes("android"),
@@ -247,6 +343,7 @@ export function buildCatalog({
       if (lastWeek !== undefined) app.starsWeek = app.stars - lastWeek;
       dates[day(now)][id] = app.stars;
     }
+    setMedia(app, entry);
     const other = byId.get(app.id);
     byId.set(
       app.id,
@@ -271,14 +368,9 @@ export function buildCatalog({
     firstDates[app.id] = app.addedAt;
     if (app.alternativeTo.some((s) => !known.has(s)))
       throw Error("Unknown product for " + app.id);
-    const urls = [
-      app.repoUrl,
-      app.icon,
-      app.homepage,
-      ...app.screenshots,
-      ...app.sources.map((s) => s.url),
-    ];
+    const urls = [app.repoUrl, app.icon, ...app.sources.map((s) => s.url)];
     if (
+      !mediaSchema.safeParse(app).success ||
       urls.some((url) => url !== null && !https(url)) ||
       !licenses.test(app.license) ||
       (app.release && !releaseLink(app.release.url, app.id, "tag")) ||

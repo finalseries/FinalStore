@@ -2,13 +2,14 @@
 
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeftIcon, ArrowLeftRightIcon, ArrowRightIcon, StarIcon, XIcon } from "lucide-react";
+import { ArrowLeftIcon, ArrowLeftRightIcon, ArrowRightIcon, PlayCircleIcon, StarIcon, XIcon } from "lucide-react";
 
 import type { ExploreDetails } from "@/components/pages/json";
 import { AppIcon } from "@/components/site/app-icon";
 import { Choice } from "@/components/site/choice";
 import { FavoriteButton } from "@/components/site/favorite-button";
 import { Link, useI18n } from "@/components/site/lang";
+import { AppCover, InlineVideo, TerminalExample } from "@/components/site/media";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import {
@@ -24,10 +25,12 @@ import { matching, startWalk, walkReducer, type Pool, type Saved, type Step } fr
 import { toggleFavoriteWithToast } from "@/lib/favorites";
 import { localePath } from "@/lib/i18n";
 import { lazyJson } from "@/lib/lazy-json";
+import { galleryItems } from "@/lib/media";
 import { useIndex, type SearchIndex } from "@/lib/use-index";
 import { cn } from "@/lib/utils";
 
 const useDetails = lazyJson<ExploreDetails>("/explore.json");
+type Details = ExploreDetails[string];
 const SEEN = "finalstore:seen";
 const WALK = "finalstore:explore";
 
@@ -35,6 +38,11 @@ const WALK = "finalstore:explore";
 const stage =
   "grid gap-x-8 max-lg:min-h-[calc(100svh-9.5rem)] max-lg:grid-rows-[auto_1fr_auto] lg:h-[calc(100dvh-12.5rem)] lg:max-h-[780px] lg:min-h-[500px] lg:grid-cols-[minmax(0,1fr)_380px] lg:grid-rows-[minmax(0,1fr)_auto]";
 const frame = "relative aspect-[4/3] overflow-hidden rounded-3xl bg-muted lg:row-span-2 lg:aspect-auto";
+
+/** True when there is more to look at than the cover. */
+function showsSomething(d?: Details) {
+  return Boolean(d && (d.screenshots.length > 0 || d.video || d.example));
+}
 
 function stored<T>(storage: "localStorage" | "sessionStorage", key: string): T | null {
   try {
@@ -114,7 +122,7 @@ function Explorer({
   const router = useRouter();
   const device = useDevice();
   const pool = useMemo<Pool>(
-    () => ({ apps: index.apps, hasPicture: (id) => (details[id]?.screenshots.length ?? 0) > 0 }),
+    () => ({ apps: index.apps, hasPicture: (id) => showsSomething(details[id]) }),
     [index, details],
   );
   const byId = useMemo(() => new Map(index.apps.map((app) => [app.id, app])), [index]);
@@ -273,13 +281,14 @@ function Explorer({
         {app ? (
           <>
             <div className={frame} {...swipe}>
-              <Picture key={`${at}:${app.id}`} app={app} shots={details[app.id]?.screenshots ?? []} className={enter} />
+              <Picture key={`${at}:${app.id}`} app={app} details={details[app.id]} className={enter} />
             </div>
             <div className="min-h-0 pt-5 pb-6 lg:overflow-y-auto lg:pt-2" {...swipe}>
               <About
                 key={`${at}:${app.id}`}
                 app={app}
                 summary={details[app.id]?.summary ?? ""}
+                demo={details[app.id]?.demo}
                 products={index.products}
                 showIcon={pool.hasPicture(app.id)}
                 className={enter}
@@ -377,14 +386,17 @@ function Explorer({
   );
 }
 
-function Picture({ app, shots, className }: { app: AppSummary; shots: string[]; className: string }) {
+function Picture({ app, details, className }: { app: AppSummary; details?: Details; className: string }) {
   const { t } = useI18n();
   const [broken, setBroken] = useState<string[]>([]);
   const [chosen, setChosen] = useState<string | null>(null);
   const [loaded, setLoaded] = useState<string | null>(null);
-  const usable = shots.filter((s) => !broken.includes(s));
-  const shot = usable.find((s) => s === chosen) ?? usable[0];
-  const ready = Boolean(shot && loaded === shot);
+  const usable = galleryItems(details?.screenshots ?? [], details?.video).filter(({ src }) => !broken.includes(src));
+  const item = usable.find(({ src }) => src === chosen) ?? usable[0];
+  const ready = Boolean(item && (item.kind === "video" || loaded === item.src));
+  const fail = (src: string) => setBroken((b) => [...b, src]);
+
+  if (!item && !details?.example) return <AppCover app={app} className={cn("absolute inset-0", className)} />;
 
   return (
     <div className={cn("absolute inset-0 flex flex-col p-3 sm:p-6", className)}>
@@ -396,31 +408,47 @@ function Picture({ app, shots, className }: { app: AppSummary; shots: string[]; 
           referrerPolicy="no-referrer"
           className={cn(
             "pointer-events-none absolute inset-0 size-full scale-150 object-cover blur-3xl saturate-150 transition-opacity duration-500",
-            ready ? "opacity-18 dark:opacity-22" : "opacity-35",
+            ready || !item ? "opacity-18 dark:opacity-22" : "opacity-35",
           )}
         />
       )}
-      {!ready && (
+      {!item && details?.example && (
+        // Scrolling long output sideways should not move on to the next app.
+        <div className="relative grid min-h-0 flex-1 place-items-center" onTouchStart={(e) => e.stopPropagation()}>
+          <TerminalExample example={details.example} className="max-h-full w-full max-w-2xl" />
+        </div>
+      )}
+      {item && !ready && (
         <div className="absolute inset-0 grid place-items-center">
           <AppIcon app={app} eager className="relative size-32 shadow-xl sm:size-48" />
         </div>
       )}
-      {shot && (
+      {item && (
         <div className="relative grid min-h-0 flex-1 place-items-center">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            key={shot}
-            src={shot}
-            alt={t(`${app.name} screenshot`, `${app.name} 的畫面`)}
-            referrerPolicy="no-referrer"
-            draggable={false}
-            onLoad={() => setLoaded(shot)}
-            onError={() => setBroken((b) => [...b, shot])}
-            className={cn(
-              "max-h-full min-h-0 max-w-full rounded-xl object-contain shadow-lg transition-opacity duration-200 motion-reduce:transition-none",
-              ready ? "opacity-100" : "opacity-0",
-            )}
-          />
+          {item.kind === "video" ? (
+            <InlineVideo
+              key={item.src}
+              src={item.src}
+              name={app.name}
+              onError={() => fail(item.src)}
+              className="max-h-[min(60svh,620px)] rounded-xl shadow-lg max-lg:max-h-[56vw]"
+            />
+          ) : (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              key={item.src}
+              src={item.src}
+              alt={t(`${app.name} screenshot`, `${app.name} 的畫面`)}
+              referrerPolicy="no-referrer"
+              draggable={false}
+              onLoad={() => setLoaded(item.src)}
+              onError={() => fail(item.src)}
+              className={cn(
+                "max-h-full min-h-0 max-w-full rounded-xl object-contain shadow-lg transition-opacity duration-200 motion-reduce:transition-none",
+                ready ? "opacity-100" : "opacity-0",
+              )}
+            />
+          )}
         </div>
       )}
       {usable.length > 1 && (
@@ -428,13 +456,13 @@ function Picture({ app, shots, className }: { app: AppSummary; shots: string[]; 
           className="relative -mb-2 flex shrink-0 justify-center pt-1 sm:-mb-4 sm:pt-2"
           aria-label={t(`${app.name} screenshots`, `${app.name} 的畫面`)}
         >
-          {usable.map((s, i) => (
-            <li key={s}>
+          {usable.map(({ kind, src }, i) => (
+            <li key={src}>
               <button
                 type="button"
-                aria-label={t(`Screenshot ${i + 1}`, `畫面 ${i + 1}`)}
-                aria-pressed={s === shot}
-                onClick={() => setChosen(s)}
+                aria-label={kind === "video" ? t("Video", "影片") : t(`Screenshot ${i + 1}`, `畫面 ${i + 1}`)}
+                aria-pressed={src === item?.src}
+                onClick={() => setChosen(src)}
                 className="group grid size-9 place-items-center rounded-full outline-none focus-visible:ring-3 focus-visible:ring-ring"
               >
                 <span className="h-2.5 w-2.5 rounded-full bg-foreground/30 transition-[width] group-hover:bg-foreground/55 group-aria-pressed:w-6 group-aria-pressed:bg-primary motion-reduce:transition-none" />
@@ -450,12 +478,14 @@ function Picture({ app, shots, className }: { app: AppSummary; shots: string[]; 
 function About({
   app,
   summary,
+  demo,
   products,
   showIcon,
   className,
 }: {
   app: AppSummary;
   summary: string;
+  demo?: string;
   products: Product[];
   showIcon: boolean;
   className: string;
@@ -492,6 +522,17 @@ function About({
         </div>
       )}
       <p className="mt-3 text-base leading-[1.75]">{summary}</p>
+      {demo && (
+        <a
+          href={demo}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-3 inline-flex min-h-10 items-center gap-1.5 text-[15px] font-bold text-primary underline-offset-4 hover:underline"
+        >
+          <PlayCircleIcon aria-hidden className="size-4.5" />
+          {t("Try it online", "線上試用")}
+        </a>
+      )}
       <dl className="mt-5 grid grid-cols-[auto_minmax(0,1fr)] gap-x-4 gap-y-2 rounded-2xl border border-border/60 bg-muted/35 p-3.5 text-[14.5px]">
         <dt className="text-muted-foreground">{t("Platforms", "平台")}</dt>
         <dd className="font-medium">{L.list(app.platforms.map((p) => L.platform[p]))}</dd>

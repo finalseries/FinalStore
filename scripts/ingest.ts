@@ -1,10 +1,4 @@
-import {
-  existsSync,
-  readFileSync,
-  renameSync,
-  rmSync,
-  writeFileSync,
-} from "node:fs";
+import { read, write, writeCatalog } from "./catalog-files";
 import type { CatalogData } from "../lib/catalog/types";
 import {
   buildCatalog,
@@ -15,19 +9,7 @@ import {
 import { fetchFacts } from "./github";
 import { fetchSources, periodicals, type Archives } from "./sources";
 import { readCurated } from "./curated";
-
-function read<T>(file: string, fallback: T): T {
-  return existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : fallback;
-}
-function write(file: string, data: unknown, compact?: string) {
-  const tmp = file + "." + process.pid + ".tmp";
-  try {
-    writeFileSync(tmp, (compact ?? JSON.stringify(data, null, 2)) + "\n");
-    renameSync(tmp, file);
-  } finally {
-    rmSync(tmp, { force: true });
-  }
-}
+import { checkMedia, hideFailedMedia, readFailures } from "./media";
 
 async function main() {
   if (!process.env.GITHUB_TOKEN) throw Error("Set GITHUB_TOKEN before ingest");
@@ -59,6 +41,14 @@ async function main() {
     facts,
     now: new Date().toISOString(),
   });
+  const failures = readFailures();
+  try {
+    await checkMedia(curated, failures);
+    write("data/media-failures.json", failures);
+  } catch (error) {
+    console.warn("Could not finish media checks", error);
+  }
+  hideFailedMedia(result.catalog.apps, failures);
   write("data/stars.json", result.history);
   write("data/aliases.json", result.aliases);
   write("data/first-listed.json", result.firstListed);
@@ -74,14 +64,7 @@ async function main() {
           "\n}",
       );
   }
-  // Keep each record on a separate line without indenting thousands of assets.
-  const lines = Object.entries(result.catalog).map(([key, value]) => {
-    const json = Array.isArray(value)
-      ? "[\n" + value.map((entry) => JSON.stringify(entry)).join(",\n") + "\n]"
-      : JSON.stringify(value);
-    return JSON.stringify(key) + ":" + json;
-  });
-  write("data/catalog.json", result.catalog, "{\n" + lines.join(",\n") + "\n}");
+  writeCatalog(result.catalog);
   console.log(
     "Apps",
     result.catalog.apps.length,

@@ -15,7 +15,13 @@
     "summary": "OBS Studio 是錄影與直播軟體，能把桌面、攝影機和麥克風組成一個場景。教學時可以在全螢幕簡報與講者特寫之間切換。",
     "taglineEn": "Record or stream your screen, camera, and microphone together",
     "summaryEn": "For screen recording and live streaming, OBS Studio combines several video and audio sources into scenes. During a talk, you can switch from full-screen slides to a close-up of the speaker.",
-    "icon": "https://raw.githubusercontent.com/obsproject/obs-studio/HEAD/frontend/cmake/macos/Assets.xcassets/AppIcon.appiconset/icon_128x128.png"
+    "icon": "https://raw.githubusercontent.com/obsproject/obs-studio/HEAD/frontend/cmake/macos/Assets.xcassets/AppIcon.appiconset/icon_128x128.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/obsproject/Studio/96d6415bfdde18eb1806407f2d4bb361/screenshots/image-1_orig.png",
+      "https://obsproject.com/assets/images/features-new/mixer.png",
+      "https://obsproject.com/assets/images/features-new/settings.png"
+    ],
+    "homepage": "https://obsproject.com/"
   },
   {
     "repo": "audacity/audacity",
@@ -34,7 +40,10 @@
     "taglineEn": "Record and edit voices and music on separate tracks",
     "summaryEn": "Audacity is a multitrack audio recorder and editor. Put interview audio and background music on separate tracks so you can trim pauses in the conversation without cutting the music.",
     "license": "GPL-3.0",
-    "icon": "https://raw.githubusercontent.com/audacity/audacity/HEAD/buildscripts/packaging/Linux%2BBSD/audacity.svg"
+    "icon": "https://raw.githubusercontent.com/audacity/audacity/HEAD/buildscripts/packaging/Linux%2BBSD/audacity.svg",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/audacityteam/Audacity/328ca25127053f930b25b91e8fac12d9/screenshots/image-1_orig.png"
+    ]
   },
   {
     "repo": "mifi/lossless-cut",
@@ -52,7 +61,12 @@
     "summary": "LosslessCut 是免重新編碼的影音剪輯工具。能從長片擷取多段畫面，也可以抽出音軌或字幕。無損裁切的位置會受關鍵影格限制。",
     "taglineEn": "Trim video without re-encoding it",
     "summaryEn": "With LosslessCut, you can cut several clips from a long video without re-encoding the footage. This audio and video editor can also extract soundtracks and subtitles. Keyframe positions limit where you can make lossless cuts.",
-    "icon": "https://raw.githubusercontent.com/mifi/lossless-cut/HEAD/src/renderer/src/icon.svg"
+    "icon": "https://raw.githubusercontent.com/mifi/lossless-cut/HEAD/src/renderer/src/icon.svg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/2e/e7/2e/2ee72ed9-2e57-5bcc-3789-de045b3d997b/7ca516d3-f567-4100-bc52-cd181de4422d_light1.png-out.png/800x500bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/a0/1f/11/a01f113b-288d-e53b-ed26-6aa46a0f807c/6006ee54-a656-4de6-bccc-9e90addc5c29_dark2.png-out.png/800x500bb.jpg"
+    ],
+    "video": "https://www.youtube.com/watch?v=pYHMxXy05Jg"
   },
   {
     "repo": "HandBrake/HandBrake",
@@ -71,7 +85,13 @@
     "taglineEn": "Convert videos for your phone, TV, or the web",
     "summaryEn": "HandBrake is a video converter with presets for different devices and web playback. Pick an output format, then choose which audio tracks and subtitles to keep.",
     "license": "GPL-2.0",
-    "icon": "https://raw.githubusercontent.com/handbrake/handbrake/HEAD/gtk/icons/scalable/apps/fr.handbrake.ghb.svg"
+    "icon": "https://raw.githubusercontent.com/handbrake/handbrake/HEAD/gtk/icons/scalable/apps/fr.handbrake.ghb.svg",
+    "screenshots": [
+      "https://dl.flathub.org/media/fr/handbrake/ghb/ed1ed9c600f96ff98d8ea81fd4daf4f1/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/fr/handbrake/ghb/ed1ed9c600f96ff98d8ea81fd4daf4f1/screenshots/image-3_orig.png",
+      "https://handbrake.fr/img/slides/slide3_mac.png"
+    ],
+    "homepage": "https://handbrake.fr/"
   },
   {
     "repo": "mpv-player/mpv",
@@ -108,7 +128,14 @@
     "summary": "Jellyfin 是自架影音伺服器，能把收藏的電影、影集和音樂整理成媒體庫。家人可在電視或手機上串流播放，並各自保留觀看進度。",
     "taglineEn": "Stream your own movies, shows, and music at home",
     "summaryEn": "Run Jellyfin on your own server to organize your media collection and stream it to phones and TVs. Each person in the family can pick up where they left off, even if you're watching the same series.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://dl.flathub.org/media/org/jellyfin/JellyfinServer/c87ed14a758c3bbf6828bf636fc39b24/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/org/jellyfin/JellyfinServer/c87ed14a758c3bbf6828bf636fc39b24/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/org/jellyfin/JellyfinServer/c87ed14a758c3bbf6828bf636fc39b24/screenshots/image-4_orig.png",
+      "https://dl.flathub.org/media/org/jellyfin/JellyfinServer/c87ed14a758c3bbf6828bf636fc39b24/screenshots/image-5_orig.png"
+    ],
+    "demo": "https://demo.jellyfin.org/stable"
   },
   {
     "repo": "mltframework/shotcut",
@@ -127,7 +154,11 @@
     "summary": "Shotcut 是跨平台影片剪輯器，透過 FFmpeg 處理影音格式，並使用 Frei0r 外掛加入效果。一般使用者可以從專案官網取得預先編譯的版本。",
     "taglineEn": "Edit footage from different sources and add video effects",
     "summaryEn": "The Shotcut video editor uses FFmpeg to handle a wide range of audio and video formats and Frei0r plug-ins to add effects. The project website offers ready-to-run versions for Windows, macOS, and Linux.",
-    "icon": "https://raw.githubusercontent.com/mltframework/shotcut/HEAD/packaging/linux/icons/128x128/org.shotcut.Shotcut.png"
+    "icon": "https://raw.githubusercontent.com/mltframework/shotcut/HEAD/packaging/linux/icons/128x128/org.shotcut.Shotcut.png",
+    "screenshots": [
+      "https://www.shotcut.org/assets/img/screenshots/Shotcut-18.11.18.png"
+    ],
+    "homepage": "https://www.shotcut.org/"
   },
   {
     "repo": "openshot/openshot-qt",
@@ -147,7 +178,13 @@
     "taglineEn": "Edit video on multiple tracks and animate objects",
     "summaryEn": "OpenShot is a video editor with a multitrack timeline. Place footage, images, and narration on separate tracks, then use keyframes to move an object across the screen or fade it out.",
     "license": "GPL-3.0-or-later",
-    "icon": "https://raw.githubusercontent.com/openshot/openshot-qt/HEAD/xdg/icon/128/openshot-qt.png"
+    "icon": "https://raw.githubusercontent.com/openshot/openshot-qt/HEAD/xdg/icon/128/openshot-qt.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/OpenShot/openshot-qt/HEAD/doc/images/clip-overview.jpg",
+      "https://raw.githubusercontent.com/OpenShot/openshot-qt/HEAD/doc/images/title-editor.jpg",
+      "https://raw.githubusercontent.com/OpenShot/openshot-qt/HEAD/doc/images/color-curve-editor.jpg"
+    ],
+    "video": "https://www.youtube.com/watch?v=1k-ISfd-YBE"
   },
   {
     "repo": "NatronGitHub/Natron",
@@ -166,7 +203,10 @@
     "summary": "Natron 是節點式影像合成軟體。把前景、背景和特效分別接到合成節點，就能逐層調整同一個鏡頭裡的素材。",
     "taglineEn": "Combine separately filmed elements into a single shot",
     "summaryEn": "In Natron, a video compositing app, you connect nodes to combine footage and effects. Adjust the foreground, background, and visual effects independently while building up the shot.",
-    "icon": "https://raw.githubusercontent.com/natrongithub/natron/HEAD/Gui/Resources/Images/natronIcon256_linux.png"
+    "icon": "https://raw.githubusercontent.com/natrongithub/natron/HEAD/Gui/Resources/Images/natronIcon256_linux.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/fr/natron/Natron/c26fe849580f8fe521a66b7adf83f9ad/screenshots/image-1_orig.png"
+    ]
   },
   {
     "repo": "LMMS/lmms",
@@ -184,7 +224,13 @@
     "summary": "LMMS 是電子音樂製作軟體。在鋼琴捲軸編寫旋律、用節拍編輯器設計鼓點，再把兩者排進同一首曲子。",
     "taglineEn": "Write melodies and drum beats for electronic music",
     "summaryEn": "LMMS is a music production app for composing electronic tracks. Draw notes in the piano roll, program drums in the beat editor, then arrange both parts into a song.",
-    "icon": "https://raw.githubusercontent.com/lmms/lmms/HEAD/cmake/linux/icons/128x128/apps/lmms.png"
+    "icon": "https://raw.githubusercontent.com/lmms/lmms/HEAD/cmake/linux/icons/128x128/apps/lmms.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/io/lmms/LMMS/90ac0520dc34fed9f05eaeefe624e3aa/screenshots/image-1_orig.png",
+      "https://lmms.io/img/screen.png"
+    ],
+    "video": "https://www.youtube.com/watch?v=W6tEolVz3_4",
+    "homepage": "https://lmms.io/"
   },
   {
     "repo": "hydrogen-music/hydrogen",
@@ -200,7 +246,11 @@
     "summary": "Hydrogen 是可編排節奏的軟體鼓機。從鼓組挑選聲音後，能逐個音符調整力度，也能接上 MIDI 設備控制演奏。",
     "taglineEn": "Program drum patterns and adjust the force of each hit",
     "summaryEn": "Hydrogen is a drum machine for Windows, macOS, and Linux. Pick sounds from a drum kit, lay out a beat, and set how hard each note hits. You can also play the drums with a MIDI controller.",
-    "icon": "https://raw.githubusercontent.com/hydrogen-music/hydrogen/HEAD/data/img/gray/icon.svg"
+    "icon": "https://raw.githubusercontent.com/hydrogen-music/hydrogen/HEAD/data/img/gray/icon.svg",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/hydrogenmusic/Hydrogen/1a5e70986306c7a8182e96a388b7130b/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/org/hydrogenmusic/Hydrogen/1a5e70986306c7a8182e96a388b7130b/screenshots/image-3_orig.png"
+    ]
   },
   {
     "repo": "mixxxdj/mixxx",
@@ -220,7 +270,10 @@
     "taglineEn": "Mix tracks live from your computer",
     "summaryEn": "Mixxx is DJ software for blending one song into the next during a live set. The project offers development builds for experimenting and recommends the stable release for performances.",
     "license": "GPL-2.0",
-    "icon": "https://raw.githubusercontent.com/mixxxdj/mixxx/HEAD/res/images/icons/128x128/apps/mixxx.png"
+    "icon": "https://raw.githubusercontent.com/mixxxdj/mixxx/HEAD/res/images/icons/128x128/apps/mixxx.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/mixxx/Mixxx/d015ccf88220e7e77528a31f92318a32/screenshots/image-3_orig.png"
+    ]
   },
   {
     "repo": "strawberrymusicplayer/strawberry",
@@ -238,7 +291,13 @@
     "summary": "Strawberry 是本機音樂播放器，能從 MusicBrainz 等來源取得專輯封面。整理收藏時還能把音樂轉成 MP3、FLAC 或其他格式。",
     "taglineEn": "Organize local music, find album covers, and convert tracks",
     "summaryEn": "Strawberry plays and organizes the music on your computer. It can fetch album art from sources such as MusicBrainz and convert songs to MP3, FLAC, and other formats.",
-    "icon": "https://raw.githubusercontent.com/strawberrymusicplayer/strawberry/HEAD/data/icons/128x128/strawberry.png"
+    "icon": "https://raw.githubusercontent.com/strawberrymusicplayer/strawberry/HEAD/data/icons/128x128/strawberry.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/strawberrymusicplayer/strawberry/89842dfbeda78c0ef4513ed8c232bac3/screenshots/image-2_orig.png",
+      "https://www.strawberrymusicplayer.org/pictures/screenshot-017-large.png",
+      "https://www.strawberrymusicplayer.org/pictures/screenshot-013-large.png"
+    ],
+    "homepage": "https://www.strawberrymusicplayer.org/"
   },
   {
     "repo": "clementine-player/Clementine",
@@ -256,7 +315,10 @@
     "summary": "Clementine 是可搜尋本機曲庫的音樂播放器。能依照歌曲資訊建立智慧播放清單，也能批次編輯音樂檔的標籤。",
     "taglineEn": "Organize scattered music folders into a searchable library",
     "summaryEn": "Clementine is a desktop player for your local music collection. Create smart playlists based on song details and edit tags on multiple tracks at once.",
-    "icon": "https://raw.githubusercontent.com/clementine-player/clementine/HEAD/data/icon.svg"
+    "icon": "https://raw.githubusercontent.com/clementine-player/clementine/HEAD/data/icon.svg",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/clementine_player/Clementine/fa92686c2c531c489bded8c5d04662c8/screenshots/image-1_orig.png"
+    ]
   },
   {
     "repo": "MusicPlayerDaemon/MPD",
@@ -287,7 +349,14 @@
     "summary": "fooyin 是能自訂版面的本機音樂播放器。可以從預設版面開始，拖動曲庫、播放清單和控制區，或用指令稿調整曲目資訊的顯示方式。",
     "taglineEn": "Arrange a Linux music player around your listening habits",
     "summaryEn": "The fooyin music player gives you a customizable layout for your local library on Linux. Start with a preset and drag the library, playlists, and controls into place, or use scripts to change how track details appear.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://fooyin.org/assets/images/simple.webp",
+      "https://fooyin.org/assets/images/radio.webp",
+      "https://fooyin.org/assets/images/waveform.webp",
+      "https://fooyin.org/assets/images/browser.webp"
+    ],
+    "homepage": "https://fooyin.org/"
   },
   {
     "repo": "mpvnet-player/mpv.net",
@@ -324,7 +393,12 @@
     "summary": "IINA 是為 macOS 設計的影音播放器。開啟影片後可切換字幕和章節，也能用子母畫面模式邊看影片邊做筆記。",
     "taglineEn": "Watch videos in a floating window on your Mac",
     "summaryEn": "The IINA media player brings picture-in-picture playback to macOS, so you can keep a video in view while taking notes. Switch subtitle tracks or jump straight to another chapter as you watch.",
-    "icon": "https://raw.githubusercontent.com/iina/iina/HEAD/browser/Chrome_Open_In_IINA/icon128.png"
+    "icon": "https://raw.githubusercontent.com/iina/iina/HEAD/browser/Chrome_Open_In_IINA/icon128.png",
+    "screenshots": [
+      "https://iina.io/img/screenshot.png",
+      "https://iina.io/img/blog/150-release/plugin-store.png"
+    ],
+    "homepage": "https://iina.io/"
   },
   {
     "repo": "xbmc/xbmc",
@@ -342,7 +416,13 @@
     "summary": "Kodi 是適合在電視上操作的家庭影音中心。把電影、影集和音樂加入媒體庫後，就能用遙控器瀏覽封面並選片播放。",
     "taglineEn": "Browse your movie and music collection with a TV remote",
     "summaryEn": "Turn a computer or mobile device into a home media center with Kodi. Add movies, shows, and music to your library, then use a remote to browse cover art on your TV and pick something to play.",
-    "icon": "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/tools/android/packaging/media/mipmap-xxxhdpi/ic_launcher.png"
+    "icon": "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/tools/android/packaging/media/mipmap-xxxhdpi/ic_launcher.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/addons/skin.estuary/resources/screenshot-01.jpg",
+      "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/addons/skin.estuary/resources/screenshot-03.jpg",
+      "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/addons/skin.estuary/resources/screenshot-07.jpg",
+      "https://raw.githubusercontent.com/xbmc/xbmc/HEAD/addons/skin.estuary/resources/screenshot-05.jpg"
+    ]
   },
   {
     "repo": "videolan/vlc",
@@ -363,7 +443,11 @@
     "summary": "VLC 是能播放本機檔案、光碟與網路串流的多媒體播放器。除了接收串流，也能把現有影音轉換格式或透過網路播送出去。",
     "taglineEn": "Play files, discs, and network streams",
     "summaryEn": "VLC is a media player for local audio and video files, discs, and online streams. You can also convert media to another format or broadcast it over a network.",
-    "icon": "https://raw.githubusercontent.com/videolan/vlc/HEAD/share/icons/128x128/vlc.png"
+    "icon": "https://raw.githubusercontent.com/videolan/vlc/HEAD/share/icons/128x128/vlc.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/videolan/VLC/c1c97dde88a22efc4a61b9737d318570/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/org/videolan/VLC/c1c97dde88a22efc4a61b9737d318570/screenshots/image-2_orig.png"
+    ]
   },
   {
     "repo": "clsid2/mpc-hc",
@@ -396,7 +480,9 @@
     "taglineEn": "Check subtitle timing against a video and convert subtitle files",
     "summaryEn": "In Subtitle Edit, you can play a video while correcting subtitle text and timing, then save the subtitles in another format. Editing, playback, and automatic local backups all work offline.",
     "screenshots": [
-      "https://raw.githubusercontent.com/subtitleedit/subtitleedit/HEAD/src/ui/Assets/SE.png"
+      "https://raw.githubusercontent.com/SubtitleEdit/subtitleedit/HEAD/docs/screenshots/main-window.png",
+      "https://raw.githubusercontent.com/SubtitleEdit/subtitleedit/HEAD/docs/screenshots/main-window-theme-light.png",
+      "https://raw.githubusercontent.com/SubtitleEdit/subtitleedit/HEAD/docs/screenshots/speech-to-text.png"
     ],
     "icon": "https://raw.githubusercontent.com/subtitleedit/subtitleedit/HEAD/docs/assets/images/logo.svg"
   },
@@ -480,7 +566,7 @@
     "taglineEn": "Record a demo that zooms in automatically as you click",
     "summaryEn": "The Recordly screen recorder captures your desktop, one window, or a selected area. It follows your cursor activity to zoom in on the parts of a demonstration that need a closer look.",
     "screenshots": [
-      "https://raw.githubusercontent.com/webadderallorg/recordly/HEAD/docs/media/recordly-app-fade.png"
+      "https://raw.githubusercontent.com/webadderallorg/Recordly/HEAD/docs/media/bento/05-editor.gif"
     ],
     "icon": "https://raw.githubusercontent.com/webadderallorg/recordly/HEAD/services/email/stripe/recordly-icon-512.png"
   },
@@ -498,7 +584,11 @@
     "summary": "BetterCapture 是使用原生介面的 macOS 螢幕錄影工具。可把畫面上的操作錄成示範影片，或將問題發生的過程交給支援人員查看。",
     "taglineEn": "Record a walkthrough or show a bug on your Mac",
     "summaryEn": "BetterCapture is a screen recorder with a native macOS interface. Record the steps in a tutorial or show a support team exactly what happens when you run into a problem.",
-    "icon": "https://raw.githubusercontent.com/jsattler/bettercapture/HEAD/website/public/bettercapture-logo.png"
+    "icon": "https://raw.githubusercontent.com/jsattler/bettercapture/HEAD/website/public/bettercapture-logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/jsattler/BetterCapture/HEAD/website/public/Screenshot%202026-02-07%20at%2014.00.21.png",
+      "https://raw.githubusercontent.com/jsattler/BetterCapture/HEAD/website/public/screenshot-content-filter.png"
+    ]
   },
   {
     "repo": "KDE/kdenlive",
@@ -517,7 +607,12 @@
     "summary": "Kdenlive 是 KDE 的桌面影片剪輯器，可以剪接片段、安排聲音和畫面。專案官網分別提供穩定版和每日實驗版，GitHub 是原始碼鏡像。",
     "taglineEn": "Cut video clips together and line up the sound",
     "summaryEn": "KDE's Kdenlive is a desktop video editor for trimming clips and arranging audio and video on a timeline. The project website offers stable releases and experimental daily builds. GitHub hosts a mirror of the source code.",
-    "icon": "https://raw.githubusercontent.com/kde/kdenlive/HEAD/data/icons/256-apps-kdenlive.png"
+    "icon": "https://raw.githubusercontent.com/kde/kdenlive/HEAD/data/icons/256-apps-kdenlive.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/kde/kdenlive.desktop/7857254a05677ecb995ff77ef549db66/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/org/kde/kdenlive.desktop/7857254a05677ecb995ff77ef549db66/screenshots/image-6_orig.png",
+      "https://dl.flathub.org/media/org/kde/kdenlive.desktop/7857254a05677ecb995ff77ef549db66/screenshots/image-3_orig.png"
+    ]
   },
   {
     "repo": "navidrome/navidrome",
@@ -557,7 +652,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/audiobookshelf/audiobookshelf/master/images/DemoLibrary.png"
     ],
-    "icon": "https://raw.githubusercontent.com/audiobookshelf/audiobookshelf/HEAD/images/Logo.png"
+    "icon": "https://raw.githubusercontent.com/audiobookshelf/audiobookshelf/HEAD/images/Logo.png",
+    "demo": "https://audiobooks.dev/"
   },
   {
     "repo": "agersant/polaris",
@@ -574,7 +670,10 @@
     "summary": "Polaris 是自架音樂串流伺服器，能按歌手、專輯、曲風或檔案目錄瀏覽收藏。家人可以各自建立播放清單，音樂檔需自行準備，服務沒有附帶訂閱曲庫。",
     "taglineEn": "Stream your music by artist, album, genre, or folder",
     "summaryEn": "Polaris is a self-hosted music server where family members can browse the collection and make their own playlists. You supply the music files. The service doesn't include a subscription catalog.",
-    "icon": "https://raw.githubusercontent.com/agersant/polaris/HEAD/res/branding/logo/logo_outline_thick_64.png"
+    "icon": "https://raw.githubusercontent.com/agersant/polaris/HEAD/res/branding/logo/logo_outline_thick_64.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/agersant/polaris/HEAD/res/readme/web_ui.png?raw=true"
+    ]
   },
   {
     "repo": "jellyfin/jellyfin-desktop",
@@ -740,7 +839,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/mediacms-io/mediacms/HEAD/docs/images/index.jpg",
       "https://raw.githubusercontent.com/mediacms-io/mediacms/HEAD/docs/images/video.jpg"
-    ]
+    ],
+    "demo": "https://demo.mediacms.io/"
   },
   {
     "repo": "Tosencen/XMSLEEP",
@@ -774,7 +874,12 @@
     "summary": "Owncast 是讓個人經營直播網站的串流伺服器。從 OBS 等直播軟體把影音傳到伺服器，觀眾就能在你的網站看直播並加入聊天室。",
     "taglineEn": "Host a live stream and chat room on your own site",
     "summaryEn": "Owncast is a streaming server for running your own live channel. Send audio and video from a broadcasting app like OBS, and viewers can watch and chat right on your website.",
-    "icon": "https://raw.githubusercontent.com/owncast/owncast/HEAD/static/favicon.png"
+    "icon": "https://raw.githubusercontent.com/owncast/owncast/HEAD/static/favicon.png",
+    "screenshots": [
+      "https://owncast.online/docs/img/admin-dashboard.png"
+    ],
+    "demo": "https://watch.owncast.online/",
+    "homepage": "https://owncast.online/"
   },
   {
     "repo": "Chocobozzz/PeerTube",
@@ -791,7 +896,12 @@
     "summary": "PeerTube 是由多個獨立網站互相連通的影片分享平台。你可以加入現有網站或自己架站，觀眾則能從其他相連的網站追蹤你的頻道。",
     "taglineEn": "Run a video site and follow channels across connected sites",
     "summaryEn": "PeerTube is a network of independent video sharing sites. Join an existing site or host your own, and viewers on other connected sites can follow your channel from there.",
-    "icon": "https://raw.githubusercontent.com/Chocobozzz/PeerTube/HEAD/client/src/assets/images/icons/icon-192x192.png"
+    "icon": "https://raw.githubusercontent.com/Chocobozzz/PeerTube/HEAD/client/src/assets/images/icons/icon-192x192.png",
+    "screenshots": [
+      "https://joinpeertube.org/img/features/watch.webp"
+    ],
+    "demo": "https://peertube.org/",
+    "homepage": "https://joinpeertube.org/"
   },
   {
     "repo": "mopidy/mopidy",
@@ -843,7 +953,12 @@
     "taglineEn": "Fix album tags and find duplicate songs from the command line",
     "summaryEn": "The beets music library manager checks album track listings against MusicBrainz as you import them. Review the matches before updating tags, or search your collection for duplicate songs.",
     "homepage": "https://beets.io/",
-    "icon": "https://raw.githubusercontent.com/beetbox/beets/HEAD/docs/_static/beets_logo_nobg.png"
+    "icon": "https://raw.githubusercontent.com/beetbox/beets/HEAD/docs/_static/beets_logo_nobg.png",
+    "video": "https://www.youtube.com/watch?v=ZaqJmjM23D0",
+    "example": {
+      "command": "beet import ~/music/ladytron",
+      "output": "    Tagging:\n        Ladytron - Witching Hour\n    (Similarity: 98.4%)\n     * Last One Standing      -> The Last One Standing\n     * Beauty                 -> Beauty*2\n     * White Light Generation -> Whitelightgenerator\n     * All the Way            -> All the Way..."
+    }
   },
   {
     "repo": "openutau/OpenUtau",
@@ -860,7 +975,12 @@
     "taglineEn": "Turn notes and lyrics into a virtual singer's performance",
     "summaryEn": "The OpenUtau singing synthesizer works with UTAU voicebanks. Enter notes and lyrics, refine the pronunciation of each syllable, and draw curves to shape the performance. For a full mix, bring the vocals into another audio editor.",
     "homepage": "https://www.openutau.com/",
-    "icon": "https://raw.githubusercontent.com/openutau/OpenUtau/HEAD/Logo/openutau.svg"
+    "icon": "https://raw.githubusercontent.com/openutau/OpenUtau/HEAD/Logo/openutau.svg",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/openutau/OpenUtau/5dc688ae41b76cdadcae7451e2afc2ba/screenshots/image-1_orig.png",
+      "https://raw.githubusercontent.com/openutau/OpenUtau/HEAD/Misc/GIFs/editor2.gif",
+      "https://raw.githubusercontent.com/openutau/OpenUtau/HEAD/Misc/GIFs/playback.gif"
+    ]
   },
   {
     "repo": "FuzzyGrim/Yamtrack",
@@ -890,7 +1010,10 @@
     "summary": "Matchering 是用參考音檔進行母帶後製的工具。放入自己的混音和參考錄音後，它會比對響度、頻率分布和立體聲寬度。網頁版直接在瀏覽器處理音訊。",
     "taglineEn": "Master a song using another recording as a reference",
     "summaryEn": "Give Matchering your mix and a reference track, and this audio mastering tool adjusts loudness, tonal balance, and stereo width to match. The web version processes both tracks in your browser.",
-    "icon": "https://raw.githubusercontent.com/sergree/matchering/HEAD/landing/assets/apple-touch-icon.png"
+    "icon": "https://raw.githubusercontent.com/sergree/matchering/HEAD/landing/assets/apple-touch-icon.png",
+    "example": {
+      "command": "uvx matchering mix.wav reference.wav master.wav"
+    }
   },
   {
     "repo": "FoxxMD/multi-scrobbler",
@@ -955,7 +1078,8 @@
       "https://raw.githubusercontent.com/madeofpendletonwool/PinePods/HEAD/images/screenshots/homepage.webp",
       "https://raw.githubusercontent.com/madeofpendletonwool/PinePods/HEAD/images/screenshots/podcast-page.webp",
       "https://raw.githubusercontent.com/madeofpendletonwool/PinePods/HEAD/images/screenshots/feed.webp"
-    ]
+    ],
+    "demo": "https://try.pinepods.online/"
   },
   {
     "repo": "ravachol/kew",
@@ -972,7 +1096,10 @@
     "summary": "kew 是能依照搜尋字詞建立播放清單的終端機音樂播放器。輸入歌手、專輯或曲名的一部分就能開始聽，也支援無縫播放，適合收聽連續錄製的現場專輯。",
     "taglineEn": "Start a playlist by typing part of a song title",
     "summaryEn": "In the terminal music player kew, type part of an artist's name or an album or song title to build a playlist. Gapless playback keeps the music flowing between tracks on live albums.",
-    "icon": null
+    "icon": null,
+    "example": {
+      "command": "kew nirvana"
+    }
   },
   {
     "repo": "bjarneo/cliamp",
@@ -989,7 +1116,11 @@
     "taglineEn": "Play music, internet radio, and podcasts in the terminal",
     "summaryEn": "The cliamp terminal player handles local audio files and online streams, including radio and podcasts. Connect to a Navidrome, Plex, or Jellyfin server to choose tracks from your home library.",
     "homepage": "https://cliamp.stream/",
-    "icon": "https://raw.githubusercontent.com/bjarneo/cliamp/HEAD/site/public/logo.svg"
+    "icon": "https://raw.githubusercontent.com/bjarneo/cliamp/HEAD/site/public/logo.svg",
+    "video": "https://cliamp.stream/cliamp-v3.0.0.mp4",
+    "example": {
+      "command": "cliamp --auto-play ~/Music"
+    }
   },
   {
     "repo": "AzuraCast/AzuraCast",
@@ -1003,7 +1134,11 @@
     "summary": "AzuraCast 是透過網頁管理網路電台的自架軟體。把音檔整理成播放清單後，可以替早晨和晚間各排不同節目，到了指定時段就自動播出。",
     "taglineEn": "Run an internet radio station and schedule shows",
     "summaryEn": "AzuraCast is a self-hosted web app for running online radio stations. Group audio files into playlists for morning and evening shows, then set the times for each one to go on the air automatically.",
-    "icon": "https://raw.githubusercontent.com/AzuraCast/AzuraCast/HEAD/resources/icon.png"
+    "icon": "https://raw.githubusercontent.com/AzuraCast/AzuraCast/HEAD/resources/icon.png",
+    "screenshots": [
+      "https://www.azuracast.com/img/ScreenshotTour.gif"
+    ],
+    "homepage": "https://www.azuracast.com/"
   },
   {
     "repo": "ACAne0320/Tomoru",
@@ -1019,7 +1154,11 @@
     "summary": "Tomoru 是把電腦播放的語音辨識並翻譯成字幕的工具。遇到沒有字幕的直播也能邊看邊讀，選用本機辨識和翻譯模型時可離線運作。",
     "taglineEn": "Add live bilingual subtitles to videos, streams, and games",
     "summaryEn": "Tomoru turns speech playing on your computer into live captions and translations. Follow a stream even when it has no subtitles of its own, or choose local speech recognition and translation models to work offline.",
-    "icon": "https://raw.githubusercontent.com/ACAne0320/Tomoru/HEAD/site/public/assets/icon-512.png"
+    "icon": "https://raw.githubusercontent.com/ACAne0320/Tomoru/HEAD/site/public/assets/icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ACAne0320/Tomoru/HEAD/site/public/assets/guide-light.webp",
+      "https://raw.githubusercontent.com/ACAne0320/Tomoru/HEAD/.github/assets/zh/demo.webp"
+    ]
   },
   {
     "repo": "chidiwilliams/buzz",
@@ -1035,7 +1174,13 @@
     "summary": "Buzz 是在個人電腦上執行的語音轉文字工具。能讀取影音檔或即時辨識麥克風收音，整理好的結果可存成純文字，也能匯出帶時間碼的 SRT 或 VTT 字幕。",
     "taglineEn": "Transcribe recordings and make timed subtitles offline",
     "summaryEn": "Buzz converts speech to text on your computer using Whisper. Open an audio or video file or transcribe live microphone input, then save the result as plain text or export timed SRT or VTT subtitles.",
-    "icon": "https://raw.githubusercontent.com/chidiwilliams/buzz/HEAD/buzz/assets/buzz-icon-1024.png"
+    "icon": "https://raw.githubusercontent.com/chidiwilliams/buzz/HEAD/buzz/assets/buzz-icon-1024.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/chidiwilliams/buzz/main/share/screenshots/buzz-2-main_screen.png",
+      "https://raw.githubusercontent.com/chidiwilliams/buzz/main/share/screenshots/buzz-4-transcript.png",
+      "https://raw.githubusercontent.com/chidiwilliams/buzz/main/share/screenshots/buzz-5-live_recording.png",
+      "https://raw.githubusercontent.com/chidiwilliams/buzz/main/share/screenshots/buzz-3.2-model-preferences.png"
+    ]
   },
   {
     "repo": "ANYNC/TaskbarLyrics",
@@ -1087,7 +1232,14 @@
     "summary": "Petrichor 是播放 Mac 本機音樂檔的播放器。可以設定曲目要符合或排除哪些條件，讓符合偏好的歌曲自動組成清單，播放時也能查看同步歌詞。",
     "taglineEn": "Build smart playlists from the music on your Mac",
     "summaryEn": "Petrichor plays local music files offline on macOS. Set rules for which tracks to include or leave out of a playlist, then follow the lyrics in time with the music.",
-    "icon": "https://raw.githubusercontent.com/kushalpandya/Petrichor/HEAD/Resources/Assets.xcassets/DefaultAppIcon.imageset/AppIcon.png"
+    "icon": "https://raw.githubusercontent.com/kushalpandya/Petrichor/HEAD/Resources/Assets.xcassets/DefaultAppIcon.imageset/AppIcon.png",
+    "screenshots": [
+      "https://petrichor.page/images/light/discover.webp",
+      "https://petrichor.page/images/light/formats.webp",
+      "https://petrichor.page/images/dark/library.webp",
+      "https://petrichor.page/images/light/internet_radio.webp"
+    ],
+    "homepage": "https://petrichor.page/"
   },
   {
     "repo": "Harrison-Yuan/Voxril",
@@ -1140,7 +1292,10 @@
     "summary": "Textream 是能聽著你念稿的提詞器。它可以逐字標出念到哪裡，或在你停下來時暫停捲動。習慣自己配合畫面節奏的人也能選固定速度。",
     "taglineEn": "Let your script scroll at the pace you speak",
     "summaryEn": "Textream is a teleprompter for Mac, iPhone, and iPad that follows your voice. It can highlight each word as you read or pause scrolling when you stop speaking. You can also choose a fixed speed.",
-    "icon": "https://raw.githubusercontent.com/f/textream/HEAD/Textream/Textream/icon.svg"
+    "icon": "https://raw.githubusercontent.com/f/textream/HEAD/Textream/Textream/icon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/f/textream/HEAD/docs/video.gif"
+    ]
   },
   {
     "repo": "kyleneideck/BackgroundMusic",
@@ -1209,7 +1364,8 @@
     "summary": "CHIMERA 是用物理模型模擬發聲過程的人聲合成器。它從肺部氣流、聲帶振動到嘴形逐步算出聲音，讓人能在瀏覽器裡試驗不同的發聲方式。也提供可在音樂製作軟體中使用的外掛。",
     "taglineEn": "Experiment with how the human voice makes sounds",
     "summaryEn": "CHIMERA is a vocal synthesizer that models airflow from the lungs, vibrating vocal cords, and the shape of the mouth. Try different ways of producing a sound in your browser or use the plug-in in your music software.",
-    "icon": "https://raw.githubusercontent.com/jamesondh/chimera-vocal-synth/HEAD/public/apple-touch-icon.png"
+    "icon": "https://raw.githubusercontent.com/jamesondh/chimera-vocal-synth/HEAD/public/apple-touch-icon.png",
+    "demo": "https://chimera.audio/"
   },
   {
     "repo": "WEIFENG2333/VideoCaptioner",
@@ -1224,7 +1380,10 @@
     "summary": "VideoCaptioner 是從影片語音製作字幕的桌面工具。可以讓語言模型按句意重新分行和校正文字，確認譯文後再把字幕合成到影片裡。",
     "taglineEn": "Generate, edit, and translate subtitles from spoken dialogue",
     "summaryEn": "VideoCaptioner is a desktop app that turns speech in a video into subtitles. A language model can correct the text and split lines where the phrasing makes sense. Review the translation before embedding the subtitles in the video.",
-    "icon": "https://raw.githubusercontent.com/WEIFENG2333/VideoCaptioner/HEAD/docs/images/logo.png"
+    "icon": "https://raw.githubusercontent.com/WEIFENG2333/VideoCaptioner/HEAD/docs/images/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/WEIFENG2333/VideoCaptioner/HEAD/docs/public/main.png"
+    ]
   },
   {
     "repo": "jianchang512/pyvideotrans",
@@ -1240,7 +1399,10 @@
     "summary": "pyVideoTrans 是把原聲影片製作成外語配音版的工具。它能辨識對白、翻譯字幕，再為不同角色安排聲音並對齊畫面。Windows 有安裝包，Mac 和 Linux 則要自行設定 Python 環境。",
     "taglineEn": "Dub a video in another language with a voice for each character",
     "summaryEn": "The video dubbing app pyVideoTrans transcribes dialogue and translates subtitles. Assign voices to the characters and the app syncs their lines with the video. There's an installer for Windows, but on macOS and Linux you'll need to set up Python yourself.",
-    "icon": null
+    "icon": null,
+    "screenshots": [
+      "https://github.com/user-attachments/assets/25d78661-8b73-4f34-a3e5-205c7daba99b"
+    ]
   },
   {
     "repo": "sindresorhus/Gifski",
@@ -1271,7 +1433,13 @@
     "summary": "Mousai 是幫 Linux 使用者找歌名的聽歌辨識工具。它會將聽到的片段交給 AudD 辨識，沒網路時可以先存下來，等連線再查。",
     "taglineEn": "Identify a song you hear, even if you need to look it up later",
     "summaryEn": "Mousai is a song identification app for Linux that sends a short audio sample to AudD for recognition. If you're offline, save the clip and look it up when you reconnect.",
-    "icon": "https://raw.githubusercontent.com/SeaDve/Mousai/HEAD/data/icons/io.github.seadve.Mousai.svg"
+    "icon": "https://raw.githubusercontent.com/SeaDve/Mousai/HEAD/data/icons/io.github.seadve.Mousai.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/SeaDve/Mousai/HEAD/data/resources/screenshots/screenshot1.png",
+      "https://raw.githubusercontent.com/SeaDve/Mousai/HEAD/data/resources/screenshots/screenshot3.png",
+      "https://raw.githubusercontent.com/SeaDve/Mousai/HEAD/data/resources/screenshots/screenshot2.png",
+      "https://raw.githubusercontent.com/SeaDve/Mousai/HEAD/data/resources/screenshots/screenshot4.png"
+    ]
   },
   {
     "repo": "snapcast/snapcast",
@@ -1307,7 +1475,8 @@
     "summary": "Moodist 是能疊加多種環境聲音的網頁播放器。調出喜歡的組合後，可以用網址分享給別人，睡前還能設定計時器，讓聲音逐漸淡出。",
     "taglineEn": "Mix background sounds for reading, work, or sleep",
     "summaryEn": "In the Moodist web player, you can layer ambient sounds to make your own mix. Share the combination with a link or set a bedtime timer to fade the sounds out gradually.",
-    "icon": "https://raw.githubusercontent.com/remvze/moodist/HEAD/public/assets/pwa/512.png"
+    "icon": "https://raw.githubusercontent.com/remvze/moodist/HEAD/public/assets/pwa/512.png",
+    "demo": "https://moodist.mvze.net/"
   },
   {
     "repo": "Yooooomi/your_spotify",

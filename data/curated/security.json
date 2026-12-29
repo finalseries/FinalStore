@@ -17,7 +17,12 @@
     "taglineEn": "Keep passwords in an encrypted database on your computer",
     "summaryEn": "KeePassXC stores usernames and passwords in a local encrypted database. Its browser extension can fill in the matching credentials when you reach a site's login page.",
     "license": "GPL-2.0 OR GPL-3.0",
-    "icon": "https://raw.githubusercontent.com/keepassxreboot/keepassxc/HEAD/share/icons/application/256x256/apps/keepassxc.png"
+    "icon": "https://raw.githubusercontent.com/keepassxreboot/keepassxc/HEAD/share/icons/application/256x256/apps/keepassxc.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/keepassxreboot/keepassxc/HEAD/docs/images/database_view.png",
+      "https://raw.githubusercontent.com/keepassxreboot/keepassxc/HEAD/docs/images/database_settings.png",
+      "https://raw.githubusercontent.com/keepassxreboot/keepassxc/HEAD/docs/images/browser_advanced_settings.png"
+    ]
   },
   {
     "repo": "cryptomator/cryptomator",
@@ -35,7 +40,11 @@
     "summary": "Cryptomator 是為雲端硬碟設計的檔案加密工具。解鎖保險庫後可以照常開啟和編輯文件，同步到雲端的則是加密後的檔案。",
     "taglineEn": "Encrypt files on your computer before they sync to the cloud",
     "summaryEn": "Cryptomator creates an encrypted vault for files you keep in cloud storage. Once you open the vault, you can read and edit documents as usual while your cloud drive syncs the encrypted copies.",
-    "icon": "https://raw.githubusercontent.com/cryptomator/cryptomator/HEAD/dist/linux/common/org.cryptomator.Cryptomator.svg"
+    "icon": "https://raw.githubusercontent.com/cryptomator/cryptomator/HEAD/dist/linux/common/org.cryptomator.Cryptomator.svg",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/cryptomator/Cryptomator/afea81fd174f7c98ef4048f6256ab5f5/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/org/cryptomator/Cryptomator/afea81fd174f7c98ef4048f6256ab5f5/screenshots/image-1_orig.png"
+    ]
   },
   {
     "repo": "pocket-id/pocket-id",
@@ -53,7 +62,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/pocket-id/pocket-id/HEAD/.github/assets/screenshot-light.png"
     ],
-    "icon": "https://raw.githubusercontent.com/pocket-id/pocket-id/HEAD/frontend/static/img/static-logo-512.png"
+    "icon": "https://raw.githubusercontent.com/pocket-id/pocket-id/HEAD/frontend/static/img/static-logo-512.png",
+    "demo": "https://demo.pocket-id.org/"
   },
   {
     "repo": "rfjakob/gocryptfs",
@@ -67,7 +77,10 @@
     "summary": "gocryptfs 是透過 FUSE 掛載的加密檔案系統。從掛載點開啟或編輯一般檔案時，底層目錄會保存加密後的檔名與內容。",
     "taglineEn": "Mount an encrypted folder and work with files as usual",
     "summaryEn": "On Linux, gocryptfs uses FUSE to mount an encrypted file system. Open and edit files at the mount point while the underlying directory stores both names and contents in encrypted form.",
-    "icon": null
+    "icon": null,
+    "example": {
+      "command": "./gocryptfs cipher plain"
+    }
   },
   {
     "repo": "gopasspw/gopass",
@@ -83,7 +96,11 @@
     "summary": "gopass 是在命令列使用的密碼管理員。每筆密碼各存成加密檔案，團隊能透過 Git 分享指定資料夾並保留變更紀錄。",
     "taglineEn": "Manage passwords in the terminal and track changes with Git",
     "summaryEn": "The command-line password manager gopass stores each password in a separate encrypted file. Teams can share selected folders through Git and keep a history of changes.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "example": {
+      "command": "gopass",
+      "output": "├── personal/\n│   └── github.com/alice\n└── work/            ← mounted team store\n    ├── aws/console\n    └── db/prod"
+    }
   },
   {
     "repo": "authpass/authpass",
@@ -165,7 +182,13 @@
     "summary": "Bitwarden Android 是可在 Android 手機與平板共用密碼庫的密碼管理員。系統至少需要 Android 10，介面支援直向和橫向顯示。",
     "taglineEn": "Access your password vault on Android phones and tablets",
     "summaryEn": "Bitwarden Android is a password manager that gives you access to the same vault on your phone and tablet. It works in portrait and landscape and requires Android 10 or later.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://bitwarden.com/assets/53OzJZ4klYWemxUepHMtq4/5ab47331f033259bd2e82817a99e992f/2025-01-21_15-22-10.png?w=714&fm=jpg",
+      "https://bitwarden.com/assets/4QMufMJAsQn5qN9XY3syyL/decdef6cfc89e8af57c30e17ddeae864/2025-01-21_15-27-28.png?w=714&fm=jpg",
+      "https://bitwarden.com/assets/5Othw4YuSWmQbV1pmkvVxd/1d8fcf282bee1d729abe88570e7e650f/2025-01-21_15-29-52.png?w=346&fm=jpg"
+    ],
+    "homepage": "https://bitwarden.com/"
   },
   {
     "repo": "bitwarden/ios",
@@ -312,7 +335,8 @@
     "summary": "Yopass 是能自行架設的加密訊息和檔案分享服務。內容在瀏覽器裡先加密才上傳，分享時可選擇只讓對方讀取一次，或允許在期限內重複開啟。",
     "taglineEn": "Share encrypted messages that expire after one view",
     "summaryEn": "Yopass is a self-hosted sharing service that encrypts messages and files in your browser before uploading them. Let the recipient open a link once or allow repeat visits until it expires.",
-    "icon": "https://raw.githubusercontent.com/jhaals/yopass/HEAD/website/public/apple-touch-icon.png"
+    "icon": "https://raw.githubusercontent.com/jhaals/yopass/HEAD/website/public/apple-touch-icon.png",
+    "demo": "https://share.yopass.se/"
   },
   {
     "repo": "aliasvault/aliasvault",
@@ -353,7 +377,8 @@
     "icon": "https://raw.githubusercontent.com/Bubka/2FAuth/HEAD/public/favicon_lg.png",
     "screenshots": [
       "https://user-images.githubusercontent.com/858858/100485897-18c21400-3102-11eb-9c72-ea0b1b46ef2e.png"
-    ]
+    ],
+    "demo": "https://demo.2fauth.app/"
   },
   {
     "repo": "PhilippC/keepass2android",
@@ -386,7 +411,13 @@
     "summary": "LuLu 是管理 Mac 程式對外連線的防火牆。遇到尚未設定規則的連線時，會列出發起連線的程式和目的地，讓你決定放行或封鎖。",
     "taglineEn": "Allow or block outgoing connections from Mac apps",
     "summaryEn": "LuLu is a macOS firewall for outgoing connections. When no existing rule applies, it shows which app wants to connect and where, so you can allow or block the request.",
-    "icon": "https://raw.githubusercontent.com/objective-see/LuLu/HEAD/LuLu/App/Assets.xcassets/AppIcon.appiconset/icon_256x256.png"
+    "icon": "https://raw.githubusercontent.com/objective-see/LuLu/HEAD/LuLu/App/Assets.xcassets/AppIcon.appiconset/icon_256x256.png",
+    "screenshots": [
+      "https://objective-see.org/images/LL/rulesWindow.png",
+      "https://objective-see.org/images/LL/alert.png",
+      "https://objective-see.org/images/LL/addRule.png"
+    ],
+    "homepage": "https://objective-see.org/products/lulu.html"
   },
   {
     "repo": "freedomofpress/dangerzone",
@@ -438,7 +469,13 @@
     "taglineEn": "Get alerts when a Bluetooth tracker travels with you",
     "summaryEn": "AirGuard uses your Android phone to detect nearby Bluetooth trackers. It alerts you if the same tracker keeps appearing at different locations. For supported AirTags, you can play a sound to help locate the tag.",
     "homepage": "https://f-droid.org/packages/de.seemoo.at_tracking_detection/",
-    "icon": "https://raw.githubusercontent.com/seemoo-lab/AirGuard/HEAD/fastlane/metadata/android/en-US/images/icon.png"
+    "icon": "https://raw.githubusercontent.com/seemoo-lab/AirGuard/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/seemoo-lab/AirGuard/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png",
+      "https://raw.githubusercontent.com/seemoo-lab/AirGuard/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4_en-US.png",
+      "https://raw.githubusercontent.com/seemoo-lab/AirGuard/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png",
+      "https://raw.githubusercontent.com/seemoo-lab/AirGuard/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/6_en-US.png"
+    ]
   },
   {
     "repo": "maxgoedjen/secretive",

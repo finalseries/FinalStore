@@ -12,6 +12,7 @@ FinalStore 是靜態網站。GitHub Actions 每天更新 `data/catalog.json`，�
 | `data/products.json` | 可被取代的產品、別名、中英文用途 | 手動修改 |
 | `data/catalog.json` | 頁面使用的完整資料 | `npm run ingest` 產生 |
 | `data/stars.json` | 每日星數，用來計算 7 天增幅 | `npm run ingest` 產生 |
+| `data/media-failures.json` | 各媒體連結失效的日期，以 UTC 為準 | 每日匯入時更新 |
 | `data/aliases.json` | 舊名稱對應到目前的 repo，包含來源中使用的舊名稱 | 匯入時依 GitHub 重新導向更新 |
 | `data/first-listed.json` | 首次收錄日期，移除後仍保留 | 匯入時只補缺漏 |
 | `data/tags.json` | 標籤代號、中英文名稱和 GitHub 主題別名 | 手動維護 |
@@ -43,6 +44,18 @@ FinalStore 是靜態網站。GitHub Actions 每天更新 `data/catalog.json`，�
 1. 從 [分類清單](../lib/catalog/types.ts) 選一個主要分類。編輯對應的 JSON 陣列，例如 `data/curated/ai.json`。每個項目的 `category` 必須與檔名相同。跨分類搬移時，請同步移除原本的項目。
 2. 依專案官網或 README 核對名稱、授權、支援平台和功能。候選清單中的分類與平台僅供參考。若需新增可替代的產品，先在 `data/products.json` 建立唯一的 `slug`。
 3. 先執行 `npm test`。合併各分類後，在環境變數設定具備公開專案讀取權限的 `GITHUB_TOKEN`，再由一人執行 `npm run ingest`。請勿將權杖寫入資料或版本庫。完成後再次執行測試並檢查產出差異。
+
+## 螢幕截圖、影片、線上試用與指令範例
+
+以下欄位皆可省略。請人工核對後填入分類檔，所有連結一律使用 HTTPS。
+
+- `screenshots` 最多放四張不重複的截圖。只用作者公開發布的軟體實際操作畫面，優先選主畫面，有英文版時優先選英文版。請勿使用標誌、徽章、橫幅、模擬圖或生成圖片。
+- 可使用 `raw.githubusercontent.com`、`user-images.githubusercontent.com`、`github.com/user-attachments/assets/`、`github.com/<owner>/<repo>/raw/` 或 `github.com/<owner>/<repo>/assets/`。截圖也可來自 `dl.flathub.org`、`*.mzstatic.com`、`f-droid.org/repo/`、`homepage` 欄位所填的官網網域或其子網域。
+- `video` 請填官方影片的直接連結，限上述 GitHub 網域或官網網域的 MP4、WebM、MOV 檔。GitHub 使用者上傳的附件可省略副檔名。YouTube 網址限用 `https://www.youtube.com/watch?v=<11 個字元的影片 ID>`，不加其他參數。
+- `demo` 請填官方線上試用網址，須可公開使用、免安裝，且位於 `github.com` 以外的網域。
+- 從專案原文複製 `example.command` 和選填的 `example.output`。指令限一行，共 1 至 200 個字元。輸出最多 14 行，共不超過 1,200 個字元。不限語言，只有輸出可換行，不可包含其他控制字元。
+
+執行 `npx tsx scripts/apply-media.ts` 即可離線更新目錄中的這些欄位，不需要權杖。每天匯入時會檢查所有連結，包括已隱藏的連結。YouTube 影片透過 oEmbed 檢查。只有收到 404、410、確認 YouTube 影片不存在，或圖片網址傳回 HTML 才算失效。累計三個不同的 UTC 日期失效就隱藏，下次檢查成功便恢復顯示。暫時出錯或未檢查的連結保留原紀錄。檢查程式不會修改分類檔。
 
 ## 來源與配對
 

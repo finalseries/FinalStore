@@ -100,7 +100,10 @@
     "summary": "droidVNC-NG 是讓其他裝置連線並操作手機畫面的 Android VNC 伺服器。使用 Android 系統提供的介面，無須取得 root 權限。",
     "taglineEn": "Control your Android phone from another device on your network",
     "summaryEn": "The droidVNC-NG server lets you view and control an Android phone over your local network with a VNC client. It uses Android's built-in features, so you don't need to root the phone.",
-    "icon": "https://raw.githubusercontent.com/bk138/droidvnc-ng/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+    "icon": "https://raw.githubusercontent.com/bk138/droidvnc-ng/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/bk138/droidVNC-NG/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png"
+    ]
   },
   {
     "repo": "henrypp/simplewall",
@@ -158,7 +161,10 @@
     "summary": "TigerVNC 是包含伺服器和檢視器的遠端桌面軟體，讓程式在遠端主機執行並將畫面送回本機。需要在遠端準備好 VNC 服務，再從檢視器連線。",
     "taglineEn": "Operate a remote desktop through a VNC viewer",
     "summaryEn": "TigerVNC includes a server and a viewer for remote desktop access. Set up a VNC service on the remote computer first, then connect with the viewer. Programs run on the remote machine while you interact with them locally.",
-    "icon": "https://raw.githubusercontent.com/tigervnc/tigervnc/HEAD/media/tigervnc.svg"
+    "icon": "https://raw.githubusercontent.com/tigervnc/tigervnc/HEAD/media/tigervnc.svg",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/tigervnc/vncviewer/0c184ca0f06b9abb9b8e7f83bebce9f9/screenshots/image-3_orig.png"
+    ]
   },
   {
     "repo": "FreeRDP/FreeRDP",
@@ -195,7 +201,13 @@
     "summary": "MeshCentral 是可自行架設的遠端裝置管理平台。替電腦安裝代理程式後，管理者可以從瀏覽器操作遠端桌面、開啟終端機或傳送檔案。",
     "taglineEn": "Manage remote computers from a web dashboard",
     "summaryEn": "MeshCentral is a self-hosted platform for managing computers remotely. Once you install an agent on each computer, you can open its desktop, use a terminal, or transfer files from your browser.",
-    "icon": "https://raw.githubusercontent.com/meshcentral-org/meshcentral/HEAD/public/favicon-303x303.png"
+    "icon": "https://raw.githubusercontent.com/meshcentral-org/meshcentral/HEAD/public/favicon-303x303.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Ylianst/MeshCentralDocs/HEAD/docs/meshcentral/images/2022-05-18-22-27-25.jpg",
+      "https://raw.githubusercontent.com/Ylianst/MeshCentralDocs/HEAD/docs/meshcentral/images/2022-05-18-22-29-40.jpg",
+      "https://raw.githubusercontent.com/Ylianst/MeshCentralDocs/HEAD/docs/meshcentral/images/2022-05-18-22-29-47.jpg"
+    ],
+    "video": "https://www.youtube.com/watch?v=D9Q7M7PdTg0"
   },
   {
     "repo": "slackhq/nebula",
@@ -227,7 +239,12 @@
     "summary": "Firefox for iOS 是為 iPhone 和 iPad 設計的 Firefox 瀏覽器，可同步書籤和開啟中的分頁。這個專案也維護 Firefox Focus，兩款程式都能從 App Store 安裝。",
     "taglineEn": "Browse on iPhone or iPad with your Firefox bookmarks and tabs",
     "summaryEn": "Firefox for iOS is Mozilla's web browser for iPhone and iPad. It syncs bookmarks and open tabs across devices. The same project also maintains Firefox Focus, and both browsers are available in the App Store.",
-    "icon": "https://raw.githubusercontent.com/mozilla-mobile/firefox-ios/HEAD/firefox-ios/Client/Assets/AppIcons.xcassets/AppIcon.appiconset/appstore.png"
+    "icon": "https://raw.githubusercontent.com/mozilla-mobile/firefox-ios/HEAD/firefox-ios/Client/Assets/AppIcons.xcassets/AppIcon.appiconset/appstore.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/bb/de/c4bbde84-1991-2fce-586f-28b4183c826d/Ease_of_Use_iOS_Phone_EN-US_05.jpg/750x1334bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/91/5f/b5915f51-e38e-d618-1d36-76fd7d23d7fd/Ease_of_Use_iOS_Phone_EN-US_02.jpg/750x1334bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/02/6a/3f026a01-b557-8105-a2d2-a4f453ae074d/Ease_of_Use_iOS_Phone_EN-US_08.jpg/750x1334bb.jpg"
+    ]
   },
   {
     "repo": "brave/brave-browser",
@@ -247,7 +264,13 @@
     "summary": "Brave Browser 是內建廣告和追蹤阻擋功能的跨平台網頁瀏覽器。這個儲存庫集中提供瀏覽器發行版、問題追蹤與使用文件，實際開發在另一個程式碼庫進行。",
     "taglineEn": "Choose how to block ads and trackers on each site",
     "summaryEn": "Brave Browser blocks ads and trackers as you browse on a computer or phone. Adjust the settings for each site you visit. The linked repository hosts releases, issue reports, and documentation, while the developers work on the code in a separate repository.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://dl.flathub.org/media/com/brave/Browser/323473b33bbb383bb2cbcb4714288f3c/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/com/brave/Browser/323473b33bbb383bb2cbcb4714288f3c/screenshots/image-1_orig.png",
+      "https://brave.com/home-assets/images/desktop-brave-allrecipes.png"
+    ],
+    "homepage": "https://brave.com/"
   },
   {
     "repo": "zen-browser/desktop",
@@ -265,7 +288,10 @@
     "summary": "Zen Browser 是以 Firefox 為基礎的桌面瀏覽器。可以把分頁按工作區分組，從側邊欄切換專案，或用分割檢視並排閱讀網頁。",
     "taglineEn": "Group tabs by project and read pages side by side",
     "summaryEn": "Based on Firefox, Zen Browser organizes desktop browsing into workspaces. Switch projects from the sidebar or open a split view to compare two pages without changing tabs.",
-    "icon": "https://raw.githubusercontent.com/zen-browser/desktop/HEAD/configs/branding/release/logo128.png"
+    "icon": "https://raw.githubusercontent.com/zen-browser/desktop/HEAD/configs/branding/release/logo128.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/app/zen_browser/zen/bcbc123a8fc1e5c3ad3f63550cb6734f/screenshots/image-1_orig.png"
+    ]
   },
   {
     "repo": "uBlockOrigin/uBOL-home",
@@ -281,7 +307,12 @@
     "summary": "uBlock Origin Lite 是將過濾規則交給瀏覽器執行的輕量廣告阻擋擴充套件。過濾時無須常駐背景程序，支援 Chrome、Firefox、Edge 和 Safari。",
     "taglineEn": "Block ads with your browser's built-in filtering tools",
     "summaryEn": "uBlock Origin Lite is an extension that hands ad filtering rules to the browser. It works in Chrome, Firefox, Edge, and Safari without keeping a background process running to filter requests.",
-    "icon": "https://raw.githubusercontent.com/ublockorigin/ubol-home/HEAD/firefox/img/icon_128.png"
+    "icon": "https://raw.githubusercontent.com/ublockorigin/ubol-home/HEAD/firefox/img/icon_128.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/86/20/618620fa-f776-4b74-7b6f-78b83f0e4930/0_APP_IPHONE_67_0.png/1200x1600bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/b7/2e/deb72ee8-92be-3608-ce76-86887348d5fe/1_APP_IPHONE_67_1.png/1200x1600bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/9a/2a/1f9a2aa9-c416-b65b-2592-7137290efc60/2_APP_IPHONE_67_2.png/1200x1600bb.jpg"
+    ]
   },
   {
     "repo": "gorhill/uBlock",
@@ -297,7 +328,10 @@
     "summary": "uBlock Origin 是能調整規則的網頁內容過濾擴充套件。若預設規則擋到需要的內容，可以取消部分清單或替網站調整設定。",
     "taglineEn": "Pick filter lists to block ads and trackers as you browse",
     "summaryEn": "uBlock Origin is a browser extension that filters web content using rules you can change. If the defaults hide something you need, disable a filter list or adjust the settings for that site.",
-    "icon": "https://raw.githubusercontent.com/gorhill/ublock/HEAD/src/img/ublock.svg"
+    "icon": "https://raw.githubusercontent.com/gorhill/ublock/HEAD/src/img/ublock.svg",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/585534/232531439-a8f81cc3-6622-45c4-8b32-7348cecf6e98.png"
+    ]
   },
   {
     "repo": "osmandapp/OsmAnd",
@@ -314,7 +348,13 @@
     "taglineEn": "Download regional maps and plan routes without a signal",
     "summaryEn": "With the OsmAnd navigation app, you can save OpenStreetMap data for an area before you leave. Browse the map, plan a route, and follow directions on your phone even when coverage is spotty.",
     "license": "GPL-3.0",
-    "icon": "https://raw.githubusercontent.com/osmandapp/osmand/HEAD/OsmAnd/res/mipmap-xxxhdpi/icon.png"
+    "icon": "https://raw.githubusercontent.com/osmandapp/osmand/HEAD/OsmAnd/res/mipmap-xxxhdpi/icon.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/c4/0b/f7c40bbc-1b63-c839-e7e7-10cab2ae049a/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/fc/86/43fc86ef-3f0a-d3cb-26cc-72fdd55dfc38/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/8e/1a/ff8e1a16-e21b-2acd-9e08-09ed21948a3c/pr_source.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/95/a1/1995a1b7-dedc-24ab-6773-3f2502ad99cd/pr_source.png/392x696bb.png"
+    ]
   },
   {
     "repo": "organicmaps/organicmaps",
@@ -332,7 +372,13 @@
     "taglineEn": "Follow hiking trails, bike routes, and driving directions offline",
     "summaryEn": "Organic Maps is an ad-free GPS navigation app for Android and iPhone. Download maps based on OpenStreetMap data before a trip and use them to find your way on foot, by bike, or by car without a signal.",
     "license": "Apache-2.0",
-    "icon": "https://raw.githubusercontent.com/organicmaps/organicmaps/HEAD/android/libs/branding/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+    "icon": "https://raw.githubusercontent.com/organicmaps/organicmaps/HEAD/android/libs/branding/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/organicmaps/organicmaps/HEAD/android/app/src/fdroid/play/listings/en-US/graphics/phone-screenshots/2.jpg",
+      "https://raw.githubusercontent.com/organicmaps/organicmaps/HEAD/android/app/src/fdroid/play/listings/en-US/graphics/phone-screenshots/1.jpg",
+      "https://raw.githubusercontent.com/organicmaps/organicmaps/HEAD/android/app/src/fdroid/play/listings/en-US/graphics/phone-screenshots/3.jpg",
+      "https://raw.githubusercontent.com/organicmaps/organicmaps/HEAD/android/app/src/fdroid/play/listings/en-US/graphics/phone-screenshots/4.jpg"
+    ]
   },
   {
     "repo": "thedevs-network/kutt",
@@ -353,7 +399,8 @@
     "screenshots": [
       "https://github.com/user-attachments/assets/b74fab78-5e80-4f57-8425-f0cc73e9c68d",
       "https://github.com/user-attachments/assets/a75d2430-8074-4ce4-93ec-d8bdfd75d917"
-    ]
+    ],
+    "demo": "https://kutt.to/"
   },
   {
     "repo": "searxng/searxng",
@@ -382,7 +429,10 @@
     "summary": "MySpeed 是能排程執行的自架網路測速工具。選好測速服務和間隔後，就能從統計圖比較不同時段的網速與延遲，找出連線常變慢的時間。",
     "taglineEn": "Find out when your internet connection tends to slow down",
     "summaryEn": "Run MySpeed on your own server to test your internet speed on a schedule. Choose a testing service and an interval, then compare speed and latency charts across different times of day.",
-    "icon": "https://raw.githubusercontent.com/gnmyt/MySpeed/HEAD/web/public/assets/img/logo.png"
+    "icon": "https://raw.githubusercontent.com/gnmyt/MySpeed/HEAD/web/public/assets/img/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/gnmyt/MySpeed/HEAD/docs/assets/images/en/interface.png"
+    ]
   },
   {
     "repo": "NginxProxyManager/nginx-proxy-manager",
@@ -396,7 +446,13 @@
     "summary": "Nginx Proxy Manager 是以圖形介面管理反向代理的工具。家裡有幾個網站時，可以把各個網域指向對應的服務，並在同一個後台申請 Let's Encrypt 憑證。",
     "taglineEn": "Point domain names at your services and request certificates",
     "summaryEn": "Nginx Proxy Manager gives you a web interface for managing a reverse proxy on your server. Route each domain to the right service and request Let's Encrypt certificates from the same dashboard.",
-    "icon": "https://raw.githubusercontent.com/NginxProxyManager/nginx-proxy-manager/HEAD/frontend/public/images/logo-256.png"
+    "icon": "https://raw.githubusercontent.com/NginxProxyManager/nginx-proxy-manager/HEAD/frontend/public/images/logo-256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/NginxProxyManager/nginx-proxy-manager/HEAD/docs/src/public/screenshots/light/03_dashboard.png",
+      "https://raw.githubusercontent.com/NginxProxyManager/nginx-proxy-manager/HEAD/docs/src/public/screenshots/dark/04_proxy-hosts.png",
+      "https://raw.githubusercontent.com/NginxProxyManager/nginx-proxy-manager/HEAD/docs/src/public/screenshots/dark/13_add-proxy_host.png",
+      "https://raw.githubusercontent.com/NginxProxyManager/nginx-proxy-manager/HEAD/docs/src/public/screenshots/dark/11_audit-logs.png"
+    ]
   },
   {
     "repo": "louislam/uptime-kuma",
@@ -415,7 +471,8 @@
     "icon": "https://raw.githubusercontent.com/louislam/uptime-kuma/HEAD/public/icon.png",
     "screenshots": [
       "https://user-images.githubusercontent.com/1336778/212262296-e6205815-ad62-488c-83ec-a5b0d0689f7c.jpg"
-    ]
+    ],
+    "demo": "https://demo.kuma.pet/start-demo"
   },
   {
     "repo": "jason5ng32/MyIP",
@@ -430,7 +487,8 @@
     "summary": "MyIP 是可直接從網頁使用的網路檢測工具。它會向多個來源查詢目前的對外 IP，也能測量網速、查看不同網站能否連上。",
     "taglineEn": "Check your public IP address and test your connection",
     "summaryEn": "MyIP runs network checks in your browser and shows the public IP address that several different services see. You can also measure your internet speed and check whether specific websites are reachable.",
-    "icon": "https://raw.githubusercontent.com/jason5ng32/MyIP/HEAD/public/logos/logo.svg"
+    "icon": "https://raw.githubusercontent.com/jason5ng32/MyIP/HEAD/public/logos/logo.svg",
+    "demo": "https://ipcheck.ing/"
   },
   {
     "repo": "AdguardTeam/AdGuardHome",
@@ -446,7 +504,10 @@
     "summary": "AdGuard Home 是在家用網路裡過濾廣告和追蹤網域的 DNS 伺服器。把裝置的網域查詢交給它處理，連無法安裝瀏覽器擴充套件的智慧電視也能套用相同規則。",
     "taglineEn": "Block ad and tracking domains across your home network",
     "summaryEn": "Run AdGuard Home as a DNS server to filter requests for ad and tracking domains. Devices that use it for DNS lookups share the same rules, including smart TVs that can't run browser extensions.",
-    "icon": "https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/HEAD/client_v2/public/assets/apple-touch-icon.png"
+    "icon": "https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/HEAD/client_v2/public/assets/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/AdguardTeam/AdGuardHome/HEAD/doc/adguard_home_demo_v1_lightmode.gif"
+    ]
   },
   {
     "repo": "m1k1o/neko",
@@ -460,7 +521,11 @@
     "summary": "Neko 是在 Docker 容器裡執行的遠端瀏覽器。參與者各自從網頁連進來，就能一起看影片或操作同一個網頁，適合線上示範。",
     "taglineEn": "Share a browser session with friends for videos or demos",
     "summaryEn": "Neko runs a shared web browser in a Docker container on your server. Everyone joins from their own browser to watch the same video or take turns using a page during a demonstration.",
-    "icon": "https://raw.githubusercontent.com/m1k1o/neko/HEAD/client/public/apple-touch-icon.png"
+    "icon": "https://raw.githubusercontent.com/m1k1o/neko/HEAD/client/public/apple-touch-icon.png",
+    "screenshots": [
+      "https://neko.m1k1o.net/img/intro.gif"
+    ],
+    "homepage": "https://neko.m1k1o.net/"
   },
   {
     "repo": "theopfr/somo",
@@ -495,7 +560,11 @@
     "summary": "YOURLS 是以 PHP 架設的縮網址工具。短連結和點閱紀錄都留在自己的伺服器上，除了內建統計，也能安裝外掛擴充功能。",
     "taglineEn": "Run a short link service on your own domain",
     "summaryEn": "YOURLS is a PHP URL shortener that keeps links and click records on your own server. View the built-in traffic statistics or install plug-ins to add features.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/YOURLS/YOURLS/HEAD/images/admin-dashboard.gif",
+      "https://raw.githubusercontent.com/YOURLS/YOURLS/HEAD/images/stats-anim.gif"
+    ]
   },
   {
     "repo": "GyulyVGC/sniffnet",
@@ -530,7 +599,12 @@
     "summary": "Technitium DNS Server 是可以自行架設的 DNS 伺服器。除了替家中裝置查詢網站位址，也能在網頁後台管理自己的網域紀錄，或套用廣告網域封鎖清單。",
     "taglineEn": "Manage DNS lookups for your home network in a browser",
     "summaryEn": "Run Technitium DNS Server on your own hardware to look up website addresses for devices at home. Its web console also lets you manage your own domain records and apply lists of ad domains to block.",
-    "icon": null
+    "icon": null,
+    "screenshots": [
+      "https://technitium.com/dns/ScreenShot1.png",
+      "https://technitium.com/dns/ScreenShot2.png"
+    ],
+    "homepage": "https://technitium.com/dns/"
   },
   {
     "repo": "tanrax/maza-ad-blocking",
@@ -545,7 +619,10 @@
     "summary": "Maza 是透過修改系統 hosts 檔來攔截廣告網域的命令列工具。設定會影響整台電腦，使用前宜先備份原檔。若要一併比對所有子網域，還需搭配本機 DNS 服務。",
     "taglineEn": "Block ad domains across browsers on a Mac or Linux computer",
     "summaryEn": "Maza is a command-line ad blocker that edits your system's hosts file. Back up the original first because the changes affect the whole computer. To block all subdomains as well, you'll also need a local DNS service.",
-    "icon": null
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/tanrax/maza-ad-blocking/HEAD/media/demo.gif"
+    ]
   },
   {
     "repo": "electerm/electerm",
@@ -567,7 +644,12 @@
     "summary": "electerm 是整合 SSH 終端機、檔案傳輸和遠端桌面的連線工具。管理不同主機時，可以把常用連線存成書籤，透過 WebDAV 等服務在裝置間同步。",
     "taglineEn": "Connect to remote computers and transfer files in one app",
     "summaryEn": "An SSH terminal, file transfer tools, and remote desktops share one interface in electerm. Bookmark hosts you use often and sync those connections across devices through a service such as WebDAV.",
-    "icon": "https://raw.githubusercontent.com/electerm/electerm-resource/HEAD/build-res/linux/512x512.png"
+    "icon": "https://raw.githubusercontent.com/electerm/electerm-resource/HEAD/build-res/linux/512x512.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/a2/ef/0aa2ef04-4ad6-70e7-e3be-6ebb47d80ec0/Simulator_Screenshot_-_iPhone_17_Pro_-_2026-08-22_at_09.50.35.png/750x1334bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/31/c9/2a31c95d-ba0a-c7a3-591a-8a7bfef22810/Simulator_Screenshot_-_iPhone_17_Pro_-_2026-08-22_at_09.50.47.png/750x1334bb.jpg"
+    ],
+    "demo": "https://demo.electerm.org/"
   },
   {
     "repo": "lollipopkit/ServerBox",
@@ -587,7 +669,12 @@
     "summary": "ServerBox 是把多台伺服器的狀態圖表和遠端連線放在一起的管理工具。看到某台主機的負載異常時，可以直接開啟 SSH 終端機檢查，也能透過跳板主機連線。",
     "taglineEn": "Check server load and open an SSH session from a phone or PC",
     "summaryEn": "In ServerBox, you can monitor several servers and manage remote connections from one app. If a chart shows unusually high load, open an SSH terminal to investigate. You can also connect through a jump host.",
-    "icon": "https://raw.githubusercontent.com/lollipopkit/ServerBox/HEAD/assets/app_icon.png"
+    "icon": "https://raw.githubusercontent.com/lollipopkit/ServerBox/HEAD/assets/app_icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/lollipopkit/ServerBox/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg",
+      "https://raw.githubusercontent.com/lollipopkit/ServerBox/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg",
+      "https://raw.githubusercontent.com/lollipopkit/ServerBox/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg"
+    ]
   },
   {
     "repo": "Saffsanity/sill",
@@ -602,7 +689,11 @@
     "summary": "Sill 是把 Mac 畫面傳到 iPhone 或 iPad 操作的工具。可以只顯示一個視窗，用觸控或 Apple Pencil 操作，也能接上 USB 線傳送畫面。",
     "taglineEn": "Control a Mac window by touch or Apple Pencil",
     "summaryEn": "Sill streams your Mac's screen or a single window to an iPhone or iPad. Use touch controls or an Apple Pencil on a compatible iPad to interact with the app. You can also send the picture over USB.",
-    "icon": "https://raw.githubusercontent.com/Saffsanity/sill/HEAD/site/icon.svg"
+    "icon": "https://raw.githubusercontent.com/Saffsanity/sill/HEAD/site/icon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Saffsanity/sill/HEAD/design/screenshots/ipad-6.jpg",
+      "https://raw.githubusercontent.com/Saffsanity/sill/HEAD/design/screenshots/ipad-3.jpg"
+    ]
   },
   {
     "repo": "alexjustesen/speedtest-tracker",
@@ -633,7 +724,14 @@
     "summary": "WiFiAnalyzer 是用 Android 手機檢查 Wi-Fi 訊號的工具。可以邊走邊看訊號強度隨時間變化，再對照頻道評分，找出附近較少人使用的頻道。",
     "taglineEn": "Compare Wi-Fi strength and channel congestion around your home",
     "summaryEn": "Use WiFiAnalyzer on an Android phone to see how signal strength changes as you walk from room to room. The app also rates nearby Wi-Fi channels to help you find a less crowded one.",
-    "icon": "https://raw.githubusercontent.com/VREMSoftwareDevelopment/WiFiAnalyzer/HEAD/images/icon.png"
+    "icon": "https://raw.githubusercontent.com/VREMSoftwareDevelopment/WiFiAnalyzer/HEAD/images/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/VREMSoftwareDevelopment/WiFiAnalyzer/HEAD/fastlane/metadata/android/en-US/phoneScreenshots/02.png",
+      "https://raw.githubusercontent.com/VREMSoftwareDevelopment/WiFiAnalyzer/HEAD/fastlane/metadata/android/en-US/phoneScreenshots/04.png",
+      "https://raw.githubusercontent.com/VREMSoftwareDevelopment/WiFiAnalyzer/HEAD/fastlane/metadata/android/en-US/phoneScreenshots/03.png",
+      "https://raw.githubusercontent.com/VREMSoftwareDevelopment/WiFiAnalyzer/HEAD/fastlane/metadata/android/en-US/phoneScreenshots/06.png"
+    ],
+    "video": "https://www.youtube.com/watch?v=JJVKja0VDR0"
   },
   {
     "repo": "olalie/tapmap",
@@ -654,7 +752,8 @@
       "https://raw.githubusercontent.com/olalie/tapmap/HEAD/docs/images/menu_and_insights.png",
       "https://raw.githubusercontent.com/olalie/tapmap/HEAD/docs/images/application_info.png",
       "https://raw.githubusercontent.com/olalie/tapmap/HEAD/docs/images/daily_activity_report.png"
-    ]
+    ],
+    "video": "https://www.youtube.com/watch?v=uNmgKK6XRPY"
   },
   {
     "repo": "qutebrowser/qutebrowser",
@@ -672,7 +771,12 @@
     "summary": "qutebrowser 是把大部分操作交給鍵盤的桌面瀏覽器。按下小寫 f 鍵，頁面上可點選的連結旁就會出現字母提示，依序輸入便能開啟目標。",
     "taglineEn": "Open links and switch browser tabs using the keyboard",
     "summaryEn": "The desktop browser qutebrowser puts most controls on the keyboard. Press lowercase f to display letter hints beside links, then type the letters next to the one you want to open.",
-    "icon": "https://raw.githubusercontent.com/qutebrowser/qutebrowser/HEAD/qutebrowser/icons/qutebrowser.svg"
+    "icon": "https://raw.githubusercontent.com/qutebrowser/qutebrowser/HEAD/qutebrowser/icons/qutebrowser.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/qutebrowser/qutebrowser/HEAD/doc/img/hints.png",
+      "https://raw.githubusercontent.com/qutebrowser/qutebrowser/HEAD/doc/img/main.png",
+      "https://raw.githubusercontent.com/qutebrowser/qutebrowser/HEAD/doc/img/completion.png"
+    ]
   },
   {
     "repo": "smartdns/smartdns",
@@ -704,7 +808,11 @@
     "taglineEn": "Sign in to a Linux desktop from Windows Remote Desktop",
     "summaryEn": "The xrdp server accepts Remote Desktop Protocol connections on Linux. Install it on the Linux computer, then use the built-in Windows client to log in and copy and paste text between the two desktops.",
     "homepage": "https://www.xrdp.org/",
-    "icon": null
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/neutrinolabs/xrdp/HEAD/docs/images/lvgl-demo.gif",
+      "https://raw.githubusercontent.com/neutrinolabs/xrdp/gh-pages/xrdp_demo.gif"
+    ]
   },
   {
     "repo": "leekleak/traffic-light",
@@ -756,7 +864,12 @@
     "taglineEn": "Use a remote Linux desktop in your browser",
     "summaryEn": "With the KasmVNC server, you can access a Linux desktop or individual apps through a browser. The device you connect from needs no extra software. Traditional VNC viewers can't connect to this server.",
     "homepage": "https://www.kasmvnc.com/",
-    "icon": null
+    "icon": null,
+    "screenshots": [
+      "https://www.kasmvnc.com/assets/images/control-panel-d58557d82256951b1a0f71995b4feb2e.png",
+      "https://www.kasmvnc.com/assets/images/display-manager-0cbff0760106189e2eafd076c10951ee.png",
+      "https://www.kasmvnc.com/assets/images/settings-bb8d16c352ffd42097559b8bc3ec7cd3.png"
+    ]
   },
   {
     "repo": "oldj/SwitchHosts",
@@ -856,6 +969,10 @@
     "taglineEn": "Set up encrypted DNS on an iPhone, iPad, or Mac",
     "summaryEn": "DNSecure helps you configure how your Apple device looks up domain names. Choose a DNS server that handles queries over HTTPS or TLS, then enable it in your device's settings.",
     "homepage": "https://apps.apple.com/us/app/dnsecure/id1533413232",
-    "icon": null
+    "icon": null,
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/15/c6/b215c67f-7228-8941-5cdf-1ac6f7622785/977727d2-80b9-455d-8fbc-41a72ef6ea5e_E4FC0883-A189-4BC7-9E70-706D9BD8A2E4.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/66/9b/52/669b52a0-4cc2-ddef-90e2-da85bc036f6d/241bc187-cba3-4c8c-99ae-80da9d0c5687_7C4E886F-2DA4-4A33-8127-A12A585C8842.png/552x414bb.png"
+    ]
   }
 ]

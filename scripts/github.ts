@@ -74,6 +74,46 @@ interface ResponseData {
   errors?: { type?: string; path?: string[] }[];
 }
 
+type Send = (query: string) => Promise<ResponseData>;
+
+export class HttpError extends Error {
+  constructor(
+    readonly status: number,
+    readonly retryAfter: number | null = null,
+  ) {
+    super("GraphQL HTTP " + status);
+  }
+}
+
+const sleep = (seconds: number) =>
+  new Promise<void>((done) => setTimeout(done, seconds * 1000));
+
+/**
+ * GitHub answers 403 or 429 when it wants a pause, usually about a minute, and
+ * now and then a 5xx or no answer at all. Waits are capped in total so that a
+ * long outage still ends the run instead of holding it open.
+ */
+export function withRetry(send: Send, wait = sleep, budget = 480): Send {
+  return async (query) => {
+    for (let attempt = 1; ; attempt++) {
+      try {
+        return await send(query);
+      } catch (error) {
+        const status = error instanceof HttpError ? error.status : 0;
+        const limited = status === 403 || status === 429;
+        if (attempt === 4 || (status && !limited && status < 500)) throw error;
+        const seconds = limited
+          ? Math.max((error as HttpError).retryAfter ?? 60, 1)
+          : attempt * 5;
+        if (seconds > budget) throw error;
+        budget -= seconds;
+        console.warn("GitHub asked for a pause", status, seconds + "s");
+        await wait(seconds);
+      }
+    }
+  };
+}
+
 async function request(query: string): Promise<ResponseData> {
   const response = await fetch("https://api.github.com/graphql", {
     method: "POST",
@@ -86,11 +126,20 @@ async function request(query: string): Promise<ResponseData> {
     },
     body: JSON.stringify({ query }),
   });
-  if (!response.ok) throw Error("GraphQL HTTP " + response.status);
+  if (!response.ok) {
+    const header = response.headers.get("retry-after");
+    throw new HttpError(
+      response.status,
+      header && /^\d+$/.test(header) ? Number(header) : null,
+    );
+  }
   return response.json();
 }
 
-export async function fetchFacts(repos: string[], send = request) {
+export async function fetchFacts(
+  repos: string[],
+  send: Send = withRetry(request),
+) {
   const result = new Map<string, Facts>();
   async function batch(names: string[]): Promise<void> {
     const fields = names.map((repo, i) => {

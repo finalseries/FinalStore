@@ -26,7 +26,7 @@ jobs:
           NEXT_PUBLIC_SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000' }}
       - name: Commit validated data
         run: |
-          git add data/catalog.json data/stars.json data/aliases.json data/first-listed.json data/hellogithub.json data/ruanyifeng.json
+          git add data/catalog.json data/stars.json data/aliases.json data/first-listed.json data/hellogithub.json data/ruanyifeng.json data/media-failures.json
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

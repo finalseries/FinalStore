@@ -16,7 +16,10 @@
     "summary": "draw.io Desktop 是可離線使用的圖表編輯器。把流程方塊和連接線拖到畫布上就能畫出系統架構，再將圖表存成本機的 .drawio 檔。",
     "taglineEn": "Draw flowcharts and system diagrams offline",
     "summaryEn": "The draw.io Desktop diagram editor works offline on Windows, macOS, and Linux. Drag shapes and connectors onto the canvas to map a system, then save the diagram locally as a .drawio file.",
-    "icon": "https://raw.githubusercontent.com/jgraph/drawio-desktop/HEAD/build/icon.svg"
+    "icon": "https://raw.githubusercontent.com/jgraph/drawio-desktop/HEAD/build/icon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/jgraph/drawio-desktop/HEAD/screenshot.png"
+    ]
   },
   {
     "repo": "excalidraw/excalidraw",
@@ -33,7 +36,10 @@
     "summary": "Excalidraw 是支援多人協作的手繪風格白板。可以用箭頭和圖形勾勒介面流程，匯出為 SVG 或 PNG，也能將編輯器嵌入 React 網頁。",
     "taglineEn": "Sketch flows and interfaces together on a shared whiteboard",
     "summaryEn": "Excalidraw gives teams an online whiteboard with a hand-drawn look. Connect shapes with arrows to sketch how an interface works, then export a PNG or SVG. Developers can also embed the editor in a React page.",
-    "icon": "https://raw.githubusercontent.com/excalidraw/excalidraw/HEAD/public/favicon.svg"
+    "icon": "https://raw.githubusercontent.com/excalidraw/excalidraw/HEAD/public/favicon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/excalidraw/excalidraw/HEAD/.github/assets/banner/editor-dark.png"
+    ]
   },
   {
     "repo": "KDE/krita",
@@ -55,7 +61,13 @@
     "summary": "Krita 是數位繪畫軟體，適合用 Photoshop 畫插畫、漫畫或概念圖的人，從打稿到上色都能在同一張畫布完成。原始碼由 KDE Invent 維護，請從 Krita 官網下載正式版。",
     "taglineEn": "Sketch, ink, and color illustrations on one digital canvas",
     "summaryEn": "Krita is a digital painting app for illustrations, comics, and concept art. Take a drawing from rough sketch to finished color on the same canvas. The team maintains the source code on KDE Invent and offers official releases on the Krita website.",
-    "icon": "https://raw.githubusercontent.com/kde/krita/HEAD/pics/krita.png"
+    "icon": "https://raw.githubusercontent.com/kde/krita/HEAD/pics/krita.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/aa/df/d7/aadfd753-81ba-4556-75c6-8864b4761859/33aeef9e-f7a3-49c8-a91e-c64d6a6c4356_animation.png/800x500bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/2a/85/7c/2a857c93-f3e5-0ae6-5636-f82e3639d8fc/efa6baff-877b-49d0-a5cc-aa7e3a9ede4d_alexandru_sabo.png/800x500bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/c0/1e/22/c01e2237-138c-15ca-af08-f291e779d564/743b0c07-2d1a-4920-9fe5-75d5379134dd_tiled_windows_wojtrb_raghu.png/800x500bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/02/13/3b/02133b05-8fbf-39a6-d73b-d940dfb031d2/e4211b66-500b-4a25-a3af-8f10eb75918e_filters.png/800x500bb.jpg"
+    ]
   },
   {
     "repo": "LibreSprite/LibreSprite",
@@ -73,7 +85,10 @@
     "summary": "LibreSprite 是用圖層和影格製作像素動畫的繪圖軟體。畫下一格時，可開啟洋蔥皮對照前後動作，並即時預覽動畫。",
     "taglineEn": "Draw pixel art characters and animate them frame by frame",
     "summaryEn": "LibreSprite is a pixel art editor with layers and animation frames. Turn on onion skinning to see neighboring frames as you draw, then preview the movement in real time.",
-    "icon": "https://raw.githubusercontent.com/libresprite/libresprite/HEAD/desktop/icons/hicolor/256x256/apps/libresprite.png"
+    "icon": "https://raw.githubusercontent.com/libresprite/libresprite/HEAD/desktop/icons/hicolor/256x256/apps/libresprite.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/LibreSprite/LibreSprite/HEAD/desktop/screenshot.png"
+    ]
   },
   {
     "repo": "darktable-org/darktable",
@@ -114,7 +129,14 @@
     "summary": "RawTherapee 是相機 RAW 檔顯影工具，內建經過修改的 dcraw 解碼器。遇到 dcraw 尚未支援的部分相機機型，還能透過專案自己的解碼方式開啟。",
     "taglineEn": "Develop raw photos from your digital camera",
     "summaryEn": "RawTherapee is a desktop app for processing raw camera files. It pairs a modified version of the dcraw decoder with its own decoding tools so it can open files from some cameras that dcraw alone doesn't support.",
-    "icon": "https://raw.githubusercontent.com/rawtherapee/rawtherapee/HEAD/rtdata/icons/hicolor/128x128/apps/rawtherapee.png"
+    "icon": "https://raw.githubusercontent.com/rawtherapee/rawtherapee/HEAD/rtdata/icons/hicolor/128x128/apps/rawtherapee.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/rawtherapee/RawTherapee/1690c20ece4741e6dcb2ed7346d3747e/screenshots/image-3_orig.png",
+      "https://rawtherapee.com/images/carousel/100_rt59_provence_local_maskxxx.jpg",
+      "https://dl.flathub.org/media/com/rawtherapee/RawTherapee/1690c20ece4741e6dcb2ed7346d3747e/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/com/rawtherapee/RawTherapee/1690c20ece4741e6dcb2ed7346d3747e/screenshots/image-1_orig.png"
+    ],
+    "homepage": "https://rawtherapee.com/"
   },
   {
     "repo": "nomacs/nomacs",
@@ -156,7 +178,13 @@
     "taglineEn": "Model, rig, animate, and render 3D scenes",
     "summaryEn": "Blender is a 3D creation suite for building models, rigging characters, animating scenes, and rendering the result. Motion tracking and compositing tools help you combine 3D elements with live footage.",
     "license": "GPL-3.0",
-    "icon": "https://raw.githubusercontent.com/blender/blender/HEAD/release/freedesktop/icons/scalable/apps/blender.svg"
+    "icon": "https://raw.githubusercontent.com/blender/blender/HEAD/release/freedesktop/icons/scalable/apps/blender.svg",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/blender/Blender/01beb69fc29f78483cfd73d724fc8fc8/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/org/blender/Blender/01beb69fc29f78483cfd73d724fc8fc8/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/org/blender/Blender/01beb69fc29f78483cfd73d724fc8fc8/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/org/blender/Blender/01beb69fc29f78483cfd73d724fc8fc8/screenshots/image-4_orig.png"
+    ]
   },
   {
     "repo": "freecad/freecad",
@@ -197,7 +225,11 @@
     "taglineEn": "Draft 2D floor plans with separate layers for dimensions",
     "summaryEn": "LibreCAD is a 2D drafting program for Windows, macOS, and Linux. Draw a floor plan, keep measurements on a separate layer from the linework, and save the result as a DXF file.",
     "license": "GPL-2.0",
-    "icon": "https://raw.githubusercontent.com/librecad/librecad/HEAD/CI/librecad.svg"
+    "icon": "https://raw.githubusercontent.com/librecad/librecad/HEAD/CI/librecad.svg",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/librecad/librecad/1b4e1cff6f0ec0e34b3a86370d850754/screenshots/image-1_orig.png",
+      "https://raw.githubusercontent.com/LibreCAD/LibreCAD/HEAD/ChangeLogs/Conditional_search_Properties_Visual_Snap_Relative_Assistant/minors/Screenshot_1.png"
+    ]
   },
   {
     "repo": "orcaslicer/orcaslicer",
@@ -215,7 +247,13 @@
     "summary": "OrcaSlicer 是把 3D 模型轉成列印指令的切片軟體。選擇印表機和耗材後，可以調整層高、產生支撐結構，再逐層預覽列印路徑。",
     "taglineEn": "Slice 3D models, add supports, and preview print paths",
     "summaryEn": "OrcaSlicer turns a 3D model into instructions for a 3D printer. Choose your printer and filament, set the layer height, and generate supports. Check the print path layer by layer before printing.",
-    "icon": "https://raw.githubusercontent.com/orcaslicer/orcaslicer/HEAD/resources/images/OrcaSlicer.svg"
+    "icon": "https://raw.githubusercontent.com/orcaslicer/orcaslicer/HEAD/resources/images/OrcaSlicer.svg",
+    "screenshots": [
+      "https://www.orcaslicer.com/images/screenshots/prepare.webp?v=20261118",
+      "https://dl.flathub.org/media/com/orcaslicer/OrcaSlicer/966e0db8ac76e4b83b3ece0bd07f85e0/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/com/orcaslicer/OrcaSlicer/966e0db8ac76e4b83b3ece0bd07f85e0/screenshots/image-1_orig.png"
+    ],
+    "homepage": "https://www.orcaslicer.com/"
   },
   {
     "repo": "JannisX11/blockbench",
@@ -232,7 +270,10 @@
     "summary": "Blockbench 是用來製作低多邊形模型的編輯器。作品能匯出為標準格式，交給遊戲引擎、渲染工具或 3D 列印軟體處理。",
     "taglineEn": "Paint pixel art textures on low-poly 3D models",
     "summaryEn": "Blockbench is a 3D editor for building low-poly models and painting their textures. Export your work in standard formats for game engines, rendering tools, or 3D printing software.",
-    "icon": "https://raw.githubusercontent.com/jannisx11/blockbench/HEAD/build/icon.png"
+    "icon": "https://raw.githubusercontent.com/jannisx11/blockbench/HEAD/build/icon.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/net/blockbench/Blockbench/48aa8526ee4cfc8bd25ee695035c1323/screenshots/image-1_orig.png"
+    ]
   },
   {
     "repo": "GNOME/gimp",
@@ -252,7 +293,12 @@
     "summaryEn": "GIMP is a desktop image editor for retouching photos and combining images in layers. The project lives on GNOME GitLab, and GitHub hosts a read-only copy of the source code. Download installers from the official GIMP website.",
     "homepage": "https://www.gimp.org/downloads/",
     "license": "GPL-3.0",
-    "icon": "https://raw.githubusercontent.com/gnome/gimp-data/HEAD/icons/Legacy/256/gimp-wilber.png"
+    "icon": "https://raw.githubusercontent.com/gnome/gimp-data/HEAD/icons/Legacy/256/gimp-wilber.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/gimp/GIMP/800933a572869e1c8daee367dc2287cb/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/org/gimp/GIMP/800933a572869e1c8daee367dc2287cb/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/org/gimp/GIMP/800933a572869e1c8daee367dc2287cb/screenshots/image-4_orig.png"
+    ]
   },
   {
     "repo": "PintaProject/Pinta",
@@ -270,7 +316,10 @@
     "summary": "Pinta 是參考 Paint.NET 操作方式的桌面圖像編輯器。可以在不同圖層繪製線條和形狀，再用調色與特效工具修改選取的範圍。",
     "taglineEn": "Draw on layers and apply effects to selected areas",
     "summaryEn": "Pinta is a desktop image editor inspired by Paint.NET. Draw lines and shapes on separate layers, then select part of the picture to adjust its colors or apply an effect.",
-    "icon": "https://raw.githubusercontent.com/pintaproject/pinta/HEAD/Pinta.Resources/icons/hicolor/scalable/apps/com.github.PintaProject.Pinta.svg"
+    "icon": "https://raw.githubusercontent.com/pintaproject/pinta/HEAD/Pinta.Resources/icons/hicolor/scalable/apps/com.github.PintaProject.Pinta.svg",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/github/PintaProject.Pinta/3d838c1bc7087f7f33cad13a670c93ae/screenshots/image-1_orig.png"
+    ]
   },
   {
     "repo": "viliusle/miniPaint",
@@ -288,7 +337,11 @@
     "taglineEn": "Remove backgrounds and edit layered PSD files in your browser",
     "summaryEn": "miniPaint is an online photo editor with layers, masks, and filters. Open a Photoshop file, use a mask to hide the background, and save it back to PSD with the layers intact.",
     "license": "MIT",
-    "icon": "https://raw.githubusercontent.com/viliusle/minipaint/HEAD/images/favicon.svg"
+    "icon": "https://raw.githubusercontent.com/viliusle/minipaint/HEAD/images/favicon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/viliusle/miniPaint/HEAD/images/preview.avif",
+      "https://raw.githubusercontent.com/viliusle/miniPaint/HEAD/images/preview-v3.gif"
+    ]
   },
   {
     "repo": "penpot/penpot",
@@ -309,7 +362,8 @@
     "screenshots": [
       "https://github.com/user-attachments/assets/cce75ad6-f783-473f-8803-da9eb8255fef"
     ],
-    "icon": "https://raw.githubusercontent.com/penpot/penpot/HEAD/frontend/resources/images/assets/penpot-logo-icon.svg"
+    "icon": "https://raw.githubusercontent.com/penpot/penpot/HEAD/frontend/resources/images/assets/penpot-logo-icon.svg",
+    "video": "https://github.com/user-attachments/assets/7c67fd7c-04d3-4c9b-88ec-b6f5e23f8332"
   },
   {
     "repo": "GraphiteEditor/Graphite",
@@ -325,7 +379,13 @@
     "summary": "Graphite 是結合向量和點陣圖的二維設計工具。能保留原始素材，回頭修改處理步驟，專案目前仍在早期測試階段。",
     "taglineEn": "Edit vector art and bitmap images with layers and nodes",
     "summaryEn": "Graphite combines vector drawing and bitmap editing in a browser-based design tool. Revisit individual processing steps and change them while preserving the source artwork. The project is still in early testing.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://github.com/user-attachments/assets/decb7011-18c2-4c68-82af-d1fa5064244a",
+      "https://github.com/user-attachments/assets/90eca551-5868-4f8d-9016-33958bf96345",
+      "https://github.com/user-attachments/assets/9e023997-185b-4f43-a724-797d308d9e7b"
+    ],
+    "video": "https://github.com/user-attachments/assets/f4604aea-e8f1-45ce-9218-46ddc666f11d"
   },
   {
     "repo": "SVG-Edit/svgedit",
@@ -360,7 +420,13 @@
     "summary": "Synfig Studio 是製作二維動畫的桌面軟體。把向量圖或點陣素材分層放好後，設定起點和終點的形狀，就能讓軟體算出中間的變化。",
     "taglineEn": "Animate vector shapes and bitmap images in 2D",
     "summaryEn": "Synfig Studio is a desktop animation program that works with both vector and bitmap layers. Draw how a shape should look at the start and end of a sequence, and Synfig fills in the frames in between.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://dl.flathub.org/media/org/synfig/SynfigStudio/04b93a93fa24d0ecfdb489070af5bcfa/screenshots/image-4_orig.png",
+      "https://dl.flathub.org/media/org/synfig/SynfigStudio/04b93a93fa24d0ecfdb489070af5bcfa/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/org/synfig/SynfigStudio/04b93a93fa24d0ecfdb489070af5bcfa/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/org/synfig/SynfigStudio/04b93a93fa24d0ecfdb489070af5bcfa/screenshots/image-5_orig.png"
+    ]
   },
   {
     "repo": "tannerhelland/PhotoDemon",
@@ -378,7 +444,11 @@
     "taglineEn": "Edit photos and text layers on Windows without installing an app",
     "summaryEn": "PhotoDemon is a portable photo editor you can run as soon as you unzip it. Text stays editable, and you can adjust layers without changing the original image. The native app is available only for Windows.",
     "license": "BSD-2-Clause",
-    "icon": "https://raw.githubusercontent.com/tannerhelland/photodemon/HEAD/Resources/Assets/pd_icons_new.ico"
+    "icon": "https://raw.githubusercontent.com/tannerhelland/photodemon/HEAD/Resources/Assets/pd_icons_new.ico",
+    "screenshots": [
+      "https://photodemon.org/media/images/photodemon_9.0.png"
+    ],
+    "homepage": "https://photodemon.org/"
   },
   {
     "repo": "open-pencil/open-pencil",
@@ -398,7 +468,11 @@
     "summary": "OpenPencil 是能讀寫 .fig 檔的設計編輯器，也能開啟部分 Sketch 文件。可以在瀏覽器或桌面版修改介面，再匯出 SVG、PDF 或網頁程式碼。",
     "taglineEn": "Open Figma files and edit interface layers on the web or desktop",
     "summaryEn": "OpenPencil is a design editor that reads and writes Figma's .fig files and can open some Sketch documents. Edit interface layers in a browser or the desktop app, then export SVG, PDF, or web code.",
-    "icon": "https://raw.githubusercontent.com/open-pencil/open-pencil/HEAD/tests/e2e/brand/icons.spec.ts-snapshots/brand-app-icon-dark-openpencil-darwin.png"
+    "icon": "https://raw.githubusercontent.com/open-pencil/open-pencil/HEAD/tests/e2e/brand/icons.spec.ts-snapshots/brand-app-icon-dark-openpencil-darwin.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/open-pencil/open-pencil/HEAD/packages/docs/public/screenshot.png",
+      "https://raw.githubusercontent.com/open-pencil/open-pencil/HEAD/packages/docs/public/guide/ai-chat/reply/light.webp"
+    ]
   },
   {
     "repo": "evolus/pencil",
@@ -434,7 +508,12 @@
     "summary": "Image Toolbox 是 Android 上的圖片處理工具。分享照片前，可以先裁掉多餘的背景，再檢查並修改檔案裡的 EXIF 拍攝資訊。",
     "taglineEn": "Crop photos, remove backgrounds, and edit photo details on Android",
     "summaryEn": "Image Toolbox is an Android image editor with tools for drawing, filtering photos, and extracting text. Before sharing a picture, you can remove the background and review or edit the EXIF data your camera saved.",
-    "icon": "https://raw.githubusercontent.com/T8RIN/ImageToolbox/HEAD/core/resources/src/main/ic_launcher-playstore.png"
+    "icon": "https://raw.githubusercontent.com/T8RIN/ImageToolbox/HEAD/core/resources/src/main/ic_launcher-playstore.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/T8RIN/ImageToolbox/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/01.png",
+      "https://raw.githubusercontent.com/T8RIN/ImageToolbox/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/04.png",
+      "https://raw.githubusercontent.com/T8RIN/ImageToolbox/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/06.png"
+    ]
   },
   {
     "repo": "amiaoapp/PicLite",
@@ -498,7 +577,8 @@
     "summary": "Next AI Draw.io 是用對話產生可編輯圖表的繪圖工具。描述步驟後，能在 draw.io 畫布拖曳方塊，或只選幾個圖形請 AI 修改。線上試用有額度限制，可另填自己的 API 金鑰。",
     "taglineEn": "Describe a process and edit the resulting diagram on a canvas",
     "summaryEn": "Next AI Draw.io turns a conversation into an editable diagram. Drag blocks around the draw.io canvas or select a few shapes and ask AI to change just those. The online trial has a usage limit, and you can supply your own API key.",
-    "icon": "https://raw.githubusercontent.com/DayuanJiang/next-ai-draw-io/HEAD/resources/icon.png"
+    "icon": "https://raw.githubusercontent.com/DayuanJiang/next-ai-draw-io/HEAD/resources/icon.png",
+    "demo": "https://next-ai-drawio.jiang.jp/"
   },
   {
     "repo": "d2lang/d2",
@@ -515,7 +595,11 @@
     "summary": "D2 是把文字檔轉成圖表的命令列工具。寫下各節點的連接關係，它會安排位置並輸出 SVG，也能在瀏覽器即時預覽編輯結果。",
     "taglineEn": "Describe connections in text and turn them into a diagram",
     "summaryEn": "D2 is a diagram language and command-line tool that turns text files into diagrams. Write down which nodes connect and D2 arranges them for you. Preview edits live in a browser or export the diagram as an SVG.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "demo": "https://play.d2lang.com/",
+    "example": {
+      "command": "d2 hello.d2"
+    }
   },
   {
     "repo": "CyberTimon/RapidRAW",
@@ -535,7 +619,12 @@
     "summary": "RapidRAW 是運用顯示卡加速的 RAW 相片編輯器。想單獨調整天空或前景，可以用遮色片圈出範圍，修改時會保留相機原始檔。",
     "taglineEn": "Adjust color and light in selected areas of RAW photos",
     "summaryEn": "RapidRAW uses your graphics card to speed up RAW photo editing. Mask the sky or foreground to adjust just that part of the picture while keeping the original camera file intact.",
-    "icon": "https://raw.githubusercontent.com/CyberTimon/RapidRAW/HEAD/src-tauri/icons/icon.png"
+    "icon": "https://raw.githubusercontent.com/CyberTimon/RapidRAW/HEAD/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/CyberTimon/RapidRAW/assets/.github/assets/editor.jpg",
+      "https://raw.githubusercontent.com/CyberTimon/RapidRAW/assets/.github/assets/library_view.jpg"
+    ],
+    "video": "https://github.com/user-attachments/assets/4b9b932a-b18c-49d3-849f-e44d3bef0d12"
   },
   {
     "repo": "tixl3d/tixl",
@@ -551,7 +640,13 @@
     "summary": "TiXL 是結合節點和關鍵影格的動態圖像製作軟體。可以把聲音訊號接到畫面效果，讓圖形跟著音樂變化，再用時間軸安排其他動作。",
     "taglineEn": "Make motion graphics that react to music in real time",
     "summaryEn": "TiXL is a motion graphics editor that combines nodes with a keyframe timeline. Connect an audio signal to a visual effect so it responds to the music, then use keyframes to time the rest of the animation.",
-    "icon": "https://raw.githubusercontent.com/tixl3d/tixl/HEAD/Installer/macOS/AppIcon.png"
+    "icon": "https://raw.githubusercontent.com/tixl3d/tixl/HEAD/Installer/macOS/AppIcon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/tixl3d/tixl/HEAD/.help/docs/images/MosaicEffect/screenshot03.jpg",
+      "https://raw.githubusercontent.com/tixl3d/tixl/HEAD/.help/docs/images/MosaicEffect/screenshot01.jpg",
+      "https://raw.githubusercontent.com/tixl3d/tixl/HEAD/.help/docs/images/MosaicEffect/screenshot05.jpg"
+    ],
+    "video": "https://www.youtube.com/watch?v=PrxhwOC9hLw"
   },
   {
     "repo": "danielgatis/rembg",
@@ -568,7 +663,10 @@
     "summary": "rembg 是能從命令列操作的圖片去背工具。可以把整個資料夾的商品照交給它處理，省去逐張描邊的步驟。第一次選用模型時要先下載所需檔案。",
     "taglineEn": "Remove backgrounds from a whole folder of photos",
     "summaryEn": "The rembg command-line tool cuts subjects out of images and leaves the background transparent. Process a folder of product photos without tracing each outline by hand. You'll need to download each model before using it for the first time.",
-    "icon": null
+    "icon": null,
+    "example": {
+      "command": "rembg i path/to/input.png path/to/output.png"
+    }
   },
   {
     "repo": "woodti/noda",
@@ -609,7 +707,8 @@
       "https://raw.githubusercontent.com/nexu-io/open-design/HEAD/docs/screenshots/product-tour/home-workspace-2026-09-30-220844.png",
       "https://raw.githubusercontent.com/nexu-io/open-design/HEAD/docs/screenshots/product-tour/all-projects-2026-09-30-220900.webp",
       "https://raw.githubusercontent.com/nexu-io/open-design/HEAD/docs/screenshots/product-tour/design-systems-stripe-2026-09-30-220910.png"
-    ]
+    ],
+    "video": "https://raw.githubusercontent.com/nexu-io/open-design/HEAD/docs/screenshots/product-tour/studio-hyperframes-2026.mp4"
   },
   {
     "repo": "lovasoa/whitebophir",
@@ -631,7 +730,8 @@
     "screenshots": [
       "https://user-images.githubusercontent.com/552629/59915737-a386e580-941d-11e9-81ff-db9e37f140db.png",
       "https://user-images.githubusercontent.com/552629/120919822-dc2c3200-c6bb-11eb-94cd-57a4254fbe0a.png"
-    ]
+    ],
+    "demo": "https://wbo.ophir.dev/"
   },
   {
     "repo": "manyfold3d/manyfold",
@@ -645,7 +745,11 @@
     "summary": "Manyfold 是為 3D 列印愛好者設計的自架模型庫。它會掃描硬碟上的模型檔，讓你依作者或標籤分組，在瀏覽器旋轉預覽後再決定要印哪一個。",
     "taglineEn": "Organize and preview 3D models before printing",
     "summaryEn": "Manyfold is a self-hosted library for 3D print files. It scans your drive for models so you can group them by creator or tag. Rotate a model in your browser to inspect it before choosing what to print.",
-    "icon": "https://raw.githubusercontent.com/manyfold3d/manyfold/HEAD/logo.png"
+    "icon": "https://raw.githubusercontent.com/manyfold3d/manyfold/HEAD/logo.png",
+    "screenshots": [
+      "https://manyfold.app/images/browse.png"
+    ],
+    "homepage": "https://manyfold.app/"
   },
   {
     "repo": "ishubin/schemio",
@@ -667,7 +771,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/ishubin/schemio/HEAD/docs/schemio-screenshot.png",
       "https://raw.githubusercontent.com/ishubin/schemio/HEAD/docs/schemio-screenshot-2.png"
-    ]
+    ],
+    "video": "https://www.youtube.com/watch?v=NM2RS1JhRkk"
   },
   {
     "repo": "isixe/bg2x",
@@ -684,7 +789,11 @@
     "summary": "bg2x 是能在瀏覽器裡執行的圖片放大工具。照片、動漫插畫和有壓縮痕跡的圖片可選用不同模型，一次處理多張時也能打包成 ZIP 下載。",
     "taglineEn": "Enlarge photos and illustrations with AI in your browser",
     "summaryEn": "The bg2x image upscaler runs in a browser on your computer. Pick a model for photos, anime artwork, or images with visible compression marks. Download a batch of finished images together as a ZIP file.",
-    "icon": null
+    "icon": null,
+    "screenshots": [
+      "https://raw.githubusercontent.com/isixe/bg2x/HEAD/public/images/en/home.jpg"
+    ],
+    "demo": "https://bg2x.itea.dev/"
   },
   {
     "repo": "huxingyi/dust3d",
@@ -700,7 +809,11 @@
     "summary": "Dust3D 是能從建模接著做到骨架設定的三維設計軟體。製作角色時可在程式內展開貼圖座標、安排動作，再把模型匯出成 GLB 檔。",
     "taglineEn": "Build low-poly models for game characters and 3D printing",
     "summaryEn": "Dust3D is a 3D modeling app with tools for rigging and animating characters. Unwrap a model for texturing, give it a skeleton, and plan its movements before exporting a GLB file.",
-    "icon": "https://raw.githubusercontent.com/huxingyi/dust3d/HEAD/ci/appimage/dust3d.png"
+    "icon": "https://raw.githubusercontent.com/huxingyi/dust3d/HEAD/ci/appimage/dust3d.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/huxingyi/dust3d/HEAD/ci/screenshot.png"
+    ],
+    "video": "https://www.youtube.com/watch?v=9KZi9LRs3Iw"
   },
   {
     "repo": "HaD0Yun/CozyClay",
@@ -714,7 +827,12 @@
     "summary": "CozyClay 3D Studio 是在拍攝或製作動畫前規劃鏡頭的工具。可以擺放角色、調整姿勢與攝影機位置，再匯出參考影片。開源版需在本機啟動服務，搭配 Chromium 系列瀏覽器操作。",
     "taglineEn": "Plan shots and preview camera moves in a 3D scene",
     "summaryEn": "CozyClay 3D Studio helps you plan shots before filming or animating a scene. Position and pose characters, set up camera moves and cuts, then export a reference video. The open-source edition requires a local server and a Chromium-based browser.",
-    "icon": "https://raw.githubusercontent.com/HaD0Yun/CozyClay/HEAD/public/icons/icon-512.png"
+    "icon": "https://raw.githubusercontent.com/HaD0Yun/CozyClay/HEAD/public/icons/icon-512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/HaD0Yun/CozyClay/HEAD/docs/images/readme/agent-builds.webp",
+      "https://raw.githubusercontent.com/HaD0Yun/CozyClay/HEAD/public/media/desktop-canvas.webp",
+      "https://raw.githubusercontent.com/HaD0Yun/CozyClay/HEAD/public/media/desktop-browser.webp"
+    ]
   },
   {
     "repo": "Lymphatus/caesium-image-compressor",
@@ -731,7 +849,10 @@
     "summary": "Caesium Image Compressor 是縮小 JPG、PNG 和 WebP 圖片檔案的工具。寄信前可以保留原有像素尺寸，只調整壓縮程度，也能連同解析度一起降低。",
     "taglineEn": "Shrink photo files with or without resizing the pictures",
     "summaryEn": "Caesium Image Compressor reduces the file size of JPG, PNG, WebP, and TIFF images. To fit photos into an email, adjust compression while keeping the original pixel dimensions or lower the resolution too.",
-    "icon": "https://raw.githubusercontent.com/Lymphatus/caesium-image-compressor/HEAD/resources/icons/logo.png"
+    "icon": "https://raw.githubusercontent.com/Lymphatus/caesium-image-compressor/HEAD/resources/icons/logo.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/e5a6510a-58c5-4349-8563-f4e3ee84d5a0"
+    ]
   },
   {
     "repo": "jark006/JarkViewer",
@@ -768,7 +889,12 @@
     "summary": "Photoflare 是處理日常照片和簡單繪圖的桌面編輯器。可以用筆刷手動補畫、套用濾鏡或調整色彩，碰到多張照片需要相同處理時也能批次執行。",
     "taglineEn": "Touch up one photo or apply the same edits to a batch",
     "summaryEn": "Photoflare is a desktop editor for everyday photo fixes and simple drawings. Paint over a spot with a brush, adjust the colors, or apply a filter to a whole set of photos at once.",
-    "icon": "https://raw.githubusercontent.com/PhotoFlare/photoflare/HEAD/installers/deb/DEBIAN/usr/share/icons/hicolor/256x256/apps/photoflare.png"
+    "icon": "https://raw.githubusercontent.com/PhotoFlare/photoflare/HEAD/installers/deb/DEBIAN/usr/share/icons/hicolor/256x256/apps/photoflare.png",
+    "screenshots": [
+      "https://photoflare.io/studio/photoflare-studio-v2.jpg",
+      "https://photoflare.io/flathub/main.jpg"
+    ],
+    "homepage": "https://photoflare.io/"
   },
   {
     "repo": "oxipng/oxipng",
@@ -798,7 +924,10 @@
     "summary": "QualityScaler 是用顯示卡提高圖片與影片解析度的 Windows 工具。除了放大畫面，也能減少雜訊。使用前要確認顯示卡支援 DirectX 12，且至少有 4 GB 顯示卡記憶體。",
     "taglineEn": "Enlarge photos and videos and reduce noise with AI",
     "summaryEn": "QualityScaler is a Windows app that uses your graphics card to increase image and video resolution and reduce noise. It requires a card with DirectX 12 support and at least 4 GB of video memory.",
-    "icon": "https://raw.githubusercontent.com/Djdefrag/QualityScaler/HEAD/Assets/logo.png"
+    "icon": "https://raw.githubusercontent.com/Djdefrag/QualityScaler/HEAD/Assets/logo.png",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/4a53b5a4-d2fb-4574-8fee-53f81f75f879"
+    ]
   },
   {
     "repo": "storytold/photocraft",
@@ -838,7 +967,11 @@
     "taglineEn": "Capture body movement in 3D without wearable markers",
     "summaryEn": "FreeMoCap reconstructs a person's movement in three dimensions from video. Set up at least two cameras at different angles and calibrate their positions with a printed chart. The person can move without wearing any markers.",
     "homepage": "https://freemocap.org/",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://github.com/freemocap/freemocap/assets/15314521/90ef7e7b-48f3-4f46-8d4a-5b5bcc3254b3"
+    ],
+    "video": "https://user-images.githubusercontent.com/15314521/192062522-2a8d9305-f181-4869-a4b9-1aa068e094c9.mp4"
   },
   {
     "repo": "robbietilton/Compositor",
@@ -876,7 +1009,10 @@
     "summary": "RAWmakase 是保留原始檔的數位相片後製軟體。除了相機拍下的 RAW 檔，也能處理手機常見的 HEIC 照片，並把調整後的高動態範圍影像存成 TIFF 或 JPEG XL。",
     "taglineEn": "Edit RAW photos and export high dynamic range images",
     "summaryEn": "RAWmakase is a photo editor that preserves your original files. Adjust RAW images from a camera or HEIC photos from a phone, then save high dynamic range results as TIFF or JPEG XL files.",
-    "icon": "https://raw.githubusercontent.com/pch/rawmakase/HEAD/website/static/rawmakase.svg"
+    "icon": "https://raw.githubusercontent.com/pch/rawmakase/HEAD/website/static/rawmakase.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/pch/rawmakase/HEAD/docs/images/screenshot-2026-11-27-1441.png"
+    ]
   },
   {
     "repo": "upscayl/upscayl",
@@ -894,7 +1030,11 @@
     "summary": "Upscayl 是在電腦上用 AI 放大圖片的工具。放大運算交由顯示卡執行，需要相容 Vulkan 的硬體，只有內建顯示晶片的電腦可能無法使用。",
     "taglineEn": "Enlarge low-resolution images with AI on your computer",
     "summaryEn": "Upscayl uses AI to fill in details as it enlarges images on your desktop. It requires a graphics processor that supports Vulkan and may not work on computers with only integrated graphics.",
-    "icon": "https://raw.githubusercontent.com/upscayl/upscayl/HEAD/build/icon.png"
+    "icon": "https://raw.githubusercontent.com/upscayl/upscayl/HEAD/build/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/upscayl/upscayl/HEAD/screen1.png"
+    ],
+    "video": "https://github.com/upscayl/upscayl/assets/25067102/ad2453b1-3c5a-4eb2-b992-4cf10e6a49f5"
   },
   {
     "repo": "superhighfives/pika",
@@ -908,7 +1048,12 @@
     "summary": "Pika 是 Mac 上的螢幕取色工具。可以接連點選文字和底色，檢查兩者的對比是否足夠，再把色碼轉成設計稿或網頁要用的格式。",
     "taglineEn": "Sample colors on your Mac and check text contrast",
     "summaryEn": "Pika is a screen color picker for macOS. Click the text and its background to check their contrast, then convert the color codes to the format you need for a design or web page.",
-    "icon": "https://raw.githubusercontent.com/superhighfives/pika/HEAD/Pika/Assets/Assets.xcassets/AboutIcon.imageset/64x64@2x.png"
+    "icon": "https://raw.githubusercontent.com/superhighfives/pika/HEAD/Pika/Assets/Assets.xcassets/AboutIcon.imageset/64x64@2x.png",
+    "screenshots": [
+      "https://superhighfives.com/assets/pika-readme%402x.png",
+      "https://superhighfives.com/assets/pika-features/zoom.webp"
+    ],
+    "homepage": "https://superhighfives.com/pika"
   },
   {
     "repo": "ad-si/Perspec",
@@ -924,7 +1069,10 @@
     "summary": "Perspec 是修正照片透視變形的桌面工具。從座位側邊拍下的白板或講義都能修正成正面視角，再把整理好的多張照片合併成一份 PDF。",
     "taglineEn": "Straighten angled photos of documents and whiteboards",
     "summaryEn": "Perspec corrects perspective in photos on your desktop. Turn a whiteboard or handout photographed from the side into a straight-on view, then combine several corrected images into one PDF.",
-    "icon": "https://raw.githubusercontent.com/ad-si/Perspec/HEAD/images/icon.svg"
+    "icon": "https://raw.githubusercontent.com/ad-si/Perspec/HEAD/images/icon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ad-si/Perspec/HEAD/images/screenshots/2026-04-23t1756_detected_corners.png"
+    ]
   },
   {
     "repo": "pangxiaobin/MarkCardStudio",
@@ -1014,7 +1162,13 @@
     "summary": "Xpano 是把多張照片接成全景圖的桌面軟體。匯入整批旅遊照片後，它能找出哪些照片拍的是同一片景色，再讓你放大檢查接縫、調整投影方式和裁切邊界。",
     "taglineEn": "Find overlapping photos and stitch them into panoramas",
     "summaryEn": "Xpano scans a folder of photos on your desktop and finds shots that fit together into panoramas. Zoom in to check the seams, change the projection, and crop the edges before exporting.",
-    "icon": "https://raw.githubusercontent.com/krupkat/xpano/HEAD/misc/assets/icon.png"
+    "icon": "https://raw.githubusercontent.com/krupkat/xpano/HEAD/misc/assets/icon.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/cz/krupkat/Xpano/54a4737440c8f2a528f99d6daac565b4/screenshots/image-5_orig.png",
+      "https://dl.flathub.org/media/cz/krupkat/Xpano/54a4737440c8f2a528f99d6daac565b4/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/cz/krupkat/Xpano/54a4737440c8f2a528f99d6daac565b4/screenshots/image-4_orig.png"
+    ],
+    "video": "https://www.youtube.com/watch?v=MyiTC3i1hK0"
   },
   {
     "repo": "plait-board/drawnix",
@@ -1048,7 +1202,8 @@
     "summary": "Paint Board 是開啟網頁就能作畫的線上畫板。除了手繪線條，也能用文字、像素或彩虹筆刷畫出不同效果，再插入現成的幾何圖形與圖示。",
     "taglineEn": "Draw in a browser with pixel brushes, shapes, and icons",
     "summaryEn": "Paint Board is an online canvas for freehand drawing. Try brushes that paint with text, pixels, or rainbow colors, then add geometric shapes and icons from the built-in collection.",
-    "icon": null
+    "icon": null,
+    "demo": "https://songlh.top/paint-board/"
   },
   {
     "repo": "xiangechen/chili3d",
@@ -1098,7 +1253,8 @@
     "summary": "MapPoster Online 是在瀏覽器製作城市地圖海報的工具。選好地區後，能分別替街道、水域和綠地調色，再把去過的景點標在地圖上，預覽完成後匯出。",
     "taglineEn": "Design a city map poster and mark places you've visited",
     "summaryEn": "MapPoster Online turns a city map into a poster in your browser. Choose an area, set separate colors for streets, water, and green space, and mark favorite stops. Preview the finished map before exporting it.",
-    "icon": null
+    "icon": null,
+    "demo": "https://maptoposter.0v0.one/"
   },
   {
     "repo": "frappe/builder",

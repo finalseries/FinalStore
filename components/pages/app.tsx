@@ -7,6 +7,7 @@ import {
   ExternalLinkIcon,
   GlobeIcon,
   MonitorSmartphoneIcon,
+  PlayCircleIcon,
   ScaleIcon,
   StarIcon,
   TagIcon,
@@ -178,6 +179,17 @@ export function AppPage({ lang, owner, repo }: { lang: Lang; owner: string; repo
             appName={app.name}
             oldReleaseDate={oldRelease ? L.date(oldRelease.publishedAt) : null}
           />
+          {app.demo && (
+            <a
+              href={app.demo}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={cn(buttonVariants({ variant: "outline" }), "h-12 rounded-2xl text-base font-bold")}
+            >
+              <PlayCircleIcon aria-hidden className="size-5" />
+              {t("Try it online", "線上試用")}
+            </a>
+          )}
           <div className="flex items-center gap-2">
             <FavoriteButton id={app.id} name={app.name} className="flex-1" />
             <ShareAppButton appId={app.id} appName={app.name} />
@@ -205,7 +217,18 @@ export function AppPage({ lang, owner, repo }: { lang: Lang; owner: string; repo
             )}
           </section>
 
-          <ScreenshotsGallery name={app.name} screenshots={app.screenshots} />
+          <ScreenshotsGallery
+            app={{
+              id: app.id,
+              name: app.name,
+              icon: app.icon,
+              category: app.category,
+              screenshots: app.screenshots,
+              video: app.video,
+              example: app.example,
+              homepage: app.homepage,
+            }}
+          />
 
           {(app.assets.length > 0 || app.history.length > 1) && (
             <section aria-label={t("Files and version history", "檔案與版本紀錄")}>

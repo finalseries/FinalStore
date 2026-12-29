@@ -38,7 +38,13 @@
     "taglineEn": "Build worlds out of blocks and change how they work with mods",
     "summaryEn": "Luanti, formerly Minetest, is a game engine for worlds made of 3D blocks. Load games with different rules or start by changing an existing mod to see how it shapes your world.",
     "license": "LGPL-2.1",
-    "icon": "https://raw.githubusercontent.com/luanti-org/luanti/HEAD/misc/luanti.svg"
+    "icon": "https://raw.githubusercontent.com/luanti-org/luanti/HEAD/misc/luanti.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/luanti-org/luanti/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg",
+      "https://raw.githubusercontent.com/luanti-org/luanti/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg",
+      "https://raw.githubusercontent.com/luanti-org/luanti/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg",
+      "https://raw.githubusercontent.com/luanti-org/luanti/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/9.jpg"
+    ]
   },
   {
     "repo": "lizardbyte/sunshine",
@@ -57,7 +63,12 @@
     "summary": "Sunshine 是裝在遊戲電腦上的串流主機，支援多種顯示卡的硬體編碼。接收端需要搭配 Moonlight 才能遊玩。",
     "taglineEn": "Stream games from your home computer to other devices",
     "summaryEn": "Sunshine runs on your gaming computer as a self-hosted streaming server. It can use hardware video encoding on a range of graphics cards. You'll need Moonlight on the device you play from.",
-    "icon": "https://raw.githubusercontent.com/sunshinestream/sunshine/HEAD/sunshine.svg"
+    "icon": "https://raw.githubusercontent.com/sunshinestream/sunshine/HEAD/sunshine.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/SunshineStream/Sunshine/HEAD/docs/images/applications.png",
+      "https://raw.githubusercontent.com/SunshineStream/Sunshine/HEAD/docs/images/configuration-search.png",
+      "https://raw.githubusercontent.com/SunshineStream/Sunshine/HEAD/docs/images/featured-apps.png"
+    ]
   },
   {
     "repo": "moonlight-stream/moonlight-qt",
@@ -75,7 +86,11 @@
     "summary": "Moonlight 是遊戲串流用戶端，能連接 Sunshine 或相容的 GameStream 主機。遊戲實際在遠端電腦執行，這裡提供桌面版本。",
     "taglineEn": "Play games on a laptop while another computer runs them",
     "summaryEn": "The Moonlight desktop client streams games from a remote computer and sends your controls back to it. The computer running the game needs Sunshine or a compatible GameStream host.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://dl.flathub.org/media/com/moonlight_stream/Moonlight/2bce5d438540c043d749224711ea73db/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/com/moonlight_stream/Moonlight/2bce5d438540c043d749224711ea73db/screenshots/image-2_orig.png"
+    ]
   },
   {
     "repo": "Anuken/Mindustry",
@@ -92,7 +107,13 @@
     "summary": "Mindustry 是結合工廠自動化與塔防的即時策略遊戲。除了決定在哪裡設防，也要安排資源如何從生產端送到前線。",
     "taglineEn": "Build supply lines to keep your defense towers firing",
     "summaryEn": "Mindustry combines factory automation and tower defense in a real-time strategy game. Plan where to place turrets and how to get resources from your factories to the front lines.",
-    "icon": "https://raw.githubusercontent.com/anuken/mindustry/HEAD/android/res/mipmap-xxxhdpi/ic_launcher.webp"
+    "icon": "https://raw.githubusercontent.com/anuken/mindustry/HEAD/android/res/mipmap-xxxhdpi/ic_launcher.webp",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/github/Anuken.Mindustry/01772b8ee15448f7cab58442e7d0133a/screenshots/image-1_orig.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/47/fb/2147fbae-2e2e-82b6-5903-448167da7149/6c1d631e-0293-4a25-815f-4827ef7d3bbe_Simulator_Screen_Shot_-_iPad_Pro__U002812.9-inch_U0029__U00285th_generation_U0029_-_2022-11-03_at_09.51.46.png/552x414bb.png",
+      "https://dl.flathub.org/media/com/github/Anuken.Mindustry/01772b8ee15448f7cab58442e7d0133a/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/com/github/Anuken.Mindustry/01772b8ee15448f7cab58442e7d0133a/screenshots/image-4_orig.png"
+    ]
   },
   {
     "repo": "OpenTTD/OpenTTD",
@@ -109,7 +130,13 @@
     "taglineEn": "Run a transport company and plan passenger and freight routes",
     "summaryEn": "OpenTTD is a transport simulation game based on Transport Tycoon Deluxe. Build routes between towns and industries, then decide how to move passengers and cargo across the map.",
     "license": "GPL-2.0",
-    "icon": "https://raw.githubusercontent.com/openttd/openttd/HEAD/media/openttd.svg"
+    "icon": "https://raw.githubusercontent.com/openttd/openttd/HEAD/media/openttd.svg",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/openttd/OpenTTD/0d6c4fbc256c6a184cf9ce353c7470f9/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/org/openttd/OpenTTD/0d6c4fbc256c6a184cf9ce353c7470f9/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/org/openttd/OpenTTD/0d6c4fbc256c6a184cf9ce353c7470f9/screenshots/image-4_orig.png",
+      "https://dl.flathub.org/media/org/openttd/OpenTTD/0d6c4fbc256c6a184cf9ce353c7470f9/screenshots/image-1_orig.png"
+    ]
   },
   {
     "repo": "wesnoth/wesnoth",
@@ -125,7 +152,13 @@
     "summary": "The Battle for Wesnoth 是奇幻背景的回合制戰術遊戲，玩家能在六角形地圖上調動部隊，利用地形安排攻守。除了單人戰役，也能在線上與其他玩家對戰。",
     "taglineEn": "Use terrain to your advantage in turn-based fantasy battles",
     "summaryEn": "The Battle for Wesnoth is a fantasy tactics game played on a hexagonal grid. Plan attacks and defenses around the terrain as you move troops through solo campaigns or face other players online.",
-    "icon": "https://raw.githubusercontent.com/wesnoth/wesnoth/HEAD/packaging/icons/hicolor/128x128/apps/wesnoth-icon.png"
+    "icon": "https://raw.githubusercontent.com/wesnoth/wesnoth/HEAD/packaging/icons/hicolor/128x128/apps/wesnoth-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/wesnoth/wesnoth/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/wesnoth-5.jpg",
+      "https://raw.githubusercontent.com/wesnoth/wesnoth/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/wesnoth-4.jpg",
+      "https://raw.githubusercontent.com/wesnoth/wesnoth/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/wesnoth-3.jpg"
+    ],
+    "video": "https://www.youtube.com/watch?v=4Ebww6utt9I"
   },
   {
     "repo": "Warzone2100/warzone2100",
@@ -141,7 +174,12 @@
     "summary": "Warzone 2100 是即時策略遊戲，可跟著單人戰役推進故事。想直接練習戰術，也有離線遭遇戰和線上多人模式。",
     "taglineEn": "Lead troops through a campaign or face other players online",
     "summaryEn": "Warzone 2100 puts you in command on a 3D battlefield in a real-time strategy game set after a nuclear war. Follow the single-player story, practice tactics in offline skirmishes, or play online against others.",
-    "icon": "https://raw.githubusercontent.com/warzone2100/warzone2100/HEAD/icons/warzone2100.png"
+    "icon": "https://raw.githubusercontent.com/warzone2100/warzone2100/HEAD/icons/warzone2100.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/net/wz2100/wz2100/bfdde69ffa213731d05d4df4e13f5c44/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/net/wz2100/wz2100/bfdde69ffa213731d05d4df4e13f5c44/screenshots/image-2_orig.png",
+      "https://raw.githubusercontent.com/Warzone2100/warzone2100/HEAD/doc/images/interface.jpg"
+    ]
   },
   {
     "repo": "supertuxkart/stk-code",
@@ -159,7 +197,12 @@
     "taglineEn": "Race karts with friends on a split screen",
     "summaryEn": "SuperTuxKart sends you racing around a variety of tracks in a kart. Pick up items to slow down rivals along the way, or switch to split screen so several players can race on one computer.",
     "license": "GPL-3.0",
-    "icon": "https://raw.githubusercontent.com/supertuxkart/stk-code/HEAD/android/icon.png"
+    "icon": "https://raw.githubusercontent.com/supertuxkart/stk-code/HEAD/android/icon.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/net/supertuxkart/SuperTuxKart/028ae02b599fe94c187b4956f39b6245/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/net/supertuxkart/SuperTuxKart/028ae02b599fe94c187b4956f39b6245/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/net/supertuxkart/SuperTuxKart/028ae02b599fe94c187b4956f39b6245/screenshots/image-2_orig.png"
+    ]
   },
   {
     "repo": "SuperTux/supertux",
@@ -175,7 +218,13 @@
     "summary": "SuperTux 是橫向捲軸的平台動作遊戲。玩家需要抓準起跳時機越過障礙，也能從上方跳到敵人身上通過關卡。",
     "taglineEn": "Run and jump through scrolling worlds as a penguin",
     "summaryEn": "SuperTux is a side-scrolling platform game starring a penguin. Time your jumps to clear obstacles and land on enemies from above as you work your way through each level.",
-    "icon": "https://raw.githubusercontent.com/supertux/supertux/HEAD/data/images/engine/icons/supertux.png"
+    "icon": "https://raw.githubusercontent.com/supertux/supertux/HEAD/data/images/engine/icons/supertux.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/supertuxproject/SuperTux/63db50926e45a6f201604e3cffe82b5a/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/org/supertuxproject/SuperTux/63db50926e45a6f201604e3cffe82b5a/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/org/supertuxproject/SuperTux/63db50926e45a6f201604e3cffe82b5a/screenshots/image-6_orig.png",
+      "https://dl.flathub.org/media/org/supertuxproject/SuperTux/63db50926e45a6f201604e3cffe82b5a/screenshots/image-5_orig.png"
+    ]
   },
   {
     "repo": "Endless-Sky/endless-sky",
@@ -191,23 +240,12 @@
     "summary": "Endless Sky 是能自由探索星系的太空遊戲。透過貿易和任務賺取報酬後，可以換船或改裝現有引擎和武器。",
     "taglineEn": "Ferry passengers and trade cargo between star systems",
     "summaryEn": "Endless Sky is a space exploration game where you make a living from trade and missions. Spend your earnings on a new ship or upgrade the engines and weapons on the one you fly.",
-    "icon": "https://raw.githubusercontent.com/endless-sky/endless-sky/HEAD/icons/icon_128x128.png"
-  },
-  {
-    "repo": "Droid-Deck/DroidDeck",
-    "name": "DroidDeck",
-    "category": "games",
-    "platforms": [
-      "android"
-    ],
-    "alternativeTo": [],
-    "tagline": "在手機上使用 Steam 遊戲模式",
-    "summary": "DroidDeck 是把 Steam 遊戲模式和 Linux 桌面帶到 Android 的工具。安裝前要先核對手機的圖形處理器，主要支援特定 Adreno 機型，其他晶片的相容性仍在測試。",
-    "taglineEn": "Run Steam Gaming Mode and a Linux desktop on Android",
-    "summaryEn": "DroidDeck brings Steam Gaming Mode and a Linux desktop to Android phones. Check your phone's graphics chip before installing. Support centers on specific Adreno models, and testing is still underway for other chips.",
-    "icon": "https://raw.githubusercontent.com/Droid-Deck/DroidDeck/HEAD/app/src/main/res/drawable-nodpi/logo.png",
+    "icon": "https://raw.githubusercontent.com/endless-sky/endless-sky/HEAD/icons/icon_128x128.png",
     "screenshots": [
-      "https://raw.githubusercontent.com/Droid-Deck/DroidDeck/HEAD/docs/releases/media/0.6.7/ubuntu-desktop-discover.jpg"
+      "https://dl.flathub.org/media/io/github/endless_sky.endless_sky/eb0b06f3012ecdd723179a3c0ebb6442/screenshots/image-7_orig.png",
+      "https://dl.flathub.org/media/io/github/endless_sky.endless_sky/eb0b06f3012ecdd723179a3c0ebb6442/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/io/github/endless_sky.endless_sky/eb0b06f3012ecdd723179a3c0ebb6442/screenshots/image-4_orig.png",
+      "https://dl.flathub.org/media/io/github/endless_sky.endless_sky/eb0b06f3012ecdd723179a3c0ebb6442/screenshots/image-6_orig.png"
     ]
   },
   {
@@ -222,7 +260,11 @@
     "summary": "RomM 是用來管理個人遊戲映像檔收藏的自架平台。掃描資料夾後可從多個來源補齊遊戲資訊，部分遊戲能直接在瀏覽器執行。換裝置時也能同步遊戲存檔和模擬器的即時存檔。",
     "taglineEn": "Catalog game ROMs and sync saved progress across devices",
     "summaryEn": "RomM is a self-hosted library for your game ROMs. It scans folders, fills in game details from several sources, and can play some titles in your browser. Sync game saves and emulator save states to continue on another device.",
-    "icon": "https://raw.githubusercontent.com/rommapp/romm/HEAD/frontend/public/favicon.svg"
+    "icon": "https://raw.githubusercontent.com/rommapp/romm/HEAD/frontend/public/favicon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/rommapp/romm/HEAD/.github/resources/screenshots/gallery.png"
+    ],
+    "demo": "https://demo.romm.app/"
   },
   {
     "repo": "palemoky/fight-the-landlord",
@@ -259,7 +301,8 @@
     "taglineEn": "Light a fire to begin a text adventure in your browser",
     "summaryEn": "A Dark Room is a browser game that tells its story through short passages and a handful of buttons. When you wake in darkness, the only thing you can do is light a fire. The web version also offers Traditional Chinese.",
     "homepage": "https://adarkroom.doublespeakgames.com/",
-    "icon": null
+    "icon": null,
+    "demo": "https://adarkroom.doublespeakgames.com/"
   },
   {
     "repo": "louis-e/arnis",
@@ -294,7 +337,11 @@
     "summary": "PCSX2 是在電腦上模擬 PlayStation 2 主機的軟體。使用前需要準備從自己持有的主機取得的 BIOS 檔案，遊戲也要另外自備。",
     "taglineEn": "Run PlayStation 2 games on your computer",
     "summaryEn": "PCSX2 is a PlayStation 2 emulator for Windows, macOS, and Linux. You'll need a BIOS file from your own console and your own copies of the games you want to play.",
-    "icon": "https://raw.githubusercontent.com/PCSX2/pcsx2/HEAD/bin/resources/icons/AppIconLarge.png"
+    "icon": "https://raw.githubusercontent.com/PCSX2/pcsx2/HEAD/bin/resources/icons/AppIconLarge.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/PCSX2/pcsx2/HEAD/.github/workflows/scripts/linux/flatpak/screenshots/screenshot1.png",
+      "https://raw.githubusercontent.com/PCSX2/pcsx2/HEAD/.github/workflows/scripts/linux/flatpak/screenshots/screenshot2.png"
+    ]
   },
   {
     "repo": "yairm210/Unciv",
@@ -329,7 +376,10 @@
     "summary": "Lutris 是能整合 Steam、GOG 和 Humble Bundle 收藏的 Linux 遊戲管理員。它會把遊戲和所需的模擬器或相容工具放在同一個介面，讓玩家從一份清單啟動不同年代的遊戲。",
     "taglineEn": "Launch games from multiple stores on Linux",
     "summaryEn": "Lutris organizes your Steam, GOG, and Humble Bundle collections on Linux. It keeps games together with the emulators or compatibility tools they need, so you can launch old and new titles from the same list.",
-    "icon": "https://raw.githubusercontent.com/lutris/lutris/HEAD/share/icons/hicolor/128x128/apps/net.lutris.Lutris.png"
+    "icon": "https://raw.githubusercontent.com/lutris/lutris/HEAD/share/icons/hicolor/128x128/apps/net.lutris.Lutris.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/net/lutris/Lutris/741b323ee7610675b78dd1ebd58d9503/screenshots/image-1_orig.png"
+    ]
   },
   {
     "repo": "cemu-project/Cemu",
@@ -345,7 +395,10 @@
     "summary": "Cemu 是能在電腦上執行 Wii U 遊戲和玩家自製程式的模擬器。需要使用 64 位元作業系統，想玩的遊戲可先到官網查詢相容情形。",
     "taglineEn": "Play Wii U games and run homebrew apps on a computer",
     "summaryEn": "Cemu emulates the Wii U on your computer, including support for software made by fans. You'll need a 64-bit operating system. Check the compatibility list on the project website to see how well a particular game runs.",
-    "icon": "https://raw.githubusercontent.com/cemu-project/Cemu/HEAD/src/resource/logo_icon.png"
+    "icon": "https://raw.githubusercontent.com/cemu-project/Cemu/HEAD/src/resource/logo_icon.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/info/cemu/Cemu/67077ec55a4ca4e117ad855cd65d1cad/screenshots/image-1_orig.png"
+    ]
   },
   {
     "repo": "mgba-emu/mgba",
@@ -361,7 +414,11 @@
     "summary": "mGBA 是支援 Game Boy Advance、Game Boy 和 Game Boy Color 的模擬器。除了能加快遊戲進行速度，遇到要用連接線交換資料的遊戲，還能在同一台電腦模擬連線。",
     "taglineEn": "Play Game Boy games and simulate a link cable on one computer",
     "summaryEn": "mGBA is an emulator for the Game Boy Advance, Game Boy, and Game Boy Color. Speed up slow stretches of a game or simulate a link cable to exchange data between games on the same computer.",
-    "icon": "https://raw.githubusercontent.com/mgba-emu/mgba/HEAD/res/gba-icon-256.png"
+    "icon": "https://raw.githubusercontent.com/mgba-emu/mgba/HEAD/res/gba-icon-256.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/io/mgba/mGBA/47cbae4cd0844b01f32324a289324868/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/io/mgba/mGBA/47cbae4cd0844b01f32324a289324868/screenshots/image-3_orig.png"
+    ]
   },
   {
     "repo": "triplea-game/triplea",
@@ -416,7 +473,15 @@
     "summary": "Zero-K 是以機器人部隊交戰為主的即時戰略遊戲。砲彈會沿著實際軌跡飛行，玩家可以指揮靈活的小型單位閃避慢速砲火。遊玩時要從官網取得含遊戲大廳的安裝包。",
     "taglineEn": "Command a robot army and dodge incoming artillery",
     "summaryEn": "Zero-K is a real-time strategy game that simulates the flight of each artillery shell. Watch where slower shots are heading and steer your robots out of the way. To play, get the installer with the game lobby from the official website.",
-    "icon": "https://raw.githubusercontent.com/ZeroK-RTS/Zero-K/HEAD/LuaUI/Images/ZK_logo_256.png"
+    "icon": "https://raw.githubusercontent.com/ZeroK-RTS/Zero-K/HEAD/LuaUI/Images/ZK_logo_256.png",
+    "screenshots": [
+      "https://zero-k.info/img/landing/text4.jpg",
+      "https://zero-k.info/img/landing/text6.jpg",
+      "https://zero-k.info/img/landing/text2.jpg",
+      "https://zero-k.info/img/landing/text1.jpg"
+    ],
+    "video": "https://www.youtube.com/watch?v=pHQkctGTm_A",
+    "homepage": "https://zero-k.info/"
   },
   {
     "repo": "ppy/osu",
@@ -434,7 +499,13 @@
     "summary": "osu! 是配合音樂節奏操作的遊戲。標準玩法要看準時機點擊圓圈、沿著軌道移動游標，並依準確度計分。這裡收錄代號為 lazer 的用戶端，iOS 測試版有名額限制。",
     "taglineEn": "Tap circles and follow sliders in time with the music",
     "summaryEn": "The lazer client for osu! is a rhythm game that scores your accuracy. In standard mode, click circles on the beat and follow slider paths with your cursor. The iOS beta has limited spots.",
-    "icon": "https://raw.githubusercontent.com/ppy/osu/HEAD/assets/lazer-nuget.png"
+    "icon": "https://raw.githubusercontent.com/ppy/osu/HEAD/assets/lazer-nuget.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/sh/ppy/osu/3ba9cb808f85fec324e044882fe3e494/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/sh/ppy/osu/3ba9cb808f85fec324e044882fe3e494/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/sh/ppy/osu/3ba9cb808f85fec324e044882fe3e494/screenshots/image-4_orig.png",
+      "https://dl.flathub.org/media/sh/ppy/osu/3ba9cb808f85fec324e044882fe3e494/screenshots/image-6_orig.png"
+    ]
   },
   {
     "repo": "chrismaltby/gb-studio",
@@ -450,7 +521,13 @@
     "summary": "GB Studio 是製作復古掌上型遊戲的桌面編輯器。可以用視覺化指令安排角色動作和事件，完成後匯出成模擬器能讀取的遊戲檔，或製作可在網頁遊玩的版本。",
     "taglineEn": "Make a Game Boy game with drag-and-drop tools",
     "summaryEn": "GB Studio is a visual game editor for retro handheld games. Arrange commands to control characters and trigger events, then export a game file for an emulator or a version people can play in a browser.",
-    "icon": "https://raw.githubusercontent.com/chrismaltby/gb-studio/HEAD/src/components/ui/icons/app_icon_256.png"
+    "icon": "https://raw.githubusercontent.com/chrismaltby/gb-studio/HEAD/src/components/ui/icons/app_icon_256.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/dev/gbstudio/gb-studio/02e81ea937c5ecb8b9f8409b7f36d471/screenshots/image-2_orig.png",
+      "https://raw.githubusercontent.com/chrismaltby/gb-studio/HEAD/gbstudio.gif",
+      "https://dl.flathub.org/media/dev/gbstudio/gb-studio/02e81ea937c5ecb8b9f8409b7f36d471/screenshots/image-4_orig.png",
+      "https://dl.flathub.org/media/dev/gbstudio/gb-studio/02e81ea937c5ecb8b9f8409b7f36d471/screenshots/image-5_orig.png"
+    ]
   },
   {
     "repo": "daid/EmptyEpsilon",
@@ -466,7 +543,14 @@
     "summary": "EmptyEpsilon 是讓多名玩家一起操作太空船艦橋的模擬遊戲。艦長根據船員回報下令，其他人分別從自己的畫面掌舵、控制武器或管理引擎。Android 版仍在測試。",
     "taglineEn": "Crew a spaceship with friends at separate stations",
     "summaryEn": "EmptyEpsilon simulates a spaceship bridge where each player has a job. The captain gives orders based on crew reports while others steer, operate weapons, or manage engines from their own screens. The Android version is still in testing.",
-    "icon": "https://raw.githubusercontent.com/daid/EmptyEpsilon/HEAD/android/res/drawable-xhdpi/ic_launcher.png"
+    "icon": "https://raw.githubusercontent.com/daid/EmptyEpsilon/HEAD/android/res/drawable-xhdpi/ic_launcher.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/io/github/daid.EmptyEpsilon/e3a1a083822966de5f9fc2a40558a267/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/io/github/daid.EmptyEpsilon/e3a1a083822966de5f9fc2a40558a267/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/io/github/daid.EmptyEpsilon/e3a1a083822966de5f9fc2a40558a267/screenshots/image-4_orig.png",
+      "https://daid.github.io/EmptyEpsilon/screenshots/gamemaster.png"
+    ],
+    "homepage": "https://daid.github.io/EmptyEpsilon/"
   },
   {
     "repo": "andstatus/game2048",
@@ -502,7 +586,13 @@
     "summary": "Shattered Pixel Dungeon 是回合制地城冒險遊戲。每次重新出發，樓層配置、敵人和找到的道具都會改變，玩家得根據手邊的裝備決定繼續探索或先避開戰鬥。",
     "taglineEn": "Explore a different dungeon every time you play",
     "summaryEn": "Shattered Pixel Dungeon is a turn-based adventure with new floor layouts, enemies, and items on each run. The gear you find along the way can change whether it's worth taking on the next fight.",
-    "icon": "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/HEAD/desktop/src/main/assets/icons/icon_256.png"
+    "icon": "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/HEAD/desktop/src/main/assets/icons/icon_256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/HEAD/metadata/en-US/images/phoneScreenshots/4.png",
+      "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/HEAD/metadata/en-US/images/phoneScreenshots/8.png",
+      "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/HEAD/metadata/en-US/images/phoneScreenshots/5.png",
+      "https://raw.githubusercontent.com/00-Evan/shattered-pixel-dungeon/HEAD/metadata/en-US/images/phoneScreenshots/6.png"
+    ]
   },
   {
     "repo": "pufferpanel/pufferpanel",
@@ -552,7 +642,12 @@
     "summary": "Vita3K 是實驗性的 PlayStation Vita 掌機模擬器。使用前要先安裝主機韌體並自備遊戲，各款遊戲的相容程度不同，可以先到官網查能否正常遊玩。",
     "taglineEn": "Try PlayStation Vita games on your computer or Android phone",
     "summaryEn": "Vita3K is an experimental PlayStation Vita emulator. Install the console firmware and supply your own games to get started. Compatibility varies by title, so check the project's website to see which games are playable.",
-    "icon": "https://raw.githubusercontent.com/Vita3K/Vita3K/HEAD/vita3k/org.vita3k.vita3k.svg"
+    "icon": "https://raw.githubusercontent.com/Vita3K/Vita3K/HEAD/vita3k/org.vita3k.vita3k.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Vita3K/Vita3K/HEAD/_readme/screenshots/Alone%20With%20You.png",
+      "https://raw.githubusercontent.com/Vita3K/Vita3K/HEAD/_readme/screenshots/Fruit%20Ninja.png",
+      "https://raw.githubusercontent.com/Vita3K/Vita3K/HEAD/_readme/screenshots/Jetpack%20Joyride.png"
+    ]
   },
   {
     "repo": "nesbox/TIC-80",
@@ -570,7 +665,13 @@
     "summary": "TIC-80 是模擬早期家用電腦的遊戲製作工具。它把程式編輯器、像素畫布、地圖和音樂編輯器放在一起，讓你在 16 色的限制下做出自己的小遊戲。",
     "taglineEn": "Draw, code, and score tiny games with a 16-color palette",
     "summaryEn": "TIC-80 is a game creation tool modeled on early home computers. Write code, draw sprites in 16 colors, lay out maps, and compose music in a set of built-in editors.",
-    "icon": "https://raw.githubusercontent.com/nesbox/TIC-80/HEAD/build/android-sokol/res/mipmap-xxhdpi/ic_launcher.png"
+    "icon": "https://raw.githubusercontent.com/nesbox/TIC-80/HEAD/build/android-sokol/res/mipmap-xxhdpi/ic_launcher.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/tic80/TIC_80/8091763501496d6d7434a38891a60b48/screenshots/image-1_orig.png",
+      "https://raw.githubusercontent.com/nesbox/TIC-80/HEAD/fastlane/metadata/android/en-US/images/tenInchScreenshots/3.png",
+      "https://dl.flathub.org/media/com/tic80/TIC_80/8091763501496d6d7434a38891a60b48/screenshots/image-3_orig.png",
+      "https://dl.flathub.org/media/com/tic80/TIC_80/8091763501496d6d7434a38891a60b48/screenshots/image-5_orig.png"
+    ]
   },
   {
     "repo": "JosefNemec/Playnite",
@@ -584,7 +685,14 @@
     "summary": "Playnite 是 Windows 上的遊戲庫管理器。把 Steam、GOG 和 Epic 等帳號的遊戲匯入後，連同模擬器遊戲都可以從同一個畫面啟動。",
     "taglineEn": "Launch games from different stores in one Windows library",
     "summaryEn": "Playnite is a Windows game library manager that brings together purchases from Steam, GOG, and Epic Games. Import your collections to launch those titles alongside games you play through emulators.",
-    "icon": "https://raw.githubusercontent.com/JosefNemec/Playnite/HEAD/source/Playnite.BrowserProcess/app.ico"
+    "icon": "https://raw.githubusercontent.com/JosefNemec/Playnite/HEAD/source/Playnite.BrowserProcess/app.ico",
+    "screenshots": [
+      "https://playnite.link/screen1.jpg",
+      "https://playnite.link/screen2.jpg",
+      "https://playnite.link/screen4.jpg",
+      "https://playnite.link/screen5.jpg"
+    ],
+    "homepage": "https://playnite.link/"
   },
   {
     "repo": "Swordfish90/Lemuroid",
@@ -652,7 +760,10 @@
     "summary": "Delta 是支援多種任天堂主機的 iPhone 和 iPad 模擬器。從 Game Boy 到任天堂 DS 的遊戲都能用觸控按鍵操作，安裝時無須替裝置越獄。",
     "taglineEn": "Play classic Nintendo games on an iPhone or iPad",
     "summaryEn": "Delta is an iPhone and iPad emulator for several Nintendo systems, from the Game Boy to the Nintendo DS. Play with on-screen controls without jailbreaking your device.",
-    "icon": null
+    "icon": null,
+    "screenshots": [
+      "https://user-images.githubusercontent.com/705880/115471008-203aa480-a1ec-11eb-8aba-237a46799543.png"
+    ]
   },
   {
     "repo": "XMuli/ChineseChess",
@@ -668,7 +779,11 @@
     "summary": "ChineseChess 是能單機遊玩和連線對弈的中國象棋遊戲。你可以自己輪流走紅黑雙方來研究棋局，也能挑戰電腦，或和使用不同作業系統的朋友邊下邊聊。",
     "taglineEn": "Play Chinese chess against a computer or a friend online",
     "summaryEn": "ChineseChess brings the board game xiangqi to Windows, macOS, and Linux. Play both sides to study a position, practice against the computer, or chat during a match with a friend on another operating system.",
-    "icon": "https://raw.githubusercontent.com/XMuli/ChineseChess/HEAD/resources/logo/logo.png"
+    "icon": "https://raw.githubusercontent.com/XMuli/ChineseChess/HEAD/resources/logo/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/xmuli/xmuliPic/pic/2021/ChineChess.gif",
+      "https://raw.githubusercontent.com/xmuli/xmuliPic/pic/2021/20190709004321.gif"
+    ]
   },
   {
     "repo": "touchHLE/touchHLE",
@@ -684,7 +799,12 @@
     "summary": "touchHLE 是為早期 iPhone 和 iPod touch 應用程式設計的模擬器。它在電腦和 Android 上重現舊遊戲需要的系統功能，只能執行部分作品，使用前可先查相容清單。",
     "taglineEn": "Run early iPhone games on a computer or Android device",
     "summaryEn": "touchHLE recreates the system features that early iPhone and iPod touch apps used. This emulator runs only some titles on Windows, macOS, and Android, so check the compatibility list for your game first.",
-    "icon": "https://raw.githubusercontent.com/touchHLE/touchHLE/HEAD/res/icon.png"
+    "icon": "https://raw.githubusercontent.com/touchHLE/touchHLE/HEAD/res/icon.png",
+    "screenshots": [
+      "https://touchhle.org/Images/2023-09-01-v0.2.0-fastlane-2.png",
+      "https://touchhle.org/Images/2023-02-01-for-website-normal-res-1.png"
+    ],
+    "homepage": "https://touchhle.org/"
   },
   {
     "repo": "libretro/RetroArch",
@@ -724,7 +844,10 @@
     "summary": "RPCS3 是讓 Windows、Mac 和 Linux 玩家執行 PS3 遊戲的主機模擬器。玩之前需要準備主機韌體和自己的遊戲備份，官網的相容清單會區分哪些遊戲能完整遊玩、哪些只能進入選單。",
     "taglineEn": "Play your PlayStation 3 games on Windows, Mac, or Linux",
     "summaryEn": "RPCS3 emulates the PlayStation 3 on a computer. You'll need the console firmware and your own game backups. The project's compatibility list distinguishes fully playable games from those that only reach the menu.",
-    "icon": "https://raw.githubusercontent.com/RPCS3/rpcs3/HEAD/rpcs3/rpcs3.svg"
+    "icon": "https://raw.githubusercontent.com/RPCS3/rpcs3/HEAD/rpcs3/rpcs3.svg",
+    "screenshots": [
+      "https://dl.flathub.org/media/net/rpcs3/RPCS3/3fa3adfae4be8deb10b50b74b2579e39/screenshots/image-1_orig.png"
+    ]
   },
   {
     "repo": "TeamHypersomnia/Hypersomnia",
@@ -742,7 +865,8 @@
     "summary": "Hypersomnia 是從上方俯看戰場的多人射擊遊戲。想和朋友比身手可以開一對一決鬥，也能自架伺服器讓兩隊交戰。瀏覽器就能開局，另有桌面版可下載。",
     "taglineEn": "Challenge a friend to a duel or team up in a top-down shooter",
     "summaryEn": "Hypersomnia is a multiplayer shooter you can play in a browser or download for your desktop. Face a friend one on one or host a server of your own for battles between two teams.",
-    "icon": "https://raw.githubusercontent.com/TeamHypersomnia/Hypersomnia/HEAD/hypersomnia/content/gfx/necessary/app.ico"
+    "icon": "https://raw.githubusercontent.com/TeamHypersomnia/Hypersomnia/HEAD/hypersomnia/content/gfx/necessary/app.ico",
+    "video": "https://www.youtube.com/watch?v=L4zSA34fD_E"
   },
   {
     "repo": "andrewmd5/Borderless-Gaming",
@@ -789,7 +913,8 @@
     "summary": "Suroi 是一款採用俯視視角的 2D 大逃殺遊戲。進入地圖後要搶先找到武器和補給，在逐漸縮小的安全區內設法存活到最後。",
     "taglineEn": "Fight to be the last player standing in a browser shootout",
     "summaryEn": "Suroi is a top-down 2D battle royale game you play in a browser. Race to find weapons and supplies, then stay inside the shrinking safe zone as you try to outlast the other players. The game is still in development.",
-    "icon": "https://raw.githubusercontent.com/HasangerGames/suroi/HEAD/client/public/img/logos/suroi_favicon_512x512.png"
+    "icon": "https://raw.githubusercontent.com/HasangerGames/suroi/HEAD/client/public/img/logos/suroi_favicon_512x512.png",
+    "demo": "https://suroi.io/"
   },
   {
     "repo": "LorisYounger/VPet",
@@ -804,6 +929,10 @@
     "taglineEn": "Look after a virtual pet on your Windows desktop",
     "summaryEn": "VPet is a game where a little character lives on your Windows desktop. Feed your pet or play with it between tasks, and visit the Steam Workshop to download content other players have made.",
     "homepage": "https://store.steampowered.com/app/1920960/VPet/",
-    "icon": "https://raw.githubusercontent.com/LorisYounger/VPet/HEAD/vpeticon.png"
+    "icon": "https://raw.githubusercontent.com/LorisYounger/VPet/HEAD/vpeticon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/LorisYounger/VPet/HEAD/README.assets/ss8.gif",
+      "https://raw.githubusercontent.com/LorisYounger/VPet/HEAD/README.assets/ss4.gif"
+    ]
   }
 ]

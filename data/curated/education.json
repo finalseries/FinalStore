@@ -17,7 +17,14 @@
     "taglineEn": "Enter notes on a staff and lay out sheet music for printing",
     "summaryEn": "MuseScore Studio is a music notation editor for writing and arranging scores. Enter notes directly on the staff, play back a passage you've written, and check the spacing of each line before printing.",
     "license": "GPL-3.0",
-    "icon": "https://raw.githubusercontent.com/musescore/musescore/HEAD/share/icons/AppIcon/MS4_AppIcon_128x128.png"
+    "icon": "https://raw.githubusercontent.com/musescore/musescore/HEAD/share/icons/AppIcon/MS4_AppIcon_128x128.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/musescore/MuseScore/b1040343a921d781b75a9371abfbf80a/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/org/musescore/MuseScore/b1040343a921d781b75a9371abfbf80a/screenshots/image-4_orig.png",
+      "https://dl.flathub.org/media/org/musescore/MuseScore/b1040343a921d781b75a9371abfbf80a/screenshots/image-5_orig.png",
+      "https://musescore.org/themes/musescore_theme/images/frontpage/laptop/laptop_mobile_2x.webp?cache-v1"
+    ],
+    "homepage": "https://musescore.org/"
   },
   {
     "repo": "sharkdp/numbat",
@@ -74,7 +81,12 @@
     "summary": "calibre 是電子書管理工具，能抓取書籍資料和編修內容。遇到閱讀器無法開啟的格式，可以先轉檔再傳到裝置。",
     "taglineEn": "Organize ebooks, convert formats, and send books to your ereader",
     "summaryEn": "The calibre ebook manager can fetch book details and edit a book's contents. If your ereader can't open a file, convert it to a compatible format before sending it to the device.",
-    "icon": "https://raw.githubusercontent.com/kovidgoyal/calibre/HEAD/imgsrc/calibre.svg"
+    "icon": "https://raw.githubusercontent.com/kovidgoyal/calibre/HEAD/imgsrc/calibre.svg",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/calibre_ebook/calibre/b5922141dd5c5c7d01fa8336524ade0a/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/com/calibre_ebook/calibre/b5922141dd5c5c7d01fa8336524ade0a/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/com/calibre_ebook/calibre/b5922141dd5c5c7d01fa8336524ade0a/screenshots/image-3_orig.png"
+    ]
   },
   {
     "repo": "koreader/koreader",
@@ -138,7 +150,12 @@
     "summary": "Koodo Reader 是能開啟 EPUB、PDF 和部分 Kindle 格式的電子書閱讀器。手邊有 MOBI 或 AZW 檔案時，需要先確認沒有數位版權管理限制。",
     "taglineEn": "Read EPUB, PDF, and Kindle files in a single library",
     "summaryEn": "Koodo Reader is an ebook manager and reader that supports EPUB, PDF, and some Kindle formats. Before opening MOBI or AZW files, check that they're free of digital rights management (DRM) restrictions.",
-    "icon": "https://raw.githubusercontent.com/koodo-reader/koodo-reader/HEAD/assets/icons/256x256.png"
+    "icon": "https://raw.githubusercontent.com/koodo-reader/koodo-reader/HEAD/assets/icons/256x256.png",
+    "screenshots": [
+      "https://koodoreader.com/demo1.png",
+      "https://koodoreader.com/demo2.png"
+    ],
+    "homepage": "https://koodoreader.com/"
   },
   {
     "repo": "johnfactotum/foliate",
@@ -177,7 +194,13 @@
     "taglineEn": "Organize research sources and cite them as you write",
     "summaryEn": "Zotero is a reference manager for collecting, organizing, and annotating research sources. Generate citations and bibliographies from your collection or share it with collaborators on a research project.",
     "license": "AGPL-3.0",
-    "icon": "https://raw.githubusercontent.com/zotero/zotero/HEAD/app/linux/icons/icon128.png"
+    "icon": "https://raw.githubusercontent.com/zotero/zotero/HEAD/app/linux/icons/icon128.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/zotero/Zotero/4be4b1c65fa65d9a812f725264f1044f/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/org/zotero/Zotero/4be4b1c65fa65d9a812f725264f1044f/screenshots/image-2_orig.png",
+      "https://www.zotero.org/static/images/home/screenshot-7.0.png"
+    ],
+    "homepage": "https://www.zotero.org/"
   },
   {
     "repo": "ankitects/anki",
@@ -196,7 +219,12 @@
     "taglineEn": "Space out daily flashcard reviews on your computer",
     "summaryEn": "Anki is a desktop flashcard program that schedules repeated reviews of the same material over time. This project covers the computer version, with separate projects for the mobile apps.",
     "license": "AGPL-3.0-or-later",
-    "icon": "https://raw.githubusercontent.com/ankitects/anki/HEAD/docs/_static/favicon.svg"
+    "icon": "https://raw.githubusercontent.com/ankitects/anki/HEAD/docs/_static/favicon.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ankitects/anki/HEAD/docs-site/media/decks_screen.png",
+      "https://dl.flathub.org/media/net/ankiweb/Anki/0581709dda14f1257d9707e9252e488e/screenshots/image-1_orig.png",
+      "https://raw.githubusercontent.com/ankitects/anki/HEAD/docs-site/media/add_screen.png"
+    ]
   },
   {
     "repo": "ankidroid/Anki-Android",
@@ -212,7 +240,13 @@
     "summary": "AnkiDroid 是使用間隔重複法安排複習的 Android 記憶卡工具。作答時可以在白板演算，結束後從統計和小工具查看進度。",
     "taglineEn": "Review flashcards and track study progress on Android",
     "summaryEn": "AnkiDroid is an Android flashcard app that schedules reviews using spaced repetition. Work out an answer on the built-in whiteboard, then check your progress in the study statistics or a home screen widget.",
-    "icon": "https://raw.githubusercontent.com/ankidroid/anki-android/HEAD/AnkiDroid/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+    "icon": "https://raw.githubusercontent.com/ankidroid/anki-android/HEAD/AnkiDroid/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ankidroid/Anki-Android/HEAD/docs/marketing/screenshots/en-US/phone/02-answer_zealand.png",
+      "https://raw.githubusercontent.com/ankidroid/Anki-Android/HEAD/docs/marketing/screenshots/en-US/phone/03-deck_list.png",
+      "https://raw.githubusercontent.com/ankidroid/Anki-Android/HEAD/docs/marketing/screenshots/en-US/phone/06-stats.png",
+      "https://raw.githubusercontent.com/ankidroid/Anki-Android/HEAD/docs/marketing/screenshots/en-US/phone/07-edit.png"
+    ]
   },
   {
     "repo": "bigbluebutton/bigbluebutton",
@@ -230,7 +264,12 @@
     "summary": "BigBlueButton 是能讓師生即時分享聲音、視訊和簡報的線上教室。講解時可以在投影片上標示重點，需要先有可連線的教室伺服器。",
     "taglineEn": "Share slides and draw on them during an online class",
     "summaryEn": "BigBlueButton is a virtual classroom where teachers and students share live audio, video, and presentations. Use the whiteboard tools to mark key points directly on a slide. You'll need access to a BigBlueButton server to join or run a class.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/bigbluebutton/bigbluebutton/HEAD/docs/static/img/22-overview.png",
+      "https://raw.githubusercontent.com/bigbluebutton/bigbluebutton/HEAD/docs/static/img/24-learning-dashboard-2.png"
+    ],
+    "demo": "https://my.bigbluebutton.com/"
   },
   {
     "repo": "stellarium/stellarium",
@@ -247,7 +286,11 @@
     "taglineEn": "Preview tonight's sky before heading out to stargaze",
     "summaryEn": "Stellarium turns your desktop into a planetarium that simulates the sky in real time. See what you can spot with the naked eye, then switch to a telescope view to get familiar with an object's surroundings.",
     "license": "GPL-2.0",
-    "icon": "https://raw.githubusercontent.com/stellarium/stellarium/HEAD/data/icons/128x128/stellarium.png"
+    "icon": "https://raw.githubusercontent.com/stellarium/stellarium/HEAD/data/icons/128x128/stellarium.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Stellarium/stellarium/HEAD/guide/Images/oculars_usage_ccd.png",
+      "https://raw.githubusercontent.com/Stellarium/stellarium/HEAD/guide/Images/Rc-web-main.png"
+    ]
   },
   {
     "repo": "CelestiaProject/Celestia",
@@ -264,7 +307,13 @@
     "taglineEn": "Explore space in 3D from Earth and beyond",
     "summaryEn": "Celestia simulates space in real time. Drag to orbit Earth from different angles, then zoom out to see where the Moon sits against the stars.",
     "license": "GPL-2.0",
-    "icon": "https://raw.githubusercontent.com/celestiaproject/celestia/HEAD/celestia-logo.png"
+    "icon": "https://raw.githubusercontent.com/celestiaproject/celestia/HEAD/celestia-logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/CelestiaProject/www/HEAD/images/pic02.jpg",
+      "https://raw.githubusercontent.com/CelestiaProject/www/HEAD/images/pic01.jpg",
+      "https://raw.githubusercontent.com/CelestiaProject/www/HEAD/images/pic03.jpg",
+      "https://raw.githubusercontent.com/CelestiaProject/www/HEAD/images/pic04.jpg"
+    ]
   },
   {
     "repo": "qgis/QGIS",
@@ -282,7 +331,10 @@
     "summary": "QGIS 是桌面地理資訊系統，能將向量圖層疊在衛星影像上。可以依欄位設定分級顏色，排入圖例、比例尺和標題後再匯出地圖。",
     "taglineEn": "Layer geographic data over satellite images and create maps",
     "summaryEn": "QGIS is a desktop geographic information system for analyzing data and making maps. Place a vector layer over satellite imagery and assign a color to each range of values in your data. Add a legend, scale bar, and title before exporting the map.",
-    "icon": "https://raw.githubusercontent.com/qgis/qgis/HEAD/linux/icons/qgis-icon128x128.png"
+    "icon": "https://raw.githubusercontent.com/qgis/qgis/HEAD/linux/icons/qgis-icon128x128.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/qgis/QGIS/HEAD/images/README-md/network_analysis_2.png"
+    ]
   },
   {
     "repo": "JASP-stats/jasp-desktop",
@@ -300,7 +352,10 @@
     "summary": "JASP 是不必先寫程式就能操作的統計軟體。支援頻率學派與貝氏方法，適合在同一份資料上對照不同分析方式。",
     "taglineEn": "Compare frequentist and Bayesian analyses without writing code",
     "summaryEn": "JASP is a graphical statistics program that supports both frequentist and Bayesian methods. Run different analyses on the same dataset and compare the results without programming.",
-    "icon": "https://raw.githubusercontent.com/jasp-stats/jasp-desktop/HEAD/Tools/windows/msix/Assets/Square44x44Logo.targetsize-256.png"
+    "icon": "https://raw.githubusercontent.com/jasp-stats/jasp-desktop/HEAD/Tools/windows/msix/Assets/Square44x44Logo.targetsize-256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/jasp-stats/jasp-desktop/HEAD/Tools/flatpak/flatpak_screenshot_0_small.png"
+    ]
   },
   {
     "repo": "jamovi/jamovi",
@@ -319,7 +374,13 @@
     "taglineEn": "Run statistical analyses alongside your spreadsheet",
     "summaryEn": "With jamovi, you can organize research data in a spreadsheet and see statistical results beside it. The interface follows familiar SPSS conventions and can show the corresponding R code for an analysis.",
     "license": "AGPL-3.0",
-    "icon": "https://raw.githubusercontent.com/jamovi/jamovi/HEAD/platform/app-icon.svg"
+    "icon": "https://raw.githubusercontent.com/jamovi/jamovi/HEAD/platform/app-icon.svg",
+    "screenshots": [
+      "https://dl.flathub.org/media/org/jamovi/jamovi/3c902129454a226ff637de4f2d9554ab/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/org/jamovi/jamovi/3c902129454a226ff637de4f2d9554ab/screenshots/image-2_orig.png",
+      "https://www.jamovi.org/_astro/main-screenshot.IrnBRhPe_2o9ue2.webp"
+    ],
+    "homepage": "https://www.jamovi.org/"
   },
   {
     "repo": "jupyterlab/jupyterlab",
@@ -334,7 +395,12 @@
     "summary": "JupyterLab 是以 Jupyter Notebook 為基礎的運算環境。能在瀏覽器裡逐段執行程式並保留結果，需要連線至本機或遠端啟動的服務。",
     "taglineEn": "Combine code, results, and explanations in an interactive notebook",
     "summaryEn": "JupyterLab is a browser-based workspace built around Jupyter notebooks. Run code one section at a time and keep the output beside your notes. You'll need to connect to a Jupyter server running locally or remotely.",
-    "icon": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/HEAD/jupyterlab.svg"
+    "icon": "https://raw.githubusercontent.com/jupyterlab/jupyterlab/HEAD/jupyterlab.svg",
+    "screenshots": [
+      "https://raw.githubusercontent.com/jupyterlab/jupyterlab/HEAD/galata/test/documentation/overview.test.ts-snapshots/interface-jupyterlab-documentation-linux.png",
+      "https://raw.githubusercontent.com/jupyterlab/jupyterlab/HEAD/galata/test/documentation/general.test.ts-snapshots/notebook-ui-documentation-linux.png",
+      "https://raw.githubusercontent.com/jupyterlab/jupyterlab/HEAD/docs/source/getting_started/changelog_assets/4.2-dark-high-contrast.png"
+    ]
   },
   {
     "repo": "Anxcye/anx-reader",
@@ -371,7 +437,10 @@
     "taglineEn": "Share a home library of comics and ebooks with your family",
     "summaryEn": "Kavita is a self-hosted reading server for comics, novels, and PDFs. Choose which libraries each account can open and let readers turn pages or scroll continuously in a browser.",
     "homepage": "https://www.kavitareader.com/",
-    "icon": "https://raw.githubusercontent.com/Kareadita/Kavita/HEAD/UI/Web/src/assets/icons/apple-touch-icon.png"
+    "icon": "https://raw.githubusercontent.com/Kareadita/Kavita/HEAD/UI/Web/src/assets/icons/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Kareadita/Wiki-Nextra/main/public/homepage-dark3.png"
+    ]
   },
   {
     "repo": "overleaf/overleaf",
@@ -386,7 +455,12 @@
     "taglineEn": "Write LaTeX papers together and preview the PDF as you edit",
     "summaryEn": "Overleaf Community Edition is a self-hosted LaTeX editor that runs in a browser. Coauthors can edit a paper at the same time and check the layout in a PDF preview beside the source. Use the Community Edition only with people you trust.",
     "homepage": "https://www.overleaf.com/",
-    "icon": "https://raw.githubusercontent.com/overleaf/overleaf/HEAD/services/web/public/apple-touch-icon.png"
+    "icon": "https://raw.githubusercontent.com/overleaf/overleaf/HEAD/services/web/public/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/overleaf/overleaf/HEAD/services/web/public/img/v1-import/v2-editor.png",
+      "https://raw.githubusercontent.com/overleaf/overleaf/HEAD/services/web/public/img/website-redesign/editor-pdf-video-poster.png",
+      "https://raw.githubusercontent.com/overleaf/overleaf/HEAD/doc/screenshot.png"
+    ]
   },
   {
     "repo": "hefengbao/jingmo",
@@ -401,7 +475,14 @@
     "summary": "京墨是收錄古典文學和民俗資料的 Android 閱讀工具。除了查字詞與詩文名句，還能翻閱歇後語、繞口令和傳統色彩等主題。資料取自網路，正式引用前宜再核對原典。",
     "taglineEn": "Explore classical Chinese poetry, idioms, and seasonal traditions",
     "summaryEn": "Jingmo is an Android reference app for Chinese literature and folklore. Look up characters and famous verses or browse tongue twisters, traditional colors, and the 24 solar terms of the Chinese calendar. The material comes from online sources, so check the original texts before citing it.",
-    "icon": "https://raw.githubusercontent.com/hefengbao/jingmo/HEAD/app/src/main/ic_launcher-playstore.png"
+    "icon": "https://raw.githubusercontent.com/hefengbao/jingmo/HEAD/app/src/main/ic_launcher-playstore.png",
+    "screenshots": [
+      "https://jingmo.ruaruan.com/app.png",
+      "https://jingmo.ruaruan.com/feature-1.png",
+      "https://jingmo.ruaruan.com/feature-2.png",
+      "https://jingmo.ruaruan.com/feature-3.png"
+    ],
+    "homepage": "https://jingmo.ruaruan.com/"
   },
   {
     "repo": "chrxh/alien",
@@ -420,7 +501,8 @@
     "screenshots": [
       "https://github.com/user-attachments/assets/d176b670-7e22-4cbe-b478-51c886017093",
       "https://github.com/user-attachments/assets/0b5c8328-31c7-46bb-816c-d4c0e0315f50"
-    ]
+    ],
+    "video": "https://github.com/user-attachments/assets/77e4ac57-8d3f-4a51-9f69-65cb8e31d097"
   },
   {
     "repo": "mumu-lhl/Ciyue",
@@ -458,7 +540,10 @@
     "summary": "OpenReader 是能朗讀 EPUB、PDF 和 Word 文件的閱讀器。播放時可跟著畫面上的文字讀，桌面版還能用本機語音把文件製成有聲書，無須另架伺服器。",
     "taglineEn": "Listen to documents and follow along with highlighted text",
     "summaryEn": "OpenReader reads EPUB, PDF, and Word documents aloud and highlights the words as it goes. The desktop app can also use local voices to turn a document into an audiobook without a separate server.",
-    "icon": "https://raw.githubusercontent.com/richardr1126/openreader/HEAD/src/app/icon.png"
+    "icon": "https://raw.githubusercontent.com/richardr1126/openreader/HEAD/src/app/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/richardr1126/openreader/HEAD/docs-site/public/images/reader-settings.png"
+    ]
   },
   {
     "repo": "crocodilestick/Calibre-Web-Automated",
@@ -472,7 +557,13 @@
     "summary": "Calibre-Web Automated 是能用瀏覽器管理和閱讀電子書的自架服務。把新書放進指定資料夾，它便會收進書庫，還能依照預先設定的規則轉成閱讀器適用的格式。",
     "taglineEn": "Host an ebook library that imports and converts new books",
     "summaryEn": "Calibre-Web Automated is a self-hosted service for managing and reading ebooks in a browser. Drop a new book into a designated folder and the service adds it to your library, applying your conversion rules to match your ereader's format.",
-    "icon": "https://raw.githubusercontent.com/crocodilestick/Calibre-Web-Automated/HEAD/cps/static/icon.png"
+    "icon": "https://raw.githubusercontent.com/crocodilestick/Calibre-Web-Automated/HEAD/cps/static/icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/crocodilestick/Calibre-Web-Automated/HEAD/README_images/5.0/libraries.webp",
+      "https://raw.githubusercontent.com/crocodilestick/Calibre-Web-Automated/HEAD/README_images/5.0/pull-off.webp",
+      "https://raw.githubusercontent.com/crocodilestick/Calibre-Web-Automated/HEAD/README_images/5.0/kids-review.webp",
+      "https://raw.githubusercontent.com/crocodilestick/Calibre-Web-Automated/HEAD/README_images/5.0/koreader-highlights.webp"
+    ]
   },
   {
     "repo": "ciromattia/kcc",
@@ -491,7 +582,8 @@
     "icon": "https://raw.githubusercontent.com/ciromattia/kcc/HEAD/icons/comic2ebook.png",
     "screenshots": [
       "https://raw.githubusercontent.com/ciromattia/kcc/HEAD/images/thumbnail.jpeg"
-    ]
+    ],
+    "video": "https://github.com/user-attachments/assets/da73d625-e082-482d-91a4-ae4765e96fd7"
   },
   {
     "repo": "solidSpoon/DashPlayer",
@@ -508,7 +600,13 @@
     "summary": "DashPlayer 是為英語聽力練習設計的影片播放器。可以先隱藏字幕試聽，聽不清楚時再按句重播，或把游標移到生字上查意思。",
     "taglineEn": "Practice English listening by replaying videos sentence by sentence",
     "summaryEn": "DashPlayer is a video player for English learners. Hide the subtitles on your first listen, replay a sentence you didn't catch, or hover over an unfamiliar word to see what it means.",
-    "icon": "https://raw.githubusercontent.com/solidSpoon/DashPlayer/HEAD/assets/icons/icon.png"
+    "icon": "https://raw.githubusercontent.com/solidSpoon/DashPlayer/HEAD/assets/icons/icon.png",
+    "screenshots": [
+      "https://github.com/solidSpoon/DashPlayer/assets/39454841/1fccf3be-1384-4d6e-9af5-96f78f5da688",
+      "https://github.com/solidSpoon/DashPlayer/assets/39454841/80a356ab-a018-4af7-a99a-ce430b5aada7",
+      "https://github.com/solidSpoon/DashPlayer/assets/39454841/2b869c73-000d-45cb-9914-2bf2e7147e8f"
+    ],
+    "video": "https://github.com/solidSpoon/DashPlayer/assets/39454841/d36a0701-3cd1-42df-9012-4f4d81779daf"
   },
   {
     "repo": "logisim-evolution/logisim-evolution",
@@ -558,7 +656,13 @@
     "summary": "Wikipedia 是維基百科的官方 iOS 閱讀程式。規劃旅行或準備報告時，可以把相關條目分別存進閱讀清單，沒有網路也能拿出來查閱。",
     "taglineEn": "Save Wikipedia articles in reading lists for offline use on iPhone",
     "summaryEn": "Wikipedia's official iOS app lets you look up encyclopedia articles and keep them for offline reading. Make separate lists for a trip and a research project so you can find the right articles even without a connection.",
-    "icon": "https://raw.githubusercontent.com/wikimedia/wikipedia-ios/HEAD/Wikipedia/wikipedia-app-icon.icon/Assets/w.svg"
+    "icon": "https://raw.githubusercontent.com/wikimedia/wikipedia-ios/HEAD/Wikipedia/wikipedia-app-icon.icon/Assets/w.svg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/76/19/5c761999-3337-dccc-7eea-8e956fae3692/5.5in_01.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/3b/04/e33b042c-bcd8-5094-7be6-11918475943e/5.5in_03.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/5b/57/625b5794-6c26-f5cb-5dcf-ea043d6b8d51/5.5in_06.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/53/6e/82536ec5-9c7a-6017-9039-a086b67a3d7b/5.5in_07.png/392x696bb.png"
+    ]
   },
   {
     "repo": "DavidVentura/offline-translator",
@@ -576,7 +680,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/DavidVentura/offline-translator/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/03_transliteration.png",
       "https://raw.githubusercontent.com/DavidVentura/offline-translator/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/05_language_packs.png"
-    ]
+    ],
+    "video": "https://github.com/user-attachments/assets/bf774a4f-3d58-49b7-b4e2-cb30eb395b39"
   },
   {
     "repo": "kiwix/kiwix-tools",
@@ -591,7 +696,11 @@
     "summary": "Kiwix Tools 是整理和搜尋離線資料的命令列工具組。先準備好百科全書等內容的 ZIM 檔，就能在區域網路開放查閱，其他裝置用瀏覽器即可閱讀。",
     "taglineEn": "Serve an offline encyclopedia to devices on your local network",
     "summaryEn": "Kiwix Tools is a set of command-line utilities for managing and searching offline content. First get a ZIM archive of an encyclopedia or another collection, then serve it over your local network so other devices can read it in a browser.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/kiwix/kiwix-tools/HEAD/docker/server/pictures/screenshot_1.png",
+      "https://raw.githubusercontent.com/kiwix/kiwix-tools/HEAD/docker/server/pictures/screenshot_2.png"
+    ]
   },
   {
     "repo": "everydaythingssoftware/citadel",
@@ -607,7 +716,12 @@
     "summary": "Citadel 是整理電子書檔案與書目資料的桌面工具。編修後的書庫仍能由 calibre 讀取，點開書籍時則會交給電腦上預設的閱讀程式。",
     "taglineEn": "Organize an ebook collection that calibre can still read",
     "summaryEn": "Citadel is a desktop manager for ebook files and catalog details. Your library stays compatible with calibre after edits, and opening a book launches your computer's default reading app.",
-    "icon": "https://raw.githubusercontent.com/everydaythingssoftware/citadel/HEAD/src-tauri/icons/icon.png"
+    "icon": "https://raw.githubusercontent.com/everydaythingssoftware/citadel/HEAD/src-tauri/icons/icon.png",
+    "screenshots": [
+      "https://citadel.page/screenshot-light.webp"
+    ],
+    "video": "https://github.com/user-attachments/assets/41b33ea9-8a93-412a-8112-0b486d4fd9a1",
+    "homepage": "https://citadel.page/"
   },
   {
     "repo": "ClaperCo/Claper",
@@ -625,7 +739,10 @@
     "summary": "Claper 是把既有投影片變成互動教材的工具。老師能在特定頁面加入問題，學生用手機掃描 QR Code 或輸入活動代碼就能作答。",
     "taglineEn": "Add live polls, Q&A, and quizzes to existing slides",
     "summaryEn": "Claper turns a slide deck into an interactive lesson. Place a question on a particular slide and let students answer from their phones by scanning a QR code or entering the event code.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/ClaperCo/Claper/HEAD/.github/assets/claper-preview.png"
+    ]
   },
   {
     "repo": "gotson/komga",
@@ -639,7 +756,13 @@
     "summary": "Komga 是能管理漫畫、雜誌和電子書的自架閱讀伺服器。整理好系列和冊次後，可用手機瀏覽器打開書頁，也能搭配 Kobo 閱讀器或 KOReader 同步。",
     "taglineEn": "Host comics and ebooks and organize them by series and volume",
     "summaryEn": "Komga is a self-hosted server for comics, magazines, and ebooks. Arrange volumes by series, then read in your phone's browser or sync with a Kobo ereader or KOReader.",
-    "icon": "https://raw.githubusercontent.com/gotson/komga/HEAD/next-ui/public/android-chrome-512x512.png"
+    "icon": "https://raw.githubusercontent.com/gotson/komga/HEAD/next-ui/public/android-chrome-512x512.png",
+    "screenshots": [
+      "https://komga.org/assets/media/guides/readlists/book-readlist-expanded.png",
+      "https://komga.org/assets/media/guides/edit-metadata/edit-series-general-2.png",
+      "https://komga.org/assets/media/guides/libraries/library-add-scanner.png"
+    ],
+    "homepage": "https://komga.org/"
   },
   {
     "repo": "opengeos/GeoLibre",
@@ -661,7 +784,11 @@
     "summary": "GeoLibre 是能在瀏覽器或電腦上處理地理資料的工具。可以把同一份資料放進左右連動的地圖，比較不同的顯示方式。網頁版能在裝置上完成地形分析，檔案不用上傳。",
     "taglineEn": "Compare geographic data on linked maps and analyze terrain",
     "summaryEn": "GeoLibre is a mapping tool for exploring geographic data in a browser or desktop app. Put two linked maps side by side to compare different views of the same data. The web version can analyze terrain on your device without uploading the files.",
-    "icon": "https://raw.githubusercontent.com/opengeos/GeoLibre/HEAD/apps/geolibre-desktop/public/apple-touch-icon.png"
+    "icon": "https://raw.githubusercontent.com/opengeos/GeoLibre/HEAD/apps/geolibre-desktop/public/apple-touch-icon.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/opengeos/GeoLibre/HEAD/paper/figure.jpg",
+      "https://raw.githubusercontent.com/opengeos/GeoLibre/HEAD/docs/assets/geolibre-app.png"
+    ]
   },
   {
     "repo": "bndct-devops/tome",
@@ -696,7 +823,10 @@
     "taglineEn": "Catalog a digital collection and curate online exhibitions",
     "summaryEn": "Omeka Classic is a self-hosted publishing platform for digital archives. Record the creator, date, and source of each photograph, letter, or recording, then pair selected items with commentary to build an online exhibition.",
     "homepage": "https://omeka.org/classic/",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://omeka.org/images/omeka-classic.png"
+    ]
   },
   {
     "repo": "mortbopet/Ripes",
@@ -714,7 +844,12 @@
     "taglineEn": "Watch a RISC-V processor execute instructions step by step",
     "summaryEn": "Ripes combines an assembly editor with a visual RISC-V processor simulator. Step through code to see data move through the circuit, then change the cache settings to compare performance. The web version is experimental.",
     "homepage": "https://ripes.dk/",
-    "icon": "https://raw.githubusercontent.com/mortbopet/Ripes/HEAD/appdir/usr/share/icons/hicolor/256x256/apps/Ripes.png"
+    "icon": "https://raw.githubusercontent.com/mortbopet/Ripes/HEAD/appdir/usr/share/icons/hicolor/256x256/apps/Ripes.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mortbopet/Ripes/master/resources/images/animation.gif",
+      "https://raw.githubusercontent.com/mortbopet/Ripes/HEAD/resources/images/settings_compiler.png"
+    ],
+    "demo": "https://ripes.dk/"
   },
   {
     "repo": "ShiGuangSchedule/shiguangschedule",
@@ -753,7 +888,10 @@
     "summary": "ClassIsland 是為教室大螢幕設計的課表看板。師生看一眼就知道下一堂要上什麼課、離打鐘還有多久，老師也可以設定上課前要出現的提醒。",
     "taglineEn": "Show the class schedule and a countdown to the bell",
     "summaryEn": "ClassIsland is a schedule board for large classroom screens. Teachers and students can see the next class and how long until the bell rings. Teachers can also set reminders to appear before class.",
-    "icon": "https://raw.githubusercontent.com/ClassIsland/ClassIsland/HEAD/ClassIsland.Packaging/Images/Square44x44Logo.targetsize-256.png"
+    "icon": "https://raw.githubusercontent.com/ClassIsland/ClassIsland/HEAD/ClassIsland.Packaging/Images/Square44x44Logo.targetsize-256.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ClassIsland/ClassIsland/HEAD/ClassIsland/Assets/Demo_OpenProfileSettingsWindow.png"
+    ]
   },
   {
     "repo": "CopyTranslator/CopyTranslator",
@@ -845,7 +983,12 @@
     "summary": "幕境是讓你用自己喜歡的影片和文章學英文的工具。從字幕整理出想學的單字後，複習時能重播它出現的片段，聽原句練習拼字。",
     "taglineEn": "Practice English dictation with clips from your favorite videos",
     "summaryEn": "MuJing helps you study English vocabulary from videos and articles you choose. Pick words from the subtitles, then replay the clips where they appear to practice spelling each word as you hear it in context.",
-    "icon": "https://raw.githubusercontent.com/tangshimin/MuJing/HEAD/src/main/resources/logo/logo.png"
+    "icon": "https://raw.githubusercontent.com/tangshimin/MuJing/HEAD/src/main/resources/logo/logo.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/tangshimin/MuJing/HEAD/src/main/resources/screenshot/document-light/document-7.png",
+      "https://raw.githubusercontent.com/tangshimin/MuJing/HEAD/src/main/resources/screenshot/link-captions-light/edit%20word.png"
+    ],
+    "video": "https://user-images.githubusercontent.com/16540656/174944474-e5947df9-c8ed-4546-9c67-057fe52c2d51.mp4"
   },
   {
     "repo": "xiaochong/hi-kid",
@@ -878,7 +1021,11 @@
     "summary": "PDFMathTranslate 是為科學論文設計的 PDF 翻譯工具。它會辨認內文和數學公式，翻譯文字時盡量保留圖表與段落位置，還能輸出方便核對的雙語文件。",
     "taglineEn": "Translate research PDFs while keeping equations and page layouts",
     "summaryEn": "PDFMathTranslate distinguishes text from formulas when translating scientific papers. It aims to keep figures and paragraphs in place and can produce a bilingual PDF so you can check the translation against the original.",
-    "useOrgIcon": true
+    "useOrgIcon": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/PDFMathTranslate/PDFMathTranslate/HEAD/docs/images/gui.gif"
+    ],
+    "demo": "https://huggingface.co/spaces/reycn/PDFMathTranslate-Docker"
   },
   {
     "repo": "umlx5h/LLPlayer",
@@ -895,7 +1042,8 @@
     "icon": "https://raw.githubusercontent.com/umlx5h/LLPlayer/HEAD/LLPlayer.png",
     "screenshots": [
       "https://raw.githubusercontent.com/umlx5h/LLPlayer/HEAD/LLPlayer-screenshot.jpg"
-    ]
+    ],
+    "video": "https://github.com/user-attachments/assets/05a7b451-ee3b-489f-aac9-f1670ed76e71"
   },
   {
     "repo": "ahrm/sioyek",
@@ -911,7 +1059,13 @@
     "summary": "Sioyek 是針對教科書和研究論文設計的 PDF 閱讀器。讀到引用編號時，可以在原頁旁邊預覽參考文獻，查完就能接著讀，省去來回翻頁的工夫。",
     "taglineEn": "Preview citations without losing your place in a PDF",
     "summaryEn": "Sioyek is a PDF reader designed for textbooks and research papers. When you come across a citation number, preview the reference beside the current page and keep reading without flipping back and forth.",
-    "icon": "https://raw.githubusercontent.com/ahrm/sioyek/HEAD/android/res/drawable-xxxhdpi/icon.png"
+    "icon": "https://raw.githubusercontent.com/ahrm/sioyek/HEAD/android/res/drawable-xxxhdpi/icon.png",
+    "screenshots": [
+      "https://dl.flathub.org/media/com/github/ahrm.sioyek/fbc1811c93dedabbf5bb61c6df937943/screenshots/image-1_orig.png",
+      "https://dl.flathub.org/media/com/github/ahrm.sioyek/fbc1811c93dedabbf5bb61c6df937943/screenshots/image-2_orig.png",
+      "https://dl.flathub.org/media/com/github/ahrm.sioyek/fbc1811c93dedabbf5bb61c6df937943/screenshots/image-3_orig.png"
+    ],
+    "video": "https://user-images.githubusercontent.com/6392321/125321313-cf050180-e351-11eb-9275-c2759c684af5.mp4"
   },
   {
     "repo": "FluentRead/FluentRead",
@@ -932,7 +1086,9 @@
     "icon": "https://raw.githubusercontent.com/FluentRead/FluentRead/HEAD/assets/brand/icon-512.png",
     "screenshots": [
       "https://raw.githubusercontent.com/FluentRead/FluentRead/HEAD/docs/public/screenshots/en/readme-hero-en.png"
-    ]
+    ],
+    "video": "https://read.thinkstu.com/videos/fluentread-promo-en.mp4",
+    "homepage": "https://read.thinkstu.com/"
   },
   {
     "repo": "RealKai42/qwerty-learner",
@@ -989,7 +1145,9 @@
     "icon": null,
     "screenshots": [
       "https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/HEAD/assets/interactive_mode/phone_interactive.png"
-    ]
+    ],
+    "video": "https://github.com/user-attachments/assets/8f3f1e5f-1468-4e93-8054-afeeea683a61",
+    "demo": "https://open.maic.chat/"
   },
   {
     "repo": "designfuchen/word-atlas",
@@ -1008,7 +1166,8 @@
       "https://raw.githubusercontent.com/designfuchen/word-atlas/HEAD/docs/assets/atlas-desktop.jpg",
       "https://raw.githubusercontent.com/designfuchen/word-atlas/HEAD/docs/assets/today-mobile.jpg",
       "https://raw.githubusercontent.com/designfuchen/word-atlas/HEAD/docs/assets/word-mobile.jpg"
-    ]
+    ],
+    "video": "https://raw.githubusercontent.com/designfuchen/word-atlas/HEAD/docs/assets/launch.mp4"
   },
   {
     "repo": "SeanWong17/Future-Style-Periodic-Table",
@@ -1027,7 +1186,8 @@
       "https://raw.githubusercontent.com/SeanWong17/Future-Style-Periodic-Table/HEAD/images/overview.png",
       "https://raw.githubusercontent.com/SeanWong17/Future-Style-Periodic-Table/HEAD/images/detail.png",
       "https://raw.githubusercontent.com/SeanWong17/Future-Style-Periodic-Table/HEAD/images/atom3d.png"
-    ]
+    ],
+    "demo": "https://seanwong17.github.io/Future-Style-Periodic-Table/"
   },
   {
     "repo": "learnhouse/learnhouse",
@@ -1041,6 +1201,11 @@
     "summary": "LearnHouse 是讓老師自行架設課程網站的教學平台。編輯講義時能在段落間插入影片、數學公式和記憶卡，再加上小考讓學生邊讀邊練習。",
     "taglineEn": "Host an online classroom and build lessons with quizzes",
     "summaryEn": "LearnHouse lets teachers run a course website on their own server. Place videos, math formulas, and flashcards between paragraphs of a lesson, then add short quizzes so students can practice as they read.",
-    "icon": "https://raw.githubusercontent.com/learnhouse/learnhouse/HEAD/docs/public/favicons/android-chrome-512x512.png"
+    "icon": "https://raw.githubusercontent.com/learnhouse/learnhouse/HEAD/docs/public/favicons/android-chrome-512x512.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/learnhouse/learnhouse/HEAD/docs/public/img/pages/getting-started/dashboard-home.webp",
+      "https://raw.githubusercontent.com/learnhouse/learnhouse/HEAD/.github/images/demo/overview.webp",
+      "https://raw.githubusercontent.com/learnhouse/learnhouse/HEAD/.github/images/demo/ai.webp"
+    ]
   }
 ]

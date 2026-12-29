@@ -12,6 +12,7 @@ FinalStore is a static site. GitHub Actions updates `data/catalog.json` daily. T
 | `data/products.json` | Products, search aliases, and a short description of each product in both languages | Edit by hand |
 | `data/catalog.json` | Complete catalog for the site | Run `npm run ingest` |
 | `data/stars.json` | Daily star counts for the seven-day change | Run `npm run ingest` |
+| `data/media-failures.json` | UTC dates when each media link failed | Daily ingest |
 | `data/aliases.json` | Old repository names, including names used by recommendation sources, mapped to current names | Ingest follows GitHub redirects |
 | `data/first-listed.json` | Date each app first appeared, even if later removed | Ingest fills in missing dates |
 | `data/tags.json` | Tag IDs, labels in both languages, and GitHub topic aliases | Edit by hand |
@@ -41,6 +42,18 @@ The [stored types](../lib/catalog/types.ts) keep both versions in `data/catalog.
 1. Pick one [primary category](../lib/catalog/types.ts). Edit its JSON array, such as `data/curated/ai.json`. The app's `category` must match the filename without its extension. When moving an app, remove the old entry.
 2. Check the name, license, platforms, and features against the project's website or README. Treat suggestions about categories and platforms as starting points. If the app replaces a new product, add that product to `data/products.json` with a unique `slug` first.
 3. Run `npm test`. After combining changes across categories, have one person set the `GITHUB_TOKEN` environment variable to a token with read access to public repositories and run `npm run ingest`. Keep the token out of the data and the repository. Run the tests again and review the generated changes.
+
+## Screenshots, videos, demos and commands
+
+Review these optional fields by hand in the category file. Use HTTPS for every link.
+
+- `screenshots` can contain up to four distinct pictures published by the authors. Show the real app. Prefer the main screen and choose English when available. Skip logos, badges, banners, mockups and generated images.
+- Use `raw.githubusercontent.com`, `user-images.githubusercontent.com`, `github.com/user-attachments/assets/`, `github.com/<owner>/<repo>/raw/` or `github.com/<owner>/<repo>/assets/`. Screenshots may also come from `dl.flathub.org`, `*.mzstatic.com`, `f-droid.org/repo/`, the host in the app's `homepage` field or one of its subdomains.
+- For `video`, link to an official MP4, WebM or MOV file on one of those GitHub hosts or the homepage host. GitHub user attachments need no extension. For YouTube, use exactly `https://www.youtube.com/watch?v=<11-character ID>`.
+- For `demo`, link to a public demo outside `github.com` that works without installation.
+- Copy `example.command` and optional `example.output` from the project. Use one line of 1 to 200 characters for the command and up to 14 lines and 1,200 characters for the output. Any language is fine. Only the output may contain line breaks. Omit other control characters.
+
+Run `npx tsx scripts/apply-media.ts` to refresh just these fields offline without a token. Daily ingest checks all links, including hidden ones, using oEmbed for YouTube. It hides a link after confirmed failures on three different UTC dates and restores it on the next success. Only 404, 410, a missing YouTube video or HTML in place of an image count. Temporary errors and skipped checks leave the record unchanged. The checker never edits category files.
 
 ## How recommendations match apps
 
