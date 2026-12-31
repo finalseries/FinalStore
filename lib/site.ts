@@ -12,6 +12,8 @@ export const site = {
   },
   repo: "https://github.com/finalseries/FinalStore",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  /** The site whose accounts can sign in here. Off unless the build sets it, so copies never use someone else's. */
+  accountUrl: process.env.NEXT_PUBLIC_ACCOUNT_URL?.replace(/\/+$/, "") || null,
 } as const;
 
 export const nav = [
@@ -25,6 +27,7 @@ export const nav = [
 
 export const moreNav = [
   { href: "/favorites/", label: { en: "Favorites", zh: "我的收藏" } },
+  ...(site.accountUrl ? [{ href: "/account/", label: { en: "Account", zh: "帳號" } } as const] : []),
   { href: "/submit/", label: { en: "Suggest an app", zh: "推薦軟體" } },
   { href: "/about/", label: { en: "About", zh: "關於" } },
 ] as const;

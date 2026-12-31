@@ -37,6 +37,8 @@ jobs:
       - run: NEXT_PUBLIC_SITE_URL="${PAGES_URL%/}" npm run build
         env:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          # A repository variable, so forks build without sign-in.
+          NEXT_PUBLIC_ACCOUNT_URL: ${{ vars.NEXT_PUBLIC_ACCOUNT_URL }}
           PAGES_URL: ${{ steps.pages.outputs.base_url }}
       - uses: actions/upload-pages-artifact@v5
         with:

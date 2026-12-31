@@ -9,7 +9,7 @@ export const metadata: Metadata = { ...shellMetadata("en"), title: "Page not fou
 /** The host serves this one file for every unknown address, in either language. */
 export default function NotFound() {
   return (
-    <Shell lang="en">
+    <Shell lang="en" oneLanguage>
       <PageTitle title="Page not found">
         The address may be wrong, or the app is no longer listed. Try a search, or start from one of these pages.
       </PageTitle>

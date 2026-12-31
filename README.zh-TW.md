@@ -32,6 +32,12 @@ docker run -d -p 8080:8080 finalstore
 
 網址結尾不要加斜線，更換網址後需重新建置。建置時需要連線到 npm 和 Google Fonts。執行時只由 nginx 提供靜態檔案，無須設定 GitHub 權杖。
 
+### 登入（選用）
+
+登入預設關閉，自行架設的網站不會連到任何人的帳號伺服器。無論有沒有開啟，訪客選的語言和收藏都存在自己的瀏覽器。
+
+要開啟時，在建置階段設定 `NEXT_PUBLIC_ACCOUNT_URL`：Docker 用建置參數，`deploy.yml` 用 repo 變數，fork 不會繼承這個變數。該網站需提供 [lib/account.ts](lib/account.ts) 用到的 `/app-login` 頁面和 `/api/app-login/` 介面，並由它決定哪些網址可以使用。帳號只會保存語言。
+
 ## 兩種語言
 
 英文是主要語言，網址沒有前綴。正體中文放在 `/zh/`。兩邊共用 `components/pages/` 裡的頁面，`app/(en)` 和 `app/(zh)` 只負責指定語言。介面文字在元件裡成對寫成 `t("English", "中文")`，共用的名稱放在 `lib/labels.ts`。

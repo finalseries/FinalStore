@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Figtree, Noto_Sans_TC } from "next/font/google";
 
+import { AccountSync } from "@/components/site/account";
 import { Footer } from "@/components/site/footer";
 import { Header } from "@/components/site/header";
 import { LangProvider, LanguageHint } from "@/components/site/lang";
@@ -10,6 +11,7 @@ import { Toaster } from "@/components/ui/sonner";
 import { getCatalogDate } from "@/lib/catalog";
 import type { Lang } from "@/lib/catalog/types";
 import { htmlLang, i18n } from "@/lib/i18n";
+import { restoreLanguageScript } from "@/lib/language";
 import { site } from "@/lib/site";
 
 import "@/app/globals.css";
@@ -31,12 +33,16 @@ export const shellViewport: Viewport = {
   ],
 };
 
-/** The whole document. Each language has its own root layout, so <html lang> is right in both. */
-export function Shell({ lang, children }: { lang: Lang; children: React.ReactNode }) {
+/**
+ * The whole document. Each language has its own root layout, so <html lang> is right in both.
+ * `oneLanguage`: this page has no version in the other language to open.
+ */
+export function Shell({ lang, oneLanguage, children }: { lang: Lang; oneLanguage?: boolean; children: React.ReactNode }) {
   const { t } = i18n(lang);
   return (
     <html lang={htmlLang[lang]} suppressHydrationWarning className={`${latin.variable} ${chinese.variable} antialiased`}>
       <body className="flex min-h-dvh flex-col">
+        {!oneLanguage && <script dangerouslySetInnerHTML={{ __html: restoreLanguageScript(lang) }} />}
         <ThemeProvider>
           <LangProvider lang={lang}>
             <SearchProvider>
@@ -47,6 +53,7 @@ export function Shell({ lang, children }: { lang: Lang; children: React.ReactNod
                 {t("Skip to main content", "跳到主要內容")}
               </a>
               <LanguageHint />
+              {site.accountUrl && !oneLanguage && <AccountSync />}
               <Header />
               <main id="main" className="flex-1">
                 {children}

@@ -45,6 +45,12 @@ docker run -d -p 8080:8080 finalstore
 
 Leave off the trailing slash, and rebuild if the address changes. The build needs access to npm and Google Fonts. The container only serves static files with nginx.
 
+### Sign-in (optional)
+
+Sign-in is off by default, and a copy of this site then never contacts another account server. The language a visitor picks and their favorites are saved in their own browser either way.
+
+Set `NEXT_PUBLIC_ACCOUNT_URL` at build time to turn it on, as a build argument in Docker or a repository variable for `deploy.yml`. Forks do not inherit repository variables. The address must be a site that offers the `/app-login` page and `/api/app-login/` routes used in [lib/account.ts](lib/account.ts), and that site decides which addresses may use it. An account keeps only the language.
+
 ## Updating the data
 
 The catalog updates every day at 21:17 UTC. To run it yourself, provide a GitHub token that can read public repositories:
