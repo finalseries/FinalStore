@@ -8,6 +8,7 @@ import { LanguagesIcon, XIcon } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import type { Lang } from "@/lib/catalog/types";
 import { barePath, htmlLang, i18n, localePath } from "@/lib/i18n";
+import { saveLanguage, savedLanguage } from "@/lib/language";
 import { cn } from "@/lib/utils";
 
 const LangContext = createContext<Lang>("en");
@@ -24,7 +25,7 @@ export function Link({ href, ...props }: Omit<React.ComponentProps<typeof NextLi
   return <NextLink href={localePath(useContext(LangContext), href)} {...props} />;
 }
 
-/** Opens this same page in the other language, with its filters. A plain link, because the whole document changes. */
+/** Opens this same page in the other language, with its filters, and remembers that choice. A plain link, because the whole document changes. */
 function OtherLanguage({ className, children }: { className?: string; children: React.ReactNode }) {
   const other: Lang = useContext(LangContext) === "en" ? "zh" : "en";
   const path = localePath(other, barePath(usePathname()));
@@ -35,6 +36,11 @@ function OtherLanguage({ className, children }: { className?: string; children: 
       lang={htmlLang[other]}
       onClick={(e) => {
         e.currentTarget.search = window.location.search;
+        saveLanguage(other);
+      }}
+      onAuxClick={(e) => {
+        // The middle button opens a new tab.
+        if (e.button === 1) saveLanguage(other);
       }}
       className={className}
     >
@@ -60,13 +66,13 @@ const never = () => () => {};
 
 function prefersChinese() {
   try {
-    return /^zh\b/i.test(navigator.language) && window.localStorage.getItem(HINT) === null;
+    return /^zh\b/i.test(navigator.language) && savedLanguage() === null && window.localStorage.getItem(HINT) === null;
   } catch {
     return false;
   }
 }
 
-/** Tells visitors whose browser is set to Chinese that a Chinese version exists. Never redirects. */
+/** Tells visitors whose browser is set to Chinese that a Chinese version exists, until they pick a language. Never redirects. */
 export function LanguageHint() {
   const { lang } = useI18n();
   const wanted = useSyncExternalStore(never, prefersChinese, () => false);

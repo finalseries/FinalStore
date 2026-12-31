@@ -10,6 +10,9 @@ RUN node -e 'const value = process.env.NEXT_PUBLIC_SITE_URL; \
     process.exit(1); \
   }'
 
+# Optional: a site whose accounts can sign in here. Empty turns sign-in off.
+ARG NEXT_PUBLIC_ACCOUNT_URL=
+
 COPY package.json package-lock.json ./
 RUN npm ci --include=dev --no-audit --no-fund
 COPY . .

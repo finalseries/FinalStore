@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { HeartIcon, MenuIcon } from "lucide-react";
 
+import { AccountLink } from "@/components/site/account";
 import { LanguageSwitch, Link, useI18n } from "@/components/site/lang";
 import { SearchButton } from "@/components/site/search";
 import { ThemeToggle } from "@/components/site/theme";
@@ -95,6 +96,7 @@ export function Header() {
             <HeartIcon className={cn("size-5", favCount > 0 && "fill-rose-500 text-rose-500")} />
             {favCount > 0 && <span className="text-[13px] tabular-nums">{favCount}</span>}
           </Link>
+          {site.accountUrl && <AccountLink current={isCurrent("/account/")} className="max-sm:hidden" />}
           <LanguageSwitch className="max-sm:hidden" />
           <ThemeToggle />
           <Sheet open={open} onOpenChange={setOpen}>

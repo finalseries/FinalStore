@@ -5,6 +5,7 @@ import { SearchIcon, ShuffleIcon } from "lucide-react";
 import { Link } from "@/components/site/lang";
 import { useOpenSearch } from "@/components/site/search";
 import { Button, buttonVariants } from "@/components/ui/button";
+import { saveLanguage } from "@/lib/language";
 import { cn } from "@/lib/utils";
 
 export function NotFoundActions() {
@@ -51,6 +52,7 @@ export function NotFoundActions() {
         找不到這個頁面。
         <a
           href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/zh/`}
+          onClick={() => saveLanguage("zh")}
           className="ml-1 font-semibold text-primary underline underline-offset-4"
         >
           回中文首頁
