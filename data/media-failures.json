@@ -1,50 +1,68 @@
 {
   "https://raw.githubusercontent.com/Jinjinov/OpenHabitTracker/HEAD/fastlane/screenshots/en-US/desktop-10-home.png": [
-    "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "https://raw.githubusercontent.com/Jinjinov/OpenHabitTracker/HEAD/fastlane/screenshots/en-US/desktop-02-habit-detail.png": [
-    "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "https://raw.githubusercontent.com/Jinjinov/OpenHabitTracker/HEAD/fastlane/screenshots/en-US/desktop-04-task-detail.png": [
-    "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "https://raw.githubusercontent.com/Jinjinov/OpenHabitTracker/HEAD/fastlane/screenshots/en-US/desktop-06-note-detail.png": [
-    "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "https://raw.githubusercontent.com/TomBadash/Mouser/HEAD/images/Screenshot_mouse.png": [
-    "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "https://raw.githubusercontent.com/TomBadash/Mouser/HEAD/images/Screenshot_settings.png": [
-    "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "https://raw.githubusercontent.com/pixelplayerhq/pixelplayer/HEAD/assets/screenshot2.jpeg": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "https://raw.githubusercontent.com/pixelplayerhq/pixelplayer/HEAD/assets/screenshot1.jpeg": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "https://raw.githubusercontent.com/pixelplayerhq/pixelplayer/HEAD/assets/screenshot4.jpeg": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "https://raw.githubusercontent.com/pixelplayerhq/pixelplayer/HEAD/assets/screenshot3.jpeg": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "https://raw.githubusercontent.com/sjjian/openhare/HEAD/product.png": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "https://raw.githubusercontent.com/RealKai42/qwerty-learner/HEAD/docs/articles.png": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
+  ],
+  "https://raw.githubusercontent.com/Leantime/leantime/HEAD/public/assets/images/Screenshots/mywork-v3.5.png": [
+    "2027-01-02"
+  ],
+  "https://raw.githubusercontent.com/arnegiacomo/fugleramme/HEAD/docs/assets/few.png": [
+    "2027-01-02"
+  ],
+  "https://raw.githubusercontent.com/arnegiacomo/fugleramme/HEAD/docs/assets/many.png": [
+    "2027-01-02"
+  ],
+  "https://raw.githubusercontent.com/thaw-app/thaw/HEAD/docs/images/readme-hero-light.jpeg": [
+    "2027-01-02"
   ]
 }
